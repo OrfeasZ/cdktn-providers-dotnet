@@ -9,7 +9,7 @@ namespace scaleway.MailboxForwarding
     {
         /// <summary>Destination email address. Must differ from the mailbox's own address. Can be updated in place.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/mailbox_forwarding#email MailboxForwarding#email}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/mailbox_forwarding#email MailboxForwarding#email}
         /// </remarks>
         [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
         string Email
@@ -19,7 +19,7 @@ namespace scaleway.MailboxForwarding
 
         /// <summary>ID of the mailbox for which to create the forwarding rule.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/mailbox_forwarding#mailbox_id MailboxForwarding#mailbox_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/mailbox_forwarding#mailbox_id MailboxForwarding#mailbox_id}
         /// </remarks>
         [JsiiProperty(name: "mailboxId", typeJson: "{\"primitive\":\"string\"}")]
         string MailboxId
@@ -36,7 +36,7 @@ namespace scaleway.MailboxForwarding
 
             /// <summary>Destination email address. Must differ from the mailbox's own address. Can be updated in place.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/mailbox_forwarding#email MailboxForwarding#email}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/mailbox_forwarding#email MailboxForwarding#email}
             /// </remarks>
             [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
             public string Email
@@ -46,7 +46,7 @@ namespace scaleway.MailboxForwarding
 
             /// <summary>ID of the mailbox for which to create the forwarding rule.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/mailbox_forwarding#mailbox_id MailboxForwarding#mailbox_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/mailbox_forwarding#mailbox_id MailboxForwarding#mailbox_id}
             /// </remarks>
             [JsiiProperty(name: "mailboxId", typeJson: "{\"primitive\":\"string\"}")]
             public string MailboxId

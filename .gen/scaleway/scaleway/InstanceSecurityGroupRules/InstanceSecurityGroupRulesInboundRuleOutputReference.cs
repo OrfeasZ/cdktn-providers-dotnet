@@ -59,6 +59,12 @@ namespace scaleway.InstanceSecurityGroupRules
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetPosition")]
+        public virtual void ResetPosition()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetProtocol")]
         public virtual void ResetProtocol()
         {
@@ -101,6 +107,13 @@ namespace scaleway.InstanceSecurityGroupRules
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "positionInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? PositionInput
+        {
+            get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "protocolInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? ProtocolInput
         {
@@ -139,6 +152,13 @@ namespace scaleway.InstanceSecurityGroupRules
         public virtual string PortRange
         {
             get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "position", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double Position
+        {
+            get => GetInstanceProperty<double>()!;
             set => SetInstanceProperty(value);
         }
 

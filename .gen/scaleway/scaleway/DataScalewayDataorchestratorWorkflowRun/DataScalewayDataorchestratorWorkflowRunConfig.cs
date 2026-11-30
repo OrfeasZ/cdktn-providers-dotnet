@@ -11,7 +11,7 @@ namespace scaleway.DataScalewayDataorchestratorWorkflowRun
     {
         /// <summary>UUID of the workflow run. Can be a regional ID.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/data-sources/dataorchestrator_workflow_run#run_id DataScalewayDataorchestratorWorkflowRun#run_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/data-sources/dataorchestrator_workflow_run#run_id DataScalewayDataorchestratorWorkflowRun#run_id}
         /// </remarks>
         [JsiiProperty(name: "runId", typeJson: "{\"primitive\":\"string\"}")]
         public string RunId
@@ -22,7 +22,7 @@ namespace scaleway.DataScalewayDataorchestratorWorkflowRun
 
         /// <summary>Region of the workflow run.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/data-sources/dataorchestrator_workflow_run#region DataScalewayDataorchestratorWorkflowRun#region}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/data-sources/dataorchestrator_workflow_run#region DataScalewayDataorchestratorWorkflowRun#region}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

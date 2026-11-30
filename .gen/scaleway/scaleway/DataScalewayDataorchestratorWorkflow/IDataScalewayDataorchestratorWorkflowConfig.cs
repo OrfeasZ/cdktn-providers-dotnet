@@ -9,7 +9,7 @@ namespace scaleway.DataScalewayDataorchestratorWorkflow
     {
         /// <summary>UUID of the workflow definition. Can be a regional ID.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/data-sources/dataorchestrator_workflow#workflow_id DataScalewayDataorchestratorWorkflow#workflow_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/data-sources/dataorchestrator_workflow#workflow_id DataScalewayDataorchestratorWorkflow#workflow_id}
         /// </remarks>
         [JsiiProperty(name: "workflowId", typeJson: "{\"primitive\":\"string\"}")]
         string WorkflowId
@@ -19,7 +19,7 @@ namespace scaleway.DataScalewayDataorchestratorWorkflow
 
         /// <summary>Region of the workflow.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/data-sources/dataorchestrator_workflow#region DataScalewayDataorchestratorWorkflow#region}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/data-sources/dataorchestrator_workflow#region DataScalewayDataorchestratorWorkflow#region}
         /// </remarks>
         [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -40,7 +40,7 @@ namespace scaleway.DataScalewayDataorchestratorWorkflow
 
             /// <summary>UUID of the workflow definition. Can be a regional ID.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/data-sources/dataorchestrator_workflow#workflow_id DataScalewayDataorchestratorWorkflow#workflow_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/data-sources/dataorchestrator_workflow#workflow_id DataScalewayDataorchestratorWorkflow#workflow_id}
             /// </remarks>
             [JsiiProperty(name: "workflowId", typeJson: "{\"primitive\":\"string\"}")]
             public string WorkflowId
@@ -50,7 +50,7 @@ namespace scaleway.DataScalewayDataorchestratorWorkflow
 
             /// <summary>Region of the workflow.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/data-sources/dataorchestrator_workflow#region DataScalewayDataorchestratorWorkflow#region}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/data-sources/dataorchestrator_workflow#region DataScalewayDataorchestratorWorkflow#region}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

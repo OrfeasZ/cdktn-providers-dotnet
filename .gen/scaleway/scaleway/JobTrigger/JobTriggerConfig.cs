@@ -11,7 +11,7 @@ namespace scaleway.JobTrigger
     {
         /// <summary>The configuration of the CRON trigger.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#cron_config JobTrigger#cron_config}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#cron_config JobTrigger#cron_config}
         /// </remarks>
         [JsiiProperty(name: "cronConfig", typeJson: "{\"fqn\":\"scaleway.jobTrigger.JobTriggerCronConfig\"}")]
         public scaleway.JobTrigger.IJobTriggerCronConfig CronConfig
@@ -22,7 +22,7 @@ namespace scaleway.JobTrigger
 
         /// <summary>The ID of the job definition to trigger.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#job_definition_id JobTrigger#job_definition_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#job_definition_id JobTrigger#job_definition_id}
         /// </remarks>
         [JsiiProperty(name: "jobDefinitionId", typeJson: "{\"primitive\":\"string\"}")]
         public string JobDefinitionId
@@ -33,7 +33,7 @@ namespace scaleway.JobTrigger
 
         /// <summary>The name of the trigger. If not provided, a random name will be generated.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#name JobTrigger#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#name JobTrigger#name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -45,7 +45,7 @@ namespace scaleway.JobTrigger
 
         /// <summary>The region in which the trigger exists.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#region JobTrigger#region}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#region JobTrigger#region}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

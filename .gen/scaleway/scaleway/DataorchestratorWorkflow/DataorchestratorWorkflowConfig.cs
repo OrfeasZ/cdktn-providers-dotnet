@@ -11,7 +11,7 @@ namespace scaleway.DataorchestratorWorkflow
     {
         /// <summary>Open Workflow Specification YAML for the current workflow version.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#workflow_dsl DataorchestratorWorkflow#workflow_dsl}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#workflow_dsl DataorchestratorWorkflow#workflow_dsl}
         /// </remarks>
         [JsiiProperty(name: "workflowDsl", typeJson: "{\"primitive\":\"string\"}")]
         public string WorkflowDsl
@@ -22,7 +22,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Optional cron schedule for the workflow.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#cron_schedule DataorchestratorWorkflow#cron_schedule}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#cron_schedule DataorchestratorWorkflow#cron_schedule}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "cronSchedule", typeJson: "{\"fqn\":\"scaleway.dataorchestratorWorkflow.DataorchestratorWorkflowCronSchedule\"}", isOptional: true)]
@@ -34,7 +34,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Description of the workflow definition. Omit the attribute to leave it empty; an empty string is not allowed.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#description DataorchestratorWorkflow#description}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#description DataorchestratorWorkflow#description}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -46,7 +46,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Environment variables of the workflow definition.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#environment_variables DataorchestratorWorkflow#environment_variables}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#environment_variables DataorchestratorWorkflow#environment_variables}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "environmentVariables", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
@@ -58,7 +58,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Name of the workflow definition. If omitted, a random name is generated.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#name DataorchestratorWorkflow#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#name DataorchestratorWorkflow#name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -70,7 +70,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Project ID. Defaults to the provider project ID.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#project_id DataorchestratorWorkflow#project_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#project_id DataorchestratorWorkflow#project_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "projectId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -82,7 +82,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Region of the workflow. Only `fr-par` is currently supported.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#region DataorchestratorWorkflow#region}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#region DataorchestratorWorkflow#region}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -94,7 +94,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Description of the current workflow version. Omit the attribute to leave it empty; an empty string is not allowed.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#version_description DataorchestratorWorkflow#version_description}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#version_description DataorchestratorWorkflow#version_description}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "versionDescription", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -106,7 +106,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Name of the current workflow version (3-50 chars: letters, digits, `-`, `_`). Defaults to `v1-0-0` on create.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#version_name DataorchestratorWorkflow#version_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#version_name DataorchestratorWorkflow#version_name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "versionName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

@@ -65,6 +65,12 @@ namespace scaleway.DataScalewayInstanceSecurityGroup
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "position", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double Position
+        {
+            get => GetInstanceProperty<double>()!;
+        }
+
         [JsiiProperty(name: "protocol", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Protocol
         {

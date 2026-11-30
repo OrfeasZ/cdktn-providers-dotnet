@@ -5,7 +5,7 @@ namespace scaleway.JobTrigger
     /// <remarks>
     /// <h1><c>scaleway_job_trigger</c></h1>
     ///
-    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger"><c>scaleway_job_trigger</c></a>.
+    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger"><c>scaleway_job_trigger</c></a>.
     /// </remarks>
     [System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]
     public class NamespaceDoc

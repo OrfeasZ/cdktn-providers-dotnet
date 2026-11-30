@@ -9,7 +9,7 @@ namespace scaleway.JobTrigger
     {
         /// <summary>The CRON schedule in UNIX format.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#schedule JobTrigger#schedule}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#schedule JobTrigger#schedule}
         /// </remarks>
         [JsiiProperty(name: "schedule", typeJson: "{\"primitive\":\"string\"}")]
         string Schedule
@@ -19,7 +19,7 @@ namespace scaleway.JobTrigger
 
         /// <summary>The timezone for the CRON schedule.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#timezone JobTrigger#timezone}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#timezone JobTrigger#timezone}
         /// </remarks>
         [JsiiProperty(name: "timezone", typeJson: "{\"primitive\":\"string\"}")]
         string Timezone
@@ -29,7 +29,7 @@ namespace scaleway.JobTrigger
 
         /// <summary>The arguments passed to the startup command used by the triggered job.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#args JobTrigger#args}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#args JobTrigger#args}
         /// </remarks>
         [JsiiProperty(name: "args", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -43,7 +43,7 @@ namespace scaleway.JobTrigger
 
         /// <summary>The startup command that will be used by the triggered job.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#startup_command JobTrigger#startup_command}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#startup_command JobTrigger#startup_command}
         /// </remarks>
         [JsiiProperty(name: "startupCommand", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -64,7 +64,7 @@ namespace scaleway.JobTrigger
 
             /// <summary>The CRON schedule in UNIX format.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#schedule JobTrigger#schedule}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#schedule JobTrigger#schedule}
             /// </remarks>
             [JsiiProperty(name: "schedule", typeJson: "{\"primitive\":\"string\"}")]
             public string Schedule
@@ -74,7 +74,7 @@ namespace scaleway.JobTrigger
 
             /// <summary>The timezone for the CRON schedule.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#timezone JobTrigger#timezone}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#timezone JobTrigger#timezone}
             /// </remarks>
             [JsiiProperty(name: "timezone", typeJson: "{\"primitive\":\"string\"}")]
             public string Timezone
@@ -84,7 +84,7 @@ namespace scaleway.JobTrigger
 
             /// <summary>The arguments passed to the startup command used by the triggered job.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#args JobTrigger#args}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#args JobTrigger#args}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "args", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
@@ -95,7 +95,7 @@ namespace scaleway.JobTrigger
 
             /// <summary>The startup command that will be used by the triggered job.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/job_trigger#startup_command JobTrigger#startup_command}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/job_trigger#startup_command JobTrigger#startup_command}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "startupCommand", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]

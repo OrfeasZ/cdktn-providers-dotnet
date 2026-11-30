@@ -65,6 +65,12 @@ namespace scaleway.DataScalewayBlockSnapshots
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "status", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string Status
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] Tags
         {

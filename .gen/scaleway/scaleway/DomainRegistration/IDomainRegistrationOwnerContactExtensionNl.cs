@@ -9,7 +9,7 @@ namespace scaleway.DomainRegistration
     {
         /// <summary>SIDN legal form for .nl domains (e.g. limited_company, natural_person). Distinct from the contact-level legal_form.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/domain_registration#legal_form DomainRegistration#legal_form}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/domain_registration#legal_form DomainRegistration#legal_form}
         /// </remarks>
         [JsiiProperty(name: "legalForm", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -23,7 +23,7 @@ namespace scaleway.DomainRegistration
 
         /// <summary>KvK (Chamber of Commerce) or other registry registration number for the SIDN legal form.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/domain_registration#legal_form_registration_number DomainRegistration#legal_form_registration_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/domain_registration#legal_form_registration_number DomainRegistration#legal_form_registration_number}
         /// </remarks>
         [JsiiProperty(name: "legalFormRegistrationNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -44,7 +44,7 @@ namespace scaleway.DomainRegistration
 
             /// <summary>SIDN legal form for .nl domains (e.g. limited_company, natural_person). Distinct from the contact-level legal_form.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/domain_registration#legal_form DomainRegistration#legal_form}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/domain_registration#legal_form DomainRegistration#legal_form}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "legalForm", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -55,7 +55,7 @@ namespace scaleway.DomainRegistration
 
             /// <summary>KvK (Chamber of Commerce) or other registry registration number for the SIDN legal form.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/domain_registration#legal_form_registration_number DomainRegistration#legal_form_registration_number}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/domain_registration#legal_form_registration_number DomainRegistration#legal_form_registration_number}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "legalFormRegistrationNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

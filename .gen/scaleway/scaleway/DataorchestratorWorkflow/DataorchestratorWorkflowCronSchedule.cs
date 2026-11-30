@@ -11,7 +11,7 @@ namespace scaleway.DataorchestratorWorkflow
     {
         /// <summary>UNIX cron expression (e.g. `0 6 * * *`).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#schedule DataorchestratorWorkflow#schedule}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#schedule DataorchestratorWorkflow#schedule}
         /// </remarks>
         [JsiiProperty(name: "schedule", typeJson: "{\"primitive\":\"string\"}")]
         public string Schedule
@@ -22,7 +22,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Timezone in tz database format (e.g. `Europe/Paris`).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#timezone_identifier DataorchestratorWorkflow#timezone_identifier}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#timezone_identifier DataorchestratorWorkflow#timezone_identifier}
         /// </remarks>
         [JsiiProperty(name: "timezoneIdentifier", typeJson: "{\"primitive\":\"string\"}")]
         public string TimezoneIdentifier
@@ -33,7 +33,7 @@ namespace scaleway.DataorchestratorWorkflow
 
         /// <summary>Overlap policy: `forbid`, `buffer_one`, `buffer_all`, or `allow_all`.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.93.0/docs/resources/dataorchestrator_workflow#overlap DataorchestratorWorkflow#overlap}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/dataorchestrator_workflow#overlap DataorchestratorWorkflow#overlap}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "overlap", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
