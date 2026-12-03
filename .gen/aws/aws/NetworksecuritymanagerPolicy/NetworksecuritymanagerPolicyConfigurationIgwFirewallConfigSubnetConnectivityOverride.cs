@@ -9,7 +9,7 @@ namespace aws.NetworksecuritymanagerPolicy
     [JsiiByValue(fqn: "aws.networksecuritymanagerPolicy.NetworksecuritymanagerPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverride")]
     public class NetworksecuritymanagerPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverride : aws.NetworksecuritymanagerPolicy.INetworksecuritymanagerPolicyConfigurationIgwFirewallConfigSubnetConnectivityOverride
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_policy#connectivity_type NetworksecuritymanagerPolicy#connectivity_type}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_policy#connectivity_type NetworksecuritymanagerPolicy#connectivity_type}.</summary>
         [JsiiProperty(name: "connectivityType", typeJson: "{\"primitive\":\"string\"}")]
         public string ConnectivityType
         {
@@ -17,7 +17,7 @@ namespace aws.NetworksecuritymanagerPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_policy#scope_arn NetworksecuritymanagerPolicy#scope_arn}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_policy#scope_arn NetworksecuritymanagerPolicy#scope_arn}.</summary>
         [JsiiProperty(name: "scopeArn", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] ScopeArn
         {

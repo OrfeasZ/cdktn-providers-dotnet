@@ -7,7 +7,7 @@ namespace aws.CloudwatchomniAlert
     [JsiiInterface(nativeType: typeof(ICloudwatchomniAlertRuleTelemetryRuleNoData), fullyQualifiedName: "aws.cloudwatchomniAlert.CloudwatchomniAlertRuleTelemetryRuleNoData")]
     public interface ICloudwatchomniAlertRuleTelemetryRuleNoData
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_alert#treat_as CloudwatchomniAlert#treat_as}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_alert#treat_as CloudwatchomniAlert#treat_as}.</summary>
         [JsiiProperty(name: "treatAs", typeJson: "{\"primitive\":\"string\"}")]
         string TreatAs
         {
@@ -21,7 +21,7 @@ namespace aws.CloudwatchomniAlert
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_alert#treat_as CloudwatchomniAlert#treat_as}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_alert#treat_as CloudwatchomniAlert#treat_as}.</summary>
             [JsiiProperty(name: "treatAs", typeJson: "{\"primitive\":\"string\"}")]
             public string TreatAs
             {

@@ -9,7 +9,7 @@ namespace aws.CloudwatchomniAlert
     [JsiiByValue(fqn: "aws.cloudwatchomniAlert.CloudwatchomniAlertRuleTelemetryRuleNoData")]
     public class CloudwatchomniAlertRuleTelemetryRuleNoData : aws.CloudwatchomniAlert.ICloudwatchomniAlertRuleTelemetryRuleNoData
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_alert#treat_as CloudwatchomniAlert#treat_as}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_alert#treat_as CloudwatchomniAlert#treat_as}.</summary>
         [JsiiProperty(name: "treatAs", typeJson: "{\"primitive\":\"string\"}")]
         public string TreatAs
         {

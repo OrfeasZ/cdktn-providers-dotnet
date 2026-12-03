@@ -47,6 +47,12 @@ namespace aws.ArcregionswitchPlan
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetPayload")]
+        public virtual void ResetPayload()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiOptional]
         [JsiiProperty(name: "arnInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? ArnInput
@@ -68,6 +74,13 @@ namespace aws.ArcregionswitchPlan
             get => GetInstanceProperty<string?>();
         }
 
+        [JsiiOptional]
+        [JsiiProperty(name: "payloadInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? PayloadInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
         [JsiiProperty(name: "arn", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Arn
         {
@@ -84,6 +97,13 @@ namespace aws.ArcregionswitchPlan
 
         [JsiiProperty(name: "externalId", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string ExternalId
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "payload", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string Payload
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);

@@ -107,6 +107,12 @@ namespace aws.ArcregionswitchPlan
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetWaitElbTargetGroupHealthy")]
+        public virtual void ResetWaitElbTargetGroupHealthy()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiProperty(name: "service", typeJson: "{\"fqn\":\"aws.arcregionswitchPlan.ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceList\"}")]
         public virtual aws.ArcregionswitchPlan.ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceList Service
         {
@@ -160,6 +166,13 @@ namespace aws.ArcregionswitchPlan
             get => GetInstanceProperty<object?>();
         }
 
+        [JsiiOptional]
+        [JsiiProperty(name: "waitElbTargetGroupHealthyInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? WaitElbTargetGroupHealthyInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
         [JsiiProperty(name: "capacityMonitoringApproach", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string CapacityMonitoringApproach
         {
@@ -178,6 +191,13 @@ namespace aws.ArcregionswitchPlan
         public virtual double TimeoutMinutes
         {
             get => GetInstanceProperty<double>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "waitElbTargetGroupHealthy", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string WaitElbTargetGroupHealthy
+        {
+            get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);
         }
 

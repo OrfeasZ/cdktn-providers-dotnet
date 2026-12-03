@@ -5,7 +5,7 @@ namespace aws.CloudwatchomniOrganizationAccessGrant
     /// <remarks>
     /// <h1><c>aws_cloudwatchomni_organization_access_grant</c></h1>
     ///
-    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_organization_access_grant"><c>aws_cloudwatchomni_organization_access_grant</c></a>.
+    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_organization_access_grant"><c>aws_cloudwatchomni_organization_access_grant</c></a>.
     /// </remarks>
     [System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]
     public class NamespaceDoc

@@ -9,7 +9,7 @@ namespace aws.CloudwatchomniAlert
     [JsiiByValue(fqn: "aws.cloudwatchomniAlert.CloudwatchomniAlertRuleTelemetryRuleCondition")]
     public class CloudwatchomniAlertRuleTelemetryRuleCondition : aws.CloudwatchomniAlert.ICloudwatchomniAlertRuleTelemetryRuleCondition
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_alert#comparator CloudwatchomniAlert#comparator}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_alert#comparator CloudwatchomniAlert#comparator}.</summary>
         [JsiiProperty(name: "comparator", typeJson: "{\"primitive\":\"string\"}")]
         public string Comparator
         {
@@ -17,7 +17,7 @@ namespace aws.CloudwatchomniAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_alert#threshold_mode CloudwatchomniAlert#threshold_mode}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_alert#threshold_mode CloudwatchomniAlert#threshold_mode}.</summary>
         [JsiiProperty(name: "thresholdMode", typeJson: "{\"primitive\":\"string\"}")]
         public string ThresholdMode
         {
@@ -25,7 +25,7 @@ namespace aws.CloudwatchomniAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_alert#critical_threshold CloudwatchomniAlert#critical_threshold}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_alert#critical_threshold CloudwatchomniAlert#critical_threshold}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "criticalThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? CriticalThreshold
@@ -34,7 +34,7 @@ namespace aws.CloudwatchomniAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_alert#threshold_field CloudwatchomniAlert#threshold_field}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_alert#threshold_field CloudwatchomniAlert#threshold_field}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "thresholdField", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ThresholdField
@@ -43,7 +43,7 @@ namespace aws.CloudwatchomniAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatchomni_alert#warning_threshold CloudwatchomniAlert#warning_threshold}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatchomni_alert#warning_threshold CloudwatchomniAlert#warning_threshold}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "warningThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? WarningThreshold

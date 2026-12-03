@@ -9,7 +9,7 @@ namespace aws.Pinpointsmsvoicev2AccountDefaultProtectConfiguration
     [JsiiByValue(fqn: "aws.pinpointsmsvoicev2AccountDefaultProtectConfiguration.Pinpointsmsvoicev2AccountDefaultProtectConfigurationConfig")]
     public class Pinpointsmsvoicev2AccountDefaultProtectConfigurationConfig : aws.Pinpointsmsvoicev2AccountDefaultProtectConfiguration.IPinpointsmsvoicev2AccountDefaultProtectConfigurationConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pinpointsmsvoicev2_account_default_protect_configuration#protect_configuration_id Pinpointsmsvoicev2AccountDefaultProtectConfiguration#protect_configuration_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_account_default_protect_configuration#protect_configuration_id Pinpointsmsvoicev2AccountDefaultProtectConfiguration#protect_configuration_id}.</summary>
         [JsiiProperty(name: "protectConfigurationId", typeJson: "{\"primitive\":\"string\"}")]
         public string ProtectConfigurationId
         {
@@ -19,7 +19,7 @@ namespace aws.Pinpointsmsvoicev2AccountDefaultProtectConfiguration
 
         /// <summary>Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pinpointsmsvoicev2_account_default_protect_configuration#region Pinpointsmsvoicev2AccountDefaultProtectConfiguration#region}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_account_default_protect_configuration#region Pinpointsmsvoicev2AccountDefaultProtectConfiguration#region}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

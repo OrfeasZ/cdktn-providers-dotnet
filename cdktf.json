@@ -5,7 +5,7 @@
   "sendCrashReports": "false",
   "terraformProviders": [
     "vancluever/acme@3.5.0",
-    "hashicorp/aws@6.74.0",
+    "hashicorp/aws@6.75.0",
     "cloudflare/cloudflare@5.29.0",
     "digitalocean/digitalocean@2.109.0",
     "hashicorp/random@3.9.1",

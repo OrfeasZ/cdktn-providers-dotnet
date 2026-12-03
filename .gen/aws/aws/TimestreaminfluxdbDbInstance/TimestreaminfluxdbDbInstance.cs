@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace aws.TimestreaminfluxdbDbInstance
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_instance aws_timestreaminfluxdb_db_instance}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_instance aws_timestreaminfluxdb_db_instance}.</summary>
     [JsiiClass(nativeType: typeof(aws.TimestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstance), fullyQualifiedName: "aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstance", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceConfig\"}}]")]
     public class TimestreaminfluxdbDbInstance : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_instance aws_timestreaminfluxdb_db_instance} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_instance aws_timestreaminfluxdb_db_instance} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public TimestreaminfluxdbDbInstance(Constructs.Construct scope, string id, aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,10 +40,34 @@ namespace aws.TimestreaminfluxdbDbInstance
         /// <param name="importToId">The construct id used in the generated config for the TimestreaminfluxdbDbInstance to import.</param>
         /// <param name="importFromId">The id of the existing TimestreaminfluxdbDbInstance that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the TimestreaminfluxdbDbInstance to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the TimestreaminfluxdbDbInstance to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_instance#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing TimestreaminfluxdbDbInstance that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the TimestreaminfluxdbDbInstance to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the TimestreaminfluxdbDbInstance to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_instance#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing TimestreaminfluxdbDbInstance that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the TimestreaminfluxdbDbInstance to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(aws.TimestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstance), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
+        }
+
+        /// <param name="value">Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceDbBackupConfiguration" />)[]</param>
+        [JsiiMethod(name: "putDbBackupConfiguration", parametersJson: "[{\"name\":\"value\",\"type\":{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceDbBackupConfiguration\"},\"kind\":\"array\"}}]}}}]")]
+        public virtual void PutDbBackupConfiguration(object @value)
+        {
+            if (Amazon.JSII.Runtime.Configuration.RuntimeTypeChecking)
+            {
+                switch (@value)
+                {
+                    case Io.Cdktn.IResolvable cast_2ed7d7:
+                        break;
+                    case aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceDbBackupConfiguration[] cast_2ed7d7:
+                        break;
+                    case Amazon.JSII.Runtime.Deputy.AnonymousObject cast_2ed7d7:
+                        // Not enough information to type-check...
+                        break;
+                    case null:
+                        throw new System.ArgumentException($"Expected argument {nameof(@value)} to be one of: {typeof(Io.Cdktn.IResolvable).FullName}, {typeof(aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceDbBackupConfiguration).FullName}[]; received null", nameof(@value));
+                    default:
+                        throw new System.ArgumentException($"Expected argument {nameof(@value)} to be one of: {typeof(Io.Cdktn.IResolvable).FullName}, {typeof(aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceDbBackupConfiguration).FullName}[]; received {@value.GetType().FullName}", nameof(@value));
+                }
+            }
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(object)}, new object[]{@value});
         }
 
         /// <param name="value">Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceLogDeliveryConfiguration" />)[]</param>
@@ -94,10 +118,58 @@ namespace aws.TimestreaminfluxdbDbInstance
             InvokeInstanceVoidMethod(new System.Type[]{typeof(object)}, new object[]{@value});
         }
 
+        /// <param name="value">Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceRestore" />)[]</param>
+        [JsiiMethod(name: "putRestore", parametersJson: "[{\"name\":\"value\",\"type\":{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceRestore\"},\"kind\":\"array\"}}]}}}]")]
+        public virtual void PutRestore(object @value)
+        {
+            if (Amazon.JSII.Runtime.Configuration.RuntimeTypeChecking)
+            {
+                switch (@value)
+                {
+                    case Io.Cdktn.IResolvable cast_2ed7d7:
+                        break;
+                    case aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceRestore[] cast_2ed7d7:
+                        break;
+                    case Amazon.JSII.Runtime.Deputy.AnonymousObject cast_2ed7d7:
+                        // Not enough information to type-check...
+                        break;
+                    case null:
+                        throw new System.ArgumentException($"Expected argument {nameof(@value)} to be one of: {typeof(Io.Cdktn.IResolvable).FullName}, {typeof(aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceRestore).FullName}[]; received null", nameof(@value));
+                    default:
+                        throw new System.ArgumentException($"Expected argument {nameof(@value)} to be one of: {typeof(Io.Cdktn.IResolvable).FullName}, {typeof(aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceRestore).FullName}[]; received {@value.GetType().FullName}", nameof(@value));
+                }
+            }
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(object)}, new object[]{@value});
+        }
+
         [JsiiMethod(name: "putTimeouts", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceTimeouts\"}}]")]
         public virtual void PutTimeouts(aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceTimeouts @value)
         {
             InvokeInstanceVoidMethod(new System.Type[]{typeof(aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceTimeouts)}, new object[]{@value});
+        }
+
+        [JsiiMethod(name: "resetAllocatedStorage")]
+        public virtual void ResetAllocatedStorage()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetBucket")]
+        public virtual void ResetBucket()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetDbBackupConfiguration")]
+        public virtual void ResetDbBackupConfiguration()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetDbInstanceType")]
+        public virtual void ResetDbInstanceType()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
         [JsiiMethod(name: "resetDbParameterGroupIdentifier")]
@@ -136,6 +208,18 @@ namespace aws.TimestreaminfluxdbDbInstance
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetOrganization")]
+        public virtual void ResetOrganization()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetPassword")]
+        public virtual void ResetPassword()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetPort")]
         public virtual void ResetPort()
         {
@@ -154,6 +238,12 @@ namespace aws.TimestreaminfluxdbDbInstance
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetRestore")]
+        public virtual void ResetRestore()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetTags")]
         public virtual void ResetTags()
         {
@@ -162,6 +252,24 @@ namespace aws.TimestreaminfluxdbDbInstance
 
         [JsiiMethod(name: "resetTimeouts")]
         public virtual void ResetTimeouts()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetUsername")]
+        public virtual void ResetUsername()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetVpcSecurityGroupIds")]
+        public virtual void ResetVpcSecurityGroupIds()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetVpcSubnetIds")]
+        public virtual void ResetVpcSubnetIds()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -197,6 +305,12 @@ namespace aws.TimestreaminfluxdbDbInstance
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "dbBackupConfiguration", typeJson: "{\"fqn\":\"aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceDbBackupConfigurationList\"}")]
+        public virtual aws.TimestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceDbBackupConfigurationList DbBackupConfiguration
+        {
+            get => GetInstanceProperty<aws.TimestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceDbBackupConfigurationList>()!;
+        }
+
         [JsiiProperty(name: "endpoint", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Endpoint
         {
@@ -225,6 +339,18 @@ namespace aws.TimestreaminfluxdbDbInstance
         public virtual aws.TimestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceMaintenanceScheduleList MaintenanceSchedule
         {
             get => GetInstanceProperty<aws.TimestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceMaintenanceScheduleList>()!;
+        }
+
+        [JsiiProperty(name: "restore", typeJson: "{\"fqn\":\"aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceRestoreList\"}")]
+        public virtual aws.TimestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceRestoreList Restore
+        {
+            get => GetInstanceProperty<aws.TimestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceRestoreList>()!;
+        }
+
+        [JsiiProperty(name: "restoredFromDbBackupId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string RestoredFromDbBackupId
+        {
+            get => GetInstanceProperty<string>()!;
         }
 
         [JsiiProperty(name: "secondaryAvailabilityZone", typeJson: "{\"primitive\":\"string\"}")]
@@ -257,6 +383,16 @@ namespace aws.TimestreaminfluxdbDbInstance
         public virtual string? BucketInput
         {
             get => GetInstanceProperty<string?>();
+        }
+
+        /// <remarks>
+        /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceDbBackupConfiguration" />)[]</para>
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "dbBackupConfigurationInput", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceDbBackupConfiguration\"},\"kind\":\"array\"}}]}}", isOptional: true)]
+        public virtual object? DbBackupConfigurationInput
+        {
+            get => GetInstanceProperty<object?>();
         }
 
         [JsiiOptional]
@@ -357,6 +493,16 @@ namespace aws.TimestreaminfluxdbDbInstance
         public virtual string? RegionInput
         {
             get => GetInstanceProperty<string?>();
+        }
+
+        /// <remarks>
+        /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="aws.TimestreaminfluxdbDbInstance.ITimestreaminfluxdbDbInstanceRestore" />)[]</para>
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "restoreInput", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"aws.timestreaminfluxdbDbInstance.TimestreaminfluxdbDbInstanceRestore\"},\"kind\":\"array\"}}]}}", isOptional: true)]
+        public virtual object? RestoreInput
+        {
+            get => GetInstanceProperty<object?>();
         }
 
         [JsiiOptional]

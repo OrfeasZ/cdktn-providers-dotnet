@@ -7,7 +7,7 @@ namespace aws.LambdaFunction
     [JsiiInterface(nativeType: typeof(ILambdaFunctionAcceleratorConfig), fullyQualifiedName: "aws.lambdaFunction.LambdaFunctionAcceleratorConfig")]
     public interface ILambdaFunctionAcceleratorConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambda_function#accelerator_memory_size LambdaFunction#accelerator_memory_size}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambda_function#accelerator_memory_size LambdaFunction#accelerator_memory_size}.</summary>
         [JsiiProperty(name: "acceleratorMemorySize", typeJson: "{\"primitive\":\"number\"}")]
         double AcceleratorMemorySize
         {
@@ -21,7 +21,7 @@ namespace aws.LambdaFunction
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambda_function#accelerator_memory_size LambdaFunction#accelerator_memory_size}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambda_function#accelerator_memory_size LambdaFunction#accelerator_memory_size}.</summary>
             [JsiiProperty(name: "acceleratorMemorySize", typeJson: "{\"primitive\":\"number\"}")]
             public double AcceleratorMemorySize
             {
