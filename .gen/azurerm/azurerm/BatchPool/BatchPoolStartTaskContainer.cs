@@ -9,7 +9,12 @@ namespace azurerm.BatchPool
     [JsiiByValue(fqn: "azurerm.batchPool.BatchPoolStartTaskContainer")]
     public class BatchPoolStartTaskContainer : azurerm.BatchPool.IBatchPoolStartTaskContainer
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#image_name BatchPool#image_name}.</summary>
+        /// <summary>The image to use to create the container in which the task will run.</summary>
+        /// <remarks>
+        /// This is the full image reference, as would be specified to <c>docker pull</c>. If no tag is provided as part of the image name, the tag <c>:latest</c> is used as a default.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#image_name BatchPool#image_name}
+        /// </remarks>
         [JsiiProperty(name: "imageName", typeJson: "{\"primitive\":\"string\"}")]
         public string ImageName
         {
@@ -21,7 +26,7 @@ namespace azurerm.BatchPool
 
         /// <summary>registry block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#registry BatchPool#registry}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry BatchPool#registry}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.BatchPool.IBatchPoolStartTaskContainerRegistry" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -52,7 +57,12 @@ namespace azurerm.BatchPool
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#run_options BatchPool#run_options}.</summary>
+        /// <summary>Additional options to the container create command.</summary>
+        /// <remarks>
+        /// These additional options are supplied as arguments to the "docker create" command, in addition to those controlled by the Batch Service.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#run_options BatchPool#run_options}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "runOptions", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RunOptions
@@ -61,7 +71,10 @@ namespace azurerm.BatchPool
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#working_directory BatchPool#working_directory}.</summary>
+        /// <summary>A flag to indicate where the container task working directory is.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#working_directory BatchPool#working_directory}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "workingDirectory", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? WorkingDirectory

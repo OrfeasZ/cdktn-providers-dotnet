@@ -7,7 +7,10 @@ namespace azurerm.ContainerGroup
     [JsiiInterface(nativeType: typeof(IContainerGroupContainerLivenessProbe), fullyQualifiedName: "azurerm.containerGroup.ContainerGroupContainerLivenessProbe")]
     public interface IContainerGroupContainerLivenessProbe
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#exec ContainerGroup#exec}.</summary>
+        /// <summary>Commands to be run to validate container readiness.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exec ContainerGroup#exec}
+        /// </remarks>
         [JsiiProperty(name: "exec", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string[]? Exec
@@ -18,7 +21,10 @@ namespace azurerm.ContainerGroup
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#failure_threshold ContainerGroup#failure_threshold}.</summary>
+        /// <summary>How many times to try the probe before restarting the container (liveness probe) or marking the container as unhealthy (readiness probe).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#failure_threshold ContainerGroup#failure_threshold}
+        /// </remarks>
         [JsiiProperty(name: "failureThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? FailureThreshold
@@ -31,7 +37,7 @@ namespace azurerm.ContainerGroup
 
         /// <summary>http_get block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#http_get ContainerGroup#http_get}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_get ContainerGroup#http_get}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ContainerGroup.IContainerGroupContainerLivenessProbeHttpGet" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "httpGet", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"azurerm.containerGroup.ContainerGroupContainerLivenessProbeHttpGet\"},\"kind\":\"array\"}}]}}", isOptional: true)]
@@ -44,7 +50,10 @@ namespace azurerm.ContainerGroup
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#initial_delay_seconds ContainerGroup#initial_delay_seconds}.</summary>
+        /// <summary>Number of seconds after the container has started before liveness or readiness probes are initiated.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#initial_delay_seconds ContainerGroup#initial_delay_seconds}
+        /// </remarks>
         [JsiiProperty(name: "initialDelaySeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? InitialDelaySeconds
@@ -55,7 +64,10 @@ namespace azurerm.ContainerGroup
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#period_seconds ContainerGroup#period_seconds}.</summary>
+        /// <summary>How often (in seconds) to perform the probe.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#period_seconds ContainerGroup#period_seconds}
+        /// </remarks>
         [JsiiProperty(name: "periodSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? PeriodSeconds
@@ -66,7 +78,10 @@ namespace azurerm.ContainerGroup
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#success_threshold ContainerGroup#success_threshold}.</summary>
+        /// <summary>Minimum consecutive successes for the probe to be considered successful after having failed.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#success_threshold ContainerGroup#success_threshold}
+        /// </remarks>
         [JsiiProperty(name: "successThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? SuccessThreshold
@@ -77,7 +92,10 @@ namespace azurerm.ContainerGroup
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#timeout_seconds ContainerGroup#timeout_seconds}.</summary>
+        /// <summary>Number of seconds after which the probe times out.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeout_seconds ContainerGroup#timeout_seconds}
+        /// </remarks>
         [JsiiProperty(name: "timeoutSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? TimeoutSeconds
@@ -95,7 +113,10 @@ namespace azurerm.ContainerGroup
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#exec ContainerGroup#exec}.</summary>
+            /// <summary>Commands to be run to validate container readiness.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#exec ContainerGroup#exec}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "exec", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
             public string[]? Exec
@@ -103,7 +124,10 @@ namespace azurerm.ContainerGroup
                 get => GetInstanceProperty<string[]?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#failure_threshold ContainerGroup#failure_threshold}.</summary>
+            /// <summary>How many times to try the probe before restarting the container (liveness probe) or marking the container as unhealthy (readiness probe).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#failure_threshold ContainerGroup#failure_threshold}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "failureThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? FailureThreshold
@@ -113,7 +137,7 @@ namespace azurerm.ContainerGroup
 
             /// <summary>http_get block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#http_get ContainerGroup#http_get}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#http_get ContainerGroup#http_get}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ContainerGroup.IContainerGroupContainerLivenessProbeHttpGet" />)[]</para>
             /// </remarks>
             [JsiiOptional]
@@ -123,7 +147,10 @@ namespace azurerm.ContainerGroup
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#initial_delay_seconds ContainerGroup#initial_delay_seconds}.</summary>
+            /// <summary>Number of seconds after the container has started before liveness or readiness probes are initiated.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#initial_delay_seconds ContainerGroup#initial_delay_seconds}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "initialDelaySeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? InitialDelaySeconds
@@ -131,7 +158,10 @@ namespace azurerm.ContainerGroup
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#period_seconds ContainerGroup#period_seconds}.</summary>
+            /// <summary>How often (in seconds) to perform the probe.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#period_seconds ContainerGroup#period_seconds}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "periodSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? PeriodSeconds
@@ -139,7 +169,10 @@ namespace azurerm.ContainerGroup
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#success_threshold ContainerGroup#success_threshold}.</summary>
+            /// <summary>Minimum consecutive successes for the probe to be considered successful after having failed.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#success_threshold ContainerGroup#success_threshold}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "successThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? SuccessThreshold
@@ -147,7 +180,10 @@ namespace azurerm.ContainerGroup
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_group#timeout_seconds ContainerGroup#timeout_seconds}.</summary>
+            /// <summary>Number of seconds after which the probe times out.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_group#timeout_seconds ContainerGroup#timeout_seconds}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeoutSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? TimeoutSeconds

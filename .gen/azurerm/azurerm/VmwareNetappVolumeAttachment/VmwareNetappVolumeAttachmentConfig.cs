@@ -9,7 +9,10 @@ namespace azurerm.VmwareNetappVolumeAttachment
     [JsiiByValue(fqn: "azurerm.vmwareNetappVolumeAttachment.VmwareNetappVolumeAttachmentConfig")]
     public class VmwareNetappVolumeAttachmentConfig : azurerm.VmwareNetappVolumeAttachment.IVmwareNetappVolumeAttachmentConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_netapp_volume_attachment#name VmwareNetappVolumeAttachment#name}.</summary>
+        /// <summary>The name which should be used for this Azure VMware Solution Private Cloud Netapp File Volume Attachment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_netapp_volume_attachment#name VmwareNetappVolumeAttachment#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.VmwareNetappVolumeAttachment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_netapp_volume_attachment#netapp_volume_id VmwareNetappVolumeAttachment#netapp_volume_id}.</summary>
+        /// <summary>The netapp file volume for this Azure VMware Solution Private Cloud Netapp File Volume Attachment to connect to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_netapp_volume_attachment#netapp_volume_id VmwareNetappVolumeAttachment#netapp_volume_id}
+        /// </remarks>
         [JsiiProperty(name: "netappVolumeId", typeJson: "{\"primitive\":\"string\"}")]
         public string NetappVolumeId
         {
@@ -25,7 +31,10 @@ namespace azurerm.VmwareNetappVolumeAttachment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_netapp_volume_attachment#vmware_cluster_id VmwareNetappVolumeAttachment#vmware_cluster_id}.</summary>
+        /// <summary>The vmware cluster for this Azure VMware Solution Private Cloud Netapp File Volume Attachment to be associated with.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_netapp_volume_attachment#vmware_cluster_id VmwareNetappVolumeAttachment#vmware_cluster_id}
+        /// </remarks>
         [JsiiProperty(name: "vmwareClusterId", typeJson: "{\"primitive\":\"string\"}")]
         public string VmwareClusterId
         {
@@ -33,7 +42,7 @@ namespace azurerm.VmwareNetappVolumeAttachment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_netapp_volume_attachment#id VmwareNetappVolumeAttachment#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_netapp_volume_attachment#id VmwareNetappVolumeAttachment#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -48,7 +57,7 @@ namespace azurerm.VmwareNetappVolumeAttachment
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_netapp_volume_attachment#timeouts VmwareNetappVolumeAttachment#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_netapp_volume_attachment#timeouts VmwareNetappVolumeAttachment#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.vmwareNetappVolumeAttachment.VmwareNetappVolumeAttachmentTimeouts\"}", isOptional: true)]

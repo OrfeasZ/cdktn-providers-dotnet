@@ -7,15 +7,19 @@ namespace azurerm.PrivateLinkService
     [JsiiInterface(nativeType: typeof(IPrivateLinkServiceNatIpConfiguration), fullyQualifiedName: "azurerm.privateLinkService.PrivateLinkServiceNatIpConfiguration")]
     public interface IPrivateLinkServiceNatIpConfiguration
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#name PrivateLinkService#name}.</summary>
+        /// <summary>The name which should be used for the NAT IP Configuration.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#name PrivateLinkService#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#primary PrivateLinkService#primary}.</summary>
+        /// <summary>Whether this is the primary IP configuration.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#primary PrivateLinkService#primary}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "primary", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -24,14 +28,20 @@ namespace azurerm.PrivateLinkService
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#subnet_id PrivateLinkService#subnet_id}.</summary>
+        /// <summary>The ID of the Subnet which should be used for the Private Link Service.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#subnet_id PrivateLinkService#subnet_id}
+        /// </remarks>
         [JsiiProperty(name: "subnetId", typeJson: "{\"primitive\":\"string\"}")]
         string SubnetId
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#private_ip_address PrivateLinkService#private_ip_address}.</summary>
+        /// <summary>A Private Static IP Address for this IP Configuration.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#private_ip_address PrivateLinkService#private_ip_address}
+        /// </remarks>
         [JsiiProperty(name: "privateIpAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? PrivateIpAddress
@@ -42,7 +52,10 @@ namespace azurerm.PrivateLinkService
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#private_ip_address_version PrivateLinkService#private_ip_address_version}.</summary>
+        /// <summary>The version of the IP Protocol which should be used. At this time the only.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#private_ip_address_version PrivateLinkService#private_ip_address_version}
+        /// </remarks>
         [JsiiProperty(name: "privateIpAddressVersion", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? PrivateIpAddressVersion
@@ -60,15 +73,19 @@ namespace azurerm.PrivateLinkService
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#name PrivateLinkService#name}.</summary>
+            /// <summary>The name which should be used for the NAT IP Configuration.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#name PrivateLinkService#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#primary PrivateLinkService#primary}.</summary>
+            /// <summary>Whether this is the primary IP configuration.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#primary PrivateLinkService#primary}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiProperty(name: "primary", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -77,14 +94,20 @@ namespace azurerm.PrivateLinkService
                 get => GetInstanceProperty<object>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#subnet_id PrivateLinkService#subnet_id}.</summary>
+            /// <summary>The ID of the Subnet which should be used for the Private Link Service.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#subnet_id PrivateLinkService#subnet_id}
+            /// </remarks>
             [JsiiProperty(name: "subnetId", typeJson: "{\"primitive\":\"string\"}")]
             public string SubnetId
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#private_ip_address PrivateLinkService#private_ip_address}.</summary>
+            /// <summary>A Private Static IP Address for this IP Configuration.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#private_ip_address PrivateLinkService#private_ip_address}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "privateIpAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? PrivateIpAddress
@@ -92,7 +115,10 @@ namespace azurerm.PrivateLinkService
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_link_service#private_ip_address_version PrivateLinkService#private_ip_address_version}.</summary>
+            /// <summary>The version of the IP Protocol which should be used. At this time the only.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_link_service#private_ip_address_version PrivateLinkService#private_ip_address_version}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "privateIpAddressVersion", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? PrivateIpAddressVersion

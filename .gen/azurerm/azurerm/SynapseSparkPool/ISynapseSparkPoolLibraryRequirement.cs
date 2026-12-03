@@ -7,14 +7,20 @@ namespace azurerm.SynapseSparkPool
     [JsiiInterface(nativeType: typeof(ISynapseSparkPoolLibraryRequirement), fullyQualifiedName: "azurerm.synapseSparkPool.SynapseSparkPoolLibraryRequirement")]
     public interface ISynapseSparkPoolLibraryRequirement
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_spark_pool#content SynapseSparkPool#content}.</summary>
+        /// <summary>The content of library requirements.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_spark_pool#content SynapseSparkPool#content}
+        /// </remarks>
         [JsiiProperty(name: "content", typeJson: "{\"primitive\":\"string\"}")]
         string Content
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_spark_pool#filename SynapseSparkPool#filename}.</summary>
+        /// <summary>The name of the library requirements file.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_spark_pool#filename SynapseSparkPool#filename}
+        /// </remarks>
         [JsiiProperty(name: "filename", typeJson: "{\"primitive\":\"string\"}")]
         string Filename
         {
@@ -28,14 +34,20 @@ namespace azurerm.SynapseSparkPool
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_spark_pool#content SynapseSparkPool#content}.</summary>
+            /// <summary>The content of library requirements.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_spark_pool#content SynapseSparkPool#content}
+            /// </remarks>
             [JsiiProperty(name: "content", typeJson: "{\"primitive\":\"string\"}")]
             public string Content
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_spark_pool#filename SynapseSparkPool#filename}.</summary>
+            /// <summary>The name of the library requirements file.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_spark_pool#filename SynapseSparkPool#filename}
+            /// </remarks>
             [JsiiProperty(name: "filename", typeJson: "{\"primitive\":\"string\"}")]
             public string Filename
             {

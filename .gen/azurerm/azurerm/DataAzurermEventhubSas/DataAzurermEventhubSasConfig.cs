@@ -9,7 +9,10 @@ namespace azurerm.DataAzurermEventhubSas
     [JsiiByValue(fqn: "azurerm.dataAzurermEventhubSas.DataAzurermEventhubSasConfig")]
     public class DataAzurermEventhubSasConfig : azurerm.DataAzurermEventhubSas.IDataAzurermEventhubSasConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub_sas#connection_string DataAzurermEventhubSas#connection_string}.</summary>
+        /// <summary>The connection string for the Event Hub to which this SAS applies.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub_sas#connection_string DataAzurermEventhubSas#connection_string}
+        /// </remarks>
         [JsiiProperty(name: "connectionString", typeJson: "{\"primitive\":\"string\"}")]
         public string ConnectionString
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataAzurermEventhubSas
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub_sas#expiry DataAzurermEventhubSas#expiry}.</summary>
+        /// <summary>The expiration time and date of this SAS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub_sas#expiry DataAzurermEventhubSas#expiry}
+        /// </remarks>
         [JsiiProperty(name: "expiry", typeJson: "{\"primitive\":\"string\"}")]
         public string Expiry
         {
@@ -25,7 +31,7 @@ namespace azurerm.DataAzurermEventhubSas
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub_sas#id DataAzurermEventhubSas#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub_sas#id DataAzurermEventhubSas#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -40,7 +46,7 @@ namespace azurerm.DataAzurermEventhubSas
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/eventhub_sas#timeouts DataAzurermEventhubSas#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/eventhub_sas#timeouts DataAzurermEventhubSas#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermEventhubSas.DataAzurermEventhubSasTimeouts\"}", isOptional: true)]

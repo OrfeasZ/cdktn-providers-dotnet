@@ -9,7 +9,10 @@ namespace azurerm.DataFactoryDatasetHttp
     [JsiiByValue(fqn: "azurerm.dataFactoryDatasetHttp.DataFactoryDatasetHttpSchemaColumn")]
     public class DataFactoryDatasetHttpSchemaColumn : azurerm.DataFactoryDatasetHttp.IDataFactoryDatasetHttpSchemaColumn
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_http#name DataFactoryDatasetHttp#name}.</summary>
+        /// <summary>The name of the column.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_http#name DataFactoryDatasetHttp#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataFactoryDatasetHttp
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_http#description DataFactoryDatasetHttp#description}.</summary>
+        /// <summary>The description of the column.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_http#description DataFactoryDatasetHttp#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -26,7 +32,10 @@ namespace azurerm.DataFactoryDatasetHttp
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_http#type DataFactoryDatasetHttp#type}.</summary>
+        /// <summary>Type of the column. These values are case sensitive.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_http#type DataFactoryDatasetHttp#type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Type

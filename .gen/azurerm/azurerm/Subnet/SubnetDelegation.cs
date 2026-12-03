@@ -9,7 +9,10 @@ namespace azurerm.Subnet
     [JsiiByValue(fqn: "azurerm.subnet.SubnetDelegation")]
     public class SubnetDelegation : azurerm.Subnet.ISubnetDelegation
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#name Subnet#name}.</summary>
+        /// <summary>A name for this delegation.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#name Subnet#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -19,7 +22,7 @@ namespace azurerm.Subnet
 
         /// <summary>service_delegation block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#service_delegation Subnet#service_delegation}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#service_delegation Subnet#service_delegation}
         /// </remarks>
         [JsiiProperty(name: "serviceDelegation", typeJson: "{\"fqn\":\"azurerm.subnet.SubnetDelegationServiceDelegation\"}")]
         public azurerm.Subnet.ISubnetDelegationServiceDelegation ServiceDelegation

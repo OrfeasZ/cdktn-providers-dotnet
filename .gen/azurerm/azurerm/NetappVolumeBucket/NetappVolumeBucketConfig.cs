@@ -9,7 +9,10 @@ namespace azurerm.NetappVolumeBucket
     [JsiiByValue(fqn: "azurerm.netappVolumeBucket.NetappVolumeBucketConfig")]
     public class NetappVolumeBucketConfig : azurerm.NetappVolumeBucket.INetappVolumeBucketConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#name NetappVolumeBucket#name}.</summary>
+        /// <summary>The S3-compatible name of the bucket.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#name NetappVolumeBucket#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.NetappVolumeBucket
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#volume_id NetappVolumeBucket#volume_id}.</summary>
+        /// <summary>The ARM ID of the parent NetApp Volume the bucket attaches to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#volume_id NetappVolumeBucket#volume_id}
+        /// </remarks>
         [JsiiProperty(name: "volumeId", typeJson: "{\"primitive\":\"string\"}")]
         public string VolumeId
         {
@@ -25,7 +31,10 @@ namespace azurerm.NetappVolumeBucket
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#file_system_cifs_username NetappVolumeBucket#file_system_cifs_username}.</summary>
+        /// <summary>The CIFS username used by the bucket when accessing volume data over SMB.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#file_system_cifs_username NetappVolumeBucket#file_system_cifs_username}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "fileSystemCifsUsername", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? FileSystemCifsUsername
@@ -36,7 +45,7 @@ namespace azurerm.NetappVolumeBucket
 
         /// <summary>file_system_nfs_user block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#file_system_nfs_user NetappVolumeBucket#file_system_nfs_user}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#file_system_nfs_user NetappVolumeBucket#file_system_nfs_user}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "fileSystemNfsUser", typeJson: "{\"fqn\":\"azurerm.netappVolumeBucket.NetappVolumeBucketFileSystemNfsUser\"}", isOptional: true)]
@@ -46,7 +55,7 @@ namespace azurerm.NetappVolumeBucket
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#id NetappVolumeBucket#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#id NetappVolumeBucket#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -61,7 +70,7 @@ namespace azurerm.NetappVolumeBucket
 
         /// <summary>key_vault block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#key_vault NetappVolumeBucket#key_vault}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#key_vault NetappVolumeBucket#key_vault}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "keyVault", typeJson: "{\"fqn\":\"azurerm.netappVolumeBucket.NetappVolumeBucketKeyVault\"}", isOptional: true)]
@@ -71,7 +80,10 @@ namespace azurerm.NetappVolumeBucket
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#path NetappVolumeBucket#path}.</summary>
+        /// <summary>The volume sub-path mounted inside the bucket.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#path NetappVolumeBucket#path}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Path
@@ -80,7 +92,10 @@ namespace azurerm.NetappVolumeBucket
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#permissions NetappVolumeBucket#permissions}.</summary>
+        /// <summary>The bucket permission level.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#permissions NetappVolumeBucket#permissions}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "permissions", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Permissions
@@ -91,7 +106,7 @@ namespace azurerm.NetappVolumeBucket
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#timeouts NetappVolumeBucket#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#timeouts NetappVolumeBucket#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.netappVolumeBucket.NetappVolumeBucketTimeouts\"}", isOptional: true)]

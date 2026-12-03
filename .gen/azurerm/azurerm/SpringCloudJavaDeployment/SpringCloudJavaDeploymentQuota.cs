@@ -7,7 +7,10 @@ namespace azurerm.SpringCloudJavaDeployment
     [JsiiByValue(fqn: "azurerm.springCloudJavaDeployment.SpringCloudJavaDeploymentQuota")]
     public class SpringCloudJavaDeploymentQuota : azurerm.SpringCloudJavaDeployment.ISpringCloudJavaDeploymentQuota
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_java_deployment#cpu SpringCloudJavaDeployment#cpu}.</summary>
+        /// <summary>The required CPU of the Spring Cloud Deployment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_java_deployment#cpu SpringCloudJavaDeployment#cpu}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "cpu", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Cpu
@@ -16,7 +19,10 @@ namespace azurerm.SpringCloudJavaDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_java_deployment#memory SpringCloudJavaDeployment#memory}.</summary>
+        /// <summary>The required memory size of the Spring Cloud Deployment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_java_deployment#memory SpringCloudJavaDeployment#memory}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "memory", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Memory

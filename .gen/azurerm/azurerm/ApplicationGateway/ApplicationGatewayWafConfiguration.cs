@@ -11,8 +11,9 @@ namespace azurerm.ApplicationGateway
     {
         private object _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#enabled ApplicationGateway#enabled}.</summary>
+        /// <summary>Whether the Web Application Firewall is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#enabled ApplicationGateway#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -42,7 +43,10 @@ namespace azurerm.ApplicationGateway
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#firewall_mode ApplicationGateway#firewall_mode}.</summary>
+        /// <summary>The Web Application Firewall Mode.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#firewall_mode ApplicationGateway#firewall_mode}
+        /// </remarks>
         [JsiiProperty(name: "firewallMode", typeJson: "{\"primitive\":\"string\"}")]
         public string FirewallMode
         {
@@ -50,7 +54,10 @@ namespace azurerm.ApplicationGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#rule_set_version ApplicationGateway#rule_set_version}.</summary>
+        /// <summary>The Version of the Rule Set used for this Web Application Firewall.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_set_version ApplicationGateway#rule_set_version}
+        /// </remarks>
         [JsiiProperty(name: "ruleSetVersion", typeJson: "{\"primitive\":\"string\"}")]
         public string RuleSetVersion
         {
@@ -62,7 +69,7 @@ namespace azurerm.ApplicationGateway
 
         /// <summary>disabled_rule_group block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#disabled_rule_group ApplicationGateway#disabled_rule_group}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#disabled_rule_group ApplicationGateway#disabled_rule_group}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ApplicationGateway.IApplicationGatewayWafConfigurationDisabledRuleGroup" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -97,7 +104,7 @@ namespace azurerm.ApplicationGateway
 
         /// <summary>exclusion block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#exclusion ApplicationGateway#exclusion}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#exclusion ApplicationGateway#exclusion}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ApplicationGateway.IApplicationGatewayWafConfigurationExclusion" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -128,7 +135,10 @@ namespace azurerm.ApplicationGateway
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#file_upload_limit_mb ApplicationGateway#file_upload_limit_mb}.</summary>
+        /// <summary>The File Upload Limit in MB.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#file_upload_limit_mb ApplicationGateway#file_upload_limit_mb}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "fileUploadLimitMb", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? FileUploadLimitMb
@@ -137,7 +147,10 @@ namespace azurerm.ApplicationGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#max_request_body_size_kb ApplicationGateway#max_request_body_size_kb}.</summary>
+        /// <summary>The Maximum Request Body Size in KB.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#max_request_body_size_kb ApplicationGateway#max_request_body_size_kb}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maxRequestBodySizeKb", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? MaxRequestBodySizeKb
@@ -148,8 +161,9 @@ namespace azurerm.ApplicationGateway
 
         private object? _requestBodyCheck;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#request_body_check ApplicationGateway#request_body_check}.</summary>
+        /// <summary>Whether Request Body Inspection is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#request_body_check ApplicationGateway#request_body_check}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -180,7 +194,10 @@ namespace azurerm.ApplicationGateway
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#rule_set_type ApplicationGateway#rule_set_type}.</summary>
+        /// <summary>The Type of the Rule Set used for this Web Application Firewall.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_set_type ApplicationGateway#rule_set_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "ruleSetType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RuleSetType

@@ -9,7 +9,10 @@ namespace azurerm.BatchPool
     [JsiiByValue(fqn: "azurerm.batchPool.BatchPoolStartTaskContainerRegistry")]
     public class BatchPoolStartTaskContainerRegistry : azurerm.BatchPool.IBatchPoolStartTaskContainerRegistry
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#registry_server BatchPool#registry_server}.</summary>
+        /// <summary>The container registry URL.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#registry_server BatchPool#registry_server}
+        /// </remarks>
         [JsiiProperty(name: "registryServer", typeJson: "{\"primitive\":\"string\"}")]
         public string RegistryServer
         {
@@ -17,7 +20,10 @@ namespace azurerm.BatchPool
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#password BatchPool#password}.</summary>
+        /// <summary>The password to log into the registry server.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password BatchPool#password}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Password
@@ -26,9 +32,9 @@ namespace azurerm.BatchPool
             set;
         }
 
-        /// <summary>The User Assigned Identity to use for Container Registry access.</summary>
+        /// <summary>The reference to the User Assigned Identity to use to access an Azure Container Registry instead of username and password.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#user_assigned_identity_id BatchPool#user_assigned_identity_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_assigned_identity_id BatchPool#user_assigned_identity_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "userAssignedIdentityId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -38,7 +44,10 @@ namespace azurerm.BatchPool
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#user_name BatchPool#user_name}.</summary>
+        /// <summary>The user name to log into the registry server.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#user_name BatchPool#user_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "userName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? UserName

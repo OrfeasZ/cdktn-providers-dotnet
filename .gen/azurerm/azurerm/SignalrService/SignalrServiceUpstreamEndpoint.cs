@@ -9,7 +9,10 @@ namespace azurerm.SignalrService
     [JsiiByValue(fqn: "azurerm.signalrService.SignalrServiceUpstreamEndpoint")]
     public class SignalrServiceUpstreamEndpoint : azurerm.SignalrService.ISignalrServiceUpstreamEndpoint
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service#category_pattern SignalrService#category_pattern}.</summary>
+        /// <summary>The categories to match on, or `*` for all.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service#category_pattern SignalrService#category_pattern}
+        /// </remarks>
         [JsiiProperty(name: "categoryPattern", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] CategoryPattern
         {
@@ -17,7 +20,10 @@ namespace azurerm.SignalrService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service#event_pattern SignalrService#event_pattern}.</summary>
+        /// <summary>The events to match on, or `*` for all.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service#event_pattern SignalrService#event_pattern}
+        /// </remarks>
         [JsiiProperty(name: "eventPattern", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] EventPattern
         {
@@ -25,7 +31,10 @@ namespace azurerm.SignalrService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service#hub_pattern SignalrService#hub_pattern}.</summary>
+        /// <summary>The hubs to match on, or `*` for all.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service#hub_pattern SignalrService#hub_pattern}
+        /// </remarks>
         [JsiiProperty(name: "hubPattern", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] HubPattern
         {
@@ -33,7 +42,10 @@ namespace azurerm.SignalrService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service#url_template SignalrService#url_template}.</summary>
+        /// <summary>The upstream URL Template. This can be a URL or a template such as `http://host.com/{hub}/api/{category}/{event}`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service#url_template SignalrService#url_template}
+        /// </remarks>
         [JsiiProperty(name: "urlTemplate", typeJson: "{\"primitive\":\"string\"}")]
         public string UrlTemplate
         {
@@ -41,7 +53,10 @@ namespace azurerm.SignalrService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service#user_assigned_identity_id SignalrService#user_assigned_identity_id}.</summary>
+        /// <summary>The Managed Identity IDs to be assigned to this signalR upstream setting by using resource UUID as both system assigned and User Assigned Identity is supported.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service#user_assigned_identity_id SignalrService#user_assigned_identity_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "userAssignedIdentityId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? UserAssignedIdentityId

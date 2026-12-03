@@ -9,7 +9,10 @@ namespace azurerm.RelayHybridConnection
     [JsiiByValue(fqn: "azurerm.relayHybridConnection.RelayHybridConnectionConfig")]
     public class RelayHybridConnectionConfig : azurerm.RelayHybridConnection.IRelayHybridConnectionConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/relay_hybrid_connection#name RelayHybridConnection#name}.</summary>
+        /// <summary>The name of the Azure Relay Hybrid Connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/relay_hybrid_connection#name RelayHybridConnection#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.RelayHybridConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/relay_hybrid_connection#relay_namespace_name RelayHybridConnection#relay_namespace_name}.</summary>
+        /// <summary>The name of the Azure Relay in which to create the Azure Relay Hybrid Connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/relay_hybrid_connection#relay_namespace_name RelayHybridConnection#relay_namespace_name}
+        /// </remarks>
         [JsiiProperty(name: "relayNamespaceName", typeJson: "{\"primitive\":\"string\"}")]
         public string RelayNamespaceName
         {
@@ -25,7 +31,10 @@ namespace azurerm.RelayHybridConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/relay_hybrid_connection#resource_group_name RelayHybridConnection#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/relay_hybrid_connection#resource_group_name RelayHybridConnection#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -33,7 +42,7 @@ namespace azurerm.RelayHybridConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/relay_hybrid_connection#id RelayHybridConnection#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/relay_hybrid_connection#id RelayHybridConnection#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -48,8 +57,9 @@ namespace azurerm.RelayHybridConnection
 
         private object? _requiresClientAuthorization;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/relay_hybrid_connection#requires_client_authorization RelayHybridConnection#requires_client_authorization}.</summary>
+        /// <summary>Whether client authorization is needed for this hybrid connection.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/relay_hybrid_connection#requires_client_authorization RelayHybridConnection#requires_client_authorization}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -82,7 +92,7 @@ namespace azurerm.RelayHybridConnection
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/relay_hybrid_connection#timeouts RelayHybridConnection#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/relay_hybrid_connection#timeouts RelayHybridConnection#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.relayHybridConnection.RelayHybridConnectionTimeouts\"}", isOptional: true)]
@@ -92,7 +102,12 @@ namespace azurerm.RelayHybridConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/relay_hybrid_connection#user_metadata RelayHybridConnection#user_metadata}.</summary>
+        /// <summary>The usermetadata is a placeholder to store user-defined string data for the hybrid connection endpoint.</summary>
+        /// <remarks>
+        /// For example, it can be used to store descriptive data, such as a list of teams and their contact information. Also, user-defined configuration settings can be stored.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/relay_hybrid_connection#user_metadata RelayHybridConnection#user_metadata}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "userMetadata", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? UserMetadata

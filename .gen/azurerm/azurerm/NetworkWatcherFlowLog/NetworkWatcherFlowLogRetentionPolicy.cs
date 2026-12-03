@@ -9,7 +9,10 @@ namespace azurerm.NetworkWatcherFlowLog
     [JsiiByValue(fqn: "azurerm.networkWatcherFlowLog.NetworkWatcherFlowLogRetentionPolicy")]
     public class NetworkWatcherFlowLogRetentionPolicy : azurerm.NetworkWatcherFlowLog.INetworkWatcherFlowLogRetentionPolicy
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher_flow_log#days NetworkWatcherFlowLog#days}.</summary>
+        /// <summary>The number of days to retain flow log records.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher_flow_log#days NetworkWatcherFlowLog#days}
+        /// </remarks>
         [JsiiProperty(name: "days", typeJson: "{\"primitive\":\"number\"}")]
         public double Days
         {
@@ -19,8 +22,9 @@ namespace azurerm.NetworkWatcherFlowLog
 
         private object _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_watcher_flow_log#enabled NetworkWatcherFlowLog#enabled}.</summary>
+        /// <summary>Boolean flag to enable/disable retention.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_watcher_flow_log#enabled NetworkWatcherFlowLog#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]

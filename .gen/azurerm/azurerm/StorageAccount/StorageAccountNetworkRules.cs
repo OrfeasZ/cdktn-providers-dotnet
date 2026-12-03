@@ -9,7 +9,10 @@ namespace azurerm.StorageAccount
     [JsiiByValue(fqn: "azurerm.storageAccount.StorageAccountNetworkRules")]
     public class StorageAccountNetworkRules : azurerm.StorageAccount.IStorageAccountNetworkRules
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#default_action StorageAccount#default_action}.</summary>
+        /// <summary>The default action of allow or deny when no other rules match.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_action StorageAccount#default_action}
+        /// </remarks>
         [JsiiProperty(name: "defaultAction", typeJson: "{\"primitive\":\"string\"}")]
         public string DefaultAction
         {
@@ -17,7 +20,10 @@ namespace azurerm.StorageAccount
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#bypass StorageAccount#bypass}.</summary>
+        /// <summary>Whether traffic is bypassed for Logging/Metrics/AzureServices.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#bypass StorageAccount#bypass}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bypass", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? Bypass
@@ -26,7 +32,12 @@ namespace azurerm.StorageAccount
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#ip_rules StorageAccount#ip_rules}.</summary>
+        /// <summary>List of public IP or IP ranges in CIDR Format.</summary>
+        /// <remarks>
+        /// Only IPv4 addresses are allowed. /31 CIDRs, /32 CIDRs, and Private IP address ranges (as defined in <a href="https://tools.ietf.org/html/rfc1918#section-3">RFC 1918</a>), are not allowed.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#ip_rules StorageAccount#ip_rules}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "ipRules", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? IpRules
@@ -39,7 +50,7 @@ namespace azurerm.StorageAccount
 
         /// <summary>private_link_access block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#private_link_access StorageAccount#private_link_access}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#private_link_access StorageAccount#private_link_access}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.StorageAccount.IStorageAccountNetworkRulesPrivateLinkAccess" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -70,7 +81,10 @@ namespace azurerm.StorageAccount
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#virtual_network_subnet_ids StorageAccount#virtual_network_subnet_ids}.</summary>
+        /// <summary>A list of resource IDs for subnets.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#virtual_network_subnet_ids StorageAccount#virtual_network_subnet_ids}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "virtualNetworkSubnetIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? VirtualNetworkSubnetIds

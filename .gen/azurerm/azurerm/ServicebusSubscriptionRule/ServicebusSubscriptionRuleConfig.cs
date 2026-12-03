@@ -9,7 +9,10 @@ namespace azurerm.ServicebusSubscriptionRule
     [JsiiByValue(fqn: "azurerm.servicebusSubscriptionRule.ServicebusSubscriptionRuleConfig")]
     public class ServicebusSubscriptionRuleConfig : azurerm.ServicebusSubscriptionRule.IServicebusSubscriptionRuleConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription_rule#filter_type ServicebusSubscriptionRule#filter_type}.</summary>
+        /// <summary>Type of filter to be applied to a BrokeredMessage.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription_rule#filter_type ServicebusSubscriptionRule#filter_type}
+        /// </remarks>
         [JsiiProperty(name: "filterType", typeJson: "{\"primitive\":\"string\"}")]
         public string FilterType
         {
@@ -17,7 +20,10 @@ namespace azurerm.ServicebusSubscriptionRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription_rule#name ServicebusSubscriptionRule#name}.</summary>
+        /// <summary>The name of the ServiceBus Subscription Rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription_rule#name ServicebusSubscriptionRule#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.ServicebusSubscriptionRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription_rule#subscription_id ServicebusSubscriptionRule#subscription_id}.</summary>
+        /// <summary>The ID of the ServiceBus Subscription in which this Rule should be created.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription_rule#subscription_id ServicebusSubscriptionRule#subscription_id}
+        /// </remarks>
         [JsiiProperty(name: "subscriptionId", typeJson: "{\"primitive\":\"string\"}")]
         public string SubscriptionId
         {
@@ -33,7 +42,10 @@ namespace azurerm.ServicebusSubscriptionRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription_rule#action ServicebusSubscriptionRule#action}.</summary>
+        /// <summary>Represents a set of actions written in SQL language-based syntax that is performed against a BrokeredMessage.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription_rule#action ServicebusSubscriptionRule#action}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "action", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Action
@@ -44,7 +56,7 @@ namespace azurerm.ServicebusSubscriptionRule
 
         /// <summary>correlation_filter block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription_rule#correlation_filter ServicebusSubscriptionRule#correlation_filter}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription_rule#correlation_filter ServicebusSubscriptionRule#correlation_filter}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "correlationFilter", typeJson: "{\"fqn\":\"azurerm.servicebusSubscriptionRule.ServicebusSubscriptionRuleCorrelationFilter\"}", isOptional: true)]
@@ -54,7 +66,7 @@ namespace azurerm.ServicebusSubscriptionRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription_rule#id ServicebusSubscriptionRule#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription_rule#id ServicebusSubscriptionRule#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -67,7 +79,10 @@ namespace azurerm.ServicebusSubscriptionRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription_rule#sql_filter ServicebusSubscriptionRule#sql_filter}.</summary>
+        /// <summary>Represents a filter written in SQL language-based syntax that to be evaluated against a BrokeredMessage.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription_rule#sql_filter ServicebusSubscriptionRule#sql_filter}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sqlFilter", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SqlFilter
@@ -78,7 +93,7 @@ namespace azurerm.ServicebusSubscriptionRule
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription_rule#timeouts ServicebusSubscriptionRule#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription_rule#timeouts ServicebusSubscriptionRule#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.servicebusSubscriptionRule.ServicebusSubscriptionRuleTimeouts\"}", isOptional: true)]

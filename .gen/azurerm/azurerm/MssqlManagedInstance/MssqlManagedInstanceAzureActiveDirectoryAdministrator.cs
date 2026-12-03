@@ -9,7 +9,10 @@ namespace azurerm.MssqlManagedInstance
     [JsiiByValue(fqn: "azurerm.mssqlManagedInstance.MssqlManagedInstanceAzureActiveDirectoryAdministrator")]
     public class MssqlManagedInstanceAzureActiveDirectoryAdministrator : azurerm.MssqlManagedInstance.IMssqlManagedInstanceAzureActiveDirectoryAdministrator
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_managed_instance#login_username MssqlManagedInstance#login_username}.</summary>
+        /// <summary>The login username of the Azure AD Administrator of this SQL Managed Instance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_managed_instance#login_username MssqlManagedInstance#login_username}
+        /// </remarks>
         [JsiiProperty(name: "loginUsername", typeJson: "{\"primitive\":\"string\"}")]
         public string LoginUsername
         {
@@ -17,7 +20,10 @@ namespace azurerm.MssqlManagedInstance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_managed_instance#object_id MssqlManagedInstance#object_id}.</summary>
+        /// <summary>The object ID of the Azure AD Administrator of this SQL Managed Instance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_managed_instance#object_id MssqlManagedInstance#object_id}
+        /// </remarks>
         [JsiiProperty(name: "objectId", typeJson: "{\"primitive\":\"string\"}")]
         public string ObjectId
         {
@@ -25,7 +31,10 @@ namespace azurerm.MssqlManagedInstance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_managed_instance#principal_type MssqlManagedInstance#principal_type}.</summary>
+        /// <summary>The principal type of the Azure AD Administrator of this SQL Managed Instance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_managed_instance#principal_type MssqlManagedInstance#principal_type}
+        /// </remarks>
         [JsiiProperty(name: "principalType", typeJson: "{\"primitive\":\"string\"}")]
         public string PrincipalType
         {
@@ -35,8 +44,11 @@ namespace azurerm.MssqlManagedInstance
 
         private object? _azureadAuthenticationOnlyEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_managed_instance#azuread_authentication_only_enabled MssqlManagedInstance#azuread_authentication_only_enabled}.</summary>
+        /// <summary>Whether only Azure AD authentication can be used to log in to this SQL Managed Instance.</summary>
         /// <remarks>
+        /// When <c>true</c>, the <c>administrator_login</c> and <c>administrator_login_password</c> properties can be omitted.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_managed_instance#azuread_authentication_only_enabled MssqlManagedInstance#azuread_authentication_only_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -67,7 +79,10 @@ namespace azurerm.MssqlManagedInstance
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_managed_instance#tenant_id MssqlManagedInstance#tenant_id}.</summary>
+        /// <summary>The tenant ID of the Azure AD Administrator of this SQL Managed Instance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_managed_instance#tenant_id MssqlManagedInstance#tenant_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tenantId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? TenantId

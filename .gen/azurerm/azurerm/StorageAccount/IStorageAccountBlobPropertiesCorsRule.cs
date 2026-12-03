@@ -7,35 +7,50 @@ namespace azurerm.StorageAccount
     [JsiiInterface(nativeType: typeof(IStorageAccountBlobPropertiesCorsRule), fullyQualifiedName: "azurerm.storageAccount.StorageAccountBlobPropertiesCorsRule")]
     public interface IStorageAccountBlobPropertiesCorsRule
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#allowed_headers StorageAccount#allowed_headers}.</summary>
+        /// <summary>A list of headers that are allowed to be a part of the cross-origin request.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_headers StorageAccount#allowed_headers}
+        /// </remarks>
         [JsiiProperty(name: "allowedHeaders", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] AllowedHeaders
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#allowed_methods StorageAccount#allowed_methods}.</summary>
+        /// <summary>A list of HTTP methods that are allowed to be executed by the origin.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_methods StorageAccount#allowed_methods}
+        /// </remarks>
         [JsiiProperty(name: "allowedMethods", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] AllowedMethods
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#allowed_origins StorageAccount#allowed_origins}.</summary>
+        /// <summary>A list of origin domains that will be allowed by CORS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_origins StorageAccount#allowed_origins}
+        /// </remarks>
         [JsiiProperty(name: "allowedOrigins", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] AllowedOrigins
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#exposed_headers StorageAccount#exposed_headers}.</summary>
+        /// <summary>A list of response headers that are exposed to CORS clients.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#exposed_headers StorageAccount#exposed_headers}
+        /// </remarks>
         [JsiiProperty(name: "exposedHeaders", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] ExposedHeaders
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#max_age_in_seconds StorageAccount#max_age_in_seconds}.</summary>
+        /// <summary>The number of seconds the client should cache a preflight response.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#max_age_in_seconds StorageAccount#max_age_in_seconds}
+        /// </remarks>
         [JsiiProperty(name: "maxAgeInSeconds", typeJson: "{\"primitive\":\"number\"}")]
         double MaxAgeInSeconds
         {
@@ -49,35 +64,50 @@ namespace azurerm.StorageAccount
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#allowed_headers StorageAccount#allowed_headers}.</summary>
+            /// <summary>A list of headers that are allowed to be a part of the cross-origin request.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_headers StorageAccount#allowed_headers}
+            /// </remarks>
             [JsiiProperty(name: "allowedHeaders", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] AllowedHeaders
             {
                 get => GetInstanceProperty<string[]>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#allowed_methods StorageAccount#allowed_methods}.</summary>
+            /// <summary>A list of HTTP methods that are allowed to be executed by the origin.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_methods StorageAccount#allowed_methods}
+            /// </remarks>
             [JsiiProperty(name: "allowedMethods", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] AllowedMethods
             {
                 get => GetInstanceProperty<string[]>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#allowed_origins StorageAccount#allowed_origins}.</summary>
+            /// <summary>A list of origin domains that will be allowed by CORS.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#allowed_origins StorageAccount#allowed_origins}
+            /// </remarks>
             [JsiiProperty(name: "allowedOrigins", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] AllowedOrigins
             {
                 get => GetInstanceProperty<string[]>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#exposed_headers StorageAccount#exposed_headers}.</summary>
+            /// <summary>A list of response headers that are exposed to CORS clients.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#exposed_headers StorageAccount#exposed_headers}
+            /// </remarks>
             [JsiiProperty(name: "exposedHeaders", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] ExposedHeaders
             {
                 get => GetInstanceProperty<string[]>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#max_age_in_seconds StorageAccount#max_age_in_seconds}.</summary>
+            /// <summary>The number of seconds the client should cache a preflight response.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#max_age_in_seconds StorageAccount#max_age_in_seconds}
+            /// </remarks>
             [JsiiProperty(name: "maxAgeInSeconds", typeJson: "{\"primitive\":\"number\"}")]
             public double MaxAgeInSeconds
             {

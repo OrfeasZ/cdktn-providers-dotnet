@@ -11,7 +11,7 @@ namespace azurerm.ApiManagementBackend
     {
         /// <summary>The time window over which failures are counted, in ISO 8601 format.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_backend#interval_duration ApiManagementBackend#interval_duration}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_backend#interval_duration ApiManagementBackend#interval_duration}
         /// </remarks>
         [JsiiProperty(name: "intervalDuration", typeJson: "{\"primitive\":\"string\"}")]
         public string IntervalDuration
@@ -22,7 +22,7 @@ namespace azurerm.ApiManagementBackend
 
         /// <summary>The number of failures within the specified interval that will trigger the circuit breaker.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_backend#count ApiManagementBackend#count}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_backend#count ApiManagementBackend#count}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "count", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -34,7 +34,7 @@ namespace azurerm.ApiManagementBackend
 
         /// <summary>A list of error reasons to consider as failures.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_backend#error_reasons ApiManagementBackend#error_reasons}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_backend#error_reasons ApiManagementBackend#error_reasons}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "errorReasons", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
@@ -46,7 +46,7 @@ namespace azurerm.ApiManagementBackend
 
         /// <summary>The percentage of failures within the specified interval that will trigger the circuit breaker.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_backend#percentage ApiManagementBackend#percentage}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_backend#percentage ApiManagementBackend#percentage}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "percentage", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -60,7 +60,7 @@ namespace azurerm.ApiManagementBackend
 
         /// <summary>status_code_range block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_backend#status_code_range ApiManagementBackend#status_code_range}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_backend#status_code_range ApiManagementBackend#status_code_range}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ApiManagementBackend.IApiManagementBackendCircuitBreakerRuleFailureConditionStatusCodeRange" />)[]</para>
         /// </remarks>
         [JsiiOptional]

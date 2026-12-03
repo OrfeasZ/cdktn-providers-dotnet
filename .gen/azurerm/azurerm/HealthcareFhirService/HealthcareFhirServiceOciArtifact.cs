@@ -9,7 +9,10 @@ namespace azurerm.HealthcareFhirService
     [JsiiByValue(fqn: "azurerm.healthcareFhirService.HealthcareFhirServiceOciArtifact")]
     public class HealthcareFhirServiceOciArtifact : azurerm.HealthcareFhirService.IHealthcareFhirServiceOciArtifact
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#login_server HealthcareFhirService#login_server}.</summary>
+        /// <summary>An Azure container registry used for export operations of the service instance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#login_server HealthcareFhirService#login_server}
+        /// </remarks>
         [JsiiProperty(name: "loginServer", typeJson: "{\"primitive\":\"string\"}")]
         public string LoginServer
         {
@@ -17,7 +20,10 @@ namespace azurerm.HealthcareFhirService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#digest HealthcareFhirService#digest}.</summary>
+        /// <summary>A digest of an image within Azure container registry used for export operations of the service instance to narrow the artifacts down.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#digest HealthcareFhirService#digest}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "digest", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Digest
@@ -26,7 +32,10 @@ namespace azurerm.HealthcareFhirService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#image_name HealthcareFhirService#image_name}.</summary>
+        /// <summary>An image within Azure container registry used for export operations of the service instance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#image_name HealthcareFhirService#image_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "imageName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ImageName

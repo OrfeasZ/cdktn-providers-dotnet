@@ -11,9 +11,9 @@ namespace azurerm.RoleManagementPolicy
     {
         private object _defaultRecipients;
 
-        /// <summary>Whether the default recipients are notified.</summary>
+        /// <summary>Whether the default recipients should receive these notifications.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#default_recipients RoleManagementPolicy#default_recipients}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#default_recipients RoleManagementPolicy#default_recipients}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "defaultRecipients", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -43,9 +43,9 @@ namespace azurerm.RoleManagementPolicy
             }
         }
 
-        /// <summary>What level of notifications are sent.</summary>
+        /// <summary>What level of notifications should be sent.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#notification_level RoleManagementPolicy#notification_level}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#notification_level RoleManagementPolicy#notification_level}
         /// </remarks>
         [JsiiProperty(name: "notificationLevel", typeJson: "{\"primitive\":\"string\"}")]
         public string NotificationLevel
@@ -54,9 +54,9 @@ namespace azurerm.RoleManagementPolicy
             set;
         }
 
-        /// <summary>The additional recipients to notify.</summary>
+        /// <summary>A list of additional email addresses that will receive these notifications.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#additional_recipients RoleManagementPolicy#additional_recipients}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#additional_recipients RoleManagementPolicy#additional_recipients}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "additionalRecipients", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]

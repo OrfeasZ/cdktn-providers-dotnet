@@ -9,7 +9,10 @@ namespace azurerm.FunctionAppConnection
     [JsiiByValue(fqn: "azurerm.functionAppConnection.FunctionAppConnectionAuthentication")]
     public class FunctionAppConnectionAuthentication : azurerm.FunctionAppConnection.IFunctionAppConnectionAuthentication
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_connection#type FunctionAppConnection#type}.</summary>
+        /// <summary>The authentication type.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_connection#type FunctionAppConnection#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {
@@ -17,7 +20,10 @@ namespace azurerm.FunctionAppConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_connection#certificate FunctionAppConnection#certificate}.</summary>
+        /// <summary>Service Principal certificate for `servicePrincipal` auth.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_connection#certificate FunctionAppConnection#certificate}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "certificate", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Certificate
@@ -26,7 +32,12 @@ namespace azurerm.FunctionAppConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_connection#client_id FunctionAppConnection#client_id}.</summary>
+        /// <summary>Client ID for `userAssignedIdentity` or `servicePrincipal` auth.</summary>
+        /// <remarks>
+        /// When <c>type</c> is set to <c>userAssignedIdentity</c>, <c>client_id</c> and <c>subscription_id</c> should be either both specified or both not specified.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_connection#client_id FunctionAppConnection#client_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "clientId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ClientId
@@ -35,7 +46,12 @@ namespace azurerm.FunctionAppConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_connection#name FunctionAppConnection#name}.</summary>
+        /// <summary>Username or account name for secret auth.</summary>
+        /// <remarks>
+        /// <c>name</c> and <c>secret</c> should be either both specified or both not specified when <c>type</c> is set to <c>secret</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_connection#name FunctionAppConnection#name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Name
@@ -44,7 +60,10 @@ namespace azurerm.FunctionAppConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_connection#principal_id FunctionAppConnection#principal_id}.</summary>
+        /// <summary>Principal ID for `servicePrincipal` auth.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_connection#principal_id FunctionAppConnection#principal_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "principalId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PrincipalId
@@ -53,7 +72,12 @@ namespace azurerm.FunctionAppConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_connection#secret FunctionAppConnection#secret}.</summary>
+        /// <summary>Password or account key for secret auth.</summary>
+        /// <remarks>
+        /// <c>secret</c> and <c>name</c> should be either both specified or both not specified when <c>type</c> is set to <c>secret</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_connection#secret FunctionAppConnection#secret}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "secret", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Secret
@@ -62,7 +86,10 @@ namespace azurerm.FunctionAppConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_connection#subscription_id FunctionAppConnection#subscription_id}.</summary>
+        /// <summary>Subscription ID for `userAssignedIdentity`. `subscription_id` and `client_id` should be either both specified or both not specified.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_connection#subscription_id FunctionAppConnection#subscription_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "subscriptionId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SubscriptionId

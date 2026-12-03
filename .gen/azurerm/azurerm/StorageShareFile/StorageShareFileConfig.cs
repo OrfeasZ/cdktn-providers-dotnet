@@ -9,7 +9,10 @@ namespace azurerm.StorageShareFile
     [JsiiByValue(fqn: "azurerm.storageShareFile.StorageShareFileConfig")]
     public class StorageShareFileConfig : azurerm.StorageShareFile.IStorageShareFileConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#name StorageShareFile#name}.</summary>
+        /// <summary>The name (or path) of the File that should be created within this File Share.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#name StorageShareFile#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#storage_share_url StorageShareFile#storage_share_url}.</summary>
+        /// <summary>The Storage Share URL in which this file will be placed into.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#storage_share_url StorageShareFile#storage_share_url}
+        /// </remarks>
         [JsiiProperty(name: "storageShareUrl", typeJson: "{\"primitive\":\"string\"}")]
         public string StorageShareUrl
         {
@@ -25,7 +31,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#content_disposition StorageShareFile#content_disposition}.</summary>
+        /// <summary>Sets the file's Content-Disposition header.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#content_disposition StorageShareFile#content_disposition}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "contentDisposition", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContentDisposition
@@ -34,7 +43,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#content_encoding StorageShareFile#content_encoding}.</summary>
+        /// <summary>Which content encodings have been applied to the file.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#content_encoding StorageShareFile#content_encoding}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "contentEncoding", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContentEncoding
@@ -43,7 +55,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#content_md5 StorageShareFile#content_md5}.</summary>
+        /// <summary>The MD5 sum of the file contents.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#content_md5 StorageShareFile#content_md5}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "contentMd5", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContentMd5
@@ -52,7 +67,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#content_type StorageShareFile#content_type}.</summary>
+        /// <summary>The content type of the share file.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#content_type StorageShareFile#content_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "contentType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContentType
@@ -61,7 +79,7 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#id StorageShareFile#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#id StorageShareFile#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -74,7 +92,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#metadata StorageShareFile#metadata}.</summary>
+        /// <summary>A mapping of metadata to assign to this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#metadata StorageShareFile#metadata}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "metadata", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Metadata
@@ -83,7 +104,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#path StorageShareFile#path}.</summary>
+        /// <summary>The Storage Share directory that you would like the file placed into.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#path StorageShareFile#path}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Path
@@ -92,7 +116,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#source StorageShareFile#source}.</summary>
+        /// <summary>An absolute path to a file on the local system.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#source StorageShareFile#source}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "source", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Source
@@ -101,7 +128,10 @@ namespace azurerm.StorageShareFile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#source_content StorageShareFile#source_content}.</summary>
+        /// <summary>The content for this file specified inline.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#source_content StorageShareFile#source_content}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sourceContent", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SourceContent
@@ -112,7 +142,7 @@ namespace azurerm.StorageShareFile
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share_file#timeouts StorageShareFile#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share_file#timeouts StorageShareFile#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.storageShareFile.StorageShareFileTimeouts\"}", isOptional: true)]

@@ -7,7 +7,10 @@ namespace azurerm.LinuxVirtualMachine
     [JsiiInterface(nativeType: typeof(ILinuxVirtualMachineSecretCertificate), fullyQualifiedName: "azurerm.linuxVirtualMachine.LinuxVirtualMachineSecretCertificate")]
     public interface ILinuxVirtualMachineSecretCertificate
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_virtual_machine#url LinuxVirtualMachine#url}.</summary>
+        /// <summary>The Secret URL of a Key Vault Certificate.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_virtual_machine#url LinuxVirtualMachine#url}
+        /// </remarks>
         [JsiiProperty(name: "url", typeJson: "{\"primitive\":\"string\"}")]
         string Url
         {
@@ -21,7 +24,10 @@ namespace azurerm.LinuxVirtualMachine
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_virtual_machine#url LinuxVirtualMachine#url}.</summary>
+            /// <summary>The Secret URL of a Key Vault Certificate.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_virtual_machine#url LinuxVirtualMachine#url}
+            /// </remarks>
             [JsiiProperty(name: "url", typeJson: "{\"primitive\":\"string\"}")]
             public string Url
             {

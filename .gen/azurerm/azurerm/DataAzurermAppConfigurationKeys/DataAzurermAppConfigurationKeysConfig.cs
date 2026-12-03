@@ -9,7 +9,10 @@ namespace azurerm.DataAzurermAppConfigurationKeys
     [JsiiByValue(fqn: "azurerm.dataAzurermAppConfigurationKeys.DataAzurermAppConfigurationKeysConfig")]
     public class DataAzurermAppConfigurationKeysConfig : azurerm.DataAzurermAppConfigurationKeys.IDataAzurermAppConfigurationKeysConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/app_configuration_keys#configuration_store_id DataAzurermAppConfigurationKeys#configuration_store_id}.</summary>
+        /// <summary>The ID of the App Configuration.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/app_configuration_keys#configuration_store_id DataAzurermAppConfigurationKeys#configuration_store_id}
+        /// </remarks>
         [JsiiProperty(name: "configurationStoreId", typeJson: "{\"primitive\":\"string\"}")]
         public string ConfigurationStoreId
         {
@@ -17,7 +20,7 @@ namespace azurerm.DataAzurermAppConfigurationKeys
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/app_configuration_keys#id DataAzurermAppConfigurationKeys#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/app_configuration_keys#id DataAzurermAppConfigurationKeys#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -30,7 +33,10 @@ namespace azurerm.DataAzurermAppConfigurationKeys
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/app_configuration_keys#key DataAzurermAppConfigurationKeys#key}.</summary>
+        /// <summary>The name of the App Configuration Keys to look up.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/app_configuration_keys#key DataAzurermAppConfigurationKeys#key}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "key", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Key
@@ -39,7 +45,10 @@ namespace azurerm.DataAzurermAppConfigurationKeys
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/app_configuration_keys#label DataAzurermAppConfigurationKeys#label}.</summary>
+        /// <summary>The label of the App Configuration Keys tp look up.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/app_configuration_keys#label DataAzurermAppConfigurationKeys#label}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "label", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Label
@@ -50,7 +59,7 @@ namespace azurerm.DataAzurermAppConfigurationKeys
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/app_configuration_keys#timeouts DataAzurermAppConfigurationKeys#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/app_configuration_keys#timeouts DataAzurermAppConfigurationKeys#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermAppConfigurationKeys.DataAzurermAppConfigurationKeysTimeouts\"}", isOptional: true)]

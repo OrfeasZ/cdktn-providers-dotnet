@@ -9,7 +9,10 @@ namespace azurerm.VpnServerConfiguration
     [JsiiByValue(fqn: "azurerm.vpnServerConfiguration.VpnServerConfigurationRadiusServerRootCertificate")]
     public class VpnServerConfigurationRadiusServerRootCertificate : azurerm.VpnServerConfiguration.IVpnServerConfigurationRadiusServerRootCertificate
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#name VpnServerConfiguration#name}.</summary>
+        /// <summary>A name used to uniquely identify this certificate.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#name VpnServerConfiguration#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.VpnServerConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#public_cert_data VpnServerConfiguration#public_cert_data}.</summary>
+        /// <summary>The Public Key Data associated with the Certificate.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#public_cert_data VpnServerConfiguration#public_cert_data}
+        /// </remarks>
         [JsiiProperty(name: "publicCertData", typeJson: "{\"primitive\":\"string\"}")]
         public string PublicCertData
         {

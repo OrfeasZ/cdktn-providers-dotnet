@@ -7,7 +7,10 @@ namespace azurerm.KubernetesCluster
     [JsiiInterface(nativeType: typeof(IKubernetesClusterLinuxProfileSshKey), fullyQualifiedName: "azurerm.kubernetesCluster.KubernetesClusterLinuxProfileSshKey")]
     public interface IKubernetesClusterLinuxProfileSshKey
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#key_data KubernetesCluster#key_data}.</summary>
+        /// <summary>The Public SSH Key used to access the cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_data KubernetesCluster#key_data}
+        /// </remarks>
         [JsiiProperty(name: "keyData", typeJson: "{\"primitive\":\"string\"}")]
         string KeyData
         {
@@ -21,7 +24,10 @@ namespace azurerm.KubernetesCluster
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#key_data KubernetesCluster#key_data}.</summary>
+            /// <summary>The Public SSH Key used to access the cluster.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#key_data KubernetesCluster#key_data}
+            /// </remarks>
             [JsiiProperty(name: "keyData", typeJson: "{\"primitive\":\"string\"}")]
             public string KeyData
             {

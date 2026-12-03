@@ -7,8 +7,10 @@ namespace azurerm.StorageShare
     [JsiiInterface(nativeType: typeof(IStorageShareAcl), fullyQualifiedName: "azurerm.storageShare.StorageShareAcl")]
     public interface IStorageShareAcl
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#id StorageShare#id}.</summary>
+        /// <summary>The ID which should be used for this Shared Identifier.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#id StorageShare#id}
+        ///
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
         /// </remarks>
@@ -20,7 +22,7 @@ namespace azurerm.StorageShare
 
         /// <summary>access_policy block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#access_policy StorageShare#access_policy}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#access_policy StorageShare#access_policy}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.StorageShare.IStorageShareAclAccessPolicy" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "accessPolicy", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"azurerm.storageShare.StorageShareAclAccessPolicy\"},\"kind\":\"array\"}}]}}", isOptional: true)]
@@ -40,8 +42,10 @@ namespace azurerm.StorageShare
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#id StorageShare#id}.</summary>
+            /// <summary>The ID which should be used for this Shared Identifier.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#id StorageShare#id}
+            ///
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
             /// </remarks>
@@ -53,7 +57,7 @@ namespace azurerm.StorageShare
 
             /// <summary>access_policy block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#access_policy StorageShare#access_policy}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#access_policy StorageShare#access_policy}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.StorageShare.IStorageShareAclAccessPolicy" />)[]</para>
             /// </remarks>
             [JsiiOptional]

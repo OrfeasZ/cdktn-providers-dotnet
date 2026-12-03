@@ -9,7 +9,10 @@ namespace azurerm.LinuxFunctionApp
     [JsiiByValue(fqn: "azurerm.linuxFunctionApp.LinuxFunctionAppIdentity")]
     public class LinuxFunctionAppIdentity : azurerm.LinuxFunctionApp.ILinuxFunctionAppIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_function_app#type LinuxFunctionApp#type}.</summary>
+        /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_function_app#type LinuxFunctionApp#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {
@@ -17,7 +20,10 @@ namespace azurerm.LinuxFunctionApp
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_function_app#identity_ids LinuxFunctionApp#identity_ids}.</summary>
+        /// <summary>A set of User Assigned Managed Identity IDs to assign to this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_function_app#identity_ids LinuxFunctionApp#identity_ids}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "identityIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? IdentityIds

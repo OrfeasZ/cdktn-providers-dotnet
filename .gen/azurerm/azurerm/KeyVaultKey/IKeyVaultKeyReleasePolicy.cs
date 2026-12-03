@@ -7,15 +7,19 @@ namespace azurerm.KeyVaultKey
     [JsiiInterface(nativeType: typeof(IKeyVaultKeyReleasePolicy), fullyQualifiedName: "azurerm.keyVaultKey.KeyVaultKeyReleasePolicy")]
     public interface IKeyVaultKeyReleasePolicy
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_key#json KeyVaultKey#json}.</summary>
+        /// <summary>The policy contents in JSON format.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_key#json KeyVaultKey#json}
+        /// </remarks>
         [JsiiProperty(name: "json", typeJson: "{\"primitive\":\"string\"}")]
         string Json
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_key#immutable KeyVaultKey#immutable}.</summary>
+        /// <summary>Whether this policy is immutable.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_key#immutable KeyVaultKey#immutable}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "immutable", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -35,15 +39,19 @@ namespace azurerm.KeyVaultKey
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_key#json KeyVaultKey#json}.</summary>
+            /// <summary>The policy contents in JSON format.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_key#json KeyVaultKey#json}
+            /// </remarks>
             [JsiiProperty(name: "json", typeJson: "{\"primitive\":\"string\"}")]
             public string Json
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_key#immutable KeyVaultKey#immutable}.</summary>
+            /// <summary>Whether this policy is immutable.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_key#immutable KeyVaultKey#immutable}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]

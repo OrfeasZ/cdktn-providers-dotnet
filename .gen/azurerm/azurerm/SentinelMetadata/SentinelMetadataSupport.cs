@@ -9,7 +9,10 @@ namespace azurerm.SentinelMetadata
     [JsiiByValue(fqn: "azurerm.sentinelMetadata.SentinelMetadataSupport")]
     public class SentinelMetadataSupport : azurerm.SentinelMetadata.ISentinelMetadataSupport
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_metadata#tier SentinelMetadata#tier}.</summary>
+        /// <summary>The type of support for content item.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_metadata#tier SentinelMetadata#tier}
+        /// </remarks>
         [JsiiProperty(name: "tier", typeJson: "{\"primitive\":\"string\"}")]
         public string Tier
         {
@@ -17,7 +20,10 @@ namespace azurerm.SentinelMetadata
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_metadata#email SentinelMetadata#email}.</summary>
+        /// <summary>The email address of the support contact.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_metadata#email SentinelMetadata#email}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Email
@@ -26,7 +32,10 @@ namespace azurerm.SentinelMetadata
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_metadata#link SentinelMetadata#link}.</summary>
+        /// <summary>The link for support help.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_metadata#link SentinelMetadata#link}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "link", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Link
@@ -35,7 +44,10 @@ namespace azurerm.SentinelMetadata
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_metadata#name SentinelMetadata#name}.</summary>
+        /// <summary>The name of the support contact.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_metadata#name SentinelMetadata#name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Name

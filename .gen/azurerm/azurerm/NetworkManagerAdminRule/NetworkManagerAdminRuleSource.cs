@@ -9,7 +9,10 @@ namespace azurerm.NetworkManagerAdminRule
     [JsiiByValue(fqn: "azurerm.networkManagerAdminRule.NetworkManagerAdminRuleSource")]
     public class NetworkManagerAdminRuleSource : azurerm.NetworkManagerAdminRule.INetworkManagerAdminRuleSource
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_admin_rule#address_prefix NetworkManagerAdminRule#address_prefix}.</summary>
+        /// <summary>The address prefix.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_admin_rule#address_prefix NetworkManagerAdminRule#address_prefix}
+        /// </remarks>
         [JsiiProperty(name: "addressPrefix", typeJson: "{\"primitive\":\"string\"}")]
         public string AddressPrefix
         {
@@ -17,7 +20,10 @@ namespace azurerm.NetworkManagerAdminRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_admin_rule#address_prefix_type NetworkManagerAdminRule#address_prefix_type}.</summary>
+        /// <summary>The address prefix type. For more information, see [this document](https://learn.microsoft.com/azure/virtual-network-manager/concept-security-admins#source-and-destination-types).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_admin_rule#address_prefix_type NetworkManagerAdminRule#address_prefix_type}
+        /// </remarks>
         [JsiiProperty(name: "addressPrefixType", typeJson: "{\"primitive\":\"string\"}")]
         public string AddressPrefixType
         {

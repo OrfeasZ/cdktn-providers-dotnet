@@ -9,7 +9,10 @@ namespace azurerm.SpringCloudBuilder
     [JsiiByValue(fqn: "azurerm.springCloudBuilder.SpringCloudBuilderBuildPackGroup")]
     public class SpringCloudBuilderBuildPackGroup : azurerm.SpringCloudBuilder.ISpringCloudBuilderBuildPackGroup
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_builder#name SpringCloudBuilder#name}.</summary>
+        /// <summary>The name which should be used for this build pack group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_builder#name SpringCloudBuilder#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.SpringCloudBuilder
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_builder#build_pack_ids SpringCloudBuilder#build_pack_ids}.</summary>
+        /// <summary>A list of the build pack's IDs.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_builder#build_pack_ids SpringCloudBuilder#build_pack_ids}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "buildPackIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? BuildPackIds

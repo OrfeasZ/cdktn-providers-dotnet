@@ -9,7 +9,10 @@ namespace azurerm.ContainerAppEnvironmentCertificate
     [JsiiByValue(fqn: "azurerm.containerAppEnvironmentCertificate.ContainerAppEnvironmentCertificateCertificateKeyVault")]
     public class ContainerAppEnvironmentCertificateCertificateKeyVault : azurerm.ContainerAppEnvironmentCertificate.IContainerAppEnvironmentCertificateCertificateKeyVault
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_certificate#key_vault_secret_id ContainerAppEnvironmentCertificate#key_vault_secret_id}.</summary>
+        /// <summary>The ID of the Key Vault Secret containing the certificate.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_certificate#key_vault_secret_id ContainerAppEnvironmentCertificate#key_vault_secret_id}
+        /// </remarks>
         [JsiiProperty(name: "keyVaultSecretId", typeJson: "{\"primitive\":\"string\"}")]
         public string KeyVaultSecretId
         {
@@ -17,7 +20,10 @@ namespace azurerm.ContainerAppEnvironmentCertificate
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_certificate#identity ContainerAppEnvironmentCertificate#identity}.</summary>
+        /// <summary>The Managed Identity to authenticate with Azure Key Vault.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_certificate#identity ContainerAppEnvironmentCertificate#identity}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "identity", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Identity

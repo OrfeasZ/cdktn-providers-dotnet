@@ -7,14 +7,20 @@ namespace azurerm.SecurityCenterAssessment
     [JsiiInterface(nativeType: typeof(ISecurityCenterAssessmentStatus), fullyQualifiedName: "azurerm.securityCenterAssessment.SecurityCenterAssessmentStatus")]
     public interface ISecurityCenterAssessmentStatus
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#code SecurityCenterAssessment#code}.</summary>
+        /// <summary>The programmatic code of the assessment status.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#code SecurityCenterAssessment#code}
+        /// </remarks>
         [JsiiProperty(name: "code", typeJson: "{\"primitive\":\"string\"}")]
         string Code
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#cause SecurityCenterAssessment#cause}.</summary>
+        /// <summary>The cause of the assessment status.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#cause SecurityCenterAssessment#cause}
+        /// </remarks>
         [JsiiProperty(name: "cause", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Cause
@@ -25,7 +31,10 @@ namespace azurerm.SecurityCenterAssessment
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#description SecurityCenterAssessment#description}.</summary>
+        /// <summary>The human readable description of the assessment status.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#description SecurityCenterAssessment#description}
+        /// </remarks>
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Description
@@ -43,14 +52,20 @@ namespace azurerm.SecurityCenterAssessment
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#code SecurityCenterAssessment#code}.</summary>
+            /// <summary>The programmatic code of the assessment status.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#code SecurityCenterAssessment#code}
+            /// </remarks>
             [JsiiProperty(name: "code", typeJson: "{\"primitive\":\"string\"}")]
             public string Code
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#cause SecurityCenterAssessment#cause}.</summary>
+            /// <summary>The cause of the assessment status.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#cause SecurityCenterAssessment#cause}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "cause", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Cause
@@ -58,7 +73,10 @@ namespace azurerm.SecurityCenterAssessment
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#description SecurityCenterAssessment#description}.</summary>
+            /// <summary>The human readable description of the assessment status.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#description SecurityCenterAssessment#description}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Description

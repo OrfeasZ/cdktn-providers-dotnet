@@ -9,7 +9,10 @@ namespace azurerm.VirtualNetwork
     [JsiiByValue(fqn: "azurerm.virtualNetwork.VirtualNetworkConfig")]
     public class VirtualNetworkConfig : azurerm.VirtualNetwork.IVirtualNetworkConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#location VirtualNetwork#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#location VirtualNetwork#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -17,7 +20,10 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#name VirtualNetwork#name}.</summary>
+        /// <summary>The name of the Virtual Network.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#name VirtualNetwork#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#resource_group_name VirtualNetwork#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#resource_group_name VirtualNetwork#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -33,7 +42,10 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#address_space VirtualNetwork#address_space}.</summary>
+        /// <summary>The address space that is used the Virtual Network. You can supply more than one address space.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#address_space VirtualNetwork#address_space}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "addressSpace", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? AddressSpace
@@ -42,7 +54,10 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#advertised_gateway_prefixes VirtualNetwork#advertised_gateway_prefixes}.</summary>
+        /// <summary>A set of CIDR prefixes that Azure gateways advertise to on-premises networks.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#advertised_gateway_prefixes VirtualNetwork#advertised_gateway_prefixes}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "advertisedGatewayPrefixes", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? AdvertisedGatewayPrefixes
@@ -51,7 +66,10 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#bgp_community VirtualNetwork#bgp_community}.</summary>
+        /// <summary>The BGP community attribute in format `&lt;as-number&gt;:&lt;community-value&gt;`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#bgp_community VirtualNetwork#bgp_community}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bgpCommunity", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? BgpCommunity
@@ -62,7 +80,7 @@ namespace azurerm.VirtualNetwork
 
         /// <summary>ddos_protection_plan block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#ddos_protection_plan VirtualNetwork#ddos_protection_plan}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#ddos_protection_plan VirtualNetwork#ddos_protection_plan}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "ddosProtectionPlan", typeJson: "{\"fqn\":\"azurerm.virtualNetwork.VirtualNetworkDdosProtectionPlan\"}", isOptional: true)]
@@ -72,7 +90,10 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#dns_servers VirtualNetwork#dns_servers}.</summary>
+        /// <summary>List of IP addresses of DNS servers.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#dns_servers VirtualNetwork#dns_servers}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "dnsServers", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? DnsServers
@@ -81,7 +102,10 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#edge_zone VirtualNetwork#edge_zone}.</summary>
+        /// <summary>The Edge Zone within the Azure Region to deploy to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#edge_zone VirtualNetwork#edge_zone}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "edgeZone", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? EdgeZone
@@ -92,7 +116,7 @@ namespace azurerm.VirtualNetwork
 
         /// <summary>encryption block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#encryption VirtualNetwork#encryption}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#encryption VirtualNetwork#encryption}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "encryption", typeJson: "{\"fqn\":\"azurerm.virtualNetwork.VirtualNetworkEncryption\"}", isOptional: true)]
@@ -102,7 +126,10 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#flow_timeout_in_minutes VirtualNetwork#flow_timeout_in_minutes}.</summary>
+        /// <summary>The flow timeout in minutes for the Virtual Network, which is used to enable connection tracking for intra-VM flows.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#flow_timeout_in_minutes VirtualNetwork#flow_timeout_in_minutes}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "flowTimeoutInMinutes", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? FlowTimeoutInMinutes
@@ -111,7 +138,7 @@ namespace azurerm.VirtualNetwork
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#id VirtualNetwork#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#id VirtualNetwork#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -128,7 +155,7 @@ namespace azurerm.VirtualNetwork
 
         /// <summary>ip_address_pool block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#ip_address_pool VirtualNetwork#ip_address_pool}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#ip_address_pool VirtualNetwork#ip_address_pool}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.VirtualNetwork.IVirtualNetworkIpAddressPool" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -159,7 +186,10 @@ namespace azurerm.VirtualNetwork
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#private_endpoint_vnet_policies VirtualNetwork#private_endpoint_vnet_policies}.</summary>
+        /// <summary>The Private Endpoint VNet Policies for the Virtual Network.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#private_endpoint_vnet_policies VirtualNetwork#private_endpoint_vnet_policies}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "privateEndpointVnetPolicies", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PrivateEndpointVnetPolicies
@@ -170,8 +200,9 @@ namespace azurerm.VirtualNetwork
 
         private object? _subnet;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#subnet VirtualNetwork#subnet}.</summary>
+        /// <summary>Can be specified multiple times to define multiple subnets.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#subnet VirtualNetwork#subnet}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.VirtualNetwork.IVirtualNetworkSubnet" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -202,7 +233,10 @@ namespace azurerm.VirtualNetwork
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#tags VirtualNetwork#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#tags VirtualNetwork#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -213,7 +247,7 @@ namespace azurerm.VirtualNetwork
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network#timeouts VirtualNetwork#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network#timeouts VirtualNetwork#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.virtualNetwork.VirtualNetworkTimeouts\"}", isOptional: true)]

@@ -9,7 +9,10 @@ namespace azurerm.ServiceFabricManagedCluster
     [JsiiByValue(fqn: "azurerm.serviceFabricManagedCluster.ServiceFabricManagedClusterNodeTypeVmSecretsCertificates")]
     public class ServiceFabricManagedClusterNodeTypeVmSecretsCertificates : azurerm.ServiceFabricManagedCluster.IServiceFabricManagedClusterNodeTypeVmSecretsCertificates
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/service_fabric_managed_cluster#store ServiceFabricManagedCluster#store}.</summary>
+        /// <summary>The certificate store on the Virtual Machine to which the certificate should be added.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/service_fabric_managed_cluster#store ServiceFabricManagedCluster#store}
+        /// </remarks>
         [JsiiProperty(name: "store", typeJson: "{\"primitive\":\"string\"}")]
         public string Store
         {
@@ -17,7 +20,10 @@ namespace azurerm.ServiceFabricManagedCluster
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/service_fabric_managed_cluster#url ServiceFabricManagedCluster#url}.</summary>
+        /// <summary>The URL of a certificate that has been uploaded to Key Vault as a secret.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/service_fabric_managed_cluster#url ServiceFabricManagedCluster#url}
+        /// </remarks>
         [JsiiProperty(name: "url", typeJson: "{\"primitive\":\"string\"}")]
         public string Url
         {

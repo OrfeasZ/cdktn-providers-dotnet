@@ -7,14 +7,20 @@ namespace azurerm.StorageAccount
     [JsiiInterface(nativeType: typeof(IStorageAccountSasPolicy), fullyQualifiedName: "azurerm.storageAccount.StorageAccountSasPolicy")]
     public interface IStorageAccountSasPolicy
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#expiration_period StorageAccount#expiration_period}.</summary>
+        /// <summary>The SAS expiration period in format of `DD.HH:MM:SS`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#expiration_period StorageAccount#expiration_period}
+        /// </remarks>
         [JsiiProperty(name: "expirationPeriod", typeJson: "{\"primitive\":\"string\"}")]
         string ExpirationPeriod
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#expiration_action StorageAccount#expiration_action}.</summary>
+        /// <summary>The SAS expiration action.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#expiration_action StorageAccount#expiration_action}
+        /// </remarks>
         [JsiiProperty(name: "expirationAction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? ExpirationAction
@@ -32,14 +38,20 @@ namespace azurerm.StorageAccount
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#expiration_period StorageAccount#expiration_period}.</summary>
+            /// <summary>The SAS expiration period in format of `DD.HH:MM:SS`.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#expiration_period StorageAccount#expiration_period}
+            /// </remarks>
             [JsiiProperty(name: "expirationPeriod", typeJson: "{\"primitive\":\"string\"}")]
             public string ExpirationPeriod
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#expiration_action StorageAccount#expiration_action}.</summary>
+            /// <summary>The SAS expiration action.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#expiration_action StorageAccount#expiration_action}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "expirationAction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? ExpirationAction

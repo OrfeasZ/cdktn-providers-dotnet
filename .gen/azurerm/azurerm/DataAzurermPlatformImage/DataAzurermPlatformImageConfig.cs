@@ -9,7 +9,10 @@ namespace azurerm.DataAzurermPlatformImage
     [JsiiByValue(fqn: "azurerm.dataAzurermPlatformImage.DataAzurermPlatformImageConfig")]
     public class DataAzurermPlatformImageConfig : azurerm.DataAzurermPlatformImage.IDataAzurermPlatformImageConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/platform_image#location DataAzurermPlatformImage#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/platform_image#location DataAzurermPlatformImage#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataAzurermPlatformImage
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/platform_image#offer DataAzurermPlatformImage#offer}.</summary>
+        /// <summary>The Offer associated with the Platform Image.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/platform_image#offer DataAzurermPlatformImage#offer}
+        /// </remarks>
         [JsiiProperty(name: "offer", typeJson: "{\"primitive\":\"string\"}")]
         public string Offer
         {
@@ -25,7 +31,10 @@ namespace azurerm.DataAzurermPlatformImage
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/platform_image#publisher DataAzurermPlatformImage#publisher}.</summary>
+        /// <summary>The Publisher associated with the Platform Image.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/platform_image#publisher DataAzurermPlatformImage#publisher}
+        /// </remarks>
         [JsiiProperty(name: "publisher", typeJson: "{\"primitive\":\"string\"}")]
         public string Publisher
         {
@@ -33,7 +42,10 @@ namespace azurerm.DataAzurermPlatformImage
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/platform_image#sku DataAzurermPlatformImage#sku}.</summary>
+        /// <summary>The SKU of the Platform Image.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/platform_image#sku DataAzurermPlatformImage#sku}
+        /// </remarks>
         [JsiiProperty(name: "sku", typeJson: "{\"primitive\":\"string\"}")]
         public string Sku
         {
@@ -41,7 +53,7 @@ namespace azurerm.DataAzurermPlatformImage
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/platform_image#id DataAzurermPlatformImage#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/platform_image#id DataAzurermPlatformImage#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -56,7 +68,7 @@ namespace azurerm.DataAzurermPlatformImage
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/platform_image#timeouts DataAzurermPlatformImage#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/platform_image#timeouts DataAzurermPlatformImage#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermPlatformImage.DataAzurermPlatformImageTimeouts\"}", isOptional: true)]
@@ -66,7 +78,10 @@ namespace azurerm.DataAzurermPlatformImage
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/platform_image#version DataAzurermPlatformImage#version}.</summary>
+        /// <summary>The version of the Platform Image.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/platform_image#version DataAzurermPlatformImage#version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "version", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Version

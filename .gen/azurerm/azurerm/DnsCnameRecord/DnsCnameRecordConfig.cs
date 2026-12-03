@@ -9,7 +9,10 @@ namespace azurerm.DnsCnameRecord
     [JsiiByValue(fqn: "azurerm.dnsCnameRecord.DnsCnameRecordConfig")]
     public class DnsCnameRecordConfig : azurerm.DnsCnameRecord.IDnsCnameRecordConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#name DnsCnameRecord#name}.</summary>
+        /// <summary>The name of the DNS CNAME Record.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#name DnsCnameRecord#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.DnsCnameRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#resource_group_name DnsCnameRecord#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#resource_group_name DnsCnameRecord#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -25,7 +31,10 @@ namespace azurerm.DnsCnameRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#ttl DnsCnameRecord#ttl}.</summary>
+        /// <summary>The Time To Live (TTL) of the DNS record in seconds.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#ttl DnsCnameRecord#ttl}
+        /// </remarks>
         [JsiiProperty(name: "ttl", typeJson: "{\"primitive\":\"number\"}")]
         public double Ttl
         {
@@ -33,7 +42,10 @@ namespace azurerm.DnsCnameRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#zone_name DnsCnameRecord#zone_name}.</summary>
+        /// <summary>The DNS Zone where the resource exists.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#zone_name DnsCnameRecord#zone_name}
+        /// </remarks>
         [JsiiProperty(name: "zoneName", typeJson: "{\"primitive\":\"string\"}")]
         public string ZoneName
         {
@@ -41,7 +53,7 @@ namespace azurerm.DnsCnameRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#id DnsCnameRecord#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#id DnsCnameRecord#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -54,7 +66,10 @@ namespace azurerm.DnsCnameRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#record DnsCnameRecord#record}.</summary>
+        /// <summary>The target of the CNAME.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#record DnsCnameRecord#record}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "record", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Record
@@ -63,7 +78,10 @@ namespace azurerm.DnsCnameRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#tags DnsCnameRecord#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#tags DnsCnameRecord#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -72,7 +90,10 @@ namespace azurerm.DnsCnameRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#target_resource_id DnsCnameRecord#target_resource_id}.</summary>
+        /// <summary>The Azure resource ID of the target object.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#target_resource_id DnsCnameRecord#target_resource_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "targetResourceId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? TargetResourceId
@@ -83,7 +104,7 @@ namespace azurerm.DnsCnameRecord
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_cname_record#timeouts DnsCnameRecord#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_cname_record#timeouts DnsCnameRecord#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dnsCnameRecord.DnsCnameRecordTimeouts\"}", isOptional: true)]

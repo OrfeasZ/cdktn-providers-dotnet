@@ -7,7 +7,10 @@ namespace azurerm.CosmosdbMongoCollection
     [JsiiByValue(fqn: "azurerm.cosmosdbMongoCollection.CosmosdbMongoCollectionAutoscaleSettings")]
     public class CosmosdbMongoCollectionAutoscaleSettings : azurerm.CosmosdbMongoCollection.ICosmosdbMongoCollectionAutoscaleSettings
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_mongo_collection#max_throughput CosmosdbMongoCollection#max_throughput}.</summary>
+        /// <summary>The maximum throughput (RU/s).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_mongo_collection#max_throughput CosmosdbMongoCollection#max_throughput}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maxThroughput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? MaxThroughput

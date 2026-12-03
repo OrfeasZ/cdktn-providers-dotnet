@@ -9,7 +9,10 @@ namespace azurerm.NotificationHub
     [JsiiByValue(fqn: "azurerm.notificationHub.NotificationHubGcmCredential")]
     public class NotificationHubGcmCredential : azurerm.NotificationHub.INotificationHubGcmCredential
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/notification_hub#api_key NotificationHub#api_key}.</summary>
+        /// <summary>The API Key associated with the Google Cloud Messaging service.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/notification_hub#api_key NotificationHub#api_key}
+        /// </remarks>
         [JsiiProperty(name: "apiKey", typeJson: "{\"primitive\":\"string\"}")]
         public string ApiKey
         {

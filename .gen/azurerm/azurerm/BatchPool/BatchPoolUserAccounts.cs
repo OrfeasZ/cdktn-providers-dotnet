@@ -9,7 +9,12 @@ namespace azurerm.BatchPool
     [JsiiByValue(fqn: "azurerm.batchPool.BatchPoolUserAccounts")]
     public class BatchPoolUserAccounts : azurerm.BatchPool.IBatchPoolUserAccounts
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#elevation_level BatchPool#elevation_level}.</summary>
+        /// <summary>The elevation level of the user account.</summary>
+        /// <remarks>
+        /// <c>NonAdmin</c> - The auto user is a standard user without elevated access. <c>Admin</c> - The auto user is a user with elevated access and operates with full Administrator permissions.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#elevation_level BatchPool#elevation_level}
+        /// </remarks>
         [JsiiProperty(name: "elevationLevel", typeJson: "{\"primitive\":\"string\"}")]
         public string ElevationLevel
         {
@@ -17,7 +22,10 @@ namespace azurerm.BatchPool
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#name BatchPool#name}.</summary>
+        /// <summary>The name of the user account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#name BatchPool#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +33,10 @@ namespace azurerm.BatchPool
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#password BatchPool#password}.</summary>
+        /// <summary>The password for the user account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#password BatchPool#password}
+        /// </remarks>
         [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}")]
         public string Password
         {
@@ -37,7 +48,7 @@ namespace azurerm.BatchPool
 
         /// <summary>linux_user_configuration block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#linux_user_configuration BatchPool#linux_user_configuration}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#linux_user_configuration BatchPool#linux_user_configuration}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.BatchPool.IBatchPoolUserAccountsLinuxUserConfiguration" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -72,7 +83,7 @@ namespace azurerm.BatchPool
 
         /// <summary>windows_user_configuration block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#windows_user_configuration BatchPool#windows_user_configuration}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#windows_user_configuration BatchPool#windows_user_configuration}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.BatchPool.IBatchPoolUserAccountsWindowsUserConfiguration" />)[]</para>
         /// </remarks>
         [JsiiOptional]

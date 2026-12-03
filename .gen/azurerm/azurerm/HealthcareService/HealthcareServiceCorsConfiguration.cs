@@ -9,8 +9,9 @@ namespace azurerm.HealthcareService
     {
         private object? _allowCredentials;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_service#allow_credentials HealthcareService#allow_credentials}.</summary>
+        /// <summary>If credentials are allowed via CORS.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_service#allow_credentials HealthcareService#allow_credentials}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -41,7 +42,10 @@ namespace azurerm.HealthcareService
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_service#allowed_headers HealthcareService#allowed_headers}.</summary>
+        /// <summary>A set of headers to be allowed via CORS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_service#allowed_headers HealthcareService#allowed_headers}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "allowedHeaders", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? AllowedHeaders
@@ -50,7 +54,10 @@ namespace azurerm.HealthcareService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_service#allowed_methods HealthcareService#allowed_methods}.</summary>
+        /// <summary>The methods to be allowed via CORS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_service#allowed_methods HealthcareService#allowed_methods}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "allowedMethods", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? AllowedMethods
@@ -59,7 +66,10 @@ namespace azurerm.HealthcareService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_service#allowed_origins HealthcareService#allowed_origins}.</summary>
+        /// <summary>A set of origins to be allowed via CORS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_service#allowed_origins HealthcareService#allowed_origins}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "allowedOrigins", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? AllowedOrigins
@@ -68,7 +78,10 @@ namespace azurerm.HealthcareService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_service#max_age_in_seconds HealthcareService#max_age_in_seconds}.</summary>
+        /// <summary>The max age to be allowed via CORS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_service#max_age_in_seconds HealthcareService#max_age_in_seconds}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maxAgeInSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? MaxAgeInSeconds

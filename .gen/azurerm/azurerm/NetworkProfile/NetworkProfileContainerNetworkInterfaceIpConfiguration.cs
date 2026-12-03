@@ -9,7 +9,10 @@ namespace azurerm.NetworkProfile
     [JsiiByValue(fqn: "azurerm.networkProfile.NetworkProfileContainerNetworkInterfaceIpConfiguration")]
     public class NetworkProfileContainerNetworkInterfaceIpConfiguration : azurerm.NetworkProfile.INetworkProfileContainerNetworkInterfaceIpConfiguration
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_profile#name NetworkProfile#name}.</summary>
+        /// <summary>The name of the IP Configuration.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_profile#name NetworkProfile#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.NetworkProfile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_profile#subnet_id NetworkProfile#subnet_id}.</summary>
+        /// <summary>Reference to the subnet associated with the IP Configuration.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_profile#subnet_id NetworkProfile#subnet_id}
+        /// </remarks>
         [JsiiProperty(name: "subnetId", typeJson: "{\"primitive\":\"string\"}")]
         public string SubnetId
         {

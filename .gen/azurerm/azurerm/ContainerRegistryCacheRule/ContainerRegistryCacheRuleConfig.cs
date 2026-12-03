@@ -9,7 +9,10 @@ namespace azurerm.ContainerRegistryCacheRule
     [JsiiByValue(fqn: "azurerm.containerRegistryCacheRule.ContainerRegistryCacheRuleConfig")]
     public class ContainerRegistryCacheRuleConfig : azurerm.ContainerRegistryCacheRule.IContainerRegistryCacheRuleConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_cache_rule#container_registry_id ContainerRegistryCacheRule#container_registry_id}.</summary>
+        /// <summary>The ID of the Container Registry where the Cache Rule should apply.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_cache_rule#container_registry_id ContainerRegistryCacheRule#container_registry_id}
+        /// </remarks>
         [JsiiProperty(name: "containerRegistryId", typeJson: "{\"primitive\":\"string\"}")]
         public string ContainerRegistryId
         {
@@ -17,9 +20,9 @@ namespace azurerm.ContainerRegistryCacheRule
             set;
         }
 
-        /// <summary>The name of the cache rule.</summary>
+        /// <summary>The name of the Container Registry Cache Rule. Only Alphanumeric characters allowed.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_cache_rule#name ContainerRegistryCacheRule#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_cache_rule#name ContainerRegistryCacheRule#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
@@ -28,9 +31,9 @@ namespace azurerm.ContainerRegistryCacheRule
             set;
         }
 
-        /// <summary>The full source repository path such as 'docker.io/library/ubuntu'.</summary>
+        /// <summary>The name of the source repository path.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_cache_rule#source_repo ContainerRegistryCacheRule#source_repo}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_cache_rule#source_repo ContainerRegistryCacheRule#source_repo}
         /// </remarks>
         [JsiiProperty(name: "sourceRepo", typeJson: "{\"primitive\":\"string\"}")]
         public string SourceRepo
@@ -39,9 +42,9 @@ namespace azurerm.ContainerRegistryCacheRule
             set;
         }
 
-        /// <summary>The target repository namespace such as 'ubuntu'.</summary>
+        /// <summary>The name of the new repository path to store artifacts.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_cache_rule#target_repo ContainerRegistryCacheRule#target_repo}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_cache_rule#target_repo ContainerRegistryCacheRule#target_repo}
         /// </remarks>
         [JsiiProperty(name: "targetRepo", typeJson: "{\"primitive\":\"string\"}")]
         public string TargetRepo
@@ -50,9 +53,9 @@ namespace azurerm.ContainerRegistryCacheRule
             set;
         }
 
-        /// <summary>The ARM resource ID of the credential store which is associated with the cache rule.</summary>
+        /// <summary>The ARM resource ID of the Credential Store which is associated with the Cache Rule.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_cache_rule#credential_set_id ContainerRegistryCacheRule#credential_set_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_cache_rule#credential_set_id ContainerRegistryCacheRule#credential_set_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "credentialSetId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -62,7 +65,7 @@ namespace azurerm.ContainerRegistryCacheRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_cache_rule#id ContainerRegistryCacheRule#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_cache_rule#id ContainerRegistryCacheRule#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -77,7 +80,7 @@ namespace azurerm.ContainerRegistryCacheRule
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_cache_rule#timeouts ContainerRegistryCacheRule#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_cache_rule#timeouts ContainerRegistryCacheRule#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.containerRegistryCacheRule.ContainerRegistryCacheRuleTimeouts\"}", isOptional: true)]

@@ -9,7 +9,10 @@ namespace azurerm.AppServiceConnection
     [JsiiByValue(fqn: "azurerm.appServiceConnection.AppServiceConnectionConfig")]
     public class AppServiceConnectionConfig : azurerm.AppServiceConnection.IAppServiceConnectionConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#app_service_id AppServiceConnection#app_service_id}.</summary>
+        /// <summary>The ID of the data source Web App.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#app_service_id AppServiceConnection#app_service_id}
+        /// </remarks>
         [JsiiProperty(name: "appServiceId", typeJson: "{\"primitive\":\"string\"}")]
         public string AppServiceId
         {
@@ -19,7 +22,7 @@ namespace azurerm.AppServiceConnection
 
         /// <summary>authentication block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#authentication AppServiceConnection#authentication}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#authentication AppServiceConnection#authentication}
         /// </remarks>
         [JsiiProperty(name: "authentication", typeJson: "{\"fqn\":\"azurerm.appServiceConnection.AppServiceConnectionAuthentication\"}")]
         public azurerm.AppServiceConnection.IAppServiceConnectionAuthentication Authentication
@@ -28,7 +31,10 @@ namespace azurerm.AppServiceConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#name AppServiceConnection#name}.</summary>
+        /// <summary>The name of the service connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#name AppServiceConnection#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -36,7 +42,12 @@ namespace azurerm.AppServiceConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#target_resource_id AppServiceConnection#target_resource_id}.</summary>
+        /// <summary>The ID of the target resource.</summary>
+        /// <remarks>
+        /// Possible target resources are <c>Postgres</c>, <c>PostgresFlexible</c>, <c>Mysql</c>, <c>Sql</c>, <c>Redis</c>, <c>RedisEnterprise</c>, <c>CosmosCassandra</c>, <c>CosmosGremlin</c>, <c>CosmosMongo</c>, <c>CosmosSql</c>, <c>CosmosTable</c>, <c>StorageBlob</c>, <c>StorageQueue</c>, <c>StorageFile</c>, <c>StorageTable</c>, <c>AppConfig</c>, <c>EventHub</c>, <c>ServiceBus</c>, <c>SignalR</c>, <c>WebPubSub</c>, <c>ConfluentKafka</c>. The integration guide can be found <a href="https://learn.microsoft.com/azure/service-connector/how-to-integrate-postgres">here</a>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#target_resource_id AppServiceConnection#target_resource_id}
+        /// </remarks>
         [JsiiProperty(name: "targetResourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string TargetResourceId
         {
@@ -44,7 +55,7 @@ namespace azurerm.AppServiceConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#client_type AppServiceConnection#client_type}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#client_type AppServiceConnection#client_type}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "clientType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ClientType
@@ -53,7 +64,7 @@ namespace azurerm.AppServiceConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#id AppServiceConnection#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#id AppServiceConnection#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -68,7 +79,7 @@ namespace azurerm.AppServiceConnection
 
         /// <summary>secret_store block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#secret_store AppServiceConnection#secret_store}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#secret_store AppServiceConnection#secret_store}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "secretStore", typeJson: "{\"fqn\":\"azurerm.appServiceConnection.AppServiceConnectionSecretStore\"}", isOptional: true)]
@@ -80,7 +91,7 @@ namespace azurerm.AppServiceConnection
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#timeouts AppServiceConnection#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#timeouts AppServiceConnection#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.appServiceConnection.AppServiceConnectionTimeouts\"}", isOptional: true)]
@@ -90,7 +101,7 @@ namespace azurerm.AppServiceConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#vnet_solution AppServiceConnection#vnet_solution}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#vnet_solution AppServiceConnection#vnet_solution}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "vnetSolution", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? VnetSolution

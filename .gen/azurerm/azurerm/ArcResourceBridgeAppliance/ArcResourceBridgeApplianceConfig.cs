@@ -9,7 +9,10 @@ namespace azurerm.ArcResourceBridgeAppliance
     [JsiiByValue(fqn: "azurerm.arcResourceBridgeAppliance.ArcResourceBridgeApplianceConfig")]
     public class ArcResourceBridgeApplianceConfig : azurerm.ArcResourceBridgeAppliance.IArcResourceBridgeApplianceConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#distro ArcResourceBridgeAppliance#distro}.</summary>
+        /// <summary>A supported Fabric/Infrastructure for this Arc Resource Bridge Appliance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#distro ArcResourceBridgeAppliance#distro}
+        /// </remarks>
         [JsiiProperty(name: "distro", typeJson: "{\"primitive\":\"string\"}")]
         public string Distro
         {
@@ -19,7 +22,7 @@ namespace azurerm.ArcResourceBridgeAppliance
 
         /// <summary>identity block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#identity ArcResourceBridgeAppliance#identity}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#identity ArcResourceBridgeAppliance#identity}
         /// </remarks>
         [JsiiProperty(name: "identity", typeJson: "{\"fqn\":\"azurerm.arcResourceBridgeAppliance.ArcResourceBridgeApplianceIdentity\"}")]
         public azurerm.ArcResourceBridgeAppliance.IArcResourceBridgeApplianceIdentity Identity
@@ -28,7 +31,10 @@ namespace azurerm.ArcResourceBridgeAppliance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#infrastructure_provider ArcResourceBridgeAppliance#infrastructure_provider}.</summary>
+        /// <summary>The infrastructure provider about the connected Arc Resource Bridge Appliance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#infrastructure_provider ArcResourceBridgeAppliance#infrastructure_provider}
+        /// </remarks>
         [JsiiProperty(name: "infrastructureProvider", typeJson: "{\"primitive\":\"string\"}")]
         public string InfrastructureProvider
         {
@@ -36,7 +42,10 @@ namespace azurerm.ArcResourceBridgeAppliance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#location ArcResourceBridgeAppliance#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#location ArcResourceBridgeAppliance#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -44,7 +53,10 @@ namespace azurerm.ArcResourceBridgeAppliance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#name ArcResourceBridgeAppliance#name}.</summary>
+        /// <summary>The Name which should be used for this Arc Resource Bridge Appliance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#name ArcResourceBridgeAppliance#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -52,7 +64,10 @@ namespace azurerm.ArcResourceBridgeAppliance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#resource_group_name ArcResourceBridgeAppliance#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#resource_group_name ArcResourceBridgeAppliance#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -60,7 +75,7 @@ namespace azurerm.ArcResourceBridgeAppliance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#id ArcResourceBridgeAppliance#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#id ArcResourceBridgeAppliance#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -73,7 +88,10 @@ namespace azurerm.ArcResourceBridgeAppliance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#public_key_base64 ArcResourceBridgeAppliance#public_key_base64}.</summary>
+        /// <summary>The `public_key_base64` is an RSA public key in PKCS1 format encoded in base64.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#public_key_base64 ArcResourceBridgeAppliance#public_key_base64}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "publicKeyBase64", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PublicKeyBase64
@@ -82,7 +100,10 @@ namespace azurerm.ArcResourceBridgeAppliance
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#tags ArcResourceBridgeAppliance#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#tags ArcResourceBridgeAppliance#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -93,7 +114,7 @@ namespace azurerm.ArcResourceBridgeAppliance
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#timeouts ArcResourceBridgeAppliance#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#timeouts ArcResourceBridgeAppliance#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.arcResourceBridgeAppliance.ArcResourceBridgeApplianceTimeouts\"}", isOptional: true)]

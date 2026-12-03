@@ -7,9 +7,11 @@ namespace azurerm.ContainerApp
     [JsiiInterface(nativeType: typeof(IContainerAppTemplateContainerVolumeMounts), fullyQualifiedName: "azurerm.containerApp.ContainerAppTemplateContainerVolumeMounts")]
     public interface IContainerAppTemplateContainerVolumeMounts
     {
-        /// <summary>The name of the Volume to be mounted in the container.</summary>
+        /// <summary>The name of the volume to mount.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#name ContainerApp#name}
+        /// This must match the name of a volume defined in the <c>volume</c> block.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
@@ -17,9 +19,9 @@ namespace azurerm.ContainerApp
             get;
         }
 
-        /// <summary>The path in the container at which to mount this volume.</summary>
+        /// <summary>The path within the container at which the volume should be mounted. Must not contain `:`.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#path ContainerApp#path}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path ContainerApp#path}
         /// </remarks>
         [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}")]
         string Path
@@ -29,7 +31,7 @@ namespace azurerm.ContainerApp
 
         /// <summary>The sub path of the volume to be mounted in the container.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#sub_path ContainerApp#sub_path}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#sub_path ContainerApp#sub_path}
         /// </remarks>
         [JsiiProperty(name: "subPath", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -48,9 +50,11 @@ namespace azurerm.ContainerApp
             {
             }
 
-            /// <summary>The name of the Volume to be mounted in the container.</summary>
+            /// <summary>The name of the volume to mount.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#name ContainerApp#name}
+            /// This must match the name of a volume defined in the <c>volume</c> block.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#name ContainerApp#name}
             /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
@@ -58,9 +62,9 @@ namespace azurerm.ContainerApp
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>The path in the container at which to mount this volume.</summary>
+            /// <summary>The path within the container at which the volume should be mounted. Must not contain `:`.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#path ContainerApp#path}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#path ContainerApp#path}
             /// </remarks>
             [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}")]
             public string Path
@@ -70,7 +74,7 @@ namespace azurerm.ContainerApp
 
             /// <summary>The sub path of the volume to be mounted in the container.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#sub_path ContainerApp#sub_path}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#sub_path ContainerApp#sub_path}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "subPath", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

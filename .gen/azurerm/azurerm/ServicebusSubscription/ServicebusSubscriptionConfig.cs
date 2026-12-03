@@ -9,7 +9,10 @@ namespace azurerm.ServicebusSubscription
     [JsiiByValue(fqn: "azurerm.servicebusSubscription.ServicebusSubscriptionConfig")]
     public class ServicebusSubscriptionConfig : azurerm.ServicebusSubscription.IServicebusSubscriptionConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#max_delivery_count ServicebusSubscription#max_delivery_count}.</summary>
+        /// <summary>The maximum number of deliveries.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#max_delivery_count ServicebusSubscription#max_delivery_count}
+        /// </remarks>
         [JsiiProperty(name: "maxDeliveryCount", typeJson: "{\"primitive\":\"number\"}")]
         public double MaxDeliveryCount
         {
@@ -17,7 +20,10 @@ namespace azurerm.ServicebusSubscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#name ServicebusSubscription#name}.</summary>
+        /// <summary>The name of the ServiceBus Subscription resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#name ServicebusSubscription#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.ServicebusSubscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#topic_id ServicebusSubscription#topic_id}.</summary>
+        /// <summary>The ID of the ServiceBus Topic to create this Subscription in.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#topic_id ServicebusSubscription#topic_id}
+        /// </remarks>
         [JsiiProperty(name: "topicId", typeJson: "{\"primitive\":\"string\"}")]
         public string TopicId
         {
@@ -33,7 +42,10 @@ namespace azurerm.ServicebusSubscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#auto_delete_on_idle ServicebusSubscription#auto_delete_on_idle}.</summary>
+        /// <summary>The idle interval after which the subscription is automatically deleted as an [ISO 8601 duration](https://en.wikipedia.org/wiki/ISO_8601#Durations). The minimum duration is `5` minutes or `PT5M`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#auto_delete_on_idle ServicebusSubscription#auto_delete_on_idle}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "autoDeleteOnIdle", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? AutoDeleteOnIdle
@@ -44,8 +56,9 @@ namespace azurerm.ServicebusSubscription
 
         private object? _batchedOperationsEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#batched_operations_enabled ServicebusSubscription#batched_operations_enabled}.</summary>
+        /// <summary>Boolean flag which controls whether the Subscription supports batched operations.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#batched_operations_enabled ServicebusSubscription#batched_operations_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -78,7 +91,7 @@ namespace azurerm.ServicebusSubscription
 
         /// <summary>client_scoped_subscription block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#client_scoped_subscription ServicebusSubscription#client_scoped_subscription}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#client_scoped_subscription ServicebusSubscription#client_scoped_subscription}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "clientScopedSubscription", typeJson: "{\"fqn\":\"azurerm.servicebusSubscription.ServicebusSubscriptionClientScopedSubscription\"}", isOptional: true)]
@@ -90,8 +103,9 @@ namespace azurerm.ServicebusSubscription
 
         private object? _clientScopedSubscriptionEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#client_scoped_subscription_enabled ServicebusSubscription#client_scoped_subscription_enabled}.</summary>
+        /// <summary>Whether the subscription is scoped to a client ID.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#client_scoped_subscription_enabled ServicebusSubscription#client_scoped_subscription_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -124,8 +138,9 @@ namespace azurerm.ServicebusSubscription
 
         private object? _deadLetteringOnFilterEvaluationError;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#dead_lettering_on_filter_evaluation_error ServicebusSubscription#dead_lettering_on_filter_evaluation_error}.</summary>
+        /// <summary>Boolean flag which controls whether the Subscription has dead letter support on filter evaluation exceptions.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#dead_lettering_on_filter_evaluation_error ServicebusSubscription#dead_lettering_on_filter_evaluation_error}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -158,8 +173,9 @@ namespace azurerm.ServicebusSubscription
 
         private object? _deadLetteringOnMessageExpiration;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#dead_lettering_on_message_expiration ServicebusSubscription#dead_lettering_on_message_expiration}.</summary>
+        /// <summary>Boolean flag which controls whether the Subscription has dead letter support when a message expires.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#dead_lettering_on_message_expiration ServicebusSubscription#dead_lettering_on_message_expiration}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -190,7 +206,12 @@ namespace azurerm.ServicebusSubscription
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#default_message_ttl ServicebusSubscription#default_message_ttl}.</summary>
+        /// <summary>This is the duration after which the message expires, starting from when the message is sent to Service Bus.</summary>
+        /// <remarks>
+        /// This is the value used when TimeToLive is not set on a message itself.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#default_message_ttl ServicebusSubscription#default_message_ttl}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "defaultMessageTtl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? DefaultMessageTtl
@@ -199,7 +220,10 @@ namespace azurerm.ServicebusSubscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#forward_dead_lettered_messages_to ServicebusSubscription#forward_dead_lettered_messages_to}.</summary>
+        /// <summary>The name of a Queue or Topic to automatically forward Dead Letter messages to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#forward_dead_lettered_messages_to ServicebusSubscription#forward_dead_lettered_messages_to}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "forwardDeadLetteredMessagesTo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ForwardDeadLetteredMessagesTo
@@ -208,7 +232,10 @@ namespace azurerm.ServicebusSubscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#forward_to ServicebusSubscription#forward_to}.</summary>
+        /// <summary>The name of a Queue or Topic to automatically forward messages to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#forward_to ServicebusSubscription#forward_to}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "forwardTo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ForwardTo
@@ -217,7 +244,7 @@ namespace azurerm.ServicebusSubscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#id ServicebusSubscription#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#id ServicebusSubscription#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -230,7 +257,10 @@ namespace azurerm.ServicebusSubscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#lock_duration ServicebusSubscription#lock_duration}.</summary>
+        /// <summary>The lock duration for the subscription as an [ISO 8601 duration](https://en.wikipedia.org/wiki/ISO_8601#Durations).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#lock_duration ServicebusSubscription#lock_duration}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "lockDuration", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? LockDuration
@@ -241,8 +271,9 @@ namespace azurerm.ServicebusSubscription
 
         private object? _requiresSession;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#requires_session ServicebusSubscription#requires_session}.</summary>
+        /// <summary>Boolean flag which controls whether this Subscription supports the concept of a session.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#requires_session ServicebusSubscription#requires_session}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -273,7 +304,10 @@ namespace azurerm.ServicebusSubscription
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#status ServicebusSubscription#status}.</summary>
+        /// <summary>The status of the Subscription.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#status ServicebusSubscription#status}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "status", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Status
@@ -284,7 +318,7 @@ namespace azurerm.ServicebusSubscription
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/servicebus_subscription#timeouts ServicebusSubscription#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/servicebus_subscription#timeouts ServicebusSubscription#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.servicebusSubscription.ServicebusSubscriptionTimeouts\"}", isOptional: true)]

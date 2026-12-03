@@ -9,7 +9,12 @@ namespace azurerm.StackHciDeploymentSetting
     [JsiiByValue(fqn: "azurerm.stackHciDeploymentSetting.StackHciDeploymentSettingScaleUnitStorage")]
     public class StackHciDeploymentSettingScaleUnitStorage : azurerm.StackHciDeploymentSetting.IStackHciDeploymentSettingScaleUnitStorage
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stack_hci_deployment_setting#configuration_mode StackHciDeploymentSetting#configuration_mode}.</summary>
+        /// <summary>The configuration mode of storage.</summary>
+        /// <remarks>
+        /// If set to <c>Express</c> and your storage is configured as per best practices based on the number of nodes in the cluster.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stack_hci_deployment_setting#configuration_mode StackHciDeploymentSetting#configuration_mode}
+        /// </remarks>
         [JsiiProperty(name: "configurationMode", typeJson: "{\"primitive\":\"string\"}")]
         public string ConfigurationMode
         {

@@ -7,7 +7,10 @@ namespace azurerm.DevTestSchedule
     [JsiiByValue(fqn: "azurerm.devTestSchedule.DevTestScheduleNotificationSettings")]
     public class DevTestScheduleNotificationSettings : azurerm.DevTestSchedule.IDevTestScheduleNotificationSettings
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_schedule#status DevTestSchedule#status}.</summary>
+        /// <summary>The status of the notification.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#status DevTestSchedule#status}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "status", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Status
@@ -16,7 +19,10 @@ namespace azurerm.DevTestSchedule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_schedule#time_in_minutes DevTestSchedule#time_in_minutes}.</summary>
+        /// <summary>Time in minutes before event at which notification will be sent.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time_in_minutes DevTestSchedule#time_in_minutes}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeInMinutes", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? TimeInMinutes
@@ -25,7 +31,10 @@ namespace azurerm.DevTestSchedule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_schedule#webhook_url DevTestSchedule#webhook_url}.</summary>
+        /// <summary>The webhook URL to which the notification will be sent.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#webhook_url DevTestSchedule#webhook_url}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "webhookUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? WebhookUrl

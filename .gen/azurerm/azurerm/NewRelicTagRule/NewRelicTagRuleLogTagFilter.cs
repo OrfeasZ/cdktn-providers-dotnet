@@ -9,7 +9,10 @@ namespace azurerm.NewRelicTagRule
     [JsiiByValue(fqn: "azurerm.newRelicTagRule.NewRelicTagRuleLogTagFilter")]
     public class NewRelicTagRuleLogTagFilter : azurerm.NewRelicTagRule.INewRelicTagRuleLogTagFilter
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_tag_rule#action NewRelicTagRule#action}.</summary>
+        /// <summary>Valid actions for a filtering tag. Exclusion takes priority over inclusion.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#action NewRelicTagRule#action}
+        /// </remarks>
         [JsiiProperty(name: "action", typeJson: "{\"primitive\":\"string\"}")]
         public string Action
         {
@@ -17,7 +20,10 @@ namespace azurerm.NewRelicTagRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_tag_rule#name NewRelicTagRule#name}.</summary>
+        /// <summary>The name (also known as the key) of the tag.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#name NewRelicTagRule#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.NewRelicTagRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_tag_rule#value NewRelicTagRule#value}.</summary>
+        /// <summary>The value of the tag.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_tag_rule#value NewRelicTagRule#value}
+        /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
         public string Value
         {

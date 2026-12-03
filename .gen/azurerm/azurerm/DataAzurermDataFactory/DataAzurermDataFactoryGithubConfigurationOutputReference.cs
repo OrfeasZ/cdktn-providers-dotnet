@@ -53,6 +53,12 @@ namespace azurerm.DataAzurermDataFactory
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "lastCommitId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string LastCommitId
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "repositoryName", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string RepositoryName
         {

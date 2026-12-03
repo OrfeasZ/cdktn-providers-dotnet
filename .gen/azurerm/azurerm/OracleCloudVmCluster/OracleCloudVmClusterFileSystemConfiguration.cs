@@ -7,7 +7,10 @@ namespace azurerm.OracleCloudVmCluster
     [JsiiByValue(fqn: "azurerm.oracleCloudVmCluster.OracleCloudVmClusterFileSystemConfiguration")]
     public class OracleCloudVmClusterFileSystemConfiguration : azurerm.OracleCloudVmCluster.IOracleCloudVmClusterFileSystemConfiguration
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/oracle_cloud_vm_cluster#mount_point OracleCloudVmCluster#mount_point}.</summary>
+        /// <summary>The mount path of the file system.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/oracle_cloud_vm_cluster#mount_point OracleCloudVmCluster#mount_point}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "mountPoint", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? MountPoint
@@ -16,7 +19,10 @@ namespace azurerm.OracleCloudVmCluster
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/oracle_cloud_vm_cluster#size_in_gb OracleCloudVmCluster#size_in_gb}.</summary>
+        /// <summary>The size of the Virtual Machine's file system.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/oracle_cloud_vm_cluster#size_in_gb OracleCloudVmCluster#size_in_gb}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sizeInGb", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? SizeInGb

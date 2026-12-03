@@ -7,28 +7,40 @@ namespace azurerm.DynatraceMonitor
     [JsiiInterface(nativeType: typeof(IDynatraceMonitorUser), fullyQualifiedName: "azurerm.dynatraceMonitor.DynatraceMonitorUser")]
     public interface IDynatraceMonitorUser
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#email DynatraceMonitor#email}.</summary>
+        /// <summary>Email of the user used by Dynatrace for contacting them if needed.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#email DynatraceMonitor#email}
+        /// </remarks>
         [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
         string Email
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#first_name DynatraceMonitor#first_name}.</summary>
+        /// <summary>First name of the user.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#first_name DynatraceMonitor#first_name}
+        /// </remarks>
         [JsiiProperty(name: "firstName", typeJson: "{\"primitive\":\"string\"}")]
         string FirstName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#last_name DynatraceMonitor#last_name}.</summary>
+        /// <summary>Last name of the user.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#last_name DynatraceMonitor#last_name}
+        /// </remarks>
         [JsiiProperty(name: "lastName", typeJson: "{\"primitive\":\"string\"}")]
         string LastName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#country DynatraceMonitor#country}.</summary>
+        /// <summary>Country of the user.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#country DynatraceMonitor#country}
+        /// </remarks>
         [JsiiProperty(name: "country", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Country
@@ -39,7 +51,10 @@ namespace azurerm.DynatraceMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#phone_number DynatraceMonitor#phone_number}.</summary>
+        /// <summary>Phone number of the user by Dynatrace for contacting them if needed.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#phone_number DynatraceMonitor#phone_number}
+        /// </remarks>
         [JsiiProperty(name: "phoneNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? PhoneNumber
@@ -57,28 +72,40 @@ namespace azurerm.DynatraceMonitor
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#email DynatraceMonitor#email}.</summary>
+            /// <summary>Email of the user used by Dynatrace for contacting them if needed.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#email DynatraceMonitor#email}
+            /// </remarks>
             [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
             public string Email
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#first_name DynatraceMonitor#first_name}.</summary>
+            /// <summary>First name of the user.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#first_name DynatraceMonitor#first_name}
+            /// </remarks>
             [JsiiProperty(name: "firstName", typeJson: "{\"primitive\":\"string\"}")]
             public string FirstName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#last_name DynatraceMonitor#last_name}.</summary>
+            /// <summary>Last name of the user.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#last_name DynatraceMonitor#last_name}
+            /// </remarks>
             [JsiiProperty(name: "lastName", typeJson: "{\"primitive\":\"string\"}")]
             public string LastName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#country DynatraceMonitor#country}.</summary>
+            /// <summary>Country of the user.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#country DynatraceMonitor#country}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "country", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Country
@@ -86,7 +113,10 @@ namespace azurerm.DynatraceMonitor
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#phone_number DynatraceMonitor#phone_number}.</summary>
+            /// <summary>Phone number of the user by Dynatrace for contacting them if needed.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#phone_number DynatraceMonitor#phone_number}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "phoneNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? PhoneNumber

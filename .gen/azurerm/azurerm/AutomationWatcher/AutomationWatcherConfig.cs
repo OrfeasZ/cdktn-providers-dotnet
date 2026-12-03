@@ -9,7 +9,10 @@ namespace azurerm.AutomationWatcher
     [JsiiByValue(fqn: "azurerm.automationWatcher.AutomationWatcherConfig")]
     public class AutomationWatcherConfig : azurerm.AutomationWatcher.IAutomationWatcherConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#automation_account_id AutomationWatcher#automation_account_id}.</summary>
+        /// <summary>The ID of Automation Account to manage this Watcher.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#automation_account_id AutomationWatcher#automation_account_id}
+        /// </remarks>
         [JsiiProperty(name: "automationAccountId", typeJson: "{\"primitive\":\"string\"}")]
         public string AutomationAccountId
         {
@@ -17,7 +20,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#execution_frequency_in_seconds AutomationWatcher#execution_frequency_in_seconds}.</summary>
+        /// <summary>The frequency at which the watcher is invoked.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#execution_frequency_in_seconds AutomationWatcher#execution_frequency_in_seconds}
+        /// </remarks>
         [JsiiProperty(name: "executionFrequencyInSeconds", typeJson: "{\"primitive\":\"number\"}")]
         public double ExecutionFrequencyInSeconds
         {
@@ -25,7 +31,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#location AutomationWatcher#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#location AutomationWatcher#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -33,7 +42,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#name AutomationWatcher#name}.</summary>
+        /// <summary>The name which should be used for this Automation Watcher.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#name AutomationWatcher#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -41,7 +53,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#script_name AutomationWatcher#script_name}.</summary>
+        /// <summary>The name of an existing runbook this watcher is attached to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_name AutomationWatcher#script_name}
+        /// </remarks>
         [JsiiProperty(name: "scriptName", typeJson: "{\"primitive\":\"string\"}")]
         public string ScriptName
         {
@@ -49,7 +64,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#script_run_on AutomationWatcher#script_run_on}.</summary>
+        /// <summary>The name of the Hybrid work group the watcher will run on.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_run_on AutomationWatcher#script_run_on}
+        /// </remarks>
         [JsiiProperty(name: "scriptRunOn", typeJson: "{\"primitive\":\"string\"}")]
         public string ScriptRunOn
         {
@@ -57,7 +75,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#description AutomationWatcher#description}.</summary>
+        /// <summary>A description of this Automation Watcher.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#description AutomationWatcher#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -66,7 +87,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#etag AutomationWatcher#etag}.</summary>
+        /// <summary>A string of etag assigned to this Automation Watcher.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#etag AutomationWatcher#etag}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "etag", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Etag
@@ -75,7 +99,7 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#id AutomationWatcher#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#id AutomationWatcher#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -88,7 +112,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#script_parameters AutomationWatcher#script_parameters}.</summary>
+        /// <summary>A list of key-value parameters.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#script_parameters AutomationWatcher#script_parameters}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "scriptParameters", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? ScriptParameters
@@ -97,7 +124,10 @@ namespace azurerm.AutomationWatcher
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#tags AutomationWatcher#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#tags AutomationWatcher#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -108,7 +138,7 @@ namespace azurerm.AutomationWatcher
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_watcher#timeouts AutomationWatcher#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_watcher#timeouts AutomationWatcher#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.automationWatcher.AutomationWatcherTimeouts\"}", isOptional: true)]

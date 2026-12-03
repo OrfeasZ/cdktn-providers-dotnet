@@ -9,8 +9,9 @@ namespace azurerm.StorageAccount
     {
         private object? _changeFeedEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#change_feed_enabled StorageAccount#change_feed_enabled}.</summary>
+        /// <summary>Whether the blob service properties for change feed events is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#change_feed_enabled StorageAccount#change_feed_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -41,7 +42,12 @@ namespace azurerm.StorageAccount
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#change_feed_retention_in_days StorageAccount#change_feed_retention_in_days}.</summary>
+        /// <summary>The duration of change feed events retention in days.</summary>
+        /// <remarks>
+        /// Setting this to null (or omit this in the configuration file) indicates an infinite retention of the change feed.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#change_feed_retention_in_days StorageAccount#change_feed_retention_in_days}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "changeFeedRetentionInDays", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? ChangeFeedRetentionInDays
@@ -52,7 +58,7 @@ namespace azurerm.StorageAccount
 
         /// <summary>container_delete_retention_policy block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#container_delete_retention_policy StorageAccount#container_delete_retention_policy}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#container_delete_retention_policy StorageAccount#container_delete_retention_policy}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "containerDeleteRetentionPolicy", typeJson: "{\"fqn\":\"azurerm.storageAccount.StorageAccountBlobPropertiesContainerDeleteRetentionPolicy\"}", isOptional: true)]
@@ -66,7 +72,7 @@ namespace azurerm.StorageAccount
 
         /// <summary>cors_rule block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#cors_rule StorageAccount#cors_rule}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#cors_rule StorageAccount#cors_rule}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.StorageAccount.IStorageAccountBlobPropertiesCorsRule" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -97,7 +103,10 @@ namespace azurerm.StorageAccount
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#default_service_version StorageAccount#default_service_version}.</summary>
+        /// <summary>The API Version which should be used by default for requests to the Data Plane API if an incoming request doesn't specify an API Version.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#default_service_version StorageAccount#default_service_version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "defaultServiceVersion", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? DefaultServiceVersion
@@ -108,7 +117,7 @@ namespace azurerm.StorageAccount
 
         /// <summary>delete_retention_policy block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#delete_retention_policy StorageAccount#delete_retention_policy}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#delete_retention_policy StorageAccount#delete_retention_policy}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "deleteRetentionPolicy", typeJson: "{\"fqn\":\"azurerm.storageAccount.StorageAccountBlobPropertiesDeleteRetentionPolicy\"}", isOptional: true)]
@@ -120,8 +129,9 @@ namespace azurerm.StorageAccount
 
         private object? _lastAccessTimeEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#last_access_time_enabled StorageAccount#last_access_time_enabled}.</summary>
+        /// <summary>Whether the last access time based tracking is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#last_access_time_enabled StorageAccount#last_access_time_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -154,7 +164,7 @@ namespace azurerm.StorageAccount
 
         /// <summary>restore_policy block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#restore_policy StorageAccount#restore_policy}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#restore_policy StorageAccount#restore_policy}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "restorePolicy", typeJson: "{\"fqn\":\"azurerm.storageAccount.StorageAccountBlobPropertiesRestorePolicy\"}", isOptional: true)]
@@ -166,8 +176,9 @@ namespace azurerm.StorageAccount
 
         private object? _versioningEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#versioning_enabled StorageAccount#versioning_enabled}.</summary>
+        /// <summary>Whether versioning is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#versioning_enabled StorageAccount#versioning_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

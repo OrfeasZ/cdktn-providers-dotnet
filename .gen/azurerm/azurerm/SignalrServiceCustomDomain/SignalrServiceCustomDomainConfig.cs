@@ -9,7 +9,10 @@ namespace azurerm.SignalrServiceCustomDomain
     [JsiiByValue(fqn: "azurerm.signalrServiceCustomDomain.SignalrServiceCustomDomainConfig")]
     public class SignalrServiceCustomDomainConfig : azurerm.SignalrServiceCustomDomain.ISignalrServiceCustomDomainConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service_custom_domain#domain_name SignalrServiceCustomDomain#domain_name}.</summary>
+        /// <summary>The custom domain name of the SignalR Custom Domain.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service_custom_domain#domain_name SignalrServiceCustomDomain#domain_name}
+        /// </remarks>
         [JsiiProperty(name: "domainName", typeJson: "{\"primitive\":\"string\"}")]
         public string DomainName
         {
@@ -17,7 +20,10 @@ namespace azurerm.SignalrServiceCustomDomain
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service_custom_domain#name SignalrServiceCustomDomain#name}.</summary>
+        /// <summary>The name of the SignalR Custom Domain.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service_custom_domain#name SignalrServiceCustomDomain#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.SignalrServiceCustomDomain
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service_custom_domain#signalr_custom_certificate_id SignalrServiceCustomDomain#signalr_custom_certificate_id}.</summary>
+        /// <summary>The SignalR Custom Certificate ID of the SignalR Custom Domain.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service_custom_domain#signalr_custom_certificate_id SignalrServiceCustomDomain#signalr_custom_certificate_id}
+        /// </remarks>
         [JsiiProperty(name: "signalrCustomCertificateId", typeJson: "{\"primitive\":\"string\"}")]
         public string SignalrCustomCertificateId
         {
@@ -33,7 +42,10 @@ namespace azurerm.SignalrServiceCustomDomain
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service_custom_domain#signalr_service_id SignalrServiceCustomDomain#signalr_service_id}.</summary>
+        /// <summary>The SignalR ID of the SignalR Custom Domain.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service_custom_domain#signalr_service_id SignalrServiceCustomDomain#signalr_service_id}
+        /// </remarks>
         [JsiiProperty(name: "signalrServiceId", typeJson: "{\"primitive\":\"string\"}")]
         public string SignalrServiceId
         {
@@ -41,7 +53,7 @@ namespace azurerm.SignalrServiceCustomDomain
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service_custom_domain#id SignalrServiceCustomDomain#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service_custom_domain#id SignalrServiceCustomDomain#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -56,7 +68,7 @@ namespace azurerm.SignalrServiceCustomDomain
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service_custom_domain#timeouts SignalrServiceCustomDomain#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service_custom_domain#timeouts SignalrServiceCustomDomain#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.signalrServiceCustomDomain.SignalrServiceCustomDomainTimeouts\"}", isOptional: true)]

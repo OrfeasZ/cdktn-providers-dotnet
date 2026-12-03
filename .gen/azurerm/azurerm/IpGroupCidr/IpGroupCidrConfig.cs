@@ -9,7 +9,10 @@ namespace azurerm.IpGroupCidr
     [JsiiByValue(fqn: "azurerm.ipGroupCidr.IpGroupCidrConfig")]
     public class IpGroupCidrConfig : azurerm.IpGroupCidr.IIpGroupCidrConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/ip_group_cidr#cidr IpGroupCidr#cidr}.</summary>
+        /// <summary>The `CIDR` that should be added to the IP Group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group_cidr#cidr IpGroupCidr#cidr}
+        /// </remarks>
         [JsiiProperty(name: "cidr", typeJson: "{\"primitive\":\"string\"}")]
         public string Cidr
         {
@@ -17,7 +20,10 @@ namespace azurerm.IpGroupCidr
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/ip_group_cidr#ip_group_id IpGroupCidr#ip_group_id}.</summary>
+        /// <summary>The ID of the destination IP Group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group_cidr#ip_group_id IpGroupCidr#ip_group_id}
+        /// </remarks>
         [JsiiProperty(name: "ipGroupId", typeJson: "{\"primitive\":\"string\"}")]
         public string IpGroupId
         {
@@ -25,7 +31,7 @@ namespace azurerm.IpGroupCidr
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/ip_group_cidr#id IpGroupCidr#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group_cidr#id IpGroupCidr#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -40,7 +46,7 @@ namespace azurerm.IpGroupCidr
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/ip_group_cidr#timeouts IpGroupCidr#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/ip_group_cidr#timeouts IpGroupCidr#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.ipGroupCidr.IpGroupCidrTimeouts\"}", isOptional: true)]

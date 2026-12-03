@@ -9,7 +9,10 @@ namespace azurerm.DataProtectionBackupVault
     [JsiiByValue(fqn: "azurerm.dataProtectionBackupVault.DataProtectionBackupVaultIdentity")]
     public class DataProtectionBackupVaultIdentity : azurerm.DataProtectionBackupVault.IDataProtectionBackupVaultIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault#type DataProtectionBackupVault#type}.</summary>
+        /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault#type DataProtectionBackupVault#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataProtectionBackupVault
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_protection_backup_vault#identity_ids DataProtectionBackupVault#identity_ids}.</summary>
+        /// <summary>A set of User Assigned Managed Identity IDs to assign to this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_protection_backup_vault#identity_ids DataProtectionBackupVault#identity_ids}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "identityIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? IdentityIds

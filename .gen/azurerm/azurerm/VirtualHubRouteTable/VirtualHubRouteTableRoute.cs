@@ -9,7 +9,10 @@ namespace azurerm.VirtualHubRouteTable
     [JsiiByValue(fqn: "azurerm.virtualHubRouteTable.VirtualHubRouteTableRoute")]
     public class VirtualHubRouteTableRoute : azurerm.VirtualHubRouteTable.IVirtualHubRouteTableRoute
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub_route_table#destinations VirtualHubRouteTable#destinations}.</summary>
+        /// <summary>A list of destination addresses for this route.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub_route_table#destinations VirtualHubRouteTable#destinations}
+        /// </remarks>
         [JsiiProperty(name: "destinations", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] Destinations
         {
@@ -17,7 +20,10 @@ namespace azurerm.VirtualHubRouteTable
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub_route_table#destinations_type VirtualHubRouteTable#destinations_type}.</summary>
+        /// <summary>The type of destinations.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub_route_table#destinations_type VirtualHubRouteTable#destinations_type}
+        /// </remarks>
         [JsiiProperty(name: "destinationsType", typeJson: "{\"primitive\":\"string\"}")]
         public string DestinationsType
         {
@@ -25,7 +31,10 @@ namespace azurerm.VirtualHubRouteTable
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub_route_table#name VirtualHubRouteTable#name}.</summary>
+        /// <summary>The name which should be used for this route.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub_route_table#name VirtualHubRouteTable#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.VirtualHubRouteTable
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub_route_table#next_hop VirtualHubRouteTable#next_hop}.</summary>
+        /// <summary>The next hop's resource ID.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub_route_table#next_hop VirtualHubRouteTable#next_hop}
+        /// </remarks>
         [JsiiProperty(name: "nextHop", typeJson: "{\"primitive\":\"string\"}")]
         public string NextHop
         {
@@ -41,7 +53,10 @@ namespace azurerm.VirtualHubRouteTable
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub_route_table#next_hop_type VirtualHubRouteTable#next_hop_type}.</summary>
+        /// <summary>The type of next hop.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub_route_table#next_hop_type VirtualHubRouteTable#next_hop_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "nextHopType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? NextHopType

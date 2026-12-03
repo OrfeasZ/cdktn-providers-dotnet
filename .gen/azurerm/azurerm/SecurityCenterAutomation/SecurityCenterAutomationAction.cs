@@ -9,7 +9,10 @@ namespace azurerm.SecurityCenterAutomation
     [JsiiByValue(fqn: "azurerm.securityCenterAutomation.SecurityCenterAutomationAction")]
     public class SecurityCenterAutomationAction : azurerm.SecurityCenterAutomation.ISecurityCenterAutomationAction
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_automation#resource_id SecurityCenterAutomation#resource_id}.</summary>
+        /// <summary>The resource ID of the target Logic App, Event Hub namespace or Log Analytics Workspace.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_automation#resource_id SecurityCenterAutomation#resource_id}
+        /// </remarks>
         [JsiiProperty(name: "resourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceId
         {
@@ -17,7 +20,10 @@ namespace azurerm.SecurityCenterAutomation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_automation#type SecurityCenterAutomation#type}.</summary>
+        /// <summary>Type of Azure resource to send data to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_automation#type SecurityCenterAutomation#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {
@@ -25,7 +31,10 @@ namespace azurerm.SecurityCenterAutomation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_automation#connection_string SecurityCenterAutomation#connection_string}.</summary>
+        /// <summary>A connection string to send data to the target Event Hub namespace, this should include a key with send permissions.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_automation#connection_string SecurityCenterAutomation#connection_string}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "connectionString", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ConnectionString
@@ -34,7 +43,12 @@ namespace azurerm.SecurityCenterAutomation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_automation#trigger_url SecurityCenterAutomation#trigger_url}.</summary>
+        /// <summary>The callback URL to trigger the Logic App that will receive and process data sent by this automation.</summary>
+        /// <remarks>
+        /// This can be found in the Azure Portal under "See trigger history".
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_automation#trigger_url SecurityCenterAutomation#trigger_url}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "triggerUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? TriggerUrl

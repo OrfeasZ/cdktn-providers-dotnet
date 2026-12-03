@@ -7,14 +7,20 @@ namespace azurerm.PrivateDnsZone
     [JsiiInterface(nativeType: typeof(IPrivateDnsZoneSoaRecord), fullyQualifiedName: "azurerm.privateDnsZone.PrivateDnsZoneSoaRecord")]
     public interface IPrivateDnsZoneSoaRecord
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#email PrivateDnsZone#email}.</summary>
+        /// <summary>The email contact for the SOA record.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#email PrivateDnsZone#email}
+        /// </remarks>
         [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
         string Email
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#expire_time PrivateDnsZone#expire_time}.</summary>
+        /// <summary>The expire time for the SOA record.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#expire_time PrivateDnsZone#expire_time}
+        /// </remarks>
         [JsiiProperty(name: "expireTime", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? ExpireTime
@@ -25,7 +31,12 @@ namespace azurerm.PrivateDnsZone
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#minimum_ttl PrivateDnsZone#minimum_ttl}.</summary>
+        /// <summary>The minimum Time To Live for the SOA record.</summary>
+        /// <remarks>
+        /// By convention, it is used to determine the negative caching duration.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#minimum_ttl PrivateDnsZone#minimum_ttl}
+        /// </remarks>
         [JsiiProperty(name: "minimumTtl", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? MinimumTtl
@@ -36,7 +47,10 @@ namespace azurerm.PrivateDnsZone
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#refresh_time PrivateDnsZone#refresh_time}.</summary>
+        /// <summary>The refresh time for the SOA record.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#refresh_time PrivateDnsZone#refresh_time}
+        /// </remarks>
         [JsiiProperty(name: "refreshTime", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? RefreshTime
@@ -47,7 +61,10 @@ namespace azurerm.PrivateDnsZone
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#retry_time PrivateDnsZone#retry_time}.</summary>
+        /// <summary>The retry time for the SOA record.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#retry_time PrivateDnsZone#retry_time}
+        /// </remarks>
         [JsiiProperty(name: "retryTime", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? RetryTime
@@ -58,7 +75,10 @@ namespace azurerm.PrivateDnsZone
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#tags PrivateDnsZone#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#tags PrivateDnsZone#tags}
+        /// </remarks>
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         System.Collections.Generic.IDictionary<string, string>? Tags
@@ -69,7 +89,10 @@ namespace azurerm.PrivateDnsZone
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#ttl PrivateDnsZone#ttl}.</summary>
+        /// <summary>The Time To Live of the SOA Record in seconds.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#ttl PrivateDnsZone#ttl}
+        /// </remarks>
         [JsiiProperty(name: "ttl", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? Ttl
@@ -87,14 +110,20 @@ namespace azurerm.PrivateDnsZone
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#email PrivateDnsZone#email}.</summary>
+            /// <summary>The email contact for the SOA record.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#email PrivateDnsZone#email}
+            /// </remarks>
             [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
             public string Email
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#expire_time PrivateDnsZone#expire_time}.</summary>
+            /// <summary>The expire time for the SOA record.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#expire_time PrivateDnsZone#expire_time}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "expireTime", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? ExpireTime
@@ -102,7 +131,12 @@ namespace azurerm.PrivateDnsZone
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#minimum_ttl PrivateDnsZone#minimum_ttl}.</summary>
+            /// <summary>The minimum Time To Live for the SOA record.</summary>
+            /// <remarks>
+            /// By convention, it is used to determine the negative caching duration.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#minimum_ttl PrivateDnsZone#minimum_ttl}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "minimumTtl", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? MinimumTtl
@@ -110,7 +144,10 @@ namespace azurerm.PrivateDnsZone
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#refresh_time PrivateDnsZone#refresh_time}.</summary>
+            /// <summary>The refresh time for the SOA record.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#refresh_time PrivateDnsZone#refresh_time}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "refreshTime", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? RefreshTime
@@ -118,7 +155,10 @@ namespace azurerm.PrivateDnsZone
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#retry_time PrivateDnsZone#retry_time}.</summary>
+            /// <summary>The retry time for the SOA record.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#retry_time PrivateDnsZone#retry_time}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "retryTime", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? RetryTime
@@ -126,7 +166,10 @@ namespace azurerm.PrivateDnsZone
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#tags PrivateDnsZone#tags}.</summary>
+            /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#tags PrivateDnsZone#tags}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
             public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -134,7 +177,10 @@ namespace azurerm.PrivateDnsZone
                 get => GetInstanceProperty<System.Collections.Generic.IDictionary<string, string>?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/private_dns_zone#ttl PrivateDnsZone#ttl}.</summary>
+            /// <summary>The Time To Live of the SOA Record in seconds.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/private_dns_zone#ttl PrivateDnsZone#ttl}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "ttl", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? Ttl

@@ -9,7 +9,10 @@ namespace azurerm.IothubCertificate
     [JsiiByValue(fqn: "azurerm.iothubCertificate.IothubCertificateConfig")]
     public class IothubCertificateConfig : azurerm.IothubCertificate.IIothubCertificateConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_certificate#certificate_content IothubCertificate#certificate_content}.</summary>
+        /// <summary>The Base-64 representation of the X509 leaf certificate .cer file or just a .pem file content.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_certificate#certificate_content IothubCertificate#certificate_content}
+        /// </remarks>
         [JsiiProperty(name: "certificateContent", typeJson: "{\"primitive\":\"string\"}")]
         public string CertificateContent
         {
@@ -17,7 +20,10 @@ namespace azurerm.IothubCertificate
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_certificate#iothub_name IothubCertificate#iothub_name}.</summary>
+        /// <summary>The name of the IoTHub that this certificate will be attached to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_certificate#iothub_name IothubCertificate#iothub_name}
+        /// </remarks>
         [JsiiProperty(name: "iothubName", typeJson: "{\"primitive\":\"string\"}")]
         public string IothubName
         {
@@ -25,7 +31,10 @@ namespace azurerm.IothubCertificate
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_certificate#name IothubCertificate#name}.</summary>
+        /// <summary>The name of the IotHub Certificate resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_certificate#name IothubCertificate#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.IothubCertificate
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_certificate#resource_group_name IothubCertificate#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_certificate#resource_group_name IothubCertificate#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -41,7 +53,7 @@ namespace azurerm.IothubCertificate
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_certificate#id IothubCertificate#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_certificate#id IothubCertificate#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -56,8 +68,9 @@ namespace azurerm.IothubCertificate
 
         private object? _isVerified;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_certificate#is_verified IothubCertificate#is_verified}.</summary>
+        /// <summary>Whether the certificate is verified.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_certificate#is_verified IothubCertificate#is_verified}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -90,7 +103,7 @@ namespace azurerm.IothubCertificate
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_certificate#timeouts IothubCertificate#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_certificate#timeouts IothubCertificate#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.iothubCertificate.IothubCertificateTimeouts\"}", isOptional: true)]

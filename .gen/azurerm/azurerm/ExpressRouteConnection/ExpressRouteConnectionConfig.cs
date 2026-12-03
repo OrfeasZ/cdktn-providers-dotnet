@@ -9,7 +9,10 @@ namespace azurerm.ExpressRouteConnection
     [JsiiByValue(fqn: "azurerm.expressRouteConnection.ExpressRouteConnectionConfig")]
     public class ExpressRouteConnectionConfig : azurerm.ExpressRouteConnection.IExpressRouteConnectionConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#express_route_circuit_peering_id ExpressRouteConnection#express_route_circuit_peering_id}.</summary>
+        /// <summary>The ID of the Express Route Circuit Peering that this Express Route Connection connects with.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#express_route_circuit_peering_id ExpressRouteConnection#express_route_circuit_peering_id}
+        /// </remarks>
         [JsiiProperty(name: "expressRouteCircuitPeeringId", typeJson: "{\"primitive\":\"string\"}")]
         public string ExpressRouteCircuitPeeringId
         {
@@ -17,7 +20,10 @@ namespace azurerm.ExpressRouteConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#express_route_gateway_id ExpressRouteConnection#express_route_gateway_id}.</summary>
+        /// <summary>The ID of the Express Route Gateway that this Express Route Connection connects with.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#express_route_gateway_id ExpressRouteConnection#express_route_gateway_id}
+        /// </remarks>
         [JsiiProperty(name: "expressRouteGatewayId", typeJson: "{\"primitive\":\"string\"}")]
         public string ExpressRouteGatewayId
         {
@@ -25,7 +31,10 @@ namespace azurerm.ExpressRouteConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#name ExpressRouteConnection#name}.</summary>
+        /// <summary>The name which should be used for this Express Route Connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#name ExpressRouteConnection#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.ExpressRouteConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#authorization_key ExpressRouteConnection#authorization_key}.</summary>
+        /// <summary>The authorization key to establish the Express Route Connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#authorization_key ExpressRouteConnection#authorization_key}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "authorizationKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? AuthorizationKey
@@ -44,8 +56,9 @@ namespace azurerm.ExpressRouteConnection
 
         private object? _expressRouteGatewayBypassEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#express_route_gateway_bypass_enabled ExpressRouteConnection#express_route_gateway_bypass_enabled}.</summary>
+        /// <summary>Specified whether Fast Path is enabled for Virtual Wan Firewall Hub.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#express_route_gateway_bypass_enabled ExpressRouteConnection#express_route_gateway_bypass_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -76,7 +89,7 @@ namespace azurerm.ExpressRouteConnection
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#id ExpressRouteConnection#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#id ExpressRouteConnection#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -91,8 +104,9 @@ namespace azurerm.ExpressRouteConnection
 
         private object? _internetSecurityEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#internet_security_enabled ExpressRouteConnection#internet_security_enabled}.</summary>
+        /// <summary>Whether Internet security is enabled for this Express Route Connection.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#internet_security_enabled ExpressRouteConnection#internet_security_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -125,7 +139,7 @@ namespace azurerm.ExpressRouteConnection
 
         /// <summary>routing block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#routing ExpressRouteConnection#routing}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#routing ExpressRouteConnection#routing}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "routing", typeJson: "{\"fqn\":\"azurerm.expressRouteConnection.ExpressRouteConnectionRouting\"}", isOptional: true)]
@@ -135,7 +149,10 @@ namespace azurerm.ExpressRouteConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#routing_weight ExpressRouteConnection#routing_weight}.</summary>
+        /// <summary>The routing weight associated to the Express Route Connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#routing_weight ExpressRouteConnection#routing_weight}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "routingWeight", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? RoutingWeight
@@ -146,7 +163,7 @@ namespace azurerm.ExpressRouteConnection
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/express_route_connection#timeouts ExpressRouteConnection#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/express_route_connection#timeouts ExpressRouteConnection#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.expressRouteConnection.ExpressRouteConnectionTimeouts\"}", isOptional: true)]

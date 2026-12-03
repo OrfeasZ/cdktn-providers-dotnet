@@ -9,7 +9,10 @@ namespace azurerm.DataFactory
     [JsiiByValue(fqn: "azurerm.dataFactory.DataFactoryVstsConfiguration")]
     public class DataFactoryVstsConfiguration : azurerm.DataFactory.IDataFactoryVstsConfiguration
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#account_name DataFactory#account_name}.</summary>
+        /// <summary>The VSTS account name.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#account_name DataFactory#account_name}
+        /// </remarks>
         [JsiiProperty(name: "accountName", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountName
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataFactory
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#branch_name DataFactory#branch_name}.</summary>
+        /// <summary>The branch of the repository to get code from.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#branch_name DataFactory#branch_name}
+        /// </remarks>
         [JsiiProperty(name: "branchName", typeJson: "{\"primitive\":\"string\"}")]
         public string BranchName
         {
@@ -25,7 +31,10 @@ namespace azurerm.DataFactory
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#project_name DataFactory#project_name}.</summary>
+        /// <summary>The name of the VSTS project.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#project_name DataFactory#project_name}
+        /// </remarks>
         [JsiiProperty(name: "projectName", typeJson: "{\"primitive\":\"string\"}")]
         public string ProjectName
         {
@@ -33,7 +42,10 @@ namespace azurerm.DataFactory
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#repository_name DataFactory#repository_name}.</summary>
+        /// <summary>The name of the git repository.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#repository_name DataFactory#repository_name}
+        /// </remarks>
         [JsiiProperty(name: "repositoryName", typeJson: "{\"primitive\":\"string\"}")]
         public string RepositoryName
         {
@@ -41,7 +53,10 @@ namespace azurerm.DataFactory
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#root_folder DataFactory#root_folder}.</summary>
+        /// <summary>The root folder within the repository. Set to `/` for the top level.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#root_folder DataFactory#root_folder}
+        /// </remarks>
         [JsiiProperty(name: "rootFolder", typeJson: "{\"primitive\":\"string\"}")]
         public string RootFolder
         {
@@ -49,7 +64,10 @@ namespace azurerm.DataFactory
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#tenant_id DataFactory#tenant_id}.</summary>
+        /// <summary>The Tenant ID associated with the VSTS account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#tenant_id DataFactory#tenant_id}
+        /// </remarks>
         [JsiiProperty(name: "tenantId", typeJson: "{\"primitive\":\"string\"}")]
         public string TenantId
         {
@@ -59,8 +77,9 @@ namespace azurerm.DataFactory
 
         private object? _publishingEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory#publishing_enabled DataFactory#publishing_enabled}.</summary>
+        /// <summary>Whether automated publishing is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory#publishing_enabled DataFactory#publishing_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

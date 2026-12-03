@@ -9,7 +9,10 @@ namespace azurerm.MarketplaceRoleAssignment
     [JsiiByValue(fqn: "azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentConfig")]
     public class MarketplaceRoleAssignmentConfig : azurerm.MarketplaceRoleAssignment.IMarketplaceRoleAssignmentConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#principal_id MarketplaceRoleAssignment#principal_id}.</summary>
+        /// <summary>The ID of the Principal (User, Group or Service Principal) to assign the Role Definition to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#principal_id MarketplaceRoleAssignment#principal_id}
+        /// </remarks>
         [JsiiProperty(name: "principalId", typeJson: "{\"primitive\":\"string\"}")]
         public string PrincipalId
         {
@@ -17,7 +20,10 @@ namespace azurerm.MarketplaceRoleAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#condition MarketplaceRoleAssignment#condition}.</summary>
+        /// <summary>The condition that limits the resources that the role can be assigned to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#condition MarketplaceRoleAssignment#condition}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "condition", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Condition
@@ -26,7 +32,10 @@ namespace azurerm.MarketplaceRoleAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#condition_version MarketplaceRoleAssignment#condition_version}.</summary>
+        /// <summary>The version of the condition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#condition_version MarketplaceRoleAssignment#condition_version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "conditionVersion", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ConditionVersion
@@ -35,7 +44,10 @@ namespace azurerm.MarketplaceRoleAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#delegated_managed_identity_resource_id MarketplaceRoleAssignment#delegated_managed_identity_resource_id}.</summary>
+        /// <summary>The delegated Azure Resource ID which contains a Managed Identity.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#delegated_managed_identity_resource_id MarketplaceRoleAssignment#delegated_managed_identity_resource_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "delegatedManagedIdentityResourceId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? DelegatedManagedIdentityResourceId
@@ -44,7 +56,10 @@ namespace azurerm.MarketplaceRoleAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#description MarketplaceRoleAssignment#description}.</summary>
+        /// <summary>The description for this Role Assignment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#description MarketplaceRoleAssignment#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -53,7 +68,7 @@ namespace azurerm.MarketplaceRoleAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#id MarketplaceRoleAssignment#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#id MarketplaceRoleAssignment#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -66,7 +81,10 @@ namespace azurerm.MarketplaceRoleAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#name MarketplaceRoleAssignment#name}.</summary>
+        /// <summary>A unique UUID/GUID for this Role Assignment - one will be generated if not specified.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#name MarketplaceRoleAssignment#name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Name
@@ -75,7 +93,10 @@ namespace azurerm.MarketplaceRoleAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#role_definition_id MarketplaceRoleAssignment#role_definition_id}.</summary>
+        /// <summary>The Scoped-ID of the Role Definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#role_definition_id MarketplaceRoleAssignment#role_definition_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "roleDefinitionId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RoleDefinitionId
@@ -84,7 +105,10 @@ namespace azurerm.MarketplaceRoleAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#role_definition_name MarketplaceRoleAssignment#role_definition_name}.</summary>
+        /// <summary>The name of a built-in Role.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#role_definition_name MarketplaceRoleAssignment#role_definition_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "roleDefinitionName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RoleDefinitionName
@@ -95,8 +119,11 @@ namespace azurerm.MarketplaceRoleAssignment
 
         private object? _skipServicePrincipalAadCheck;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#skip_service_principal_aad_check MarketplaceRoleAssignment#skip_service_principal_aad_check}.</summary>
+        /// <summary>If the `principal_id` is a newly provisioned `Service Principal` set this value to `true` to skip the `Azure Active Directory` check which may fail due to replication lag.</summary>
         /// <remarks>
+        /// This argument is only valid if the <c>principal_id</c> is a <c>Service Principal</c> identity.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#skip_service_principal_aad_check MarketplaceRoleAssignment#skip_service_principal_aad_check}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -129,7 +156,7 @@ namespace azurerm.MarketplaceRoleAssignment
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/marketplace_role_assignment#timeouts MarketplaceRoleAssignment#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/marketplace_role_assignment#timeouts MarketplaceRoleAssignment#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.marketplaceRoleAssignment.MarketplaceRoleAssignmentTimeouts\"}", isOptional: true)]

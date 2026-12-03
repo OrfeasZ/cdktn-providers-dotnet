@@ -7,14 +7,20 @@ namespace azurerm.TrafficManagerExternalEndpoint
     [JsiiInterface(nativeType: typeof(ITrafficManagerExternalEndpointSubnet), fullyQualifiedName: "azurerm.trafficManagerExternalEndpoint.TrafficManagerExternalEndpointSubnet")]
     public interface ITrafficManagerExternalEndpointSubnet
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_external_endpoint#first TrafficManagerExternalEndpoint#first}.</summary>
+        /// <summary>The first IP Address in this subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_external_endpoint#first TrafficManagerExternalEndpoint#first}
+        /// </remarks>
         [JsiiProperty(name: "first", typeJson: "{\"primitive\":\"string\"}")]
         string First
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_external_endpoint#last TrafficManagerExternalEndpoint#last}.</summary>
+        /// <summary>The last IP Address in this subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_external_endpoint#last TrafficManagerExternalEndpoint#last}
+        /// </remarks>
         [JsiiProperty(name: "last", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Last
@@ -25,7 +31,10 @@ namespace azurerm.TrafficManagerExternalEndpoint
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_external_endpoint#scope TrafficManagerExternalEndpoint#scope}.</summary>
+        /// <summary>The block size (number of leading bits in the subnet mask).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_external_endpoint#scope TrafficManagerExternalEndpoint#scope}
+        /// </remarks>
         [JsiiProperty(name: "scope", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? Scope
@@ -43,14 +52,20 @@ namespace azurerm.TrafficManagerExternalEndpoint
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_external_endpoint#first TrafficManagerExternalEndpoint#first}.</summary>
+            /// <summary>The first IP Address in this subnet.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_external_endpoint#first TrafficManagerExternalEndpoint#first}
+            /// </remarks>
             [JsiiProperty(name: "first", typeJson: "{\"primitive\":\"string\"}")]
             public string First
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_external_endpoint#last TrafficManagerExternalEndpoint#last}.</summary>
+            /// <summary>The last IP Address in this subnet.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_external_endpoint#last TrafficManagerExternalEndpoint#last}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "last", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Last
@@ -58,7 +73,10 @@ namespace azurerm.TrafficManagerExternalEndpoint
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_external_endpoint#scope TrafficManagerExternalEndpoint#scope}.</summary>
+            /// <summary>The block size (number of leading bits in the subnet mask).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_external_endpoint#scope TrafficManagerExternalEndpoint#scope}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "scope", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? Scope

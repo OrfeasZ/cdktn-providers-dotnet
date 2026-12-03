@@ -9,7 +9,10 @@ namespace azurerm.Frontdoor
     [JsiiByValue(fqn: "azurerm.frontdoor.FrontdoorBackendPoolBackend")]
     public class FrontdoorBackendPoolBackend : azurerm.Frontdoor.IFrontdoorBackendPoolBackend
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#address Frontdoor#address}.</summary>
+        /// <summary>Location of the backend (IP address or FQDN).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#address Frontdoor#address}
+        /// </remarks>
         [JsiiProperty(name: "address", typeJson: "{\"primitive\":\"string\"}")]
         public string Address
         {
@@ -17,7 +20,10 @@ namespace azurerm.Frontdoor
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#host_header Frontdoor#host_header}.</summary>
+        /// <summary>The value to use as the host header sent to the backend.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#host_header Frontdoor#host_header}
+        /// </remarks>
         [JsiiProperty(name: "hostHeader", typeJson: "{\"primitive\":\"string\"}")]
         public string HostHeader
         {
@@ -25,7 +31,10 @@ namespace azurerm.Frontdoor
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#http_port Frontdoor#http_port}.</summary>
+        /// <summary>The HTTP TCP port number.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#http_port Frontdoor#http_port}
+        /// </remarks>
         [JsiiProperty(name: "httpPort", typeJson: "{\"primitive\":\"number\"}")]
         public double HttpPort
         {
@@ -33,7 +42,10 @@ namespace azurerm.Frontdoor
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#https_port Frontdoor#https_port}.</summary>
+        /// <summary>The HTTPS TCP port number.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#https_port Frontdoor#https_port}
+        /// </remarks>
         [JsiiProperty(name: "httpsPort", typeJson: "{\"primitive\":\"number\"}")]
         public double HttpsPort
         {
@@ -43,8 +55,9 @@ namespace azurerm.Frontdoor
 
         private object? _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#enabled Frontdoor#enabled}.</summary>
+        /// <summary>Whether the backend is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#enabled Frontdoor#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -75,7 +88,12 @@ namespace azurerm.Frontdoor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#priority Frontdoor#priority}.</summary>
+        /// <summary>Priority to use for load balancing.</summary>
+        /// <remarks>
+        /// Higher priorities will not be used for load balancing if any lower priority backend is healthy.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#priority Frontdoor#priority}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "priority", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? Priority
@@ -84,7 +102,10 @@ namespace azurerm.Frontdoor
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor#weight Frontdoor#weight}.</summary>
+        /// <summary>Weight of this endpoint for load balancing purposes.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor#weight Frontdoor#weight}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "weight", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? Weight

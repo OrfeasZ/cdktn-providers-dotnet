@@ -9,7 +9,10 @@ namespace azurerm.ContainerAppCustomDomain
     [JsiiByValue(fqn: "azurerm.containerAppCustomDomain.ContainerAppCustomDomainConfig")]
     public class ContainerAppCustomDomainConfig : azurerm.ContainerAppCustomDomain.IContainerAppCustomDomainConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_custom_domain#container_app_id ContainerAppCustomDomain#container_app_id}.</summary>
+        /// <summary>The ID of the Container App to which this Custom Domain should be bound.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_custom_domain#container_app_id ContainerAppCustomDomain#container_app_id}
+        /// </remarks>
         [JsiiProperty(name: "containerAppId", typeJson: "{\"primitive\":\"string\"}")]
         public string ContainerAppId
         {
@@ -17,9 +20,9 @@ namespace azurerm.ContainerAppCustomDomain
             set;
         }
 
-        /// <summary>The hostname of the Certificate. Must be the CN or a named SAN in the certificate.</summary>
+        /// <summary>The fully qualified name of the Custom Domain.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_custom_domain#name ContainerAppCustomDomain#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_custom_domain#name ContainerAppCustomDomain#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
@@ -28,9 +31,9 @@ namespace azurerm.ContainerAppCustomDomain
             set;
         }
 
-        /// <summary>The Binding type.</summary>
+        /// <summary>The Certificate Binding type.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_custom_domain#certificate_binding_type ContainerAppCustomDomain#certificate_binding_type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_custom_domain#certificate_binding_type ContainerAppCustomDomain#certificate_binding_type}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "certificateBindingType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -40,7 +43,10 @@ namespace azurerm.ContainerAppCustomDomain
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_custom_domain#container_app_environment_certificate_id ContainerAppCustomDomain#container_app_environment_certificate_id}.</summary>
+        /// <summary>The ID of the Container App Environment Certificate to use.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_custom_domain#container_app_environment_certificate_id ContainerAppCustomDomain#container_app_environment_certificate_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "containerAppEnvironmentCertificateId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContainerAppEnvironmentCertificateId
@@ -49,7 +55,7 @@ namespace azurerm.ContainerAppCustomDomain
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_custom_domain#id ContainerAppCustomDomain#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_custom_domain#id ContainerAppCustomDomain#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -64,7 +70,7 @@ namespace azurerm.ContainerAppCustomDomain
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_custom_domain#timeouts ContainerAppCustomDomain#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_custom_domain#timeouts ContainerAppCustomDomain#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.containerAppCustomDomain.ContainerAppCustomDomainTimeouts\"}", isOptional: true)]

@@ -9,7 +9,7 @@ namespace azurerm.Eventhub
     {
         /// <summary>destination block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#destination Eventhub#destination}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#destination Eventhub#destination}
         /// </remarks>
         [JsiiProperty(name: "destination", typeJson: "{\"fqn\":\"azurerm.eventhub.EventhubCaptureDescriptionDestination\"}")]
         azurerm.Eventhub.IEventhubCaptureDescriptionDestination Destination
@@ -17,8 +17,9 @@ namespace azurerm.Eventhub
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#enabled Eventhub#enabled}.</summary>
+        /// <summary>Whether the Capture Description is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#enabled Eventhub#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -27,14 +28,20 @@ namespace azurerm.Eventhub
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#encoding Eventhub#encoding}.</summary>
+        /// <summary>The Encoding used for the Capture Description.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#encoding Eventhub#encoding}
+        /// </remarks>
         [JsiiProperty(name: "encoding", typeJson: "{\"primitive\":\"string\"}")]
         string Encoding
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#interval_in_seconds Eventhub#interval_in_seconds}.</summary>
+        /// <summary>The time interval in seconds at which the capture will happen.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#interval_in_seconds Eventhub#interval_in_seconds}
+        /// </remarks>
         [JsiiProperty(name: "intervalInSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? IntervalInSeconds
@@ -45,7 +52,10 @@ namespace azurerm.Eventhub
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#size_limit_in_bytes Eventhub#size_limit_in_bytes}.</summary>
+        /// <summary>The amount of data built up in your EventHub before a Capture Operation occurs.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#size_limit_in_bytes Eventhub#size_limit_in_bytes}
+        /// </remarks>
         [JsiiProperty(name: "sizeLimitInBytes", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? SizeLimitInBytes
@@ -56,8 +66,9 @@ namespace azurerm.Eventhub
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#skip_empty_archives Eventhub#skip_empty_archives}.</summary>
+        /// <summary>Whether empty files should not be emitted if no events occur during the Capture time window.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#skip_empty_archives Eventhub#skip_empty_archives}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "skipEmptyArchives", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -79,7 +90,7 @@ namespace azurerm.Eventhub
 
             /// <summary>destination block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#destination Eventhub#destination}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#destination Eventhub#destination}
             /// </remarks>
             [JsiiProperty(name: "destination", typeJson: "{\"fqn\":\"azurerm.eventhub.EventhubCaptureDescriptionDestination\"}")]
             public azurerm.Eventhub.IEventhubCaptureDescriptionDestination Destination
@@ -87,8 +98,9 @@ namespace azurerm.Eventhub
                 get => GetInstanceProperty<azurerm.Eventhub.IEventhubCaptureDescriptionDestination>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#enabled Eventhub#enabled}.</summary>
+            /// <summary>Whether the Capture Description is enabled.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#enabled Eventhub#enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -97,14 +109,20 @@ namespace azurerm.Eventhub
                 get => GetInstanceProperty<object>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#encoding Eventhub#encoding}.</summary>
+            /// <summary>The Encoding used for the Capture Description.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#encoding Eventhub#encoding}
+            /// </remarks>
             [JsiiProperty(name: "encoding", typeJson: "{\"primitive\":\"string\"}")]
             public string Encoding
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#interval_in_seconds Eventhub#interval_in_seconds}.</summary>
+            /// <summary>The time interval in seconds at which the capture will happen.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#interval_in_seconds Eventhub#interval_in_seconds}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "intervalInSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? IntervalInSeconds
@@ -112,7 +130,10 @@ namespace azurerm.Eventhub
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#size_limit_in_bytes Eventhub#size_limit_in_bytes}.</summary>
+            /// <summary>The amount of data built up in your EventHub before a Capture Operation occurs.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#size_limit_in_bytes Eventhub#size_limit_in_bytes}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "sizeLimitInBytes", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? SizeLimitInBytes
@@ -120,8 +141,9 @@ namespace azurerm.Eventhub
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventhub#skip_empty_archives Eventhub#skip_empty_archives}.</summary>
+            /// <summary>Whether empty files should not be emitted if no events occur during the Capture time window.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventhub#skip_empty_archives Eventhub#skip_empty_archives}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]

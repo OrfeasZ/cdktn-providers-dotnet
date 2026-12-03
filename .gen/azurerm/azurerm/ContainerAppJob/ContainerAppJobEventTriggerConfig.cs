@@ -7,7 +7,10 @@ namespace azurerm.ContainerAppJob
     [JsiiByValue(fqn: "azurerm.containerAppJob.ContainerAppJobEventTriggerConfig")]
     public class ContainerAppJobEventTriggerConfig : azurerm.ContainerAppJob.IContainerAppJobEventTriggerConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#parallelism ContainerAppJob#parallelism}.</summary>
+        /// <summary>Number of parallel replicas of a job that can run at a given time.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#parallelism ContainerAppJob#parallelism}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "parallelism", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? Parallelism
@@ -16,7 +19,10 @@ namespace azurerm.ContainerAppJob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#replica_completion_count ContainerAppJob#replica_completion_count}.</summary>
+        /// <summary>Minimum number of successful replica completions before overall job completion.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#replica_completion_count ContainerAppJob#replica_completion_count}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "replicaCompletionCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? ReplicaCompletionCount
@@ -29,7 +35,7 @@ namespace azurerm.ContainerAppJob
 
         /// <summary>scale block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#scale ContainerAppJob#scale}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#scale ContainerAppJob#scale}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ContainerAppJob.IContainerAppJobEventTriggerConfigScale" />)[]</para>
         /// </remarks>
         [JsiiOptional]

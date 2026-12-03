@@ -9,7 +9,10 @@ namespace azurerm.MongoCluster
     [JsiiByValue(fqn: "azurerm.mongoCluster.MongoClusterCustomerManagedKey")]
     public class MongoClusterCustomerManagedKey : azurerm.MongoCluster.IMongoClusterCustomerManagedKey
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mongo_cluster#key_vault_key_id MongoCluster#key_vault_key_id}.</summary>
+        /// <summary>The ID of the Key Vault Key used for encryption. For example: `https://example-vault-name.vault.azure.net/keys/example-key-name`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mongo_cluster#key_vault_key_id MongoCluster#key_vault_key_id}
+        /// </remarks>
         [JsiiProperty(name: "keyVaultKeyId", typeJson: "{\"primitive\":\"string\"}")]
         public string KeyVaultKeyId
         {
@@ -17,7 +20,10 @@ namespace azurerm.MongoCluster
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mongo_cluster#user_assigned_identity_id MongoCluster#user_assigned_identity_id}.</summary>
+        /// <summary>The ID of the User Assigned Identity that has access to the Key Vault Key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mongo_cluster#user_assigned_identity_id MongoCluster#user_assigned_identity_id}
+        /// </remarks>
         [JsiiProperty(name: "userAssignedIdentityId", typeJson: "{\"primitive\":\"string\"}")]
         public string UserAssignedIdentityId
         {

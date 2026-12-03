@@ -7,7 +7,10 @@ namespace azurerm.PostgresqlFlexibleServer
     [JsiiInterface(nativeType: typeof(IPostgresqlFlexibleServerMaintenanceWindow), fullyQualifiedName: "azurerm.postgresqlFlexibleServer.PostgresqlFlexibleServerMaintenanceWindow")]
     public interface IPostgresqlFlexibleServerMaintenanceWindow
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/postgresql_flexible_server#day_of_week PostgresqlFlexibleServer#day_of_week}.</summary>
+        /// <summary>The day of week for maintenance window, where the week starts on a Sunday, i.e. Sunday = `0`, Monday = `1`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/postgresql_flexible_server#day_of_week PostgresqlFlexibleServer#day_of_week}
+        /// </remarks>
         [JsiiProperty(name: "dayOfWeek", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? DayOfWeek
@@ -18,7 +21,10 @@ namespace azurerm.PostgresqlFlexibleServer
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/postgresql_flexible_server#start_hour PostgresqlFlexibleServer#start_hour}.</summary>
+        /// <summary>The start hour for maintenance window.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/postgresql_flexible_server#start_hour PostgresqlFlexibleServer#start_hour}
+        /// </remarks>
         [JsiiProperty(name: "startHour", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? StartHour
@@ -29,7 +35,10 @@ namespace azurerm.PostgresqlFlexibleServer
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/postgresql_flexible_server#start_minute PostgresqlFlexibleServer#start_minute}.</summary>
+        /// <summary>The start minute for maintenance window.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/postgresql_flexible_server#start_minute PostgresqlFlexibleServer#start_minute}
+        /// </remarks>
         [JsiiProperty(name: "startMinute", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? StartMinute
@@ -47,7 +56,10 @@ namespace azurerm.PostgresqlFlexibleServer
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/postgresql_flexible_server#day_of_week PostgresqlFlexibleServer#day_of_week}.</summary>
+            /// <summary>The day of week for maintenance window, where the week starts on a Sunday, i.e. Sunday = `0`, Monday = `1`.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/postgresql_flexible_server#day_of_week PostgresqlFlexibleServer#day_of_week}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "dayOfWeek", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? DayOfWeek
@@ -55,7 +67,10 @@ namespace azurerm.PostgresqlFlexibleServer
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/postgresql_flexible_server#start_hour PostgresqlFlexibleServer#start_hour}.</summary>
+            /// <summary>The start hour for maintenance window.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/postgresql_flexible_server#start_hour PostgresqlFlexibleServer#start_hour}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "startHour", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? StartHour
@@ -63,7 +78,10 @@ namespace azurerm.PostgresqlFlexibleServer
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/postgresql_flexible_server#start_minute PostgresqlFlexibleServer#start_minute}.</summary>
+            /// <summary>The start minute for maintenance window.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/postgresql_flexible_server#start_minute PostgresqlFlexibleServer#start_minute}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "startMinute", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? StartMinute

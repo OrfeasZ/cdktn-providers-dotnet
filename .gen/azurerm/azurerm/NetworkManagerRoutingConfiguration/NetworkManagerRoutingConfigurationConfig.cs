@@ -9,7 +9,10 @@ namespace azurerm.NetworkManagerRoutingConfiguration
     [JsiiByValue(fqn: "azurerm.networkManagerRoutingConfiguration.NetworkManagerRoutingConfigurationConfig")]
     public class NetworkManagerRoutingConfigurationConfig : azurerm.NetworkManagerRoutingConfiguration.INetworkManagerRoutingConfigurationConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_configuration#name NetworkManagerRoutingConfiguration#name}.</summary>
+        /// <summary>The name which should be used for this Network Manager Routing Configuration.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_configuration#name NetworkManagerRoutingConfiguration#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.NetworkManagerRoutingConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_configuration#network_manager_id NetworkManagerRoutingConfiguration#network_manager_id}.</summary>
+        /// <summary>The ID of the Network Manager.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_configuration#network_manager_id NetworkManagerRoutingConfiguration#network_manager_id}
+        /// </remarks>
         [JsiiProperty(name: "networkManagerId", typeJson: "{\"primitive\":\"string\"}")]
         public string NetworkManagerId
         {
@@ -25,7 +31,10 @@ namespace azurerm.NetworkManagerRoutingConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_configuration#description NetworkManagerRoutingConfiguration#description}.</summary>
+        /// <summary>The description of the Network Manager Routing Configuration.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_configuration#description NetworkManagerRoutingConfiguration#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -34,7 +43,7 @@ namespace azurerm.NetworkManagerRoutingConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_configuration#id NetworkManagerRoutingConfiguration#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_configuration#id NetworkManagerRoutingConfiguration#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -47,7 +56,10 @@ namespace azurerm.NetworkManagerRoutingConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_configuration#route_table_usage_mode NetworkManagerRoutingConfiguration#route_table_usage_mode}.</summary>
+        /// <summary>The Route Table usage mode for the Network Manager Routing Configuration.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_configuration#route_table_usage_mode NetworkManagerRoutingConfiguration#route_table_usage_mode}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "routeTableUsageMode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RouteTableUsageMode
@@ -58,7 +70,7 @@ namespace azurerm.NetworkManagerRoutingConfiguration
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_configuration#timeouts NetworkManagerRoutingConfiguration#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_configuration#timeouts NetworkManagerRoutingConfiguration#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.networkManagerRoutingConfiguration.NetworkManagerRoutingConfigurationTimeouts\"}", isOptional: true)]

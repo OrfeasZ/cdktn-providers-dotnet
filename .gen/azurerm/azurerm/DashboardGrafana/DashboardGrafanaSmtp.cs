@@ -9,7 +9,10 @@ namespace azurerm.DashboardGrafana
     [JsiiByValue(fqn: "azurerm.dashboardGrafana.DashboardGrafanaSmtp")]
     public class DashboardGrafanaSmtp : azurerm.DashboardGrafana.IDashboardGrafanaSmtp
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#from_address DashboardGrafana#from_address}.</summary>
+        /// <summary>Address used when sending emails.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#from_address DashboardGrafana#from_address}
+        /// </remarks>
         [JsiiProperty(name: "fromAddress", typeJson: "{\"primitive\":\"string\"}")]
         public string FromAddress
         {
@@ -17,7 +20,10 @@ namespace azurerm.DashboardGrafana
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#host DashboardGrafana#host}.</summary>
+        /// <summary>SMTP server hostname with port, e.g. test.email.net:587.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#host DashboardGrafana#host}
+        /// </remarks>
         [JsiiProperty(name: "host", typeJson: "{\"primitive\":\"string\"}")]
         public string Host
         {
@@ -25,7 +31,10 @@ namespace azurerm.DashboardGrafana
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#password DashboardGrafana#password}.</summary>
+        /// <summary>Password of SMTP authentication.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#password DashboardGrafana#password}
+        /// </remarks>
         [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}")]
         public string Password
         {
@@ -33,7 +42,10 @@ namespace azurerm.DashboardGrafana
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#start_tls_policy DashboardGrafana#start_tls_policy}.</summary>
+        /// <summary>Whether to use TLS when connecting to SMTP server.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#start_tls_policy DashboardGrafana#start_tls_policy}
+        /// </remarks>
         [JsiiProperty(name: "startTlsPolicy", typeJson: "{\"primitive\":\"string\"}")]
         public string StartTlsPolicy
         {
@@ -41,7 +53,10 @@ namespace azurerm.DashboardGrafana
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#user DashboardGrafana#user}.</summary>
+        /// <summary>User of SMTP authentication.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#user DashboardGrafana#user}
+        /// </remarks>
         [JsiiProperty(name: "user", typeJson: "{\"primitive\":\"string\"}")]
         public string User
         {
@@ -51,8 +66,9 @@ namespace azurerm.DashboardGrafana
 
         private object? _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#enabled DashboardGrafana#enabled}.</summary>
+        /// <summary>Whether to enable the SMTP setting of the Grafana instance.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#enabled DashboardGrafana#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -83,7 +99,10 @@ namespace azurerm.DashboardGrafana
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#from_name DashboardGrafana#from_name}.</summary>
+        /// <summary>Name used when sending emails.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#from_name DashboardGrafana#from_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "fromName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? FromName
@@ -94,8 +113,9 @@ namespace azurerm.DashboardGrafana
 
         private object? _verificationSkipEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#verification_skip_enabled DashboardGrafana#verification_skip_enabled}.</summary>
+        /// <summary>Whether to verify SSL for SMTP server.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#verification_skip_enabled DashboardGrafana#verification_skip_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

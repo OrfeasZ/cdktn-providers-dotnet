@@ -9,7 +9,10 @@ namespace azurerm.DynatraceMonitor
     [JsiiByValue(fqn: "azurerm.dynatraceMonitor.DynatraceMonitorIdentity")]
     public class DynatraceMonitorIdentity : azurerm.DynatraceMonitor.IDynatraceMonitorIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#type DynatraceMonitor#type}.</summary>
+        /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#type DynatraceMonitor#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {

@@ -9,7 +9,10 @@ namespace azurerm.ApplicationGateway
     [JsiiByValue(fqn: "azurerm.applicationGateway.ApplicationGatewayBackendHttpSettingsConnectionDraining")]
     public class ApplicationGatewayBackendHttpSettingsConnectionDraining : azurerm.ApplicationGateway.IApplicationGatewayBackendHttpSettingsConnectionDraining
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#drain_timeout_sec ApplicationGateway#drain_timeout_sec}.</summary>
+        /// <summary>The number of seconds connection draining is active.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#drain_timeout_sec ApplicationGateway#drain_timeout_sec}
+        /// </remarks>
         [JsiiProperty(name: "drainTimeoutSec", typeJson: "{\"primitive\":\"number\"}")]
         public double DrainTimeoutSec
         {
@@ -19,8 +22,9 @@ namespace azurerm.ApplicationGateway
 
         private object _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#enabled ApplicationGateway#enabled}.</summary>
+        /// <summary>If connection draining is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#enabled ApplicationGateway#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]

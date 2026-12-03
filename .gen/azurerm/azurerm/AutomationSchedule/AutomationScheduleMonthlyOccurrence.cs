@@ -9,7 +9,10 @@ namespace azurerm.AutomationSchedule
     [JsiiByValue(fqn: "azurerm.automationSchedule.AutomationScheduleMonthlyOccurrence")]
     public class AutomationScheduleMonthlyOccurrence : azurerm.AutomationSchedule.IAutomationScheduleMonthlyOccurrence
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_schedule#day AutomationSchedule#day}.</summary>
+        /// <summary>Day of the occurrence.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_schedule#day AutomationSchedule#day}
+        /// </remarks>
         [JsiiProperty(name: "day", typeJson: "{\"primitive\":\"string\"}")]
         public string Day
         {
@@ -17,7 +20,10 @@ namespace azurerm.AutomationSchedule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_schedule#occurrence AutomationSchedule#occurrence}.</summary>
+        /// <summary>Occurrence of the week within the month. `-1` for last week within the month.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_schedule#occurrence AutomationSchedule#occurrence}
+        /// </remarks>
         [JsiiProperty(name: "occurrence", typeJson: "{\"primitive\":\"number\"}")]
         public double Occurrence
         {

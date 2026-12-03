@@ -9,7 +9,10 @@ namespace azurerm.ChaosStudioTarget
     [JsiiByValue(fqn: "azurerm.chaosStudioTarget.ChaosStudioTargetConfig")]
     public class ChaosStudioTargetConfig : azurerm.ChaosStudioTarget.IChaosStudioTargetConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#location ChaosStudioTarget#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#location ChaosStudioTarget#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -17,7 +20,10 @@ namespace azurerm.ChaosStudioTarget
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#target_resource_id ChaosStudioTarget#target_resource_id}.</summary>
+        /// <summary>The Target Resource ID within which this Chaos Studio Target should exist.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#target_resource_id ChaosStudioTarget#target_resource_id}
+        /// </remarks>
         [JsiiProperty(name: "targetResourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string TargetResourceId
         {
@@ -25,7 +31,12 @@ namespace azurerm.ChaosStudioTarget
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#target_type ChaosStudioTarget#target_type}.</summary>
+        /// <summary>The name of the Chaos Studio Target.</summary>
+        /// <remarks>
+        /// This has the format of [publisher]-[targetType] e.g. <c>Microsoft-StorageAccount</c>. For supported values see this Target Type column in <a href="https://learn.microsoft.com/azure/chaos-studio/chaos-studio-fault-providers">this table</a>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#target_type ChaosStudioTarget#target_type}
+        /// </remarks>
         [JsiiProperty(name: "targetType", typeJson: "{\"primitive\":\"string\"}")]
         public string TargetType
         {
@@ -33,7 +44,7 @@ namespace azurerm.ChaosStudioTarget
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#id ChaosStudioTarget#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#id ChaosStudioTarget#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -48,7 +59,7 @@ namespace azurerm.ChaosStudioTarget
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_target#timeouts ChaosStudioTarget#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_target#timeouts ChaosStudioTarget#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.chaosStudioTarget.ChaosStudioTargetTimeouts\"}", isOptional: true)]

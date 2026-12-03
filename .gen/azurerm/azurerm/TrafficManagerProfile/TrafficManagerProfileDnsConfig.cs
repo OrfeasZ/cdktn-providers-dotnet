@@ -9,7 +9,7 @@ namespace azurerm.TrafficManagerProfile
     [JsiiByValue(fqn: "azurerm.trafficManagerProfile.TrafficManagerProfileDnsConfig")]
     public class TrafficManagerProfileDnsConfig : azurerm.TrafficManagerProfile.ITrafficManagerProfileDnsConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_profile#relative_name TrafficManagerProfile#relative_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_profile#relative_name TrafficManagerProfile#relative_name}.</summary>
         [JsiiProperty(name: "relativeName", typeJson: "{\"primitive\":\"string\"}")]
         public string RelativeName
         {
@@ -17,7 +17,10 @@ namespace azurerm.TrafficManagerProfile
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_profile#ttl TrafficManagerProfile#ttl}.</summary>
+        /// <summary>The TTL value of the Profile used by Local DNS resolvers and clients.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_profile#ttl TrafficManagerProfile#ttl}
+        /// </remarks>
         [JsiiProperty(name: "ttl", typeJson: "{\"primitive\":\"number\"}")]
         public double Ttl
         {

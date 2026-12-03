@@ -7,9 +7,9 @@ namespace azurerm.Image
     [JsiiInterface(nativeType: typeof(IImageDataDisk), fullyQualifiedName: "azurerm.image.ImageDataDisk")]
     public interface IImageDataDisk
     {
-        /// <summary>The type of storage disk.</summary>
+        /// <summary>The type of Storage Disk to use.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#storage_type Image#storage_type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#storage_type Image#storage_type}
         /// </remarks>
         [JsiiProperty(name: "storageType", typeJson: "{\"primitive\":\"string\"}")]
         string StorageType
@@ -17,7 +17,10 @@ namespace azurerm.Image
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#blob_uri Image#blob_uri}.</summary>
+        /// <summary>The URI in Azure storage of the blob that you want to use to create the image.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#blob_uri Image#blob_uri}
+        /// </remarks>
         [JsiiProperty(name: "blobUri", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? BlobUri
@@ -28,7 +31,10 @@ namespace azurerm.Image
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#caching Image#caching}.</summary>
+        /// <summary>The caching mode as `ReadWrite`, `ReadOnly`, or `None`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#caching Image#caching}
+        /// </remarks>
         [JsiiProperty(name: "caching", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Caching
@@ -39,7 +45,10 @@ namespace azurerm.Image
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#disk_encryption_set_id Image#disk_encryption_set_id}.</summary>
+        /// <summary>The ID of the Disk Encryption Set which should be used to encrypt this disk.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#disk_encryption_set_id Image#disk_encryption_set_id}
+        /// </remarks>
         [JsiiProperty(name: "diskEncryptionSetId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? DiskEncryptionSetId
@@ -50,7 +59,10 @@ namespace azurerm.Image
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#lun Image#lun}.</summary>
+        /// <summary>The logical unit number of the data disk.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#lun Image#lun}
+        /// </remarks>
         [JsiiProperty(name: "lun", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? Lun
@@ -61,7 +73,10 @@ namespace azurerm.Image
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#managed_disk_id Image#managed_disk_id}.</summary>
+        /// <summary>The ID of the Managed Disk resource that you want to use to create the image.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#managed_disk_id Image#managed_disk_id}
+        /// </remarks>
         [JsiiProperty(name: "managedDiskId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? ManagedDiskId
@@ -72,7 +87,10 @@ namespace azurerm.Image
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#size_gb Image#size_gb}.</summary>
+        /// <summary>The size of the image to be created. The target size can't be smaller than the source size.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#size_gb Image#size_gb}
+        /// </remarks>
         [JsiiProperty(name: "sizeGb", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? SizeGb
@@ -90,9 +108,9 @@ namespace azurerm.Image
             {
             }
 
-            /// <summary>The type of storage disk.</summary>
+            /// <summary>The type of Storage Disk to use.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#storage_type Image#storage_type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#storage_type Image#storage_type}
             /// </remarks>
             [JsiiProperty(name: "storageType", typeJson: "{\"primitive\":\"string\"}")]
             public string StorageType
@@ -100,7 +118,10 @@ namespace azurerm.Image
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#blob_uri Image#blob_uri}.</summary>
+            /// <summary>The URI in Azure storage of the blob that you want to use to create the image.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#blob_uri Image#blob_uri}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "blobUri", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? BlobUri
@@ -108,7 +129,10 @@ namespace azurerm.Image
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#caching Image#caching}.</summary>
+            /// <summary>The caching mode as `ReadWrite`, `ReadOnly`, or `None`.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#caching Image#caching}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "caching", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Caching
@@ -116,7 +140,10 @@ namespace azurerm.Image
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#disk_encryption_set_id Image#disk_encryption_set_id}.</summary>
+            /// <summary>The ID of the Disk Encryption Set which should be used to encrypt this disk.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#disk_encryption_set_id Image#disk_encryption_set_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "diskEncryptionSetId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? DiskEncryptionSetId
@@ -124,7 +151,10 @@ namespace azurerm.Image
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#lun Image#lun}.</summary>
+            /// <summary>The logical unit number of the data disk.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#lun Image#lun}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "lun", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? Lun
@@ -132,7 +162,10 @@ namespace azurerm.Image
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#managed_disk_id Image#managed_disk_id}.</summary>
+            /// <summary>The ID of the Managed Disk resource that you want to use to create the image.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#managed_disk_id Image#managed_disk_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "managedDiskId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? ManagedDiskId
@@ -140,7 +173,10 @@ namespace azurerm.Image
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/image#size_gb Image#size_gb}.</summary>
+            /// <summary>The size of the image to be created. The target size can't be smaller than the source size.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/image#size_gb Image#size_gb}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "sizeGb", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? SizeGb

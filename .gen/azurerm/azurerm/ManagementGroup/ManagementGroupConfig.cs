@@ -7,7 +7,10 @@ namespace azurerm.ManagementGroup
     [JsiiByValue(fqn: "azurerm.managementGroup.ManagementGroupConfig")]
     public class ManagementGroupConfig : azurerm.ManagementGroup.IManagementGroupConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/management_group#display_name ManagementGroup#display_name}.</summary>
+        /// <summary>A friendly name for this Management Group. If not specified, this will be the same as the `name`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group#display_name ManagementGroup#display_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? DisplayName
@@ -16,7 +19,7 @@ namespace azurerm.ManagementGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/management_group#id ManagementGroup#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group#id ManagementGroup#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -29,7 +32,12 @@ namespace azurerm.ManagementGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/management_group#name ManagementGroup#name}.</summary>
+        /// <summary>The name or UUID for this Management Group, which needs to be unique across your tenant.</summary>
+        /// <remarks>
+        /// A new UUID will be generated if not provided.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group#name ManagementGroup#name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Name
@@ -38,7 +46,10 @@ namespace azurerm.ManagementGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/management_group#parent_management_group_id ManagementGroup#parent_management_group_id}.</summary>
+        /// <summary>The ID of the Parent Management Group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group#parent_management_group_id ManagementGroup#parent_management_group_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "parentManagementGroupId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ParentManagementGroupId
@@ -47,7 +58,10 @@ namespace azurerm.ManagementGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/management_group#subscription_ids ManagementGroup#subscription_ids}.</summary>
+        /// <summary>A list of Subscription GUIDs which should be assigned to the Management Group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group#subscription_ids ManagementGroup#subscription_ids}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "subscriptionIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? SubscriptionIds
@@ -58,7 +72,7 @@ namespace azurerm.ManagementGroup
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/management_group#timeouts ManagementGroup#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/management_group#timeouts ManagementGroup#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.managementGroup.ManagementGroupTimeouts\"}", isOptional: true)]

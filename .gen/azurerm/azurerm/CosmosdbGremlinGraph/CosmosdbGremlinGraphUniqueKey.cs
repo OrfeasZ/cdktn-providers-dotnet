@@ -9,7 +9,10 @@ namespace azurerm.CosmosdbGremlinGraph
     [JsiiByValue(fqn: "azurerm.cosmosdbGremlinGraph.CosmosdbGremlinGraphUniqueKey")]
     public class CosmosdbGremlinGraphUniqueKey : azurerm.CosmosdbGremlinGraph.ICosmosdbGremlinGraphUniqueKey
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_gremlin_graph#paths CosmosdbGremlinGraph#paths}.</summary>
+        /// <summary>A list of paths to use for this unique key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_gremlin_graph#paths CosmosdbGremlinGraph#paths}
+        /// </remarks>
         [JsiiProperty(name: "paths", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] Paths
         {

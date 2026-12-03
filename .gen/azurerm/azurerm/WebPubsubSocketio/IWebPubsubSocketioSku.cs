@@ -7,14 +7,20 @@ namespace azurerm.WebPubsubSocketio
     [JsiiInterface(nativeType: typeof(IWebPubsubSocketioSku), fullyQualifiedName: "azurerm.webPubsubSocketio.WebPubsubSocketioSku")]
     public interface IWebPubsubSocketioSku
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/web_pubsub_socketio#name WebPubsubSocketio#name}.</summary>
+        /// <summary>The SKU to use for this Web PubSub Service.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/web_pubsub_socketio#name WebPubsubSocketio#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/web_pubsub_socketio#capacity WebPubsubSocketio#capacity}.</summary>
+        /// <summary>The number of units associated with this Web PubSub Service.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/web_pubsub_socketio#capacity WebPubsubSocketio#capacity}
+        /// </remarks>
         [JsiiProperty(name: "capacity", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? Capacity
@@ -32,14 +38,20 @@ namespace azurerm.WebPubsubSocketio
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/web_pubsub_socketio#name WebPubsubSocketio#name}.</summary>
+            /// <summary>The SKU to use for this Web PubSub Service.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/web_pubsub_socketio#name WebPubsubSocketio#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/web_pubsub_socketio#capacity WebPubsubSocketio#capacity}.</summary>
+            /// <summary>The number of units associated with this Web PubSub Service.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/web_pubsub_socketio#capacity WebPubsubSocketio#capacity}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "capacity", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? Capacity

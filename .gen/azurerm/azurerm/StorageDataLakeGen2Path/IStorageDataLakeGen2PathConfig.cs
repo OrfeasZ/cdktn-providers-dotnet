@@ -7,28 +7,40 @@ namespace azurerm.StorageDataLakeGen2Path
     [JsiiInterface(nativeType: typeof(IStorageDataLakeGen2PathConfig), fullyQualifiedName: "azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathConfig")]
     public interface IStorageDataLakeGen2PathConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#filesystem_name StorageDataLakeGen2Path#filesystem_name}.</summary>
+        /// <summary>The name of the Data Lake Gen2 File System which should be created within the Storage Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#filesystem_name StorageDataLakeGen2Path#filesystem_name}
+        /// </remarks>
         [JsiiProperty(name: "filesystemName", typeJson: "{\"primitive\":\"string\"}")]
         string FilesystemName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#path StorageDataLakeGen2Path#path}.</summary>
+        /// <summary>The path which should be created within the Data Lake Gen2 File System in the Storage Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#path StorageDataLakeGen2Path#path}
+        /// </remarks>
         [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}")]
         string Path
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#resource StorageDataLakeGen2Path#resource}.</summary>
+        /// <summary>The type for path to create.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#resource StorageDataLakeGen2Path#resource}
+        /// </remarks>
         [JsiiProperty(name: "resource", typeJson: "{\"primitive\":\"string\"}")]
         string Resource
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#storage_account_id StorageDataLakeGen2Path#storage_account_id}.</summary>
+        /// <summary>The ID of the Storage Account in which the Data Lake Gen2 File System should exist.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#storage_account_id StorageDataLakeGen2Path#storage_account_id}
+        /// </remarks>
         [JsiiProperty(name: "storageAccountId", typeJson: "{\"primitive\":\"string\"}")]
         string StorageAccountId
         {
@@ -37,7 +49,7 @@ namespace azurerm.StorageDataLakeGen2Path
 
         /// <summary>ace block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#ace StorageDataLakeGen2Path#ace}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#ace StorageDataLakeGen2Path#ace}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.StorageDataLakeGen2Path.IStorageDataLakeGen2PathAce" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "ace", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathAce\"},\"kind\":\"array\"}}]}}", isOptional: true)]
@@ -50,7 +62,10 @@ namespace azurerm.StorageDataLakeGen2Path
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#group StorageDataLakeGen2Path#group}.</summary>
+        /// <summary>The Object ID of the Azure Active Directory Group to make the owning group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#group StorageDataLakeGen2Path#group}
+        /// </remarks>
         [JsiiProperty(name: "group", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Group
@@ -61,7 +76,7 @@ namespace azurerm.StorageDataLakeGen2Path
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#id StorageDataLakeGen2Path#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#id StorageDataLakeGen2Path#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -76,7 +91,10 @@ namespace azurerm.StorageDataLakeGen2Path
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#owner StorageDataLakeGen2Path#owner}.</summary>
+        /// <summary>The Object ID of the Azure Active Directory User to make the owning user.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#owner StorageDataLakeGen2Path#owner}
+        /// </remarks>
         [JsiiProperty(name: "owner", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Owner
@@ -89,7 +107,7 @@ namespace azurerm.StorageDataLakeGen2Path
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#timeouts StorageDataLakeGen2Path#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#timeouts StorageDataLakeGen2Path#timeouts}
         /// </remarks>
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -108,28 +126,40 @@ namespace azurerm.StorageDataLakeGen2Path
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#filesystem_name StorageDataLakeGen2Path#filesystem_name}.</summary>
+            /// <summary>The name of the Data Lake Gen2 File System which should be created within the Storage Account.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#filesystem_name StorageDataLakeGen2Path#filesystem_name}
+            /// </remarks>
             [JsiiProperty(name: "filesystemName", typeJson: "{\"primitive\":\"string\"}")]
             public string FilesystemName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#path StorageDataLakeGen2Path#path}.</summary>
+            /// <summary>The path which should be created within the Data Lake Gen2 File System in the Storage Account.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#path StorageDataLakeGen2Path#path}
+            /// </remarks>
             [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}")]
             public string Path
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#resource StorageDataLakeGen2Path#resource}.</summary>
+            /// <summary>The type for path to create.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#resource StorageDataLakeGen2Path#resource}
+            /// </remarks>
             [JsiiProperty(name: "resource", typeJson: "{\"primitive\":\"string\"}")]
             public string Resource
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#storage_account_id StorageDataLakeGen2Path#storage_account_id}.</summary>
+            /// <summary>The ID of the Storage Account in which the Data Lake Gen2 File System should exist.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#storage_account_id StorageDataLakeGen2Path#storage_account_id}
+            /// </remarks>
             [JsiiProperty(name: "storageAccountId", typeJson: "{\"primitive\":\"string\"}")]
             public string StorageAccountId
             {
@@ -138,7 +168,7 @@ namespace azurerm.StorageDataLakeGen2Path
 
             /// <summary>ace block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#ace StorageDataLakeGen2Path#ace}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#ace StorageDataLakeGen2Path#ace}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.StorageDataLakeGen2Path.IStorageDataLakeGen2PathAce" />)[]</para>
             /// </remarks>
             [JsiiOptional]
@@ -148,7 +178,10 @@ namespace azurerm.StorageDataLakeGen2Path
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#group StorageDataLakeGen2Path#group}.</summary>
+            /// <summary>The Object ID of the Azure Active Directory Group to make the owning group.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#group StorageDataLakeGen2Path#group}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "group", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Group
@@ -156,7 +189,7 @@ namespace azurerm.StorageDataLakeGen2Path
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#id StorageDataLakeGen2Path#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#id StorageDataLakeGen2Path#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -168,7 +201,10 @@ namespace azurerm.StorageDataLakeGen2Path
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#owner StorageDataLakeGen2Path#owner}.</summary>
+            /// <summary>The Object ID of the Azure Active Directory User to make the owning user.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#owner StorageDataLakeGen2Path#owner}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "owner", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Owner
@@ -178,7 +214,7 @@ namespace azurerm.StorageDataLakeGen2Path
 
             /// <summary>timeouts block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_data_lake_gen2_path#timeouts StorageDataLakeGen2Path#timeouts}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_data_lake_gen2_path#timeouts StorageDataLakeGen2Path#timeouts}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.storageDataLakeGen2Path.StorageDataLakeGen2PathTimeouts\"}", isOptional: true)]

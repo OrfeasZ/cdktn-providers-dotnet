@@ -7,28 +7,40 @@ namespace azurerm.NewRelicMonitor
     [JsiiInterface(nativeType: typeof(INewRelicMonitorUser), fullyQualifiedName: "azurerm.newRelicMonitor.NewRelicMonitorUser")]
     public interface INewRelicMonitorUser
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#email NewRelicMonitor#email}.</summary>
+        /// <summary>The user Email.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#email NewRelicMonitor#email}
+        /// </remarks>
         [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
         string Email
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#first_name NewRelicMonitor#first_name}.</summary>
+        /// <summary>The first name.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#first_name NewRelicMonitor#first_name}
+        /// </remarks>
         [JsiiProperty(name: "firstName", typeJson: "{\"primitive\":\"string\"}")]
         string FirstName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#last_name NewRelicMonitor#last_name}.</summary>
+        /// <summary>The last name.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#last_name NewRelicMonitor#last_name}
+        /// </remarks>
         [JsiiProperty(name: "lastName", typeJson: "{\"primitive\":\"string\"}")]
         string LastName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#phone_number NewRelicMonitor#phone_number}.</summary>
+        /// <summary>The contact phone number.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#phone_number NewRelicMonitor#phone_number}
+        /// </remarks>
         [JsiiProperty(name: "phoneNumber", typeJson: "{\"primitive\":\"string\"}")]
         string PhoneNumber
         {
@@ -42,28 +54,40 @@ namespace azurerm.NewRelicMonitor
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#email NewRelicMonitor#email}.</summary>
+            /// <summary>The user Email.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#email NewRelicMonitor#email}
+            /// </remarks>
             [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
             public string Email
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#first_name NewRelicMonitor#first_name}.</summary>
+            /// <summary>The first name.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#first_name NewRelicMonitor#first_name}
+            /// </remarks>
             [JsiiProperty(name: "firstName", typeJson: "{\"primitive\":\"string\"}")]
             public string FirstName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#last_name NewRelicMonitor#last_name}.</summary>
+            /// <summary>The last name.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#last_name NewRelicMonitor#last_name}
+            /// </remarks>
             [JsiiProperty(name: "lastName", typeJson: "{\"primitive\":\"string\"}")]
             public string LastName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#phone_number NewRelicMonitor#phone_number}.</summary>
+            /// <summary>The contact phone number.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#phone_number NewRelicMonitor#phone_number}
+            /// </remarks>
             [JsiiProperty(name: "phoneNumber", typeJson: "{\"primitive\":\"string\"}")]
             public string PhoneNumber
             {

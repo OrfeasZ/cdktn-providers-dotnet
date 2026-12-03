@@ -7,14 +7,20 @@ namespace azurerm.StreamAnalyticsJob
     [JsiiInterface(nativeType: typeof(IStreamAnalyticsJobJobStorageAccount), fullyQualifiedName: "azurerm.streamAnalyticsJob.StreamAnalyticsJobJobStorageAccount")]
     public interface IStreamAnalyticsJobJobStorageAccount
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_job#account_name StreamAnalyticsJob#account_name}.</summary>
+        /// <summary>The name of the Azure Storage Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_job#account_name StreamAnalyticsJob#account_name}
+        /// </remarks>
         [JsiiProperty(name: "accountName", typeJson: "{\"primitive\":\"string\"}")]
         string AccountName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_job#account_key StreamAnalyticsJob#account_key}.</summary>
+        /// <summary>The account key for the Azure Storage Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_job#account_key StreamAnalyticsJob#account_key}
+        /// </remarks>
         [JsiiProperty(name: "accountKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? AccountKey
@@ -25,7 +31,10 @@ namespace azurerm.StreamAnalyticsJob
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_job#authentication_mode StreamAnalyticsJob#authentication_mode}.</summary>
+        /// <summary>The authentication mode of the Storage Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_job#authentication_mode StreamAnalyticsJob#authentication_mode}
+        /// </remarks>
         [JsiiProperty(name: "authenticationMode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? AuthenticationMode
@@ -43,14 +52,20 @@ namespace azurerm.StreamAnalyticsJob
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_job#account_name StreamAnalyticsJob#account_name}.</summary>
+            /// <summary>The name of the Azure Storage Account.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_job#account_name StreamAnalyticsJob#account_name}
+            /// </remarks>
             [JsiiProperty(name: "accountName", typeJson: "{\"primitive\":\"string\"}")]
             public string AccountName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_job#account_key StreamAnalyticsJob#account_key}.</summary>
+            /// <summary>The account key for the Azure Storage Account.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_job#account_key StreamAnalyticsJob#account_key}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "accountKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? AccountKey
@@ -58,7 +73,10 @@ namespace azurerm.StreamAnalyticsJob
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_job#authentication_mode StreamAnalyticsJob#authentication_mode}.</summary>
+            /// <summary>The authentication mode of the Storage Account.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_job#authentication_mode StreamAnalyticsJob#authentication_mode}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "authenticationMode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? AuthenticationMode

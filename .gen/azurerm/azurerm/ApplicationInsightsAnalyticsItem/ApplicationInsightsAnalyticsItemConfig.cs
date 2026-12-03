@@ -9,7 +9,10 @@ namespace azurerm.ApplicationInsightsAnalyticsItem
     [JsiiByValue(fqn: "azurerm.applicationInsightsAnalyticsItem.ApplicationInsightsAnalyticsItemConfig")]
     public class ApplicationInsightsAnalyticsItemConfig : azurerm.ApplicationInsightsAnalyticsItem.IApplicationInsightsAnalyticsItemConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_analytics_item#application_insights_id ApplicationInsightsAnalyticsItem#application_insights_id}.</summary>
+        /// <summary>The ID of the Application Insights component on which the Analytics Item exists.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_analytics_item#application_insights_id ApplicationInsightsAnalyticsItem#application_insights_id}
+        /// </remarks>
         [JsiiProperty(name: "applicationInsightsId", typeJson: "{\"primitive\":\"string\"}")]
         public string ApplicationInsightsId
         {
@@ -17,7 +20,10 @@ namespace azurerm.ApplicationInsightsAnalyticsItem
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_analytics_item#content ApplicationInsightsAnalyticsItem#content}.</summary>
+        /// <summary>The content for the Analytics Item, for example the query text if `type` is `query`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_analytics_item#content ApplicationInsightsAnalyticsItem#content}
+        /// </remarks>
         [JsiiProperty(name: "content", typeJson: "{\"primitive\":\"string\"}")]
         public string Content
         {
@@ -25,7 +31,10 @@ namespace azurerm.ApplicationInsightsAnalyticsItem
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_analytics_item#name ApplicationInsightsAnalyticsItem#name}.</summary>
+        /// <summary>The name of the Application Insights Analytics Item.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_analytics_item#name ApplicationInsightsAnalyticsItem#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.ApplicationInsightsAnalyticsItem
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_analytics_item#scope ApplicationInsightsAnalyticsItem#scope}.</summary>
+        /// <summary>The scope for the Analytics Item.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_analytics_item#scope ApplicationInsightsAnalyticsItem#scope}
+        /// </remarks>
         [JsiiProperty(name: "scope", typeJson: "{\"primitive\":\"string\"}")]
         public string Scope
         {
@@ -41,7 +53,10 @@ namespace azurerm.ApplicationInsightsAnalyticsItem
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_analytics_item#type ApplicationInsightsAnalyticsItem#type}.</summary>
+        /// <summary>The type of Analytics Item to create.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_analytics_item#type ApplicationInsightsAnalyticsItem#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {
@@ -49,7 +64,10 @@ namespace azurerm.ApplicationInsightsAnalyticsItem
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_analytics_item#function_alias ApplicationInsightsAnalyticsItem#function_alias}.</summary>
+        /// <summary>The alias to use for the function.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_analytics_item#function_alias ApplicationInsightsAnalyticsItem#function_alias}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "functionAlias", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? FunctionAlias
@@ -58,7 +76,7 @@ namespace azurerm.ApplicationInsightsAnalyticsItem
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_analytics_item#id ApplicationInsightsAnalyticsItem#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_analytics_item#id ApplicationInsightsAnalyticsItem#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -73,7 +91,7 @@ namespace azurerm.ApplicationInsightsAnalyticsItem
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_analytics_item#timeouts ApplicationInsightsAnalyticsItem#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_analytics_item#timeouts ApplicationInsightsAnalyticsItem#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.applicationInsightsAnalyticsItem.ApplicationInsightsAnalyticsItemTimeouts\"}", isOptional: true)]

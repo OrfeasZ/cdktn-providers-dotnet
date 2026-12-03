@@ -7,14 +7,20 @@ namespace azurerm.NginxConfiguration
     [JsiiInterface(nativeType: typeof(INginxConfigurationProtectedFile), fullyQualifiedName: "azurerm.nginxConfiguration.NginxConfigurationProtectedFile")]
     public interface INginxConfigurationProtectedFile
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_configuration#content NginxConfiguration#content}.</summary>
+        /// <summary>The base-64 encoded contents of this config file.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_configuration#content NginxConfiguration#content}
+        /// </remarks>
         [JsiiProperty(name: "content", typeJson: "{\"primitive\":\"string\"}")]
         string Content
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_configuration#virtual_path NginxConfiguration#virtual_path}.</summary>
+        /// <summary>The path of this config file.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_configuration#virtual_path NginxConfiguration#virtual_path}
+        /// </remarks>
         [JsiiProperty(name: "virtualPath", typeJson: "{\"primitive\":\"string\"}")]
         string VirtualPath
         {
@@ -28,14 +34,20 @@ namespace azurerm.NginxConfiguration
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_configuration#content NginxConfiguration#content}.</summary>
+            /// <summary>The base-64 encoded contents of this config file.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_configuration#content NginxConfiguration#content}
+            /// </remarks>
             [JsiiProperty(name: "content", typeJson: "{\"primitive\":\"string\"}")]
             public string Content
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_configuration#virtual_path NginxConfiguration#virtual_path}.</summary>
+            /// <summary>The path of this config file.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_configuration#virtual_path NginxConfiguration#virtual_path}
+            /// </remarks>
             [JsiiProperty(name: "virtualPath", typeJson: "{\"primitive\":\"string\"}")]
             public string VirtualPath
             {

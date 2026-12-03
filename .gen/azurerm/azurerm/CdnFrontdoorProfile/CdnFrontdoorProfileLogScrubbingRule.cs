@@ -9,7 +9,10 @@ namespace azurerm.CdnFrontdoorProfile
     [JsiiByValue(fqn: "azurerm.cdnFrontdoorProfile.CdnFrontdoorProfileLogScrubbingRule")]
     public class CdnFrontdoorProfileLogScrubbingRule : azurerm.CdnFrontdoorProfile.ICdnFrontdoorProfileLogScrubbingRule
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_frontdoor_profile#match_variable CdnFrontdoorProfile#match_variable}.</summary>
+        /// <summary>The variable to be scrubbed from the logs.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_frontdoor_profile#match_variable CdnFrontdoorProfile#match_variable}
+        /// </remarks>
         [JsiiProperty(name: "matchVariable", typeJson: "{\"primitive\":\"string\"}")]
         public string MatchVariable
         {

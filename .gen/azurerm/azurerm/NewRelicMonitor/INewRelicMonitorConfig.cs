@@ -7,14 +7,20 @@ namespace azurerm.NewRelicMonitor
     [JsiiInterface(nativeType: typeof(INewRelicMonitorConfig), fullyQualifiedName: "azurerm.newRelicMonitor.NewRelicMonitorConfig")]
     public interface INewRelicMonitorConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#location NewRelicMonitor#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#location NewRelicMonitor#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         string Location
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#name NewRelicMonitor#name}.</summary>
+        /// <summary>The name which should be used for this Azure Native New Relic Monitor.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#name NewRelicMonitor#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
@@ -23,7 +29,7 @@ namespace azurerm.NewRelicMonitor
 
         /// <summary>plan block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#plan NewRelicMonitor#plan}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#plan NewRelicMonitor#plan}
         /// </remarks>
         [JsiiProperty(name: "plan", typeJson: "{\"fqn\":\"azurerm.newRelicMonitor.NewRelicMonitorPlan\"}")]
         azurerm.NewRelicMonitor.INewRelicMonitorPlan Plan
@@ -31,7 +37,10 @@ namespace azurerm.NewRelicMonitor
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#resource_group_name NewRelicMonitor#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#resource_group_name NewRelicMonitor#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         string ResourceGroupName
         {
@@ -40,7 +49,7 @@ namespace azurerm.NewRelicMonitor
 
         /// <summary>user block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#user NewRelicMonitor#user}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#user NewRelicMonitor#user}
         /// </remarks>
         [JsiiProperty(name: "user", typeJson: "{\"fqn\":\"azurerm.newRelicMonitor.NewRelicMonitorUser\"}")]
         azurerm.NewRelicMonitor.INewRelicMonitorUser User
@@ -48,7 +57,10 @@ namespace azurerm.NewRelicMonitor
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#account_creation_source NewRelicMonitor#account_creation_source}.</summary>
+        /// <summary>The source of account creation.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#account_creation_source NewRelicMonitor#account_creation_source}
+        /// </remarks>
         [JsiiProperty(name: "accountCreationSource", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? AccountCreationSource
@@ -59,7 +71,10 @@ namespace azurerm.NewRelicMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#account_id NewRelicMonitor#account_id}.</summary>
+        /// <summary>The account ID.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#account_id NewRelicMonitor#account_id}
+        /// </remarks>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? AccountId
@@ -70,7 +85,7 @@ namespace azurerm.NewRelicMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#id NewRelicMonitor#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#id NewRelicMonitor#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -87,7 +102,7 @@ namespace azurerm.NewRelicMonitor
 
         /// <summary>identity block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#identity NewRelicMonitor#identity}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#identity NewRelicMonitor#identity}
         /// </remarks>
         [JsiiProperty(name: "identity", typeJson: "{\"fqn\":\"azurerm.newRelicMonitor.NewRelicMonitorIdentity\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -99,7 +114,10 @@ namespace azurerm.NewRelicMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#ingestion_key NewRelicMonitor#ingestion_key}.</summary>
+        /// <summary>The ingestion key of account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#ingestion_key NewRelicMonitor#ingestion_key}
+        /// </remarks>
         [JsiiProperty(name: "ingestionKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? IngestionKey
@@ -110,7 +128,10 @@ namespace azurerm.NewRelicMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#organization_id NewRelicMonitor#organization_id}.</summary>
+        /// <summary>The organization ID.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#organization_id NewRelicMonitor#organization_id}
+        /// </remarks>
         [JsiiProperty(name: "organizationId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? OrganizationId
@@ -121,7 +142,10 @@ namespace azurerm.NewRelicMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#org_creation_source NewRelicMonitor#org_creation_source}.</summary>
+        /// <summary>The source of org creation.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#org_creation_source NewRelicMonitor#org_creation_source}
+        /// </remarks>
         [JsiiProperty(name: "orgCreationSource", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? OrgCreationSource
@@ -134,7 +158,7 @@ namespace azurerm.NewRelicMonitor
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#timeouts NewRelicMonitor#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#timeouts NewRelicMonitor#timeouts}
         /// </remarks>
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.newRelicMonitor.NewRelicMonitorTimeouts\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -146,7 +170,10 @@ namespace azurerm.NewRelicMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#user_id NewRelicMonitor#user_id}.</summary>
+        /// <summary>The user ID.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#user_id NewRelicMonitor#user_id}
+        /// </remarks>
         [JsiiProperty(name: "userId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? UserId
@@ -164,14 +191,20 @@ namespace azurerm.NewRelicMonitor
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#location NewRelicMonitor#location}.</summary>
+            /// <summary>The Azure Region in which to provision the resource.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#location NewRelicMonitor#location}
+            /// </remarks>
             [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
             public string Location
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#name NewRelicMonitor#name}.</summary>
+            /// <summary>The name which should be used for this Azure Native New Relic Monitor.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#name NewRelicMonitor#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
@@ -180,7 +213,7 @@ namespace azurerm.NewRelicMonitor
 
             /// <summary>plan block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#plan NewRelicMonitor#plan}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#plan NewRelicMonitor#plan}
             /// </remarks>
             [JsiiProperty(name: "plan", typeJson: "{\"fqn\":\"azurerm.newRelicMonitor.NewRelicMonitorPlan\"}")]
             public azurerm.NewRelicMonitor.INewRelicMonitorPlan Plan
@@ -188,7 +221,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<azurerm.NewRelicMonitor.INewRelicMonitorPlan>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#resource_group_name NewRelicMonitor#resource_group_name}.</summary>
+            /// <summary>The name of the resource group in which to create the resource.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#resource_group_name NewRelicMonitor#resource_group_name}
+            /// </remarks>
             [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
             public string ResourceGroupName
             {
@@ -197,7 +233,7 @@ namespace azurerm.NewRelicMonitor
 
             /// <summary>user block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#user NewRelicMonitor#user}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#user NewRelicMonitor#user}
             /// </remarks>
             [JsiiProperty(name: "user", typeJson: "{\"fqn\":\"azurerm.newRelicMonitor.NewRelicMonitorUser\"}")]
             public azurerm.NewRelicMonitor.INewRelicMonitorUser User
@@ -205,7 +241,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<azurerm.NewRelicMonitor.INewRelicMonitorUser>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#account_creation_source NewRelicMonitor#account_creation_source}.</summary>
+            /// <summary>The source of account creation.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#account_creation_source NewRelicMonitor#account_creation_source}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "accountCreationSource", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? AccountCreationSource
@@ -213,7 +252,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#account_id NewRelicMonitor#account_id}.</summary>
+            /// <summary>The account ID.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#account_id NewRelicMonitor#account_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? AccountId
@@ -221,7 +263,7 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#id NewRelicMonitor#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#id NewRelicMonitor#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -235,7 +277,7 @@ namespace azurerm.NewRelicMonitor
 
             /// <summary>identity block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#identity NewRelicMonitor#identity}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#identity NewRelicMonitor#identity}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "identity", typeJson: "{\"fqn\":\"azurerm.newRelicMonitor.NewRelicMonitorIdentity\"}", isOptional: true)]
@@ -244,7 +286,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<azurerm.NewRelicMonitor.INewRelicMonitorIdentity?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#ingestion_key NewRelicMonitor#ingestion_key}.</summary>
+            /// <summary>The ingestion key of account.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#ingestion_key NewRelicMonitor#ingestion_key}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "ingestionKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? IngestionKey
@@ -252,7 +297,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#organization_id NewRelicMonitor#organization_id}.</summary>
+            /// <summary>The organization ID.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#organization_id NewRelicMonitor#organization_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "organizationId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? OrganizationId
@@ -260,7 +308,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#org_creation_source NewRelicMonitor#org_creation_source}.</summary>
+            /// <summary>The source of org creation.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#org_creation_source NewRelicMonitor#org_creation_source}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "orgCreationSource", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? OrgCreationSource
@@ -270,7 +321,7 @@ namespace azurerm.NewRelicMonitor
 
             /// <summary>timeouts block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#timeouts NewRelicMonitor#timeouts}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#timeouts NewRelicMonitor#timeouts}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.newRelicMonitor.NewRelicMonitorTimeouts\"}", isOptional: true)]
@@ -279,7 +330,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<azurerm.NewRelicMonitor.INewRelicMonitorTimeouts?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#user_id NewRelicMonitor#user_id}.</summary>
+            /// <summary>The user ID.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#user_id NewRelicMonitor#user_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "userId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? UserId

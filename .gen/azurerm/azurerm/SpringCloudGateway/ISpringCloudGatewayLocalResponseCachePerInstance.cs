@@ -7,7 +7,10 @@ namespace azurerm.SpringCloudGateway
     [JsiiInterface(nativeType: typeof(ISpringCloudGatewayLocalResponseCachePerInstance), fullyQualifiedName: "azurerm.springCloudGateway.SpringCloudGatewayLocalResponseCachePerInstance")]
     public interface ISpringCloudGatewayLocalResponseCachePerInstance
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_gateway#size SpringCloudGateway#size}.</summary>
+        /// <summary>The maximum size of cache (10MB, 900KB, 1GB...) to determine if the cache needs to evict some entries.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_gateway#size SpringCloudGateway#size}
+        /// </remarks>
         [JsiiProperty(name: "size", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Size
@@ -18,7 +21,10 @@ namespace azurerm.SpringCloudGateway
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_gateway#time_to_live SpringCloudGateway#time_to_live}.</summary>
+        /// <summary>The time before a cached entry is expired (300s, 5m, 1h...).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_gateway#time_to_live SpringCloudGateway#time_to_live}
+        /// </remarks>
         [JsiiProperty(name: "timeToLive", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? TimeToLive
@@ -36,7 +42,10 @@ namespace azurerm.SpringCloudGateway
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_gateway#size SpringCloudGateway#size}.</summary>
+            /// <summary>The maximum size of cache (10MB, 900KB, 1GB...) to determine if the cache needs to evict some entries.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_gateway#size SpringCloudGateway#size}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "size", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Size
@@ -44,7 +53,10 @@ namespace azurerm.SpringCloudGateway
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_gateway#time_to_live SpringCloudGateway#time_to_live}.</summary>
+            /// <summary>The time before a cached entry is expired (300s, 5m, 1h...).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_gateway#time_to_live SpringCloudGateway#time_to_live}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeToLive", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? TimeToLive

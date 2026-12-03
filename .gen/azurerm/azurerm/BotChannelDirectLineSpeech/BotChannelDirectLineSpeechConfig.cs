@@ -9,7 +9,10 @@ namespace azurerm.BotChannelDirectLineSpeech
     [JsiiByValue(fqn: "azurerm.botChannelDirectLineSpeech.BotChannelDirectLineSpeechConfig")]
     public class BotChannelDirectLineSpeechConfig : azurerm.BotChannelDirectLineSpeech.IBotChannelDirectLineSpeechConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#bot_name BotChannelDirectLineSpeech#bot_name}.</summary>
+        /// <summary>The name of the Bot Resource this channel will be associated with.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#bot_name BotChannelDirectLineSpeech#bot_name}
+        /// </remarks>
         [JsiiProperty(name: "botName", typeJson: "{\"primitive\":\"string\"}")]
         public string BotName
         {
@@ -17,7 +20,10 @@ namespace azurerm.BotChannelDirectLineSpeech
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#location BotChannelDirectLineSpeech#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#location BotChannelDirectLineSpeech#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -25,7 +31,10 @@ namespace azurerm.BotChannelDirectLineSpeech
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#resource_group_name BotChannelDirectLineSpeech#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#resource_group_name BotChannelDirectLineSpeech#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -33,7 +42,10 @@ namespace azurerm.BotChannelDirectLineSpeech
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#cognitive_account_id BotChannelDirectLineSpeech#cognitive_account_id}.</summary>
+        /// <summary>The ID of the Cognitive Account this Bot Channel should be associated with.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#cognitive_account_id BotChannelDirectLineSpeech#cognitive_account_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "cognitiveAccountId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? CognitiveAccountId
@@ -42,7 +54,10 @@ namespace azurerm.BotChannelDirectLineSpeech
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#cognitive_service_access_key BotChannelDirectLineSpeech#cognitive_service_access_key}.</summary>
+        /// <summary>The access key to access the Cognitive Service.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#cognitive_service_access_key BotChannelDirectLineSpeech#cognitive_service_access_key}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "cognitiveServiceAccessKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? CognitiveServiceAccessKey
@@ -51,7 +66,12 @@ namespace azurerm.BotChannelDirectLineSpeech
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#cognitive_service_location BotChannelDirectLineSpeech#cognitive_service_location}.</summary>
+        /// <summary>The supported Azure location where the Cognitive Service resource exists.</summary>
+        /// <remarks>
+        /// Either <c>cognitive_account_id</c> or both <c>cognitive_service_access_key</c> and <c>cognitive_service_location</c> must be specified.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#cognitive_service_location BotChannelDirectLineSpeech#cognitive_service_location}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "cognitiveServiceLocation", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? CognitiveServiceLocation
@@ -60,7 +80,10 @@ namespace azurerm.BotChannelDirectLineSpeech
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#custom_speech_model_id BotChannelDirectLineSpeech#custom_speech_model_id}.</summary>
+        /// <summary>The custom speech model ID for the Direct Line Speech Channel.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#custom_speech_model_id BotChannelDirectLineSpeech#custom_speech_model_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "customSpeechModelId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? CustomSpeechModelId
@@ -69,7 +92,10 @@ namespace azurerm.BotChannelDirectLineSpeech
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#custom_voice_deployment_id BotChannelDirectLineSpeech#custom_voice_deployment_id}.</summary>
+        /// <summary>The custom voice deployment ID for the Direct Line Speech Channel.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#custom_voice_deployment_id BotChannelDirectLineSpeech#custom_voice_deployment_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "customVoiceDeploymentId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? CustomVoiceDeploymentId
@@ -78,7 +104,7 @@ namespace azurerm.BotChannelDirectLineSpeech
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#id BotChannelDirectLineSpeech#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#id BotChannelDirectLineSpeech#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -93,7 +119,7 @@ namespace azurerm.BotChannelDirectLineSpeech
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_direct_line_speech#timeouts BotChannelDirectLineSpeech#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_direct_line_speech#timeouts BotChannelDirectLineSpeech#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.botChannelDirectLineSpeech.BotChannelDirectLineSpeechTimeouts\"}", isOptional: true)]

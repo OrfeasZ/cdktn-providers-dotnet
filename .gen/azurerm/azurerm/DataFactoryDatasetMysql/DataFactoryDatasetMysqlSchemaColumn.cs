@@ -9,7 +9,10 @@ namespace azurerm.DataFactoryDatasetMysql
     [JsiiByValue(fqn: "azurerm.dataFactoryDatasetMysql.DataFactoryDatasetMysqlSchemaColumn")]
     public class DataFactoryDatasetMysqlSchemaColumn : azurerm.DataFactoryDatasetMysql.IDataFactoryDatasetMysqlSchemaColumn
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_mysql#name DataFactoryDatasetMysql#name}.</summary>
+        /// <summary>The name of the column.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_mysql#name DataFactoryDatasetMysql#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataFactoryDatasetMysql
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_mysql#description DataFactoryDatasetMysql#description}.</summary>
+        /// <summary>The description of the column.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_mysql#description DataFactoryDatasetMysql#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -26,7 +32,10 @@ namespace azurerm.DataFactoryDatasetMysql
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_mysql#type DataFactoryDatasetMysql#type}.</summary>
+        /// <summary>Type of the column. These values are case sensitive.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_mysql#type DataFactoryDatasetMysql#type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Type

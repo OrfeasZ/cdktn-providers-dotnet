@@ -9,7 +9,10 @@ namespace azurerm.SearchSharedPrivateLinkService
     [JsiiByValue(fqn: "azurerm.searchSharedPrivateLinkService.SearchSharedPrivateLinkServiceConfig")]
     public class SearchSharedPrivateLinkServiceConfig : azurerm.SearchSharedPrivateLinkService.ISearchSharedPrivateLinkServiceConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_shared_private_link_service#name SearchSharedPrivateLinkService#name}.</summary>
+        /// <summary>The name of the Azure Search Shared Private Link Resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_shared_private_link_service#name SearchSharedPrivateLinkService#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.SearchSharedPrivateLinkService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_shared_private_link_service#search_service_id SearchSharedPrivateLinkService#search_service_id}.</summary>
+        /// <summary>The ID of the Azure Search Service.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_shared_private_link_service#search_service_id SearchSharedPrivateLinkService#search_service_id}
+        /// </remarks>
         [JsiiProperty(name: "searchServiceId", typeJson: "{\"primitive\":\"string\"}")]
         public string SearchServiceId
         {
@@ -25,7 +31,10 @@ namespace azurerm.SearchSharedPrivateLinkService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_shared_private_link_service#subresource_name SearchSharedPrivateLinkService#subresource_name}.</summary>
+        /// <summary>The sub resource name which the Azure Search Private Endpoint can connect to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_shared_private_link_service#subresource_name SearchSharedPrivateLinkService#subresource_name}
+        /// </remarks>
         [JsiiProperty(name: "subresourceName", typeJson: "{\"primitive\":\"string\"}")]
         public string SubresourceName
         {
@@ -33,7 +42,10 @@ namespace azurerm.SearchSharedPrivateLinkService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_shared_private_link_service#target_resource_id SearchSharedPrivateLinkService#target_resource_id}.</summary>
+        /// <summary>The ID of the Shared Private Link Enabled Remote Resource which this Azure Search Private Endpoint should be connected to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_shared_private_link_service#target_resource_id SearchSharedPrivateLinkService#target_resource_id}
+        /// </remarks>
         [JsiiProperty(name: "targetResourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string TargetResourceId
         {
@@ -41,7 +53,7 @@ namespace azurerm.SearchSharedPrivateLinkService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_shared_private_link_service#id SearchSharedPrivateLinkService#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_shared_private_link_service#id SearchSharedPrivateLinkService#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -54,7 +66,10 @@ namespace azurerm.SearchSharedPrivateLinkService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_shared_private_link_service#request_message SearchSharedPrivateLinkService#request_message}.</summary>
+        /// <summary>The request message for requesting approval of the Shared Private Link Enabled Remote Resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_shared_private_link_service#request_message SearchSharedPrivateLinkService#request_message}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "requestMessage", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RequestMessage
@@ -65,7 +80,7 @@ namespace azurerm.SearchSharedPrivateLinkService
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_shared_private_link_service#timeouts SearchSharedPrivateLinkService#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_shared_private_link_service#timeouts SearchSharedPrivateLinkService#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.searchSharedPrivateLinkService.SearchSharedPrivateLinkServiceTimeouts\"}", isOptional: true)]

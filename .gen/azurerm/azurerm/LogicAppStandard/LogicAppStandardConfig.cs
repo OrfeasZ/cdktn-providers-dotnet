@@ -9,7 +9,10 @@ namespace azurerm.LogicAppStandard
     [JsiiByValue(fqn: "azurerm.logicAppStandard.LogicAppStandardConfig")]
     public class LogicAppStandardConfig : azurerm.LogicAppStandard.ILogicAppStandardConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#app_service_plan_id LogicAppStandard#app_service_plan_id}.</summary>
+        /// <summary>The ID of the App Service Plan within which to create this Logic App.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#app_service_plan_id LogicAppStandard#app_service_plan_id}
+        /// </remarks>
         [JsiiProperty(name: "appServicePlanId", typeJson: "{\"primitive\":\"string\"}")]
         public string AppServicePlanId
         {
@@ -17,7 +20,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#location LogicAppStandard#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#location LogicAppStandard#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -25,7 +31,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#name LogicAppStandard#name}.</summary>
+        /// <summary>The name of the Logic App.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#name LogicAppStandard#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#resource_group_name LogicAppStandard#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#resource_group_name LogicAppStandard#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -41,7 +53,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#app_settings LogicAppStandard#app_settings}.</summary>
+        /// <summary>A map of key-value pairs for [App Settings](https://learn.microsoft.com/azure/azure-functions/functions-app-settings) and custom values.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#app_settings LogicAppStandard#app_settings}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "appSettings", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? AppSettings
@@ -50,7 +65,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#bundle_version LogicAppStandard#bundle_version}.</summary>
+        /// <summary>If `use_extension_bundle` is set to `true` this controls the allowed range for bundle versions.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#bundle_version LogicAppStandard#bundle_version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bundleVersion", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? BundleVersion
@@ -61,8 +79,9 @@ namespace azurerm.LogicAppStandard
 
         private object? _clientAffinityEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#client_affinity_enabled LogicAppStandard#client_affinity_enabled}.</summary>
+        /// <summary>Whether the Logic App should send session affinity cookies, which route client requests in the same session to the same instance.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#client_affinity_enabled LogicAppStandard#client_affinity_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -93,7 +112,10 @@ namespace azurerm.LogicAppStandard
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#client_certificate_mode LogicAppStandard#client_certificate_mode}.</summary>
+        /// <summary>The mode of the Logic App's client certificates requirement for incoming requests.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#client_certificate_mode LogicAppStandard#client_certificate_mode}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "clientCertificateMode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ClientCertificateMode
@@ -106,7 +128,7 @@ namespace azurerm.LogicAppStandard
 
         /// <summary>connection_string block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#connection_string LogicAppStandard#connection_string}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#connection_string LogicAppStandard#connection_string}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.LogicAppStandard.ILogicAppStandardConnectionString" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -139,8 +161,9 @@ namespace azurerm.LogicAppStandard
 
         private object? _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#enabled LogicAppStandard#enabled}.</summary>
+        /// <summary>Whether the Logic App is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#enabled LogicAppStandard#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -173,8 +196,9 @@ namespace azurerm.LogicAppStandard
 
         private object? _ftpPublishBasicAuthenticationEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#ftp_publish_basic_authentication_enabled LogicAppStandard#ftp_publish_basic_authentication_enabled}.</summary>
+        /// <summary>Whether the FTP basic authentication publishing profile is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#ftp_publish_basic_authentication_enabled LogicAppStandard#ftp_publish_basic_authentication_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -207,8 +231,9 @@ namespace azurerm.LogicAppStandard
 
         private object? _httpsOnly;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#https_only LogicAppStandard#https_only}.</summary>
+        /// <summary>Whether the Logic App can only be accessed via HTTPS.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#https_only LogicAppStandard#https_only}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -239,7 +264,7 @@ namespace azurerm.LogicAppStandard
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#id LogicAppStandard#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#id LogicAppStandard#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -254,7 +279,7 @@ namespace azurerm.LogicAppStandard
 
         /// <summary>identity block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#identity LogicAppStandard#identity}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#identity LogicAppStandard#identity}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "identity", typeJson: "{\"fqn\":\"azurerm.logicAppStandard.LogicAppStandardIdentity\"}", isOptional: true)]
@@ -264,7 +289,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#key_vault_reference_identity_id LogicAppStandard#key_vault_reference_identity_id}.</summary>
+        /// <summary>The User Assigned Identity ID used for accessing KeyVault secrets.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#key_vault_reference_identity_id LogicAppStandard#key_vault_reference_identity_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "keyVaultReferenceIdentityId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? KeyVaultReferenceIdentityId
@@ -273,7 +301,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#public_network_access LogicAppStandard#public_network_access}.</summary>
+        /// <summary>Whether Public Network Access should be enabled.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#public_network_access LogicAppStandard#public_network_access}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "publicNetworkAccess", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PublicNetworkAccess
@@ -284,8 +315,9 @@ namespace azurerm.LogicAppStandard
 
         private object? _scmPublishBasicAuthenticationEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#scm_publish_basic_authentication_enabled LogicAppStandard#scm_publish_basic_authentication_enabled}.</summary>
+        /// <summary>Whether the default SCM basic authentication publishing profile is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#scm_publish_basic_authentication_enabled LogicAppStandard#scm_publish_basic_authentication_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -318,7 +350,7 @@ namespace azurerm.LogicAppStandard
 
         /// <summary>site_config block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#site_config LogicAppStandard#site_config}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#site_config LogicAppStandard#site_config}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "siteConfig", typeJson: "{\"fqn\":\"azurerm.logicAppStandard.LogicAppStandardSiteConfig\"}", isOptional: true)]
@@ -328,7 +360,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#storage_account_access_key LogicAppStandard#storage_account_access_key}.</summary>
+        /// <summary>The access key which will be used to access the backend Storage Account for the Logic App.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#storage_account_access_key LogicAppStandard#storage_account_access_key}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "storageAccountAccessKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? StorageAccountAccessKey
@@ -337,7 +372,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#storage_account_name LogicAppStandard#storage_account_name}.</summary>
+        /// <summary>The backend Storage Account name which will be used by this Logic App (e.g. for Stateful workflows data).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#storage_account_name LogicAppStandard#storage_account_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "storageAccountName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? StorageAccountName
@@ -346,7 +384,12 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#storage_account_share_name LogicAppStandard#storage_account_share_name}.</summary>
+        /// <summary>The name of the share used by the Logic App, if you want to use a custom name.</summary>
+        /// <remarks>
+        /// This corresponds to the WEBSITE_CONTENTSHARE appsetting, which this resource will create for you. If you don't specify a name, then this resource will generate a dynamic name. This setting is useful if you want to provision a Storage Account and create a share using <c>azurerm_storage_share</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#storage_account_share_name LogicAppStandard#storage_account_share_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "storageAccountShareName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? StorageAccountShareName
@@ -355,7 +398,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#storage_key_vault_secret_id LogicAppStandard#storage_key_vault_secret_id}.</summary>
+        /// <summary>The Key Vault Secret ID, optionally including version, that contains the connection string to the backend Storage Account for the Logic App.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#storage_key_vault_secret_id LogicAppStandard#storage_key_vault_secret_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "storageKeyVaultSecretId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? StorageKeyVaultSecretId
@@ -364,7 +410,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#tags LogicAppStandard#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#tags LogicAppStandard#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -375,7 +424,7 @@ namespace azurerm.LogicAppStandard
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#timeouts LogicAppStandard#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#timeouts LogicAppStandard#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.logicAppStandard.LogicAppStandardTimeouts\"}", isOptional: true)]
@@ -387,8 +436,11 @@ namespace azurerm.LogicAppStandard
 
         private object? _useExtensionBundle;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#use_extension_bundle LogicAppStandard#use_extension_bundle}.</summary>
+        /// <summary>Whether the Logic App should use the bundled extension package.</summary>
         /// <remarks>
+        /// If true, then application settings for <c>AzureFunctionsJobHost__extensionBundle__id</c> and <c>AzureFunctionsJobHost__extensionBundle__version</c> will be created.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#use_extension_bundle LogicAppStandard#use_extension_bundle}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -419,7 +471,10 @@ namespace azurerm.LogicAppStandard
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#version LogicAppStandard#version}.</summary>
+        /// <summary>The runtime version associated with the Logic App.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#version LogicAppStandard#version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "version", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Version
@@ -428,7 +483,10 @@ namespace azurerm.LogicAppStandard
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#virtual_network_subnet_id LogicAppStandard#virtual_network_subnet_id}.</summary>
+        /// <summary>The subnet ID which will be used by this resource for [regional Virtual Network integration](https://learn.microsoft.com/azure/app-service/overview-vnet-integration#regional-virtual-network-integration).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#virtual_network_subnet_id LogicAppStandard#virtual_network_subnet_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "virtualNetworkSubnetId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? VirtualNetworkSubnetId
@@ -439,8 +497,9 @@ namespace azurerm.LogicAppStandard
 
         private object? _vnetContentShareEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_standard#vnet_content_share_enabled LogicAppStandard#vnet_content_share_enabled}.</summary>
+        /// <summary>Whether allow routing traffic between the Logic App and Storage Account content share through a Virtual Network.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_standard#vnet_content_share_enabled LogicAppStandard#vnet_content_share_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

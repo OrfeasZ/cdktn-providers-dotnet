@@ -7,7 +7,10 @@ namespace azurerm.KubernetesCluster
     [JsiiInterface(nativeType: typeof(IKubernetesClusterBootstrapProfile), fullyQualifiedName: "azurerm.kubernetesCluster.KubernetesClusterBootstrapProfile")]
     public interface IKubernetesClusterBootstrapProfile
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#artifact_source KubernetesCluster#artifact_source}.</summary>
+        /// <summary>The artifact source. The source where the artifacts are downloaded from.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#artifact_source KubernetesCluster#artifact_source}
+        /// </remarks>
         [JsiiProperty(name: "artifactSource", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? ArtifactSource
@@ -18,7 +21,10 @@ namespace azurerm.KubernetesCluster
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#container_registry_id KubernetesCluster#container_registry_id}.</summary>
+        /// <summary>The resource ID of Azure Container Registry.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#container_registry_id KubernetesCluster#container_registry_id}
+        /// </remarks>
         [JsiiProperty(name: "containerRegistryId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? ContainerRegistryId
@@ -36,7 +42,10 @@ namespace azurerm.KubernetesCluster
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#artifact_source KubernetesCluster#artifact_source}.</summary>
+            /// <summary>The artifact source. The source where the artifacts are downloaded from.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#artifact_source KubernetesCluster#artifact_source}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "artifactSource", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? ArtifactSource
@@ -44,7 +53,10 @@ namespace azurerm.KubernetesCluster
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#container_registry_id KubernetesCluster#container_registry_id}.</summary>
+            /// <summary>The resource ID of Azure Container Registry.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#container_registry_id KubernetesCluster#container_registry_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "containerRegistryId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? ContainerRegistryId

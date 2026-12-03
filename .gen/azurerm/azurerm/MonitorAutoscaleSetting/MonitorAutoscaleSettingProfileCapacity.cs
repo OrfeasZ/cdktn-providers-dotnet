@@ -9,7 +9,10 @@ namespace azurerm.MonitorAutoscaleSetting
     [JsiiByValue(fqn: "azurerm.monitorAutoscaleSetting.MonitorAutoscaleSettingProfileCapacity")]
     public class MonitorAutoscaleSettingProfileCapacity : azurerm.MonitorAutoscaleSetting.IMonitorAutoscaleSettingProfileCapacity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_autoscale_setting#default MonitorAutoscaleSetting#default}.</summary>
+        /// <summary>The number of instances that are available for scaling if metrics are not available for evaluation.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_autoscale_setting#default MonitorAutoscaleSetting#default}
+        /// </remarks>
         [JsiiProperty(name: "default", typeJson: "{\"primitive\":\"number\"}")]
         public double Default
         {
@@ -17,7 +20,10 @@ namespace azurerm.MonitorAutoscaleSetting
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_autoscale_setting#maximum MonitorAutoscaleSetting#maximum}.</summary>
+        /// <summary>The maximum number of instances for this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_autoscale_setting#maximum MonitorAutoscaleSetting#maximum}
+        /// </remarks>
         [JsiiProperty(name: "maximum", typeJson: "{\"primitive\":\"number\"}")]
         public double Maximum
         {
@@ -25,7 +31,10 @@ namespace azurerm.MonitorAutoscaleSetting
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_autoscale_setting#minimum MonitorAutoscaleSetting#minimum}.</summary>
+        /// <summary>The minimum number of instances for this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_autoscale_setting#minimum MonitorAutoscaleSetting#minimum}
+        /// </remarks>
         [JsiiProperty(name: "minimum", typeJson: "{\"primitive\":\"number\"}")]
         public double Minimum
         {

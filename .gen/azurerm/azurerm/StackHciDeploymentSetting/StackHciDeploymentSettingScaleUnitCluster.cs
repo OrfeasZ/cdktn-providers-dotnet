@@ -9,7 +9,10 @@ namespace azurerm.StackHciDeploymentSetting
     [JsiiByValue(fqn: "azurerm.stackHciDeploymentSetting.StackHciDeploymentSettingScaleUnitCluster")]
     public class StackHciDeploymentSettingScaleUnitCluster : azurerm.StackHciDeploymentSetting.IStackHciDeploymentSettingScaleUnitCluster
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stack_hci_deployment_setting#azure_service_endpoint StackHciDeploymentSetting#azure_service_endpoint}.</summary>
+        /// <summary>The Azure blob service endpoint, for example, `core.windows.net`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stack_hci_deployment_setting#azure_service_endpoint StackHciDeploymentSetting#azure_service_endpoint}
+        /// </remarks>
         [JsiiProperty(name: "azureServiceEndpoint", typeJson: "{\"primitive\":\"string\"}")]
         public string AzureServiceEndpoint
         {
@@ -17,7 +20,10 @@ namespace azurerm.StackHciDeploymentSetting
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stack_hci_deployment_setting#cloud_account_name StackHciDeploymentSetting#cloud_account_name}.</summary>
+        /// <summary>The Azure Storage Account name of the cloud witness for the Azure Stack HCI cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stack_hci_deployment_setting#cloud_account_name StackHciDeploymentSetting#cloud_account_name}
+        /// </remarks>
         [JsiiProperty(name: "cloudAccountName", typeJson: "{\"primitive\":\"string\"}")]
         public string CloudAccountName
         {
@@ -25,7 +31,10 @@ namespace azurerm.StackHciDeploymentSetting
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stack_hci_deployment_setting#name StackHciDeploymentSetting#name}.</summary>
+        /// <summary>The name of the cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stack_hci_deployment_setting#name StackHciDeploymentSetting#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.StackHciDeploymentSetting
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stack_hci_deployment_setting#witness_path StackHciDeploymentSetting#witness_path}.</summary>
+        /// <summary>The fileshare path of the local witness for the Azure Stack HCI cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stack_hci_deployment_setting#witness_path StackHciDeploymentSetting#witness_path}
+        /// </remarks>
         [JsiiProperty(name: "witnessPath", typeJson: "{\"primitive\":\"string\"}")]
         public string WitnessPath
         {
@@ -41,7 +53,10 @@ namespace azurerm.StackHciDeploymentSetting
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stack_hci_deployment_setting#witness_type StackHciDeploymentSetting#witness_type}.</summary>
+        /// <summary>The type of the witness.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stack_hci_deployment_setting#witness_type StackHciDeploymentSetting#witness_type}
+        /// </remarks>
         [JsiiProperty(name: "witnessType", typeJson: "{\"primitive\":\"string\"}")]
         public string WitnessType
         {

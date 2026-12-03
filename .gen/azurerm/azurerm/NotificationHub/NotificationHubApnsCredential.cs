@@ -9,7 +9,10 @@ namespace azurerm.NotificationHub
     [JsiiByValue(fqn: "azurerm.notificationHub.NotificationHubApnsCredential")]
     public class NotificationHubApnsCredential : azurerm.NotificationHub.INotificationHubApnsCredential
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/notification_hub#application_mode NotificationHub#application_mode}.</summary>
+        /// <summary>The Application Mode which defines which server the APNS Messages should be sent to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/notification_hub#application_mode NotificationHub#application_mode}
+        /// </remarks>
         [JsiiProperty(name: "applicationMode", typeJson: "{\"primitive\":\"string\"}")]
         public string ApplicationMode
         {
@@ -17,7 +20,10 @@ namespace azurerm.NotificationHub
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/notification_hub#bundle_id NotificationHub#bundle_id}.</summary>
+        /// <summary>The Bundle ID of the iOS/macOS application to send push notifications for, such as `com.hashicorp.example`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/notification_hub#bundle_id NotificationHub#bundle_id}
+        /// </remarks>
         [JsiiProperty(name: "bundleId", typeJson: "{\"primitive\":\"string\"}")]
         public string BundleId
         {
@@ -25,7 +31,10 @@ namespace azurerm.NotificationHub
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/notification_hub#key_id NotificationHub#key_id}.</summary>
+        /// <summary>The Apple Push Notifications Service (APNS) Key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/notification_hub#key_id NotificationHub#key_id}
+        /// </remarks>
         [JsiiProperty(name: "keyId", typeJson: "{\"primitive\":\"string\"}")]
         public string KeyId
         {
@@ -33,7 +42,10 @@ namespace azurerm.NotificationHub
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/notification_hub#team_id NotificationHub#team_id}.</summary>
+        /// <summary>The ID of the team the Token belongs to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/notification_hub#team_id NotificationHub#team_id}
+        /// </remarks>
         [JsiiProperty(name: "teamId", typeJson: "{\"primitive\":\"string\"}")]
         public string TeamId
         {
@@ -41,7 +53,12 @@ namespace azurerm.NotificationHub
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/notification_hub#token NotificationHub#token}.</summary>
+        /// <summary>The Push Token associated with the Apple Developer Account.</summary>
+        /// <remarks>
+        /// This is the contents of the <c>key</c> downloaded from <a href="https://developer.apple.com/account/ios/authkey/">the Apple Developer Portal</a> between the <c>-----BEGIN PRIVATE KEY-----</c> and <c>-----END PRIVATE KEY-----</c> blocks.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/notification_hub#token NotificationHub#token}
+        /// </remarks>
         [JsiiProperty(name: "token", typeJson: "{\"primitive\":\"string\"}")]
         public string Token
         {

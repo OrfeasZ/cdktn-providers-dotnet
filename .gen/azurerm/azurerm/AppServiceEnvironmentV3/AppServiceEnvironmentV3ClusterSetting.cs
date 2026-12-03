@@ -9,7 +9,10 @@ namespace azurerm.AppServiceEnvironmentV3
     [JsiiByValue(fqn: "azurerm.appServiceEnvironmentV3.AppServiceEnvironmentV3ClusterSetting")]
     public class AppServiceEnvironmentV3ClusterSetting : azurerm.AppServiceEnvironmentV3.IAppServiceEnvironmentV3ClusterSetting
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_environment_v3#name AppServiceEnvironmentV3#name}.</summary>
+        /// <summary>The name of the Cluster Setting.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_environment_v3#name AppServiceEnvironmentV3#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.AppServiceEnvironmentV3
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_environment_v3#value AppServiceEnvironmentV3#value}.</summary>
+        /// <summary>The value for the Cluster Setting.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_environment_v3#value AppServiceEnvironmentV3#value}
+        /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
         public string Value
         {

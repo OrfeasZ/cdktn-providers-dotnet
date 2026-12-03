@@ -9,7 +9,10 @@ namespace azurerm.ExtendedLocationCustomLocation
     [JsiiByValue(fqn: "azurerm.extendedLocationCustomLocation.ExtendedLocationCustomLocationConfig")]
     public class ExtendedLocationCustomLocationConfig : azurerm.ExtendedLocationCustomLocation.IExtendedLocationCustomLocationConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#cluster_extension_ids ExtendedLocationCustomLocation#cluster_extension_ids}.</summary>
+        /// <summary>The list of Cluster Extension IDs.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#cluster_extension_ids ExtendedLocationCustomLocation#cluster_extension_ids}
+        /// </remarks>
         [JsiiProperty(name: "clusterExtensionIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] ClusterExtensionIds
         {
@@ -17,7 +20,10 @@ namespace azurerm.ExtendedLocationCustomLocation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#host_resource_id ExtendedLocationCustomLocation#host_resource_id}.</summary>
+        /// <summary>The host resource ID.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#host_resource_id ExtendedLocationCustomLocation#host_resource_id}
+        /// </remarks>
         [JsiiProperty(name: "hostResourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string HostResourceId
         {
@@ -25,7 +31,10 @@ namespace azurerm.ExtendedLocationCustomLocation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#location ExtendedLocationCustomLocation#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#location ExtendedLocationCustomLocation#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -33,7 +42,10 @@ namespace azurerm.ExtendedLocationCustomLocation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#name ExtendedLocationCustomLocation#name}.</summary>
+        /// <summary>The name which should be used for this Custom Location.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#name ExtendedLocationCustomLocation#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -41,7 +53,10 @@ namespace azurerm.ExtendedLocationCustomLocation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#namespace ExtendedLocationCustomLocation#namespace}.</summary>
+        /// <summary>The namespace of the Custom Location.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#namespace ExtendedLocationCustomLocation#namespace}
+        /// </remarks>
         [JsiiProperty(name: "namespace", typeJson: "{\"primitive\":\"string\"}")]
         public string Namespace
         {
@@ -49,7 +64,10 @@ namespace azurerm.ExtendedLocationCustomLocation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#resource_group_name ExtendedLocationCustomLocation#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#resource_group_name ExtendedLocationCustomLocation#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -59,7 +77,7 @@ namespace azurerm.ExtendedLocationCustomLocation
 
         /// <summary>authentication block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#authentication ExtendedLocationCustomLocation#authentication}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#authentication ExtendedLocationCustomLocation#authentication}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "authentication", typeJson: "{\"fqn\":\"azurerm.extendedLocationCustomLocation.ExtendedLocationCustomLocationAuthentication\"}", isOptional: true)]
@@ -69,7 +87,10 @@ namespace azurerm.ExtendedLocationCustomLocation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#display_name ExtendedLocationCustomLocation#display_name}.</summary>
+        /// <summary>The display name of the Custom Location.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#display_name ExtendedLocationCustomLocation#display_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? DisplayName
@@ -78,7 +99,10 @@ namespace azurerm.ExtendedLocationCustomLocation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#host_type ExtendedLocationCustomLocation#host_type}.</summary>
+        /// <summary>The host type of the Custom Location.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#host_type ExtendedLocationCustomLocation#host_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "hostType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? HostType
@@ -87,7 +111,7 @@ namespace azurerm.ExtendedLocationCustomLocation
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#id ExtendedLocationCustomLocation#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#id ExtendedLocationCustomLocation#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -102,7 +126,7 @@ namespace azurerm.ExtendedLocationCustomLocation
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/extended_location_custom_location#timeouts ExtendedLocationCustomLocation#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/extended_location_custom_location#timeouts ExtendedLocationCustomLocation#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.extendedLocationCustomLocation.ExtendedLocationCustomLocationTimeouts\"}", isOptional: true)]

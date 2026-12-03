@@ -9,7 +9,10 @@ namespace azurerm.StorageMoverAgent
     [JsiiByValue(fqn: "azurerm.storageMoverAgent.StorageMoverAgentConfig")]
     public class StorageMoverAgentConfig : azurerm.StorageMoverAgent.IStorageMoverAgentConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_agent#arc_virtual_machine_id StorageMoverAgent#arc_virtual_machine_id}.</summary>
+        /// <summary>The fully qualified ID of the Hybrid Compute resource for the Storage Mover Agent.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_agent#arc_virtual_machine_id StorageMoverAgent#arc_virtual_machine_id}
+        /// </remarks>
         [JsiiProperty(name: "arcVirtualMachineId", typeJson: "{\"primitive\":\"string\"}")]
         public string ArcVirtualMachineId
         {
@@ -17,7 +20,10 @@ namespace azurerm.StorageMoverAgent
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_agent#arc_virtual_machine_uuid StorageMoverAgent#arc_virtual_machine_uuid}.</summary>
+        /// <summary>The Hybrid Compute resource's unique SMBIOS ID.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_agent#arc_virtual_machine_uuid StorageMoverAgent#arc_virtual_machine_uuid}
+        /// </remarks>
         [JsiiProperty(name: "arcVirtualMachineUuid", typeJson: "{\"primitive\":\"string\"}")]
         public string ArcVirtualMachineUuid
         {
@@ -25,7 +31,10 @@ namespace azurerm.StorageMoverAgent
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_agent#name StorageMoverAgent#name}.</summary>
+        /// <summary>The name which should be used for this Storage Mover Agent.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_agent#name StorageMoverAgent#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.StorageMoverAgent
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_agent#storage_mover_id StorageMoverAgent#storage_mover_id}.</summary>
+        /// <summary>The ID of the Storage Mover that this Agent should be connected to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_agent#storage_mover_id StorageMoverAgent#storage_mover_id}
+        /// </remarks>
         [JsiiProperty(name: "storageMoverId", typeJson: "{\"primitive\":\"string\"}")]
         public string StorageMoverId
         {
@@ -41,7 +53,10 @@ namespace azurerm.StorageMoverAgent
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_agent#description StorageMoverAgent#description}.</summary>
+        /// <summary>A description for this Storage Mover Agent.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_agent#description StorageMoverAgent#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -50,7 +65,7 @@ namespace azurerm.StorageMoverAgent
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_agent#id StorageMoverAgent#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_agent#id StorageMoverAgent#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -65,7 +80,7 @@ namespace azurerm.StorageMoverAgent
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_agent#timeouts StorageMoverAgent#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_agent#timeouts StorageMoverAgent#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.storageMoverAgent.StorageMoverAgentTimeouts\"}", isOptional: true)]

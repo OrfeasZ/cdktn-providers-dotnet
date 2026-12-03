@@ -7,7 +7,10 @@ namespace azurerm.ContainerRegistryTokenPassword
     [JsiiInterface(nativeType: typeof(IContainerRegistryTokenPasswordPassword1), fullyQualifiedName: "azurerm.containerRegistryTokenPassword.ContainerRegistryTokenPasswordPassword1")]
     public interface IContainerRegistryTokenPasswordPassword1
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_token_password#expiry ContainerRegistryTokenPassword#expiry}.</summary>
+        /// <summary>The expiration date of the password in RFC3339 format. If not specified, the password never expires.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_token_password#expiry ContainerRegistryTokenPassword#expiry}
+        /// </remarks>
         [JsiiProperty(name: "expiry", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Expiry
@@ -25,7 +28,10 @@ namespace azurerm.ContainerRegistryTokenPassword
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_token_password#expiry ContainerRegistryTokenPassword#expiry}.</summary>
+            /// <summary>The expiration date of the password in RFC3339 format. If not specified, the password never expires.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_token_password#expiry ContainerRegistryTokenPassword#expiry}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "expiry", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Expiry

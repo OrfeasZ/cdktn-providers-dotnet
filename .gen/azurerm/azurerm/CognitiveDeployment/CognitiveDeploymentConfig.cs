@@ -9,7 +9,10 @@ namespace azurerm.CognitiveDeployment
     [JsiiByValue(fqn: "azurerm.cognitiveDeployment.CognitiveDeploymentConfig")]
     public class CognitiveDeploymentConfig : azurerm.CognitiveDeployment.ICognitiveDeploymentConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#cognitive_account_id CognitiveDeployment#cognitive_account_id}.</summary>
+        /// <summary>The ID of the Cognitive Services Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#cognitive_account_id CognitiveDeployment#cognitive_account_id}
+        /// </remarks>
         [JsiiProperty(name: "cognitiveAccountId", typeJson: "{\"primitive\":\"string\"}")]
         public string CognitiveAccountId
         {
@@ -19,7 +22,7 @@ namespace azurerm.CognitiveDeployment
 
         /// <summary>model block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#model CognitiveDeployment#model}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#model CognitiveDeployment#model}
         /// </remarks>
         [JsiiProperty(name: "model", typeJson: "{\"fqn\":\"azurerm.cognitiveDeployment.CognitiveDeploymentModel\"}")]
         public azurerm.CognitiveDeployment.ICognitiveDeploymentModel Model
@@ -28,7 +31,10 @@ namespace azurerm.CognitiveDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#name CognitiveDeployment#name}.</summary>
+        /// <summary>The name of the Cognitive Services Account Deployment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#name CognitiveDeployment#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -38,7 +44,7 @@ namespace azurerm.CognitiveDeployment
 
         /// <summary>sku block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#sku CognitiveDeployment#sku}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#sku CognitiveDeployment#sku}
         /// </remarks>
         [JsiiProperty(name: "sku", typeJson: "{\"fqn\":\"azurerm.cognitiveDeployment.CognitiveDeploymentSku\"}")]
         public azurerm.CognitiveDeployment.ICognitiveDeploymentSku Sku
@@ -49,8 +55,9 @@ namespace azurerm.CognitiveDeployment
 
         private object? _dynamicThrottlingEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#dynamic_throttling_enabled CognitiveDeployment#dynamic_throttling_enabled}.</summary>
+        /// <summary>Whether dynamic throttling is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#dynamic_throttling_enabled CognitiveDeployment#dynamic_throttling_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -81,7 +88,7 @@ namespace azurerm.CognitiveDeployment
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#id CognitiveDeployment#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#id CognitiveDeployment#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -94,7 +101,10 @@ namespace azurerm.CognitiveDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#rai_policy_name CognitiveDeployment#rai_policy_name}.</summary>
+        /// <summary>The name of RAI policy.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#rai_policy_name CognitiveDeployment#rai_policy_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "raiPolicyName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RaiPolicyName
@@ -103,7 +113,10 @@ namespace azurerm.CognitiveDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#spillover_deployment_name CognitiveDeployment#spillover_deployment_name}.</summary>
+        /// <summary>The name of the deployment that should serve requests when this deployment would have otherwise been throttled due to reaching its throughput limit.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#spillover_deployment_name CognitiveDeployment#spillover_deployment_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "spilloverDeploymentName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SpilloverDeploymentName
@@ -114,7 +127,7 @@ namespace azurerm.CognitiveDeployment
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#timeouts CognitiveDeployment#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#timeouts CognitiveDeployment#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.cognitiveDeployment.CognitiveDeploymentTimeouts\"}", isOptional: true)]
@@ -124,7 +137,10 @@ namespace azurerm.CognitiveDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#version_upgrade_option CognitiveDeployment#version_upgrade_option}.</summary>
+        /// <summary>Deployment model version upgrade option.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#version_upgrade_option CognitiveDeployment#version_upgrade_option}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "versionUpgradeOption", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? VersionUpgradeOption

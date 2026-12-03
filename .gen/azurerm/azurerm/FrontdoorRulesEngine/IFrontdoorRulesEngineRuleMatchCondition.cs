@@ -7,15 +7,19 @@ namespace azurerm.FrontdoorRulesEngine
     [JsiiInterface(nativeType: typeof(IFrontdoorRulesEngineRuleMatchCondition), fullyQualifiedName: "azurerm.frontdoorRulesEngine.FrontdoorRulesEngineRuleMatchCondition")]
     public interface IFrontdoorRulesEngineRuleMatchCondition
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#operator FrontdoorRulesEngine#operator}.</summary>
+        /// <summary>The condition operator.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#operator FrontdoorRulesEngine#operator}
+        /// </remarks>
         [JsiiProperty(name: "operator", typeJson: "{\"primitive\":\"string\"}")]
         string Operator
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#negate_condition FrontdoorRulesEngine#negate_condition}.</summary>
+        /// <summary>Whether to negate the condition.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#negate_condition FrontdoorRulesEngine#negate_condition}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "negateCondition", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -28,7 +32,12 @@ namespace azurerm.FrontdoorRulesEngine
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#selector FrontdoorRulesEngine#selector}.</summary>
+        /// <summary>Match against a specific key when `variable` is set to `PostArgs` or `RequestHeader`.</summary>
+        /// <remarks>
+        /// It cannot be used with <c>QueryString</c> and <c>RequestMethod</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#selector FrontdoorRulesEngine#selector}
+        /// </remarks>
         [JsiiProperty(name: "selector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Selector
@@ -39,7 +48,10 @@ namespace azurerm.FrontdoorRulesEngine
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#transform FrontdoorRulesEngine#transform}.</summary>
+        /// <summary>The condition transform.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#transform FrontdoorRulesEngine#transform}
+        /// </remarks>
         [JsiiProperty(name: "transform", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string[]? Transform
@@ -50,7 +62,10 @@ namespace azurerm.FrontdoorRulesEngine
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#value FrontdoorRulesEngine#value}.</summary>
+        /// <summary>A list of values.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#value FrontdoorRulesEngine#value}
+        /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string[]? Value
@@ -61,7 +76,10 @@ namespace azurerm.FrontdoorRulesEngine
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#variable FrontdoorRulesEngine#variable}.</summary>
+        /// <summary>The condition variable.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#variable FrontdoorRulesEngine#variable}
+        /// </remarks>
         [JsiiProperty(name: "variable", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Variable
@@ -79,15 +97,19 @@ namespace azurerm.FrontdoorRulesEngine
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#operator FrontdoorRulesEngine#operator}.</summary>
+            /// <summary>The condition operator.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#operator FrontdoorRulesEngine#operator}
+            /// </remarks>
             [JsiiProperty(name: "operator", typeJson: "{\"primitive\":\"string\"}")]
             public string Operator
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#negate_condition FrontdoorRulesEngine#negate_condition}.</summary>
+            /// <summary>Whether to negate the condition.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#negate_condition FrontdoorRulesEngine#negate_condition}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]
@@ -97,7 +119,12 @@ namespace azurerm.FrontdoorRulesEngine
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#selector FrontdoorRulesEngine#selector}.</summary>
+            /// <summary>Match against a specific key when `variable` is set to `PostArgs` or `RequestHeader`.</summary>
+            /// <remarks>
+            /// It cannot be used with <c>QueryString</c> and <c>RequestMethod</c>.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#selector FrontdoorRulesEngine#selector}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "selector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Selector
@@ -105,7 +132,10 @@ namespace azurerm.FrontdoorRulesEngine
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#transform FrontdoorRulesEngine#transform}.</summary>
+            /// <summary>The condition transform.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#transform FrontdoorRulesEngine#transform}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "transform", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
             public string[]? Transform
@@ -113,7 +143,10 @@ namespace azurerm.FrontdoorRulesEngine
                 get => GetInstanceProperty<string[]?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#value FrontdoorRulesEngine#value}.</summary>
+            /// <summary>A list of values.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#value FrontdoorRulesEngine#value}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "value", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
             public string[]? Value
@@ -121,7 +154,10 @@ namespace azurerm.FrontdoorRulesEngine
                 get => GetInstanceProperty<string[]?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/frontdoor_rules_engine#variable FrontdoorRulesEngine#variable}.</summary>
+            /// <summary>The condition variable.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/frontdoor_rules_engine#variable FrontdoorRulesEngine#variable}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "variable", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Variable

@@ -9,7 +9,10 @@ namespace azurerm.NewRelicMonitor
     [JsiiByValue(fqn: "azurerm.newRelicMonitor.NewRelicMonitorIdentity")]
     public class NewRelicMonitorIdentity : azurerm.NewRelicMonitor.INewRelicMonitorIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#type NewRelicMonitor#type}.</summary>
+        /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#type NewRelicMonitor#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {

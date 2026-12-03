@@ -9,7 +9,10 @@ namespace azurerm.EventgridSystemTopic
     [JsiiByValue(fqn: "azurerm.eventgridSystemTopic.EventgridSystemTopicConfig")]
     public class EventgridSystemTopicConfig : azurerm.EventgridSystemTopic.IEventgridSystemTopicConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#location EventgridSystemTopic#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#location EventgridSystemTopic#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -17,7 +20,10 @@ namespace azurerm.EventgridSystemTopic
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#name EventgridSystemTopic#name}.</summary>
+        /// <summary>The name which should be used for this Event Grid System Topic.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#name EventgridSystemTopic#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.EventgridSystemTopic
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#resource_group_name EventgridSystemTopic#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#resource_group_name EventgridSystemTopic#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -33,7 +42,10 @@ namespace azurerm.EventgridSystemTopic
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#source_resource_id EventgridSystemTopic#source_resource_id}.</summary>
+        /// <summary>The ID of the Event Grid System Topic ARM Source.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#source_resource_id EventgridSystemTopic#source_resource_id}
+        /// </remarks>
         [JsiiProperty(name: "sourceResourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string SourceResourceId
         {
@@ -41,7 +53,12 @@ namespace azurerm.EventgridSystemTopic
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#topic_type EventgridSystemTopic#topic_type}.</summary>
+        /// <summary>The Topic Type of the Event Grid System Topic.</summary>
+        /// <remarks>
+        /// The topic type is validated by Azure and there may be additional topic types beyond the following: <c>Microsoft.AppConfiguration.ConfigurationStores</c>, <c>Microsoft.Communication.CommunicationServices</c>, <c>Microsoft.ContainerRegistry.Registries</c>, <c>Microsoft.Devices.IoTHubs</c>, <c>Microsoft.EventGrid.Domains</c>, <c>Microsoft.EventGrid.Topics</c>, <c>Microsoft.Eventhub.Namespaces</c>, <c>Microsoft.KeyVault.vaults</c>, <c>Microsoft.MachineLearningServices.Workspaces</c>, <c>Microsoft.Maps.Accounts</c>, <c>Microsoft.Media.MediaServices</c>, <c>Microsoft.Resources.ResourceGroups</c>, <c>Microsoft.Resources.Subscriptions</c>, <c>Microsoft.ServiceBus.Namespaces</c>, <c>Microsoft.SignalRService.SignalR</c>, <c>Microsoft.Storage.StorageAccounts</c>, <c>Microsoft.Web.ServerFarms</c> and <c>Microsoft.Web.Sites</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#topic_type EventgridSystemTopic#topic_type}
+        /// </remarks>
         [JsiiProperty(name: "topicType", typeJson: "{\"primitive\":\"string\"}")]
         public string TopicType
         {
@@ -49,7 +66,7 @@ namespace azurerm.EventgridSystemTopic
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#id EventgridSystemTopic#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#id EventgridSystemTopic#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -64,7 +81,7 @@ namespace azurerm.EventgridSystemTopic
 
         /// <summary>identity block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#identity EventgridSystemTopic#identity}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#identity EventgridSystemTopic#identity}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "identity", typeJson: "{\"fqn\":\"azurerm.eventgridSystemTopic.EventgridSystemTopicIdentity\"}", isOptional: true)]
@@ -74,7 +91,10 @@ namespace azurerm.EventgridSystemTopic
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#tags EventgridSystemTopic#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#tags EventgridSystemTopic#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -85,7 +105,7 @@ namespace azurerm.EventgridSystemTopic
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/eventgrid_system_topic#timeouts EventgridSystemTopic#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/eventgrid_system_topic#timeouts EventgridSystemTopic#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.eventgridSystemTopic.EventgridSystemTopicTimeouts\"}", isOptional: true)]

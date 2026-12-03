@@ -7,14 +7,20 @@ namespace azurerm.KustoCluster
     [JsiiInterface(nativeType: typeof(IKustoClusterOptimizedAutoScale), fullyQualifiedName: "azurerm.kustoCluster.KustoClusterOptimizedAutoScale")]
     public interface IKustoClusterOptimizedAutoScale
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_cluster#maximum_instances KustoCluster#maximum_instances}.</summary>
+        /// <summary>The maximum number of allowed instances.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_cluster#maximum_instances KustoCluster#maximum_instances}
+        /// </remarks>
         [JsiiProperty(name: "maximumInstances", typeJson: "{\"primitive\":\"number\"}")]
         double MaximumInstances
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_cluster#minimum_instances KustoCluster#minimum_instances}.</summary>
+        /// <summary>The minimum number of allowed instances.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_cluster#minimum_instances KustoCluster#minimum_instances}
+        /// </remarks>
         [JsiiProperty(name: "minimumInstances", typeJson: "{\"primitive\":\"number\"}")]
         double MinimumInstances
         {
@@ -28,14 +34,20 @@ namespace azurerm.KustoCluster
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_cluster#maximum_instances KustoCluster#maximum_instances}.</summary>
+            /// <summary>The maximum number of allowed instances.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_cluster#maximum_instances KustoCluster#maximum_instances}
+            /// </remarks>
             [JsiiProperty(name: "maximumInstances", typeJson: "{\"primitive\":\"number\"}")]
             public double MaximumInstances
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_cluster#minimum_instances KustoCluster#minimum_instances}.</summary>
+            /// <summary>The minimum number of allowed instances.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_cluster#minimum_instances KustoCluster#minimum_instances}
+            /// </remarks>
             [JsiiProperty(name: "minimumInstances", typeJson: "{\"primitive\":\"number\"}")]
             public double MinimumInstances
             {

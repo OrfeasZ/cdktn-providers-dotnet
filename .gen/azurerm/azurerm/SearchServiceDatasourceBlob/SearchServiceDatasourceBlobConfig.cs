@@ -9,7 +9,10 @@ namespace azurerm.SearchServiceDatasourceBlob
     [JsiiByValue(fqn: "azurerm.searchServiceDatasourceBlob.SearchServiceDatasourceBlobConfig")]
     public class SearchServiceDatasourceBlobConfig : azurerm.SearchServiceDatasourceBlob.ISearchServiceDatasourceBlobConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#connection_string_wo SearchServiceDatasourceBlob#connection_string_wo}.</summary>
+        /// <summary>The connection string to the Azure Blob Storage Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#connection_string_wo SearchServiceDatasourceBlob#connection_string_wo}
+        /// </remarks>
         [JsiiProperty(name: "connectionStringWo", typeJson: "{\"primitive\":\"string\"}")]
         public string ConnectionStringWo
         {
@@ -17,7 +20,10 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#connection_string_wo_version SearchServiceDatasourceBlob#connection_string_wo_version}.</summary>
+        /// <summary>An integer value used to trigger an update for `connection_string_wo`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#connection_string_wo_version SearchServiceDatasourceBlob#connection_string_wo_version}
+        /// </remarks>
         [JsiiProperty(name: "connectionStringWoVersion", typeJson: "{\"primitive\":\"number\"}")]
         public double ConnectionStringWoVersion
         {
@@ -25,7 +31,10 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#container_name SearchServiceDatasourceBlob#container_name}.</summary>
+        /// <summary>The name of the Azure Blob Storage Container from which to read data.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#container_name SearchServiceDatasourceBlob#container_name}
+        /// </remarks>
         [JsiiProperty(name: "containerName", typeJson: "{\"primitive\":\"string\"}")]
         public string ContainerName
         {
@@ -33,7 +42,10 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#name SearchServiceDatasourceBlob#name}.</summary>
+        /// <summary>The name of the Search Service Blob Data Source.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#name SearchServiceDatasourceBlob#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -41,7 +53,10 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#search_service_endpoint SearchServiceDatasourceBlob#search_service_endpoint}.</summary>
+        /// <summary>The endpoint of the Search Service in which this Blob Data Source should be created.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#search_service_endpoint SearchServiceDatasourceBlob#search_service_endpoint}
+        /// </remarks>
         [JsiiProperty(name: "searchServiceEndpoint", typeJson: "{\"primitive\":\"string\"}")]
         public string SearchServiceEndpoint
         {
@@ -49,7 +64,10 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#container_query SearchServiceDatasourceBlob#container_query}.</summary>
+        /// <summary>A query string that filters the set of blobs in the container.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#container_query SearchServiceDatasourceBlob#container_query}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "containerQuery", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContainerQuery
@@ -58,7 +76,10 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#description SearchServiceDatasourceBlob#description}.</summary>
+        /// <summary>A description for this Search Service Blob Data Source.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#description SearchServiceDatasourceBlob#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -69,7 +90,7 @@ namespace azurerm.SearchServiceDatasourceBlob
 
         /// <summary>encryption_key block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#encryption_key SearchServiceDatasourceBlob#encryption_key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#encryption_key SearchServiceDatasourceBlob#encryption_key}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "encryptionKey", typeJson: "{\"fqn\":\"azurerm.searchServiceDatasourceBlob.SearchServiceDatasourceBlobEncryptionKey\"}", isOptional: true)]
@@ -79,7 +100,7 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#id SearchServiceDatasourceBlob#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#id SearchServiceDatasourceBlob#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -92,7 +113,10 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#soft_delete_column_name SearchServiceDatasourceBlob#soft_delete_column_name}.</summary>
+        /// <summary>The name of the column that indicates soft deletion of a blob.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#soft_delete_column_name SearchServiceDatasourceBlob#soft_delete_column_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "softDeleteColumnName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SoftDeleteColumnName
@@ -101,7 +125,10 @@ namespace azurerm.SearchServiceDatasourceBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#soft_delete_marker_value SearchServiceDatasourceBlob#soft_delete_marker_value}.</summary>
+        /// <summary>The value in the `soft_delete_column_name` column that indicates a soft-deleted blob.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#soft_delete_marker_value SearchServiceDatasourceBlob#soft_delete_marker_value}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "softDeleteMarkerValue", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SoftDeleteMarkerValue
@@ -112,7 +139,7 @@ namespace azurerm.SearchServiceDatasourceBlob
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/search_service_datasource_blob#timeouts SearchServiceDatasourceBlob#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/search_service_datasource_blob#timeouts SearchServiceDatasourceBlob#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.searchServiceDatasourceBlob.SearchServiceDatasourceBlobTimeouts\"}", isOptional: true)]

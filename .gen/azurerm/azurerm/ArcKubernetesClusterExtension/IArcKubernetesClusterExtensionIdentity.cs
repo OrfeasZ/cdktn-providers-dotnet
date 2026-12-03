@@ -7,7 +7,10 @@ namespace azurerm.ArcKubernetesClusterExtension
     [JsiiInterface(nativeType: typeof(IArcKubernetesClusterExtensionIdentity), fullyQualifiedName: "azurerm.arcKubernetesClusterExtension.ArcKubernetesClusterExtensionIdentity")]
     public interface IArcKubernetesClusterExtensionIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_kubernetes_cluster_extension#type ArcKubernetesClusterExtension#type}.</summary>
+        /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_kubernetes_cluster_extension#type ArcKubernetesClusterExtension#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
         {
@@ -21,7 +24,10 @@ namespace azurerm.ArcKubernetesClusterExtension
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_kubernetes_cluster_extension#type ArcKubernetesClusterExtension#type}.</summary>
+            /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_kubernetes_cluster_extension#type ArcKubernetesClusterExtension#type}
+            /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
             {

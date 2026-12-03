@@ -9,7 +9,10 @@ namespace azurerm.LogicAppIntegrationAccountPartner
     [JsiiByValue(fqn: "azurerm.logicAppIntegrationAccountPartner.LogicAppIntegrationAccountPartnerBusinessIdentity")]
     public class LogicAppIntegrationAccountPartnerBusinessIdentity : azurerm.LogicAppIntegrationAccountPartner.ILogicAppIntegrationAccountPartnerBusinessIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_integration_account_partner#qualifier LogicAppIntegrationAccountPartner#qualifier}.</summary>
+        /// <summary>The authenticating body that provides unique business identities to organizations.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_integration_account_partner#qualifier LogicAppIntegrationAccountPartner#qualifier}
+        /// </remarks>
         [JsiiProperty(name: "qualifier", typeJson: "{\"primitive\":\"string\"}")]
         public string Qualifier
         {
@@ -17,7 +20,10 @@ namespace azurerm.LogicAppIntegrationAccountPartner
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_integration_account_partner#value LogicAppIntegrationAccountPartner#value}.</summary>
+        /// <summary>The value that identifies the documents that your Logic Apps receive.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_integration_account_partner#value LogicAppIntegrationAccountPartner#value}
+        /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
         public string Value
         {

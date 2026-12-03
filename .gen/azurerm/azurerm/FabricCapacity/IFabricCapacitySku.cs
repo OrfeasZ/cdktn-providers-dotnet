@@ -7,14 +7,20 @@ namespace azurerm.FabricCapacity
     [JsiiInterface(nativeType: typeof(IFabricCapacitySku), fullyQualifiedName: "azurerm.fabricCapacity.FabricCapacitySku")]
     public interface IFabricCapacitySku
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/fabric_capacity#name FabricCapacity#name}.</summary>
+        /// <summary>The name of the SKU to use for the Fabric Capacity.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#name FabricCapacity#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/fabric_capacity#tier FabricCapacity#tier}.</summary>
+        /// <summary>The tier of the SKU to use for the Fabric Capacity.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#tier FabricCapacity#tier}
+        /// </remarks>
         [JsiiProperty(name: "tier", typeJson: "{\"primitive\":\"string\"}")]
         string Tier
         {
@@ -28,14 +34,20 @@ namespace azurerm.FabricCapacity
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/fabric_capacity#name FabricCapacity#name}.</summary>
+            /// <summary>The name of the SKU to use for the Fabric Capacity.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#name FabricCapacity#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/fabric_capacity#tier FabricCapacity#tier}.</summary>
+            /// <summary>The tier of the SKU to use for the Fabric Capacity.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/fabric_capacity#tier FabricCapacity#tier}
+            /// </remarks>
             [JsiiProperty(name: "tier", typeJson: "{\"primitive\":\"string\"}")]
             public string Tier
             {

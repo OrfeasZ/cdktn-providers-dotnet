@@ -7,14 +7,20 @@ namespace azurerm.SentinelAutomationRule
     [JsiiInterface(nativeType: typeof(ISentinelAutomationRuleActionIncident), fullyQualifiedName: "azurerm.sentinelAutomationRule.SentinelAutomationRuleActionIncident")]
     public interface ISentinelAutomationRuleActionIncident
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#order SentinelAutomationRule#order}.</summary>
+        /// <summary>The execution order of this action.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#order SentinelAutomationRule#order}
+        /// </remarks>
         [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"number\"}")]
         double Order
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#classification SentinelAutomationRule#classification}.</summary>
+        /// <summary>The classification of the incident, when closing it.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#classification SentinelAutomationRule#classification}
+        /// </remarks>
         [JsiiProperty(name: "classification", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Classification
@@ -25,7 +31,10 @@ namespace azurerm.SentinelAutomationRule
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#classification_comment SentinelAutomationRule#classification_comment}.</summary>
+        /// <summary>The comment why the incident is to be closed.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#classification_comment SentinelAutomationRule#classification_comment}
+        /// </remarks>
         [JsiiProperty(name: "classificationComment", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? ClassificationComment
@@ -36,7 +45,10 @@ namespace azurerm.SentinelAutomationRule
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#labels SentinelAutomationRule#labels}.</summary>
+        /// <summary>A list of labels to add to the incident.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#labels SentinelAutomationRule#labels}
+        /// </remarks>
         [JsiiProperty(name: "labels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string[]? Labels
@@ -47,7 +59,10 @@ namespace azurerm.SentinelAutomationRule
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#owner_id SentinelAutomationRule#owner_id}.</summary>
+        /// <summary>The object ID of the entity this incident is assigned to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#owner_id SentinelAutomationRule#owner_id}
+        /// </remarks>
         [JsiiProperty(name: "ownerId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? OwnerId
@@ -58,7 +73,10 @@ namespace azurerm.SentinelAutomationRule
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#severity SentinelAutomationRule#severity}.</summary>
+        /// <summary>The severity to add to the incident.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#severity SentinelAutomationRule#severity}
+        /// </remarks>
         [JsiiProperty(name: "severity", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Severity
@@ -69,7 +87,10 @@ namespace azurerm.SentinelAutomationRule
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#status SentinelAutomationRule#status}.</summary>
+        /// <summary>The status to set to the incident.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#status SentinelAutomationRule#status}
+        /// </remarks>
         [JsiiProperty(name: "status", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Status
@@ -87,14 +108,20 @@ namespace azurerm.SentinelAutomationRule
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#order SentinelAutomationRule#order}.</summary>
+            /// <summary>The execution order of this action.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#order SentinelAutomationRule#order}
+            /// </remarks>
             [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"number\"}")]
             public double Order
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#classification SentinelAutomationRule#classification}.</summary>
+            /// <summary>The classification of the incident, when closing it.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#classification SentinelAutomationRule#classification}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "classification", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Classification
@@ -102,7 +129,10 @@ namespace azurerm.SentinelAutomationRule
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#classification_comment SentinelAutomationRule#classification_comment}.</summary>
+            /// <summary>The comment why the incident is to be closed.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#classification_comment SentinelAutomationRule#classification_comment}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "classificationComment", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? ClassificationComment
@@ -110,7 +140,10 @@ namespace azurerm.SentinelAutomationRule
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#labels SentinelAutomationRule#labels}.</summary>
+            /// <summary>A list of labels to add to the incident.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#labels SentinelAutomationRule#labels}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "labels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
             public string[]? Labels
@@ -118,7 +151,10 @@ namespace azurerm.SentinelAutomationRule
                 get => GetInstanceProperty<string[]?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#owner_id SentinelAutomationRule#owner_id}.</summary>
+            /// <summary>The object ID of the entity this incident is assigned to.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#owner_id SentinelAutomationRule#owner_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "ownerId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? OwnerId
@@ -126,7 +162,10 @@ namespace azurerm.SentinelAutomationRule
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#severity SentinelAutomationRule#severity}.</summary>
+            /// <summary>The severity to add to the incident.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#severity SentinelAutomationRule#severity}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "severity", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Severity
@@ -134,7 +173,10 @@ namespace azurerm.SentinelAutomationRule
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#status SentinelAutomationRule#status}.</summary>
+            /// <summary>The status to set to the incident.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#status SentinelAutomationRule#status}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "status", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Status

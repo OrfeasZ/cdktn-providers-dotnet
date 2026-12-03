@@ -7,14 +7,20 @@ namespace azurerm.AppConfigurationFeature
     [JsiiInterface(nativeType: typeof(IAppConfigurationFeatureTargetingFilterGroups), fullyQualifiedName: "azurerm.appConfigurationFeature.AppConfigurationFeatureTargetingFilterGroups")]
     public interface IAppConfigurationFeatureTargetingFilterGroups
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_configuration_feature#name AppConfigurationFeature#name}.</summary>
+        /// <summary>The name of the group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_configuration_feature#name AppConfigurationFeature#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_configuration_feature#rollout_percentage AppConfigurationFeature#rollout_percentage}.</summary>
+        /// <summary>Rollout percentage of the group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_configuration_feature#rollout_percentage AppConfigurationFeature#rollout_percentage}
+        /// </remarks>
         [JsiiProperty(name: "rolloutPercentage", typeJson: "{\"primitive\":\"number\"}")]
         double RolloutPercentage
         {
@@ -28,14 +34,20 @@ namespace azurerm.AppConfigurationFeature
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_configuration_feature#name AppConfigurationFeature#name}.</summary>
+            /// <summary>The name of the group.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_configuration_feature#name AppConfigurationFeature#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_configuration_feature#rollout_percentage AppConfigurationFeature#rollout_percentage}.</summary>
+            /// <summary>Rollout percentage of the group.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_configuration_feature#rollout_percentage AppConfigurationFeature#rollout_percentage}
+            /// </remarks>
             [JsiiProperty(name: "rolloutPercentage", typeJson: "{\"primitive\":\"number\"}")]
             public double RolloutPercentage
             {

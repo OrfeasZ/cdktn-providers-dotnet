@@ -9,7 +9,7 @@ namespace azurerm.RoleManagementPolicy
     {
         /// <summary>approval_stage block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#approval_stage RoleManagementPolicy#approval_stage}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#approval_stage RoleManagementPolicy#approval_stage}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "approvalStage", typeJson: "{\"fqn\":\"azurerm.roleManagementPolicy.RoleManagementPolicyActivationRulesApprovalStage\"}", isOptional: true)]
@@ -19,9 +19,9 @@ namespace azurerm.RoleManagementPolicy
             set;
         }
 
-        /// <summary>The time after which the an activation can be valid for.</summary>
+        /// <summary>The maximum length of time an activated role can be valid, in an ISO8601 Duration format (e.g. `PT8H`).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#maximum_duration RoleManagementPolicy#maximum_duration}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#maximum_duration RoleManagementPolicy#maximum_duration}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maximumDuration", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -33,9 +33,9 @@ namespace azurerm.RoleManagementPolicy
 
         private object? _requireApproval;
 
-        /// <summary>Whether an approval is required for activation.</summary>
+        /// <summary>Whether approval is required for activation. If `true` an `approval_stage` block must be provided.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#require_approval RoleManagementPolicy#require_approval}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#require_approval RoleManagementPolicy#require_approval}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -66,9 +66,9 @@ namespace azurerm.RoleManagementPolicy
             }
         }
 
-        /// <summary>Whether a conditional access context is required during activation.</summary>
+        /// <summary>The Entra ID Conditional Access context that must be present for activation.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#required_conditional_access_authentication_context RoleManagementPolicy#required_conditional_access_authentication_context}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#required_conditional_access_authentication_context RoleManagementPolicy#required_conditional_access_authentication_context}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "requiredConditionalAccessAuthenticationContext", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -80,9 +80,9 @@ namespace azurerm.RoleManagementPolicy
 
         private object? _requireJustification;
 
-        /// <summary>Whether a justification is required during activation.</summary>
+        /// <summary>Whether a justification is required during activation of the role.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#require_justification RoleManagementPolicy#require_justification}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#require_justification RoleManagementPolicy#require_justification}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -115,9 +115,9 @@ namespace azurerm.RoleManagementPolicy
 
         private object? _requireMultifactorAuthentication;
 
-        /// <summary>Whether multi-factor authentication is required during activation.</summary>
+        /// <summary>Whether multi-factor authentication is required to activate the role.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#require_multifactor_authentication RoleManagementPolicy#require_multifactor_authentication}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#require_multifactor_authentication RoleManagementPolicy#require_multifactor_authentication}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -150,9 +150,9 @@ namespace azurerm.RoleManagementPolicy
 
         private object? _requireTicketInfo;
 
-        /// <summary>Whether ticket information is required during activation.</summary>
+        /// <summary>Whether ticket information is required during activation of the role.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/role_management_policy#require_ticket_info RoleManagementPolicy#require_ticket_info}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/role_management_policy#require_ticket_info RoleManagementPolicy#require_ticket_info}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

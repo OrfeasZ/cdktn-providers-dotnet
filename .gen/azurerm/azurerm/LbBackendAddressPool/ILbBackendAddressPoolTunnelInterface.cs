@@ -7,28 +7,40 @@ namespace azurerm.LbBackendAddressPool
     [JsiiInterface(nativeType: typeof(ILbBackendAddressPoolTunnelInterface), fullyQualifiedName: "azurerm.lbBackendAddressPool.LbBackendAddressPoolTunnelInterface")]
     public interface ILbBackendAddressPoolTunnelInterface
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_backend_address_pool#identifier LbBackendAddressPool#identifier}.</summary>
+        /// <summary>The unique identifier of this Gateway Load Balancer Tunnel Interface.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_backend_address_pool#identifier LbBackendAddressPool#identifier}
+        /// </remarks>
         [JsiiProperty(name: "identifier", typeJson: "{\"primitive\":\"number\"}")]
         double Identifier
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_backend_address_pool#port LbBackendAddressPool#port}.</summary>
+        /// <summary>The port number that this Gateway Load Balancer Tunnel Interface listens to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_backend_address_pool#port LbBackendAddressPool#port}
+        /// </remarks>
         [JsiiProperty(name: "port", typeJson: "{\"primitive\":\"number\"}")]
         double Port
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_backend_address_pool#protocol LbBackendAddressPool#protocol}.</summary>
+        /// <summary>The protocol used for this Gateway Load Balancer Tunnel Interface.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_backend_address_pool#protocol LbBackendAddressPool#protocol}
+        /// </remarks>
         [JsiiProperty(name: "protocol", typeJson: "{\"primitive\":\"string\"}")]
         string Protocol
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_backend_address_pool#type LbBackendAddressPool#type}.</summary>
+        /// <summary>The traffic type of this Gateway Load Balancer Tunnel Interface.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_backend_address_pool#type LbBackendAddressPool#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
         {
@@ -42,28 +54,40 @@ namespace azurerm.LbBackendAddressPool
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_backend_address_pool#identifier LbBackendAddressPool#identifier}.</summary>
+            /// <summary>The unique identifier of this Gateway Load Balancer Tunnel Interface.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_backend_address_pool#identifier LbBackendAddressPool#identifier}
+            /// </remarks>
             [JsiiProperty(name: "identifier", typeJson: "{\"primitive\":\"number\"}")]
             public double Identifier
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_backend_address_pool#port LbBackendAddressPool#port}.</summary>
+            /// <summary>The port number that this Gateway Load Balancer Tunnel Interface listens to.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_backend_address_pool#port LbBackendAddressPool#port}
+            /// </remarks>
             [JsiiProperty(name: "port", typeJson: "{\"primitive\":\"number\"}")]
             public double Port
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_backend_address_pool#protocol LbBackendAddressPool#protocol}.</summary>
+            /// <summary>The protocol used for this Gateway Load Balancer Tunnel Interface.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_backend_address_pool#protocol LbBackendAddressPool#protocol}
+            /// </remarks>
             [JsiiProperty(name: "protocol", typeJson: "{\"primitive\":\"string\"}")]
             public string Protocol
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_backend_address_pool#type LbBackendAddressPool#type}.</summary>
+            /// <summary>The traffic type of this Gateway Load Balancer Tunnel Interface.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_backend_address_pool#type LbBackendAddressPool#type}
+            /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
             {

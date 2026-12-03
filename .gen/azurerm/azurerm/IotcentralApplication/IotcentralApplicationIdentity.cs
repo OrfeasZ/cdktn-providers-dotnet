@@ -9,7 +9,10 @@ namespace azurerm.IotcentralApplication
     [JsiiByValue(fqn: "azurerm.iotcentralApplication.IotcentralApplicationIdentity")]
     public class IotcentralApplicationIdentity : azurerm.IotcentralApplication.IIotcentralApplicationIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iotcentral_application#type IotcentralApplication#type}.</summary>
+        /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iotcentral_application#type IotcentralApplication#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {

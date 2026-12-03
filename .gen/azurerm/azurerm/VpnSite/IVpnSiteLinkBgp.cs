@@ -7,14 +7,20 @@ namespace azurerm.VpnSite
     [JsiiInterface(nativeType: typeof(IVpnSiteLinkBgp), fullyQualifiedName: "azurerm.vpnSite.VpnSiteLinkBgp")]
     public interface IVpnSiteLinkBgp
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#asn VpnSite#asn}.</summary>
+        /// <summary>The BGP speaker's ASN.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#asn VpnSite#asn}
+        /// </remarks>
         [JsiiProperty(name: "asn", typeJson: "{\"primitive\":\"number\"}")]
         double Asn
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#peering_address VpnSite#peering_address}.</summary>
+        /// <summary>The BGP peering IP address.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#peering_address VpnSite#peering_address}
+        /// </remarks>
         [JsiiProperty(name: "peeringAddress", typeJson: "{\"primitive\":\"string\"}")]
         string PeeringAddress
         {
@@ -28,14 +34,20 @@ namespace azurerm.VpnSite
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#asn VpnSite#asn}.</summary>
+            /// <summary>The BGP speaker's ASN.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#asn VpnSite#asn}
+            /// </remarks>
             [JsiiProperty(name: "asn", typeJson: "{\"primitive\":\"number\"}")]
             public double Asn
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#peering_address VpnSite#peering_address}.</summary>
+            /// <summary>The BGP peering IP address.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#peering_address VpnSite#peering_address}
+            /// </remarks>
             [JsiiProperty(name: "peeringAddress", typeJson: "{\"primitive\":\"string\"}")]
             public string PeeringAddress
             {

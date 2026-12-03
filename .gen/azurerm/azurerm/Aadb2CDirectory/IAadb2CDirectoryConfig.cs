@@ -11,7 +11,7 @@ namespace azurerm.Aadb2CDirectory
         /// <remarks>
         /// The <c>data_residency_location</c> should be valid for the specified <c>country_code</c>. See <a href="https://aka.ms/B2CDataResidency">official docs</a> for more information.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#data_residency_location Aadb2CDirectory#data_residency_location}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#data_residency_location Aadb2CDirectory#data_residency_location}
         /// </remarks>
         [JsiiProperty(name: "dataResidencyLocation", typeJson: "{\"primitive\":\"string\"}")]
         string DataResidencyLocation
@@ -21,7 +21,7 @@ namespace azurerm.Aadb2CDirectory
 
         /// <summary>Domain name of the B2C tenant, including the `.onmicrosoft.com` suffix.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#domain_name Aadb2CDirectory#domain_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#domain_name Aadb2CDirectory#domain_name}
         /// </remarks>
         [JsiiProperty(name: "domainName", typeJson: "{\"primitive\":\"string\"}")]
         string DomainName
@@ -29,7 +29,10 @@ namespace azurerm.Aadb2CDirectory
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#resource_group_name Aadb2CDirectory#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#resource_group_name Aadb2CDirectory#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         string ResourceGroupName
         {
@@ -38,7 +41,7 @@ namespace azurerm.Aadb2CDirectory
 
         /// <summary>Billing SKU for the B2C tenant. See [official docs](https://aka.ms/b2cBilling) for more information.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#sku_name Aadb2CDirectory#sku_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#sku_name Aadb2CDirectory#sku_name}
         /// </remarks>
         [JsiiProperty(name: "skuName", typeJson: "{\"primitive\":\"string\"}")]
         string SkuName
@@ -50,7 +53,7 @@ namespace azurerm.Aadb2CDirectory
         /// <remarks>
         /// The <c>country_code</c> should be valid for the specified <c>data_residency_location</c>. See <a href="https://aka.ms/B2CDataResidency">official docs</a> for valid country codes. Required when creating a new resource.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#country_code Aadb2CDirectory#country_code}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#country_code Aadb2CDirectory#country_code}
         /// </remarks>
         [JsiiProperty(name: "countryCode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -64,7 +67,7 @@ namespace azurerm.Aadb2CDirectory
 
         /// <summary>The initial display name of the B2C tenant.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#display_name Aadb2CDirectory#display_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#display_name Aadb2CDirectory#display_name}
         /// </remarks>
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -76,7 +79,7 @@ namespace azurerm.Aadb2CDirectory
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#id Aadb2CDirectory#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id Aadb2CDirectory#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -91,7 +94,10 @@ namespace azurerm.Aadb2CDirectory
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#tags Aadb2CDirectory#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#tags Aadb2CDirectory#tags}
+        /// </remarks>
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         System.Collections.Generic.IDictionary<string, string>? Tags
@@ -104,7 +110,7 @@ namespace azurerm.Aadb2CDirectory
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#timeouts Aadb2CDirectory#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#timeouts Aadb2CDirectory#timeouts}
         /// </remarks>
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -127,7 +133,7 @@ namespace azurerm.Aadb2CDirectory
             /// <remarks>
             /// The <c>data_residency_location</c> should be valid for the specified <c>country_code</c>. See <a href="https://aka.ms/B2CDataResidency">official docs</a> for more information.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#data_residency_location Aadb2CDirectory#data_residency_location}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#data_residency_location Aadb2CDirectory#data_residency_location}
             /// </remarks>
             [JsiiProperty(name: "dataResidencyLocation", typeJson: "{\"primitive\":\"string\"}")]
             public string DataResidencyLocation
@@ -137,7 +143,7 @@ namespace azurerm.Aadb2CDirectory
 
             /// <summary>Domain name of the B2C tenant, including the `.onmicrosoft.com` suffix.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#domain_name Aadb2CDirectory#domain_name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#domain_name Aadb2CDirectory#domain_name}
             /// </remarks>
             [JsiiProperty(name: "domainName", typeJson: "{\"primitive\":\"string\"}")]
             public string DomainName
@@ -145,7 +151,10 @@ namespace azurerm.Aadb2CDirectory
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#resource_group_name Aadb2CDirectory#resource_group_name}.</summary>
+            /// <summary>The name of the resource group in which to create the resource.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#resource_group_name Aadb2CDirectory#resource_group_name}
+            /// </remarks>
             [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
             public string ResourceGroupName
             {
@@ -154,7 +163,7 @@ namespace azurerm.Aadb2CDirectory
 
             /// <summary>Billing SKU for the B2C tenant. See [official docs](https://aka.ms/b2cBilling) for more information.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#sku_name Aadb2CDirectory#sku_name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#sku_name Aadb2CDirectory#sku_name}
             /// </remarks>
             [JsiiProperty(name: "skuName", typeJson: "{\"primitive\":\"string\"}")]
             public string SkuName
@@ -166,7 +175,7 @@ namespace azurerm.Aadb2CDirectory
             /// <remarks>
             /// The <c>country_code</c> should be valid for the specified <c>data_residency_location</c>. See <a href="https://aka.ms/B2CDataResidency">official docs</a> for valid country codes. Required when creating a new resource.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#country_code Aadb2CDirectory#country_code}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#country_code Aadb2CDirectory#country_code}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "countryCode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -177,7 +186,7 @@ namespace azurerm.Aadb2CDirectory
 
             /// <summary>The initial display name of the B2C tenant.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#display_name Aadb2CDirectory#display_name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#display_name Aadb2CDirectory#display_name}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -186,7 +195,7 @@ namespace azurerm.Aadb2CDirectory
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#id Aadb2CDirectory#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#id Aadb2CDirectory#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -198,7 +207,10 @@ namespace azurerm.Aadb2CDirectory
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#tags Aadb2CDirectory#tags}.</summary>
+            /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#tags Aadb2CDirectory#tags}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
             public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -208,7 +220,7 @@ namespace azurerm.Aadb2CDirectory
 
             /// <summary>timeouts block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/aadb2c_directory#timeouts Aadb2CDirectory#timeouts}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/aadb2c_directory#timeouts Aadb2CDirectory#timeouts}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.aadb2CDirectory.Aadb2CDirectoryTimeouts\"}", isOptional: true)]

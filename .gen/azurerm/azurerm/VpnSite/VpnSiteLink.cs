@@ -9,7 +9,10 @@ namespace azurerm.VpnSite
     [JsiiByValue(fqn: "azurerm.vpnSite.VpnSiteLink")]
     public class VpnSiteLink : azurerm.VpnSite.IVpnSiteLink
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#name VpnSite#name}.</summary>
+        /// <summary>The name which should be used for this VPN Site Link.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#name VpnSite#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -19,7 +22,7 @@ namespace azurerm.VpnSite
 
         /// <summary>bgp block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#bgp VpnSite#bgp}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#bgp VpnSite#bgp}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bgp", typeJson: "{\"fqn\":\"azurerm.vpnSite.VpnSiteLinkBgp\"}", isOptional: true)]
@@ -29,7 +32,10 @@ namespace azurerm.VpnSite
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#fqdn VpnSite#fqdn}.</summary>
+        /// <summary>The FQDN of this VPN Site Link.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#fqdn VpnSite#fqdn}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "fqdn", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Fqdn
@@ -38,7 +44,10 @@ namespace azurerm.VpnSite
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#ip_address VpnSite#ip_address}.</summary>
+        /// <summary>The IP address of this VPN Site Link.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#ip_address VpnSite#ip_address}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "ipAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? IpAddress
@@ -47,7 +56,10 @@ namespace azurerm.VpnSite
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#provider_name VpnSite#provider_name}.</summary>
+        /// <summary>The name of the physical link at the VPN Site. Example: `ATT`, `Verizon`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#provider_name VpnSite#provider_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "providerName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ProviderName
@@ -56,7 +68,10 @@ namespace azurerm.VpnSite
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_site#speed_in_mbps VpnSite#speed_in_mbps}.</summary>
+        /// <summary>The speed of the VPN device at the branch location in unit of mbps.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_site#speed_in_mbps VpnSite#speed_in_mbps}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "speedInMbps", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? SpeedInMbps

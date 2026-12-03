@@ -9,7 +9,10 @@ namespace azurerm.StorageAccountTableProperties
     [JsiiByValue(fqn: "azurerm.storageAccountTableProperties.StorageAccountTablePropertiesMinuteMetrics")]
     public class StorageAccountTablePropertiesMinuteMetrics : azurerm.StorageAccountTableProperties.IStorageAccountTablePropertiesMinuteMetrics
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_table_properties#version StorageAccountTableProperties#version}.</summary>
+        /// <summary>The version of storage analytics to configure.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_table_properties#version StorageAccountTableProperties#version}
+        /// </remarks>
         [JsiiProperty(name: "version", typeJson: "{\"primitive\":\"string\"}")]
         public string Version
         {
@@ -19,8 +22,9 @@ namespace azurerm.StorageAccountTableProperties
 
         private object? _includeApis;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_table_properties#include_apis StorageAccountTableProperties#include_apis}.</summary>
+        /// <summary>Whether metrics should generate summary statistics for called API operations.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_table_properties#include_apis StorageAccountTableProperties#include_apis}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -51,7 +55,10 @@ namespace azurerm.StorageAccountTableProperties
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_table_properties#retention_policy_days StorageAccountTableProperties#retention_policy_days}.</summary>
+        /// <summary>The number of days that logs will be retained.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_table_properties#retention_policy_days StorageAccountTableProperties#retention_policy_days}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "retentionPolicyDays", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? RetentionPolicyDays

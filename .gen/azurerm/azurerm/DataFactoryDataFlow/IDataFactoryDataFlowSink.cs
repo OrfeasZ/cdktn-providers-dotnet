@@ -7,7 +7,10 @@ namespace azurerm.DataFactoryDataFlow
     [JsiiInterface(nativeType: typeof(IDataFactoryDataFlowSink), fullyQualifiedName: "azurerm.dataFactoryDataFlow.DataFactoryDataFlowSink")]
     public interface IDataFactoryDataFlowSink
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#name DataFactoryDataFlow#name}.</summary>
+        /// <summary>The name for the Data Flow Source.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#name DataFactoryDataFlow#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
@@ -16,7 +19,7 @@ namespace azurerm.DataFactoryDataFlow
 
         /// <summary>dataset block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#dataset DataFactoryDataFlow#dataset}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#dataset DataFactoryDataFlow#dataset}
         /// </remarks>
         [JsiiProperty(name: "dataset", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkDataset\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -28,7 +31,10 @@ namespace azurerm.DataFactoryDataFlow
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#description DataFactoryDataFlow#description}.</summary>
+        /// <summary>The description for the Data Flow Source.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#description DataFactoryDataFlow#description}
+        /// </remarks>
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Description
@@ -41,7 +47,7 @@ namespace azurerm.DataFactoryDataFlow
 
         /// <summary>flowlet block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#flowlet DataFactoryDataFlow#flowlet}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#flowlet DataFactoryDataFlow#flowlet}
         /// </remarks>
         [JsiiProperty(name: "flowlet", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkFlowlet\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -55,7 +61,7 @@ namespace azurerm.DataFactoryDataFlow
 
         /// <summary>linked_service block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#linked_service DataFactoryDataFlow#linked_service}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#linked_service DataFactoryDataFlow#linked_service}
         /// </remarks>
         [JsiiProperty(name: "linkedService", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkLinkedService\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -69,7 +75,7 @@ namespace azurerm.DataFactoryDataFlow
 
         /// <summary>rejected_linked_service block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#rejected_linked_service DataFactoryDataFlow#rejected_linked_service}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#rejected_linked_service DataFactoryDataFlow#rejected_linked_service}
         /// </remarks>
         [JsiiProperty(name: "rejectedLinkedService", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkRejectedLinkedService\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -83,7 +89,7 @@ namespace azurerm.DataFactoryDataFlow
 
         /// <summary>schema_linked_service block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#schema_linked_service DataFactoryDataFlow#schema_linked_service}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#schema_linked_service DataFactoryDataFlow#schema_linked_service}
         /// </remarks>
         [JsiiProperty(name: "schemaLinkedService", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkSchemaLinkedService\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -102,7 +108,10 @@ namespace azurerm.DataFactoryDataFlow
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#name DataFactoryDataFlow#name}.</summary>
+            /// <summary>The name for the Data Flow Source.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#name DataFactoryDataFlow#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
@@ -111,7 +120,7 @@ namespace azurerm.DataFactoryDataFlow
 
             /// <summary>dataset block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#dataset DataFactoryDataFlow#dataset}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#dataset DataFactoryDataFlow#dataset}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "dataset", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkDataset\"}", isOptional: true)]
@@ -120,7 +129,10 @@ namespace azurerm.DataFactoryDataFlow
                 get => GetInstanceProperty<azurerm.DataFactoryDataFlow.IDataFactoryDataFlowSinkDataset?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#description DataFactoryDataFlow#description}.</summary>
+            /// <summary>The description for the Data Flow Source.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#description DataFactoryDataFlow#description}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Description
@@ -130,7 +142,7 @@ namespace azurerm.DataFactoryDataFlow
 
             /// <summary>flowlet block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#flowlet DataFactoryDataFlow#flowlet}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#flowlet DataFactoryDataFlow#flowlet}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "flowlet", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkFlowlet\"}", isOptional: true)]
@@ -141,7 +153,7 @@ namespace azurerm.DataFactoryDataFlow
 
             /// <summary>linked_service block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#linked_service DataFactoryDataFlow#linked_service}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#linked_service DataFactoryDataFlow#linked_service}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "linkedService", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkLinkedService\"}", isOptional: true)]
@@ -152,7 +164,7 @@ namespace azurerm.DataFactoryDataFlow
 
             /// <summary>rejected_linked_service block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#rejected_linked_service DataFactoryDataFlow#rejected_linked_service}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#rejected_linked_service DataFactoryDataFlow#rejected_linked_service}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "rejectedLinkedService", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkRejectedLinkedService\"}", isOptional: true)]
@@ -163,7 +175,7 @@ namespace azurerm.DataFactoryDataFlow
 
             /// <summary>schema_linked_service block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#schema_linked_service DataFactoryDataFlow#schema_linked_service}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#schema_linked_service DataFactoryDataFlow#schema_linked_service}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "schemaLinkedService", typeJson: "{\"fqn\":\"azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkSchemaLinkedService\"}", isOptional: true)]

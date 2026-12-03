@@ -11,8 +11,9 @@ namespace azurerm.SecurityCenterSetting
     {
         private object _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_setting#enabled SecurityCenterSetting#enabled}.</summary>
+        /// <summary>Boolean flag to enable/disable data access.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_setting#enabled SecurityCenterSetting#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -42,7 +43,10 @@ namespace azurerm.SecurityCenterSetting
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_setting#setting_name SecurityCenterSetting#setting_name}.</summary>
+        /// <summary>The setting to manage.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_setting#setting_name SecurityCenterSetting#setting_name}
+        /// </remarks>
         [JsiiProperty(name: "settingName", typeJson: "{\"primitive\":\"string\"}")]
         public string SettingName
         {
@@ -50,7 +54,7 @@ namespace azurerm.SecurityCenterSetting
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_setting#id SecurityCenterSetting#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_setting#id SecurityCenterSetting#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -65,7 +69,7 @@ namespace azurerm.SecurityCenterSetting
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_setting#timeouts SecurityCenterSetting#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_setting#timeouts SecurityCenterSetting#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.securityCenterSetting.SecurityCenterSettingTimeouts\"}", isOptional: true)]

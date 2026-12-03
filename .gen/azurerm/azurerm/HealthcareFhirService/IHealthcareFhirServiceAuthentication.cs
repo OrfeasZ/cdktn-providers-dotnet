@@ -7,22 +7,31 @@ namespace azurerm.HealthcareFhirService
     [JsiiInterface(nativeType: typeof(IHealthcareFhirServiceAuthentication), fullyQualifiedName: "azurerm.healthcareFhirService.HealthcareFhirServiceAuthentication")]
     public interface IHealthcareFhirServiceAuthentication
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#audience HealthcareFhirService#audience}.</summary>
+        /// <summary>The intended audience to receive authentication tokens for the service.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#audience HealthcareFhirService#audience}
+        /// </remarks>
         [JsiiProperty(name: "audience", typeJson: "{\"primitive\":\"string\"}")]
         string Audience
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#authority HealthcareFhirService#authority}.</summary>
+        /// <summary>The Azure Active Directory (tenant) that serves as the authentication authority to access the service.</summary>
+        /// <remarks>
+        /// Authority must be registered to Azure AD and in the following format: &lt;https://{Azure-AD-endpoint}/{tenant-id}.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#authority HealthcareFhirService#authority}
+        /// </remarks>
         [JsiiProperty(name: "authority", typeJson: "{\"primitive\":\"string\"}")]
         string Authority
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#smart_proxy_enabled HealthcareFhirService#smart_proxy_enabled}.</summary>
+        /// <summary>Whether smart proxy is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#smart_proxy_enabled HealthcareFhirService#smart_proxy_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "smartProxyEnabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -42,22 +51,31 @@ namespace azurerm.HealthcareFhirService
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#audience HealthcareFhirService#audience}.</summary>
+            /// <summary>The intended audience to receive authentication tokens for the service.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#audience HealthcareFhirService#audience}
+            /// </remarks>
             [JsiiProperty(name: "audience", typeJson: "{\"primitive\":\"string\"}")]
             public string Audience
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#authority HealthcareFhirService#authority}.</summary>
+            /// <summary>The Azure Active Directory (tenant) that serves as the authentication authority to access the service.</summary>
+            /// <remarks>
+            /// Authority must be registered to Azure AD and in the following format: &lt;https://{Azure-AD-endpoint}/{tenant-id}.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#authority HealthcareFhirService#authority}
+            /// </remarks>
             [JsiiProperty(name: "authority", typeJson: "{\"primitive\":\"string\"}")]
             public string Authority
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_fhir_service#smart_proxy_enabled HealthcareFhirService#smart_proxy_enabled}.</summary>
+            /// <summary>Whether smart proxy is enabled.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_fhir_service#smart_proxy_enabled HealthcareFhirService#smart_proxy_enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]

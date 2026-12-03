@@ -7,7 +7,10 @@ namespace azurerm.AppConfiguration
     [JsiiByValue(fqn: "azurerm.appConfiguration.AppConfigurationEncryption")]
     public class AppConfigurationEncryption : azurerm.AppConfiguration.IAppConfigurationEncryption
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_configuration#identity_client_id AppConfiguration#identity_client_id}.</summary>
+        /// <summary>The client ID of the identity which will be used to access Key Vault.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_configuration#identity_client_id AppConfiguration#identity_client_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "identityClientId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? IdentityClientId
@@ -16,7 +19,10 @@ namespace azurerm.AppConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_configuration#key_vault_key_identifier AppConfiguration#key_vault_key_identifier}.</summary>
+        /// <summary>The URI of the Key Vault Key used to encrypt data.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_configuration#key_vault_key_identifier AppConfiguration#key_vault_key_identifier}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "keyVaultKeyIdentifier", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? KeyVaultKeyIdentifier

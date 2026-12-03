@@ -7,7 +7,10 @@ namespace azurerm.MysqlFlexibleServer
     [JsiiByValue(fqn: "azurerm.mysqlFlexibleServer.MysqlFlexibleServerMaintenanceWindow")]
     public class MysqlFlexibleServerMaintenanceWindow : azurerm.MysqlFlexibleServer.IMysqlFlexibleServerMaintenanceWindow
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mysql_flexible_server#day_of_week MysqlFlexibleServer#day_of_week}.</summary>
+        /// <summary>The day of week for maintenance window.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mysql_flexible_server#day_of_week MysqlFlexibleServer#day_of_week}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "dayOfWeek", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? DayOfWeek
@@ -16,7 +19,10 @@ namespace azurerm.MysqlFlexibleServer
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mysql_flexible_server#start_hour MysqlFlexibleServer#start_hour}.</summary>
+        /// <summary>The start hour for maintenance window.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mysql_flexible_server#start_hour MysqlFlexibleServer#start_hour}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "startHour", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? StartHour
@@ -25,7 +31,10 @@ namespace azurerm.MysqlFlexibleServer
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mysql_flexible_server#start_minute MysqlFlexibleServer#start_minute}.</summary>
+        /// <summary>The start minute for maintenance window.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mysql_flexible_server#start_minute MysqlFlexibleServer#start_minute}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "startMinute", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? StartMinute

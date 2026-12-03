@@ -7,7 +7,10 @@ namespace azurerm.DataAzurermPolicySetDefinition
     [JsiiByValue(fqn: "azurerm.dataAzurermPolicySetDefinition.DataAzurermPolicySetDefinitionConfig")]
     public class DataAzurermPolicySetDefinitionConfig : azurerm.DataAzurermPolicySetDefinition.IDataAzurermPolicySetDefinitionConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/policy_set_definition#display_name DataAzurermPolicySetDefinition#display_name}.</summary>
+        /// <summary>The display name of the Policy Set Definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/policy_set_definition#display_name DataAzurermPolicySetDefinition#display_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? DisplayName
@@ -16,7 +19,7 @@ namespace azurerm.DataAzurermPolicySetDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/policy_set_definition#id DataAzurermPolicySetDefinition#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/policy_set_definition#id DataAzurermPolicySetDefinition#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -29,7 +32,10 @@ namespace azurerm.DataAzurermPolicySetDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/policy_set_definition#management_group_name DataAzurermPolicySetDefinition#management_group_name}.</summary>
+        /// <summary>Only retrieve Policy Set Definitions from this Management Group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/policy_set_definition#management_group_name DataAzurermPolicySetDefinition#management_group_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "managementGroupName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ManagementGroupName
@@ -38,7 +44,10 @@ namespace azurerm.DataAzurermPolicySetDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/policy_set_definition#name DataAzurermPolicySetDefinition#name}.</summary>
+        /// <summary>The name of the Policy Set Definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/policy_set_definition#name DataAzurermPolicySetDefinition#name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Name
@@ -49,7 +58,7 @@ namespace azurerm.DataAzurermPolicySetDefinition
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/policy_set_definition#timeouts DataAzurermPolicySetDefinition#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/policy_set_definition#timeouts DataAzurermPolicySetDefinition#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermPolicySetDefinition.DataAzurermPolicySetDefinitionTimeouts\"}", isOptional: true)]

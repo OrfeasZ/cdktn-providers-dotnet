@@ -9,7 +9,10 @@ namespace azurerm.ChaosStudioExperiment
     [JsiiByValue(fqn: "azurerm.chaosStudioExperiment.ChaosStudioExperimentSelectors")]
     public class ChaosStudioExperimentSelectors : azurerm.ChaosStudioExperiment.IChaosStudioExperimentSelectors
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#chaos_studio_target_ids ChaosStudioExperiment#chaos_studio_target_ids}.</summary>
+        /// <summary>A list of Chaos Studio Target IDs that should be part of this Selector.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#chaos_studio_target_ids ChaosStudioExperiment#chaos_studio_target_ids}
+        /// </remarks>
         [JsiiProperty(name: "chaosStudioTargetIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] ChaosStudioTargetIds
         {
@@ -17,7 +20,10 @@ namespace azurerm.ChaosStudioExperiment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}.</summary>
+        /// <summary>The name of this Selector.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/chaos_studio_experiment#name ChaosStudioExperiment#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {

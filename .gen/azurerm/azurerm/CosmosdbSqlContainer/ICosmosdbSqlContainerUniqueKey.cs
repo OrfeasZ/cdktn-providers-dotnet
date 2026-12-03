@@ -7,7 +7,10 @@ namespace azurerm.CosmosdbSqlContainer
     [JsiiInterface(nativeType: typeof(ICosmosdbSqlContainerUniqueKey), fullyQualifiedName: "azurerm.cosmosdbSqlContainer.CosmosdbSqlContainerUniqueKey")]
     public interface ICosmosdbSqlContainerUniqueKey
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_sql_container#paths CosmosdbSqlContainer#paths}.</summary>
+        /// <summary>A list of paths to use for this unique key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_sql_container#paths CosmosdbSqlContainer#paths}
+        /// </remarks>
         [JsiiProperty(name: "paths", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] Paths
         {
@@ -21,7 +24,10 @@ namespace azurerm.CosmosdbSqlContainer
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_sql_container#paths CosmosdbSqlContainer#paths}.</summary>
+            /// <summary>A list of paths to use for this unique key.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_sql_container#paths CosmosdbSqlContainer#paths}
+            /// </remarks>
             [JsiiProperty(name: "paths", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] Paths
             {

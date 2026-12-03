@@ -7,9 +7,9 @@ namespace azurerm.DataAzurermRoleManagementPolicy
     [JsiiInterface(nativeType: typeof(IDataAzurermRoleManagementPolicyConfig), fullyQualifiedName: "azurerm.dataAzurermRoleManagementPolicy.DataAzurermRoleManagementPolicyConfig")]
     public interface IDataAzurermRoleManagementPolicyConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>ID of the Azure Role to which this policy is assigned.</summary>
+        /// <summary>The scoped Role Definition ID of the role for which this policy applies.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_management_policy#role_definition_id DataAzurermRoleManagementPolicy#role_definition_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_management_policy#role_definition_id DataAzurermRoleManagementPolicy#role_definition_id}
         /// </remarks>
         [JsiiProperty(name: "roleDefinitionId", typeJson: "{\"primitive\":\"string\"}")]
         string RoleDefinitionId
@@ -17,9 +17,11 @@ namespace azurerm.DataAzurermRoleManagementPolicy
             get;
         }
 
-        /// <summary>The scope of the role to which this policy will apply.</summary>
+        /// <summary>The scope to which this Role Management Policy applies.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_management_policy#scope DataAzurermRoleManagementPolicy#scope}
+        /// Can refer to a Management Group, a subscription, a Resource Group or a resource.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_management_policy#scope DataAzurermRoleManagementPolicy#scope}
         /// </remarks>
         [JsiiProperty(name: "scope", typeJson: "{\"primitive\":\"string\"}")]
         string Scope
@@ -27,7 +29,7 @@ namespace azurerm.DataAzurermRoleManagementPolicy
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_management_policy#id DataAzurermRoleManagementPolicy#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_management_policy#id DataAzurermRoleManagementPolicy#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -44,7 +46,7 @@ namespace azurerm.DataAzurermRoleManagementPolicy
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_management_policy#timeouts DataAzurermRoleManagementPolicy#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_management_policy#timeouts DataAzurermRoleManagementPolicy#timeouts}
         /// </remarks>
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermRoleManagementPolicy.DataAzurermRoleManagementPolicyTimeouts\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -63,9 +65,9 @@ namespace azurerm.DataAzurermRoleManagementPolicy
             {
             }
 
-            /// <summary>ID of the Azure Role to which this policy is assigned.</summary>
+            /// <summary>The scoped Role Definition ID of the role for which this policy applies.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_management_policy#role_definition_id DataAzurermRoleManagementPolicy#role_definition_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_management_policy#role_definition_id DataAzurermRoleManagementPolicy#role_definition_id}
             /// </remarks>
             [JsiiProperty(name: "roleDefinitionId", typeJson: "{\"primitive\":\"string\"}")]
             public string RoleDefinitionId
@@ -73,9 +75,11 @@ namespace azurerm.DataAzurermRoleManagementPolicy
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>The scope of the role to which this policy will apply.</summary>
+            /// <summary>The scope to which this Role Management Policy applies.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_management_policy#scope DataAzurermRoleManagementPolicy#scope}
+            /// Can refer to a Management Group, a subscription, a Resource Group or a resource.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_management_policy#scope DataAzurermRoleManagementPolicy#scope}
             /// </remarks>
             [JsiiProperty(name: "scope", typeJson: "{\"primitive\":\"string\"}")]
             public string Scope
@@ -83,7 +87,7 @@ namespace azurerm.DataAzurermRoleManagementPolicy
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_management_policy#id DataAzurermRoleManagementPolicy#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_management_policy#id DataAzurermRoleManagementPolicy#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -97,7 +101,7 @@ namespace azurerm.DataAzurermRoleManagementPolicy
 
             /// <summary>timeouts block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_management_policy#timeouts DataAzurermRoleManagementPolicy#timeouts}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_management_policy#timeouts DataAzurermRoleManagementPolicy#timeouts}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermRoleManagementPolicy.DataAzurermRoleManagementPolicyTimeouts\"}", isOptional: true)]

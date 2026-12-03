@@ -9,7 +9,10 @@ namespace azurerm.StorageBlob
     [JsiiByValue(fqn: "azurerm.storageBlob.StorageBlobConfig")]
     public class StorageBlobConfig : azurerm.StorageBlob.IStorageBlobConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#name StorageBlob#name}.</summary>
+        /// <summary>The name of the storage blob.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#name StorageBlob#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#storage_container_id StorageBlob#storage_container_id}.</summary>
+        /// <summary>The ID of the Storage Container in which this blob should be created.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#storage_container_id StorageBlob#storage_container_id}
+        /// </remarks>
         [JsiiProperty(name: "storageContainerId", typeJson: "{\"primitive\":\"string\"}")]
         public string StorageContainerId
         {
@@ -25,7 +31,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#type StorageBlob#type}.</summary>
+        /// <summary>The type of the storage blob to be created.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#type StorageBlob#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {
@@ -33,7 +42,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#access_tier StorageBlob#access_tier}.</summary>
+        /// <summary>The access tier of the storage blob.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#access_tier StorageBlob#access_tier}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "accessTier", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? AccessTier
@@ -42,7 +54,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#cache_control StorageBlob#cache_control}.</summary>
+        /// <summary>Controls the [cache control header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control) content of the response when blob is requested.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#cache_control StorageBlob#cache_control}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "cacheControl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? CacheControl
@@ -51,7 +66,12 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#content_md5 StorageBlob#content_md5}.</summary>
+        /// <summary>The MD5 sum of the blob contents.</summary>
+        /// <remarks>
+        /// Cannot be defined if <c>source_uri</c> is defined, or if blob type is Append or Page.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_md5 StorageBlob#content_md5}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "contentMd5", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContentMd5
@@ -60,7 +80,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#content_type StorageBlob#content_type}.</summary>
+        /// <summary>The content type of the storage blob. Cannot be defined if `source_uri` is defined.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#content_type StorageBlob#content_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "contentType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContentType
@@ -69,7 +92,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#encryption_scope StorageBlob#encryption_scope}.</summary>
+        /// <summary>The encryption scope to use for this blob.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#encryption_scope StorageBlob#encryption_scope}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "encryptionScope", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? EncryptionScope
@@ -78,7 +104,7 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#id StorageBlob#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#id StorageBlob#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -91,7 +117,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#metadata StorageBlob#metadata}.</summary>
+        /// <summary>A mapping of metadata to assign to this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#metadata StorageBlob#metadata}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "metadata", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Metadata
@@ -100,7 +129,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#parallelism StorageBlob#parallelism}.</summary>
+        /// <summary>The number of workers per CPU core to run for concurrent uploads.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#parallelism StorageBlob#parallelism}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "parallelism", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? Parallelism
@@ -109,7 +141,10 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#size StorageBlob#size}.</summary>
+        /// <summary>Used only for `page` blobs to specify the size in bytes of the blob to be created.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#size StorageBlob#size}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "size", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? Size
@@ -118,7 +153,12 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#source StorageBlob#source}.</summary>
+        /// <summary>An absolute path to a file on the local system.</summary>
+        /// <remarks>
+        /// This field cannot be specified for Append blobs and cannot be specified if <c>source_content</c> or <c>source_uri</c> is specified.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source StorageBlob#source}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "source", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Source
@@ -127,7 +167,12 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#source_content StorageBlob#source_content}.</summary>
+        /// <summary>The content for this blob which should be defined inline.</summary>
+        /// <remarks>
+        /// This field can only be specified for Block blobs and cannot be specified if <c>source</c> or <c>source_uri</c> is specified.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_content StorageBlob#source_content}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sourceContent", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SourceContent
@@ -136,7 +181,12 @@ namespace azurerm.StorageBlob
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#source_uri StorageBlob#source_uri}.</summary>
+        /// <summary>The URI of an existing blob, or a file in the Azure File service, to use as the source contents for the blob to be created.</summary>
+        /// <remarks>
+        /// This field cannot be specified for Append blobs and cannot be specified if <c>source</c> or <c>source_content</c> is specified.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#source_uri StorageBlob#source_uri}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sourceUri", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SourceUri
@@ -147,7 +197,7 @@ namespace azurerm.StorageBlob
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_blob#timeouts StorageBlob#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_blob#timeouts StorageBlob#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.storageBlob.StorageBlobTimeouts\"}", isOptional: true)]

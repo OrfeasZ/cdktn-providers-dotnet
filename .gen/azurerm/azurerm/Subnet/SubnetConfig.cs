@@ -9,7 +9,10 @@ namespace azurerm.Subnet
     [JsiiByValue(fqn: "azurerm.subnet.SubnetConfig")]
     public class SubnetConfig : azurerm.Subnet.ISubnetConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#name Subnet#name}.</summary>
+        /// <summary>The name of the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#name Subnet#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.Subnet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#resource_group_name Subnet#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#resource_group_name Subnet#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -25,7 +31,10 @@ namespace azurerm.Subnet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#virtual_network_name Subnet#virtual_network_name}.</summary>
+        /// <summary>The name of the Virtual Network to which to attach the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#virtual_network_name Subnet#virtual_network_name}
+        /// </remarks>
         [JsiiProperty(name: "virtualNetworkName", typeJson: "{\"primitive\":\"string\"}")]
         public string VirtualNetworkName
         {
@@ -33,7 +42,10 @@ namespace azurerm.Subnet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#address_prefixes Subnet#address_prefixes}.</summary>
+        /// <summary>The address prefixes to use for the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#address_prefixes Subnet#address_prefixes}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "addressPrefixes", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? AddressPrefixes
@@ -44,8 +56,9 @@ namespace azurerm.Subnet
 
         private object? _defaultOutboundAccessEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#default_outbound_access_enabled Subnet#default_outbound_access_enabled}.</summary>
+        /// <summary>Enable default outbound access to the internet for the subnet.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#default_outbound_access_enabled Subnet#default_outbound_access_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -80,7 +93,7 @@ namespace azurerm.Subnet
 
         /// <summary>delegation block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#delegation Subnet#delegation}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#delegation Subnet#delegation}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.Subnet.ISubnetDelegation" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -111,7 +124,7 @@ namespace azurerm.Subnet
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#id Subnet#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#id Subnet#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -126,7 +139,7 @@ namespace azurerm.Subnet
 
         /// <summary>ip_address_pool block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#ip_address_pool Subnet#ip_address_pool}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#ip_address_pool Subnet#ip_address_pool}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "ipAddressPool", typeJson: "{\"fqn\":\"azurerm.subnet.SubnetIpAddressPool\"}", isOptional: true)]
@@ -136,7 +149,10 @@ namespace azurerm.Subnet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#network_security_group_id_wo Subnet#network_security_group_id_wo}.</summary>
+        /// <summary>The ID of the Network Security Group to associate with the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#network_security_group_id_wo Subnet#network_security_group_id_wo}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "networkSecurityGroupIdWo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? NetworkSecurityGroupIdWo
@@ -145,7 +161,10 @@ namespace azurerm.Subnet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#network_security_group_id_wo_version Subnet#network_security_group_id_wo_version}.</summary>
+        /// <summary>An integer that must be incremented whenever `network_security_group_id_wo` is updated.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#network_security_group_id_wo_version Subnet#network_security_group_id_wo_version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "networkSecurityGroupIdWoVersion", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? NetworkSecurityGroupIdWoVersion
@@ -154,7 +173,10 @@ namespace azurerm.Subnet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#private_endpoint_network_policies Subnet#private_endpoint_network_policies}.</summary>
+        /// <summary>Enable or Disable network policies for the Private Endpoint on the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#private_endpoint_network_policies Subnet#private_endpoint_network_policies}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "privateEndpointNetworkPolicies", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PrivateEndpointNetworkPolicies
@@ -165,8 +187,9 @@ namespace azurerm.Subnet
 
         private object? _privateLinkServiceNetworkPoliciesEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#private_link_service_network_policies_enabled Subnet#private_link_service_network_policies_enabled}.</summary>
+        /// <summary>Enable or Disable network policies for the Private Link Service on the subnet.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#private_link_service_network_policies_enabled Subnet#private_link_service_network_policies_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -197,7 +220,10 @@ namespace azurerm.Subnet
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#route_table_id_wo Subnet#route_table_id_wo}.</summary>
+        /// <summary>The ID of the Route Table to associate with the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#route_table_id_wo Subnet#route_table_id_wo}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "routeTableIdWo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RouteTableIdWo
@@ -206,7 +232,10 @@ namespace azurerm.Subnet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#route_table_id_wo_version Subnet#route_table_id_wo_version}.</summary>
+        /// <summary>An integer that must be incremented whenever `route_table_id_wo` is updated.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#route_table_id_wo_version Subnet#route_table_id_wo_version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "routeTableIdWoVersion", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? RouteTableIdWoVersion
@@ -219,7 +248,7 @@ namespace azurerm.Subnet
 
         /// <summary>service_endpoint block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#service_endpoint Subnet#service_endpoint}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#service_endpoint Subnet#service_endpoint}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.Subnet.ISubnetServiceEndpoint" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -250,7 +279,10 @@ namespace azurerm.Subnet
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#service_endpoint_policy_ids Subnet#service_endpoint_policy_ids}.</summary>
+        /// <summary>The list of IDs of Service Endpoint Policies to associate with the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#service_endpoint_policy_ids Subnet#service_endpoint_policy_ids}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "serviceEndpointPolicyIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? ServiceEndpointPolicyIds
@@ -259,7 +291,10 @@ namespace azurerm.Subnet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#sharing_scope Subnet#sharing_scope}.</summary>
+        /// <summary>The sharing scope of the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#sharing_scope Subnet#sharing_scope}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sharingScope", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SharingScope
@@ -270,7 +305,7 @@ namespace azurerm.Subnet
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#timeouts Subnet#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#timeouts Subnet#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.subnet.SubnetTimeouts\"}", isOptional: true)]

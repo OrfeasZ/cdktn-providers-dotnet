@@ -9,7 +9,10 @@ namespace azurerm.DevTestSchedule
     [JsiiByValue(fqn: "azurerm.devTestSchedule.DevTestScheduleDailyRecurrence")]
     public class DevTestScheduleDailyRecurrence : azurerm.DevTestSchedule.IDevTestScheduleDailyRecurrence
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_schedule#time DevTestSchedule#time}.</summary>
+        /// <summary>The time each day when the schedule takes effect.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#time DevTestSchedule#time}
+        /// </remarks>
         [JsiiProperty(name: "time", typeJson: "{\"primitive\":\"string\"}")]
         public string Time
         {

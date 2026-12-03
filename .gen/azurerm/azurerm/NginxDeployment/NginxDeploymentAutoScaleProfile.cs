@@ -9,7 +9,10 @@ namespace azurerm.NginxDeployment
     [JsiiByValue(fqn: "azurerm.nginxDeployment.NginxDeploymentAutoScaleProfile")]
     public class NginxDeploymentAutoScaleProfile : azurerm.NginxDeployment.INginxDeploymentAutoScaleProfile
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_deployment#max_capacity NginxDeployment#max_capacity}.</summary>
+        /// <summary>The maximum number of NGINX capacity units for this NGINX Deployment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_deployment#max_capacity NginxDeployment#max_capacity}
+        /// </remarks>
         [JsiiProperty(name: "maxCapacity", typeJson: "{\"primitive\":\"number\"}")]
         public double MaxCapacity
         {
@@ -17,7 +20,10 @@ namespace azurerm.NginxDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_deployment#min_capacity NginxDeployment#min_capacity}.</summary>
+        /// <summary>The minimum number of NGINX capacity units for this NGINX Deployment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_deployment#min_capacity NginxDeployment#min_capacity}
+        /// </remarks>
         [JsiiProperty(name: "minCapacity", typeJson: "{\"primitive\":\"number\"}")]
         public double MinCapacity
         {
@@ -25,7 +31,10 @@ namespace azurerm.NginxDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_deployment#name NginxDeployment#name}.</summary>
+        /// <summary>The name of the autoscaling profile.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_deployment#name NginxDeployment#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {

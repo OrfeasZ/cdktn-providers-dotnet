@@ -7,21 +7,30 @@ namespace azurerm.CdnEndpoint
     [JsiiInterface(nativeType: typeof(ICdnEndpointGeoFilter), fullyQualifiedName: "azurerm.cdnEndpoint.CdnEndpointGeoFilter")]
     public interface ICdnEndpointGeoFilter
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#action CdnEndpoint#action}.</summary>
+        /// <summary>The Action of the Geo Filter.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#action CdnEndpoint#action}
+        /// </remarks>
         [JsiiProperty(name: "action", typeJson: "{\"primitive\":\"string\"}")]
         string Action
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#country_codes CdnEndpoint#country_codes}.</summary>
+        /// <summary>A List of two letter country codes (e.g. `US`, `GB`) to be associated with this Geo Filter.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#country_codes CdnEndpoint#country_codes}
+        /// </remarks>
         [JsiiProperty(name: "countryCodes", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] CountryCodes
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#relative_path CdnEndpoint#relative_path}.</summary>
+        /// <summary>The relative path applicable to geo filter.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#relative_path CdnEndpoint#relative_path}
+        /// </remarks>
         [JsiiProperty(name: "relativePath", typeJson: "{\"primitive\":\"string\"}")]
         string RelativePath
         {
@@ -35,21 +44,30 @@ namespace azurerm.CdnEndpoint
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#action CdnEndpoint#action}.</summary>
+            /// <summary>The Action of the Geo Filter.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#action CdnEndpoint#action}
+            /// </remarks>
             [JsiiProperty(name: "action", typeJson: "{\"primitive\":\"string\"}")]
             public string Action
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#country_codes CdnEndpoint#country_codes}.</summary>
+            /// <summary>A List of two letter country codes (e.g. `US`, `GB`) to be associated with this Geo Filter.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#country_codes CdnEndpoint#country_codes}
+            /// </remarks>
             [JsiiProperty(name: "countryCodes", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] CountryCodes
             {
                 get => GetInstanceProperty<string[]>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cdn_endpoint#relative_path CdnEndpoint#relative_path}.</summary>
+            /// <summary>The relative path applicable to geo filter.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cdn_endpoint#relative_path CdnEndpoint#relative_path}
+            /// </remarks>
             [JsiiProperty(name: "relativePath", typeJson: "{\"primitive\":\"string\"}")]
             public string RelativePath
             {

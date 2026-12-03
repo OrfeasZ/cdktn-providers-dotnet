@@ -11,8 +11,9 @@ namespace azurerm.KeyVaultCertificate
     {
         private object _exportable;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate#exportable KeyVaultCertificate#exportable}.</summary>
+        /// <summary>Whether this certificate is exportable.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate#exportable KeyVaultCertificate#exportable}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "exportable", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -42,7 +43,10 @@ namespace azurerm.KeyVaultCertificate
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate#key_type KeyVaultCertificate#key_type}.</summary>
+        /// <summary>The type of key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate#key_type KeyVaultCertificate#key_type}
+        /// </remarks>
         [JsiiProperty(name: "keyType", typeJson: "{\"primitive\":\"string\"}")]
         public string KeyType
         {
@@ -52,8 +56,9 @@ namespace azurerm.KeyVaultCertificate
 
         private object _reuseKey;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate#reuse_key KeyVaultCertificate#reuse_key}.</summary>
+        /// <summary>Whether the key is reusable.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate#reuse_key KeyVaultCertificate#reuse_key}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "reuseKey", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -83,7 +88,12 @@ namespace azurerm.KeyVaultCertificate
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate#curve KeyVaultCertificate#curve}.</summary>
+        /// <summary>The curve to use when creating an `EC` key.</summary>
+        /// <remarks>
+        /// This field will be required in a future release if <c>key_type</c> is <c>EC</c> or <c>EC-HSM</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate#curve KeyVaultCertificate#curve}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "curve", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Curve
@@ -92,7 +102,10 @@ namespace azurerm.KeyVaultCertificate
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate#key_size KeyVaultCertificate#key_size}.</summary>
+        /// <summary>The size of the key used in the certificate. This property is required when using RSA keys.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate#key_size KeyVaultCertificate#key_size}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "keySize", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? KeySize

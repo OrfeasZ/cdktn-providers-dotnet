@@ -9,7 +9,10 @@ namespace azurerm.SentinelAutomationRule
     [JsiiByValue(fqn: "azurerm.sentinelAutomationRule.SentinelAutomationRuleConfig")]
     public class SentinelAutomationRuleConfig : azurerm.SentinelAutomationRule.ISentinelAutomationRuleConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#display_name SentinelAutomationRule#display_name}.</summary>
+        /// <summary>The display name which should be used for this Sentinel Automation Rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#display_name SentinelAutomationRule#display_name}
+        /// </remarks>
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}")]
         public string DisplayName
         {
@@ -17,7 +20,10 @@ namespace azurerm.SentinelAutomationRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#log_analytics_workspace_id SentinelAutomationRule#log_analytics_workspace_id}.</summary>
+        /// <summary>The ID of the Log Analytics Workspace where this Sentinel applies to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#log_analytics_workspace_id SentinelAutomationRule#log_analytics_workspace_id}
+        /// </remarks>
         [JsiiProperty(name: "logAnalyticsWorkspaceId", typeJson: "{\"primitive\":\"string\"}")]
         public string LogAnalyticsWorkspaceId
         {
@@ -25,7 +31,10 @@ namespace azurerm.SentinelAutomationRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#name SentinelAutomationRule#name}.</summary>
+        /// <summary>The UUID which should be used for this Sentinel Automation Rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#name SentinelAutomationRule#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.SentinelAutomationRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#order SentinelAutomationRule#order}.</summary>
+        /// <summary>The order of this Sentinel Automation Rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#order SentinelAutomationRule#order}
+        /// </remarks>
         [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"number\"}")]
         public double Order
         {
@@ -45,7 +57,7 @@ namespace azurerm.SentinelAutomationRule
 
         /// <summary>action_incident block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#action_incident SentinelAutomationRule#action_incident}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#action_incident SentinelAutomationRule#action_incident}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.SentinelAutomationRule.ISentinelAutomationRuleActionIncident" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -80,7 +92,7 @@ namespace azurerm.SentinelAutomationRule
 
         /// <summary>action_incident_task block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#action_incident_task SentinelAutomationRule#action_incident_task}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#action_incident_task SentinelAutomationRule#action_incident_task}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.SentinelAutomationRule.ISentinelAutomationRuleActionIncidentTask" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -115,7 +127,7 @@ namespace azurerm.SentinelAutomationRule
 
         /// <summary>action_playbook block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#action_playbook SentinelAutomationRule#action_playbook}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#action_playbook SentinelAutomationRule#action_playbook}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.SentinelAutomationRule.ISentinelAutomationRuleActionPlaybook" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -146,7 +158,10 @@ namespace azurerm.SentinelAutomationRule
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#condition_json SentinelAutomationRule#condition_json}.</summary>
+        /// <summary>A JSON array of one or more condition JSON objects as is defined [here](https://learn.microsoft.com/rest/api/securityinsights/preview/automation-rules/create-or-update?tabs=HTTP#automationruletriggeringlogic).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#condition_json SentinelAutomationRule#condition_json}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "conditionJson", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ConditionJson
@@ -157,8 +172,9 @@ namespace azurerm.SentinelAutomationRule
 
         private object? _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#enabled SentinelAutomationRule#enabled}.</summary>
+        /// <summary>Whether this Sentinel Automation Rule is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#enabled SentinelAutomationRule#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -189,7 +205,10 @@ namespace azurerm.SentinelAutomationRule
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#expiration SentinelAutomationRule#expiration}.</summary>
+        /// <summary>The time in RFC3339 format of kind `UTC` that determines when this Automation Rule should expire and be disabled.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#expiration SentinelAutomationRule#expiration}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "expiration", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Expiration
@@ -198,7 +217,7 @@ namespace azurerm.SentinelAutomationRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#id SentinelAutomationRule#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#id SentinelAutomationRule#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -213,7 +232,7 @@ namespace azurerm.SentinelAutomationRule
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#timeouts SentinelAutomationRule#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#timeouts SentinelAutomationRule#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.sentinelAutomationRule.SentinelAutomationRuleTimeouts\"}", isOptional: true)]
@@ -223,7 +242,10 @@ namespace azurerm.SentinelAutomationRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#triggers_on SentinelAutomationRule#triggers_on}.</summary>
+        /// <summary>What triggers this automation rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#triggers_on SentinelAutomationRule#triggers_on}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "triggersOn", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? TriggersOn
@@ -232,7 +254,10 @@ namespace azurerm.SentinelAutomationRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/sentinel_automation_rule#triggers_when SentinelAutomationRule#triggers_when}.</summary>
+        /// <summary>When this automation rule will be triggered.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/sentinel_automation_rule#triggers_when SentinelAutomationRule#triggers_when}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "triggersWhen", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? TriggersWhen

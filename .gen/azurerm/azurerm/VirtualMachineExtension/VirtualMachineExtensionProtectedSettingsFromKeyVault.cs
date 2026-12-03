@@ -9,7 +9,10 @@ namespace azurerm.VirtualMachineExtension
     [JsiiByValue(fqn: "azurerm.virtualMachineExtension.VirtualMachineExtensionProtectedSettingsFromKeyVault")]
     public class VirtualMachineExtensionProtectedSettingsFromKeyVault : azurerm.VirtualMachineExtension.IVirtualMachineExtensionProtectedSettingsFromKeyVault
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_extension#secret_url VirtualMachineExtension#secret_url}.</summary>
+        /// <summary>The URL to the Key Vault Secret which stores the protected settings.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_extension#secret_url VirtualMachineExtension#secret_url}
+        /// </remarks>
         [JsiiProperty(name: "secretUrl", typeJson: "{\"primitive\":\"string\"}")]
         public string SecretUrl
         {
@@ -17,7 +20,10 @@ namespace azurerm.VirtualMachineExtension
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_extension#source_vault_id VirtualMachineExtension#source_vault_id}.</summary>
+        /// <summary>The ID of the Key Vault.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_extension#source_vault_id VirtualMachineExtension#source_vault_id}
+        /// </remarks>
         [JsiiProperty(name: "sourceVaultId", typeJson: "{\"primitive\":\"string\"}")]
         public string SourceVaultId
         {

@@ -7,42 +7,59 @@ namespace azurerm.Route
     [JsiiInterface(nativeType: typeof(IRouteConfig), fullyQualifiedName: "azurerm.route.RouteConfig")]
     public interface IRouteConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#address_prefix Route#address_prefix}.</summary>
+        /// <summary>The destination to which the route applies.</summary>
+        /// <remarks>
+        /// Can be CIDR (such as <c>10.1.0.0/16</c>) or <a href="https://learn.microsoft.com/azure/virtual-network/service-tags-overview">Azure Service Tag</a> (such as <c>ApiManagement</c>, <c>AzureBackup</c> or <c>AzureMonitor</c>) format.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#address_prefix Route#address_prefix}
+        /// </remarks>
         [JsiiProperty(name: "addressPrefix", typeJson: "{\"primitive\":\"string\"}")]
         string AddressPrefix
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#name Route#name}.</summary>
+        /// <summary>The name of the route.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#name Route#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#next_hop_type Route#next_hop_type}.</summary>
+        /// <summary>The type of Azure hop the packet should be sent to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#next_hop_type Route#next_hop_type}
+        /// </remarks>
         [JsiiProperty(name: "nextHopType", typeJson: "{\"primitive\":\"string\"}")]
         string NextHopType
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#resource_group_name Route#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#resource_group_name Route#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         string ResourceGroupName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#route_table_name Route#route_table_name}.</summary>
+        /// <summary>The name of the Route Table within which create the route.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#route_table_name Route#route_table_name}
+        /// </remarks>
         [JsiiProperty(name: "routeTableName", typeJson: "{\"primitive\":\"string\"}")]
         string RouteTableName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#id Route#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#id Route#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -57,7 +74,12 @@ namespace azurerm.Route
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#next_hop_in_ip_address Route#next_hop_in_ip_address}.</summary>
+        /// <summary>Contains the IP address packets should be forwarded to.</summary>
+        /// <remarks>
+        /// Next hop values are only allowed in routes where the next hop type is <c>VirtualAppliance</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#next_hop_in_ip_address Route#next_hop_in_ip_address}
+        /// </remarks>
         [JsiiProperty(name: "nextHopInIpAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? NextHopInIpAddress
@@ -70,7 +92,7 @@ namespace azurerm.Route
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#timeouts Route#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#timeouts Route#timeouts}
         /// </remarks>
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.route.RouteTimeouts\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -89,42 +111,59 @@ namespace azurerm.Route
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#address_prefix Route#address_prefix}.</summary>
+            /// <summary>The destination to which the route applies.</summary>
+            /// <remarks>
+            /// Can be CIDR (such as <c>10.1.0.0/16</c>) or <a href="https://learn.microsoft.com/azure/virtual-network/service-tags-overview">Azure Service Tag</a> (such as <c>ApiManagement</c>, <c>AzureBackup</c> or <c>AzureMonitor</c>) format.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#address_prefix Route#address_prefix}
+            /// </remarks>
             [JsiiProperty(name: "addressPrefix", typeJson: "{\"primitive\":\"string\"}")]
             public string AddressPrefix
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#name Route#name}.</summary>
+            /// <summary>The name of the route.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#name Route#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#next_hop_type Route#next_hop_type}.</summary>
+            /// <summary>The type of Azure hop the packet should be sent to.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#next_hop_type Route#next_hop_type}
+            /// </remarks>
             [JsiiProperty(name: "nextHopType", typeJson: "{\"primitive\":\"string\"}")]
             public string NextHopType
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#resource_group_name Route#resource_group_name}.</summary>
+            /// <summary>The name of the resource group in which to create the resource.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#resource_group_name Route#resource_group_name}
+            /// </remarks>
             [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
             public string ResourceGroupName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#route_table_name Route#route_table_name}.</summary>
+            /// <summary>The name of the Route Table within which create the route.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#route_table_name Route#route_table_name}
+            /// </remarks>
             [JsiiProperty(name: "routeTableName", typeJson: "{\"primitive\":\"string\"}")]
             public string RouteTableName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#id Route#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#id Route#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -136,7 +175,12 @@ namespace azurerm.Route
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#next_hop_in_ip_address Route#next_hop_in_ip_address}.</summary>
+            /// <summary>Contains the IP address packets should be forwarded to.</summary>
+            /// <remarks>
+            /// Next hop values are only allowed in routes where the next hop type is <c>VirtualAppliance</c>.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#next_hop_in_ip_address Route#next_hop_in_ip_address}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "nextHopInIpAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? NextHopInIpAddress
@@ -146,7 +190,7 @@ namespace azurerm.Route
 
             /// <summary>timeouts block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/route#timeouts Route#timeouts}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/route#timeouts Route#timeouts}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.route.RouteTimeouts\"}", isOptional: true)]

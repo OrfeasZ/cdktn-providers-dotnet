@@ -9,7 +9,10 @@ namespace azurerm.FirewallApplicationRuleCollection
     [JsiiByValue(fqn: "azurerm.firewallApplicationRuleCollection.FirewallApplicationRuleCollectionRuleProtocol")]
     public class FirewallApplicationRuleCollectionRuleProtocol : azurerm.FirewallApplicationRuleCollection.IFirewallApplicationRuleCollectionRuleProtocol
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/firewall_application_rule_collection#port FirewallApplicationRuleCollection#port}.</summary>
+        /// <summary>A port for the connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/firewall_application_rule_collection#port FirewallApplicationRuleCollection#port}
+        /// </remarks>
         [JsiiProperty(name: "port", typeJson: "{\"primitive\":\"number\"}")]
         public double Port
         {
@@ -17,7 +20,10 @@ namespace azurerm.FirewallApplicationRuleCollection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/firewall_application_rule_collection#type FirewallApplicationRuleCollection#type}.</summary>
+        /// <summary>The type of connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/firewall_application_rule_collection#type FirewallApplicationRuleCollection#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {

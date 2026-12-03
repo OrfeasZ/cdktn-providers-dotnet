@@ -9,7 +9,10 @@ namespace azurerm.MssqlVirtualMachineGroup
     [JsiiByValue(fqn: "azurerm.mssqlVirtualMachineGroup.MssqlVirtualMachineGroupWsfcDomainProfile")]
     public class MssqlVirtualMachineGroupWsfcDomainProfile : azurerm.MssqlVirtualMachineGroup.IMssqlVirtualMachineGroupWsfcDomainProfile
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_virtual_machine_group#cluster_subnet_type MssqlVirtualMachineGroup#cluster_subnet_type}.</summary>
+        /// <summary>The subnet type of the SQL Virtual Machine cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_virtual_machine_group#cluster_subnet_type MssqlVirtualMachineGroup#cluster_subnet_type}
+        /// </remarks>
         [JsiiProperty(name: "clusterSubnetType", typeJson: "{\"primitive\":\"string\"}")]
         public string ClusterSubnetType
         {
@@ -17,7 +20,10 @@ namespace azurerm.MssqlVirtualMachineGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_virtual_machine_group#fqdn MssqlVirtualMachineGroup#fqdn}.</summary>
+        /// <summary>The fully qualified name of the domain.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_virtual_machine_group#fqdn MssqlVirtualMachineGroup#fqdn}
+        /// </remarks>
         [JsiiProperty(name: "fqdn", typeJson: "{\"primitive\":\"string\"}")]
         public string Fqdn
         {
@@ -25,7 +31,10 @@ namespace azurerm.MssqlVirtualMachineGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_virtual_machine_group#cluster_bootstrap_account_name MssqlVirtualMachineGroup#cluster_bootstrap_account_name}.</summary>
+        /// <summary>The account name used for creating cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_virtual_machine_group#cluster_bootstrap_account_name MssqlVirtualMachineGroup#cluster_bootstrap_account_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "clusterBootstrapAccountName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ClusterBootstrapAccountName
@@ -34,7 +43,10 @@ namespace azurerm.MssqlVirtualMachineGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_virtual_machine_group#cluster_operator_account_name MssqlVirtualMachineGroup#cluster_operator_account_name}.</summary>
+        /// <summary>The account name used for operating cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_virtual_machine_group#cluster_operator_account_name MssqlVirtualMachineGroup#cluster_operator_account_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "clusterOperatorAccountName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ClusterOperatorAccountName
@@ -43,7 +55,10 @@ namespace azurerm.MssqlVirtualMachineGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_virtual_machine_group#organizational_unit_path MssqlVirtualMachineGroup#organizational_unit_path}.</summary>
+        /// <summary>The organizational Unit path in which the nodes and cluster will be present.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_virtual_machine_group#organizational_unit_path MssqlVirtualMachineGroup#organizational_unit_path}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "organizationalUnitPath", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? OrganizationalUnitPath
@@ -52,7 +67,10 @@ namespace azurerm.MssqlVirtualMachineGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_virtual_machine_group#sql_service_account_name MssqlVirtualMachineGroup#sql_service_account_name}.</summary>
+        /// <summary>The account name under which SQL service will run on all participating SQL Virtual Machines in the cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_virtual_machine_group#sql_service_account_name MssqlVirtualMachineGroup#sql_service_account_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sqlServiceAccountName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SqlServiceAccountName
@@ -61,7 +79,10 @@ namespace azurerm.MssqlVirtualMachineGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_virtual_machine_group#storage_account_primary_key MssqlVirtualMachineGroup#storage_account_primary_key}.</summary>
+        /// <summary>The primary key of the Storage Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_virtual_machine_group#storage_account_primary_key MssqlVirtualMachineGroup#storage_account_primary_key}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "storageAccountPrimaryKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? StorageAccountPrimaryKey
@@ -70,7 +91,10 @@ namespace azurerm.MssqlVirtualMachineGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_virtual_machine_group#storage_account_url MssqlVirtualMachineGroup#storage_account_url}.</summary>
+        /// <summary>The SAS URL to the Storage Container of the witness Storage Account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_virtual_machine_group#storage_account_url MssqlVirtualMachineGroup#storage_account_url}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "storageAccountUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? StorageAccountUrl

@@ -9,7 +9,10 @@ namespace azurerm.NetappVolume
     [JsiiByValue(fqn: "azurerm.netappVolume.NetappVolumeDataProtectionSnapshotPolicy")]
     public class NetappVolumeDataProtectionSnapshotPolicy : azurerm.NetappVolume.INetappVolumeDataProtectionSnapshotPolicy
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume#snapshot_policy_id NetappVolume#snapshot_policy_id}.</summary>
+        /// <summary>Resource ID of the snapshot policy to apply to the volume.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume#snapshot_policy_id NetappVolume#snapshot_policy_id}
+        /// </remarks>
         [JsiiProperty(name: "snapshotPolicyId", typeJson: "{\"primitive\":\"string\"}")]
         public string SnapshotPolicyId
         {

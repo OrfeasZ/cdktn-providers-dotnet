@@ -7,7 +7,10 @@ namespace azurerm.DevTestSchedule
     [JsiiInterface(nativeType: typeof(IDevTestScheduleHourlyRecurrence), fullyQualifiedName: "azurerm.devTestSchedule.DevTestScheduleHourlyRecurrence")]
     public interface IDevTestScheduleHourlyRecurrence
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_schedule#minute DevTestSchedule#minute}.</summary>
+        /// <summary>Minutes of the hour the schedule will run.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#minute DevTestSchedule#minute}
+        /// </remarks>
         [JsiiProperty(name: "minute", typeJson: "{\"primitive\":\"number\"}")]
         double Minute
         {
@@ -21,7 +24,10 @@ namespace azurerm.DevTestSchedule
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_schedule#minute DevTestSchedule#minute}.</summary>
+            /// <summary>Minutes of the hour the schedule will run.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_schedule#minute DevTestSchedule#minute}
+            /// </remarks>
             [JsiiProperty(name: "minute", typeJson: "{\"primitive\":\"number\"}")]
             public double Minute
             {

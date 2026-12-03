@@ -11,7 +11,7 @@ namespace azurerm.ApiManagementApi
     {
         /// <summary>The name of endpoint (port) to import from WSDL.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_api#endpoint_name ApiManagementApi#endpoint_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_api#endpoint_name ApiManagementApi#endpoint_name}
         /// </remarks>
         [JsiiProperty(name: "endpointName", typeJson: "{\"primitive\":\"string\"}")]
         public string EndpointName
@@ -22,7 +22,7 @@ namespace azurerm.ApiManagementApi
 
         /// <summary>The name of service to import from WSDL.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_api#service_name ApiManagementApi#service_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_api#service_name ApiManagementApi#service_name}
         /// </remarks>
         [JsiiProperty(name: "serviceName", typeJson: "{\"primitive\":\"string\"}")]
         public string ServiceName

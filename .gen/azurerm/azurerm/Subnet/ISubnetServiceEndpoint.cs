@@ -7,14 +7,20 @@ namespace azurerm.Subnet
     [JsiiInterface(nativeType: typeof(ISubnetServiceEndpoint), fullyQualifiedName: "azurerm.subnet.SubnetServiceEndpoint")]
     public interface ISubnetServiceEndpoint
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#service Subnet#service}.</summary>
+        /// <summary>The name of the Service endpoint to associate with the subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#service Subnet#service}
+        /// </remarks>
         [JsiiProperty(name: "service", typeJson: "{\"primitive\":\"string\"}")]
         string Service
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#network_identifier Subnet#network_identifier}.</summary>
+        /// <summary>The ARM resource ID of the network identifier to associate with the service endpoint.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#network_identifier Subnet#network_identifier}
+        /// </remarks>
         [JsiiProperty(name: "networkIdentifier", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? NetworkIdentifier
@@ -32,14 +38,20 @@ namespace azurerm.Subnet
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#service Subnet#service}.</summary>
+            /// <summary>The name of the Service endpoint to associate with the subnet.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#service Subnet#service}
+            /// </remarks>
             [JsiiProperty(name: "service", typeJson: "{\"primitive\":\"string\"}")]
             public string Service
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subnet#network_identifier Subnet#network_identifier}.</summary>
+            /// <summary>The ARM resource ID of the network identifier to associate with the service endpoint.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subnet#network_identifier Subnet#network_identifier}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "networkIdentifier", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? NetworkIdentifier

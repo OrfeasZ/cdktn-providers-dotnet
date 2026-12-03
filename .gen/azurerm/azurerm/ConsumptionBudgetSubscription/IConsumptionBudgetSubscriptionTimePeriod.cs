@@ -7,14 +7,22 @@ namespace azurerm.ConsumptionBudgetSubscription
     [JsiiInterface(nativeType: typeof(IConsumptionBudgetSubscriptionTimePeriod), fullyQualifiedName: "azurerm.consumptionBudgetSubscription.ConsumptionBudgetSubscriptionTimePeriod")]
     public interface IConsumptionBudgetSubscriptionTimePeriod
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/consumption_budget_subscription#start_date ConsumptionBudgetSubscription#start_date}.</summary>
+        /// <summary>The start date for the budget.</summary>
+        /// <remarks>
+        /// The start date must be first of the month and should be less than the end date. Budget start date must be on or after June 1, 2017. Future start date should not be more than twelve months. Past start date should be selected within the timegrain period.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/consumption_budget_subscription#start_date ConsumptionBudgetSubscription#start_date}
+        /// </remarks>
         [JsiiProperty(name: "startDate", typeJson: "{\"primitive\":\"string\"}")]
         string StartDate
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/consumption_budget_subscription#end_date ConsumptionBudgetSubscription#end_date}.</summary>
+        /// <summary>The end date for the budget. If not set this will be 10 years after the start date.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/consumption_budget_subscription#end_date ConsumptionBudgetSubscription#end_date}
+        /// </remarks>
         [JsiiProperty(name: "endDate", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? EndDate
@@ -32,14 +40,22 @@ namespace azurerm.ConsumptionBudgetSubscription
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/consumption_budget_subscription#start_date ConsumptionBudgetSubscription#start_date}.</summary>
+            /// <summary>The start date for the budget.</summary>
+            /// <remarks>
+            /// The start date must be first of the month and should be less than the end date. Budget start date must be on or after June 1, 2017. Future start date should not be more than twelve months. Past start date should be selected within the timegrain period.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/consumption_budget_subscription#start_date ConsumptionBudgetSubscription#start_date}
+            /// </remarks>
             [JsiiProperty(name: "startDate", typeJson: "{\"primitive\":\"string\"}")]
             public string StartDate
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/consumption_budget_subscription#end_date ConsumptionBudgetSubscription#end_date}.</summary>
+            /// <summary>The end date for the budget. If not set this will be 10 years after the start date.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/consumption_budget_subscription#end_date ConsumptionBudgetSubscription#end_date}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "endDate", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? EndDate

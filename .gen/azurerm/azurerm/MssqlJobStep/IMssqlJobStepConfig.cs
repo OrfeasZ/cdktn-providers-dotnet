@@ -7,42 +7,57 @@ namespace azurerm.MssqlJobStep
     [JsiiInterface(nativeType: typeof(IMssqlJobStepConfig), fullyQualifiedName: "azurerm.mssqlJobStep.MssqlJobStepConfig")]
     public interface IMssqlJobStepConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#job_id MssqlJobStep#job_id}.</summary>
+        /// <summary>The ID of the Elastic Job.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_id MssqlJobStep#job_id}
+        /// </remarks>
         [JsiiProperty(name: "jobId", typeJson: "{\"primitive\":\"string\"}")]
         string JobId
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#job_step_index MssqlJobStep#job_step_index}.</summary>
+        /// <summary>The index at which to insert this Elastic Job Step into the Elastic Job.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_step_index MssqlJobStep#job_step_index}
+        /// </remarks>
         [JsiiProperty(name: "jobStepIndex", typeJson: "{\"primitive\":\"number\"}")]
         double JobStepIndex
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#job_target_group_id MssqlJobStep#job_target_group_id}.</summary>
+        /// <summary>The ID of the Elastic Job Target Group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_target_group_id MssqlJobStep#job_target_group_id}
+        /// </remarks>
         [JsiiProperty(name: "jobTargetGroupId", typeJson: "{\"primitive\":\"string\"}")]
         string JobTargetGroupId
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#name MssqlJobStep#name}.</summary>
+        /// <summary>The name which should be used for this Elastic Job Step.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#name MssqlJobStep#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#sql_script MssqlJobStep#sql_script}.</summary>
+        /// <summary>The T-SQL script to be executed by this Elastic Job Step.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#sql_script MssqlJobStep#sql_script}
+        /// </remarks>
         [JsiiProperty(name: "sqlScript", typeJson: "{\"primitive\":\"string\"}")]
         string SqlScript
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#id MssqlJobStep#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#id MssqlJobStep#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -57,7 +72,10 @@ namespace azurerm.MssqlJobStep
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#initial_retry_interval_seconds MssqlJobStep#initial_retry_interval_seconds}.</summary>
+        /// <summary>The initial retry interval in seconds.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#initial_retry_interval_seconds MssqlJobStep#initial_retry_interval_seconds}
+        /// </remarks>
         [JsiiProperty(name: "initialRetryIntervalSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? InitialRetryIntervalSeconds
@@ -68,7 +86,12 @@ namespace azurerm.MssqlJobStep
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#job_credential_id MssqlJobStep#job_credential_id}.</summary>
+        /// <summary>The ID of the Elastic Job Credential to use when executing this Elastic Job Step.</summary>
+        /// <remarks>
+        /// Omit this argument to run the step under the Job Agent's Managed Identity (user-assigned).
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_credential_id MssqlJobStep#job_credential_id}
+        /// </remarks>
         [JsiiProperty(name: "jobCredentialId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? JobCredentialId
@@ -79,7 +102,10 @@ namespace azurerm.MssqlJobStep
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#maximum_retry_interval_seconds MssqlJobStep#maximum_retry_interval_seconds}.</summary>
+        /// <summary>The maximum retry interval in seconds.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#maximum_retry_interval_seconds MssqlJobStep#maximum_retry_interval_seconds}
+        /// </remarks>
         [JsiiProperty(name: "maximumRetryIntervalSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? MaximumRetryIntervalSeconds
@@ -92,7 +118,7 @@ namespace azurerm.MssqlJobStep
 
         /// <summary>output_target block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#output_target MssqlJobStep#output_target}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#output_target MssqlJobStep#output_target}
         /// </remarks>
         [JsiiProperty(name: "outputTarget", typeJson: "{\"fqn\":\"azurerm.mssqlJobStep.MssqlJobStepOutputTarget\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -104,7 +130,10 @@ namespace azurerm.MssqlJobStep
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#retry_attempts MssqlJobStep#retry_attempts}.</summary>
+        /// <summary>The number of retry attempts.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#retry_attempts MssqlJobStep#retry_attempts}
+        /// </remarks>
         [JsiiProperty(name: "retryAttempts", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? RetryAttempts
@@ -115,7 +144,10 @@ namespace azurerm.MssqlJobStep
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#retry_interval_backoff_multiplier MssqlJobStep#retry_interval_backoff_multiplier}.</summary>
+        /// <summary>The multiplier for time between retries.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#retry_interval_backoff_multiplier MssqlJobStep#retry_interval_backoff_multiplier}
+        /// </remarks>
         [JsiiProperty(name: "retryIntervalBackoffMultiplier", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? RetryIntervalBackoffMultiplier
@@ -128,7 +160,7 @@ namespace azurerm.MssqlJobStep
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#timeouts MssqlJobStep#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#timeouts MssqlJobStep#timeouts}
         /// </remarks>
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.mssqlJobStep.MssqlJobStepTimeouts\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -140,7 +172,10 @@ namespace azurerm.MssqlJobStep
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#timeout_seconds MssqlJobStep#timeout_seconds}.</summary>
+        /// <summary>The execution timeout in seconds for this Elastic Job Step.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#timeout_seconds MssqlJobStep#timeout_seconds}
+        /// </remarks>
         [JsiiProperty(name: "timeoutSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? TimeoutSeconds
@@ -158,42 +193,57 @@ namespace azurerm.MssqlJobStep
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#job_id MssqlJobStep#job_id}.</summary>
+            /// <summary>The ID of the Elastic Job.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_id MssqlJobStep#job_id}
+            /// </remarks>
             [JsiiProperty(name: "jobId", typeJson: "{\"primitive\":\"string\"}")]
             public string JobId
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#job_step_index MssqlJobStep#job_step_index}.</summary>
+            /// <summary>The index at which to insert this Elastic Job Step into the Elastic Job.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_step_index MssqlJobStep#job_step_index}
+            /// </remarks>
             [JsiiProperty(name: "jobStepIndex", typeJson: "{\"primitive\":\"number\"}")]
             public double JobStepIndex
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#job_target_group_id MssqlJobStep#job_target_group_id}.</summary>
+            /// <summary>The ID of the Elastic Job Target Group.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_target_group_id MssqlJobStep#job_target_group_id}
+            /// </remarks>
             [JsiiProperty(name: "jobTargetGroupId", typeJson: "{\"primitive\":\"string\"}")]
             public string JobTargetGroupId
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#name MssqlJobStep#name}.</summary>
+            /// <summary>The name which should be used for this Elastic Job Step.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#name MssqlJobStep#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#sql_script MssqlJobStep#sql_script}.</summary>
+            /// <summary>The T-SQL script to be executed by this Elastic Job Step.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#sql_script MssqlJobStep#sql_script}
+            /// </remarks>
             [JsiiProperty(name: "sqlScript", typeJson: "{\"primitive\":\"string\"}")]
             public string SqlScript
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#id MssqlJobStep#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#id MssqlJobStep#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -205,7 +255,10 @@ namespace azurerm.MssqlJobStep
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#initial_retry_interval_seconds MssqlJobStep#initial_retry_interval_seconds}.</summary>
+            /// <summary>The initial retry interval in seconds.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#initial_retry_interval_seconds MssqlJobStep#initial_retry_interval_seconds}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "initialRetryIntervalSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? InitialRetryIntervalSeconds
@@ -213,7 +266,12 @@ namespace azurerm.MssqlJobStep
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#job_credential_id MssqlJobStep#job_credential_id}.</summary>
+            /// <summary>The ID of the Elastic Job Credential to use when executing this Elastic Job Step.</summary>
+            /// <remarks>
+            /// Omit this argument to run the step under the Job Agent's Managed Identity (user-assigned).
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#job_credential_id MssqlJobStep#job_credential_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "jobCredentialId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? JobCredentialId
@@ -221,7 +279,10 @@ namespace azurerm.MssqlJobStep
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#maximum_retry_interval_seconds MssqlJobStep#maximum_retry_interval_seconds}.</summary>
+            /// <summary>The maximum retry interval in seconds.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#maximum_retry_interval_seconds MssqlJobStep#maximum_retry_interval_seconds}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "maximumRetryIntervalSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? MaximumRetryIntervalSeconds
@@ -231,7 +292,7 @@ namespace azurerm.MssqlJobStep
 
             /// <summary>output_target block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#output_target MssqlJobStep#output_target}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#output_target MssqlJobStep#output_target}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "outputTarget", typeJson: "{\"fqn\":\"azurerm.mssqlJobStep.MssqlJobStepOutputTarget\"}", isOptional: true)]
@@ -240,7 +301,10 @@ namespace azurerm.MssqlJobStep
                 get => GetInstanceProperty<azurerm.MssqlJobStep.IMssqlJobStepOutputTarget?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#retry_attempts MssqlJobStep#retry_attempts}.</summary>
+            /// <summary>The number of retry attempts.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#retry_attempts MssqlJobStep#retry_attempts}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "retryAttempts", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? RetryAttempts
@@ -248,7 +312,10 @@ namespace azurerm.MssqlJobStep
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#retry_interval_backoff_multiplier MssqlJobStep#retry_interval_backoff_multiplier}.</summary>
+            /// <summary>The multiplier for time between retries.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#retry_interval_backoff_multiplier MssqlJobStep#retry_interval_backoff_multiplier}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "retryIntervalBackoffMultiplier", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? RetryIntervalBackoffMultiplier
@@ -258,7 +325,7 @@ namespace azurerm.MssqlJobStep
 
             /// <summary>timeouts block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#timeouts MssqlJobStep#timeouts}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#timeouts MssqlJobStep#timeouts}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.mssqlJobStep.MssqlJobStepTimeouts\"}", isOptional: true)]
@@ -267,7 +334,10 @@ namespace azurerm.MssqlJobStep
                 get => GetInstanceProperty<azurerm.MssqlJobStep.IMssqlJobStepTimeouts?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mssql_job_step#timeout_seconds MssqlJobStep#timeout_seconds}.</summary>
+            /// <summary>The execution timeout in seconds for this Elastic Job Step.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mssql_job_step#timeout_seconds MssqlJobStep#timeout_seconds}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeoutSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? TimeoutSeconds

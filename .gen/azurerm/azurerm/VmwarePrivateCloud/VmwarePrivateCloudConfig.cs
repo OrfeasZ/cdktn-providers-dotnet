@@ -9,7 +9,10 @@ namespace azurerm.VmwarePrivateCloud
     [JsiiByValue(fqn: "azurerm.vmwarePrivateCloud.VmwarePrivateCloudConfig")]
     public class VmwarePrivateCloudConfig : azurerm.VmwarePrivateCloud.IVmwarePrivateCloudConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#location VmwarePrivateCloud#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#location VmwarePrivateCloud#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -19,7 +22,7 @@ namespace azurerm.VmwarePrivateCloud
 
         /// <summary>management_cluster block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#management_cluster VmwarePrivateCloud#management_cluster}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#management_cluster VmwarePrivateCloud#management_cluster}
         /// </remarks>
         [JsiiProperty(name: "managementCluster", typeJson: "{\"fqn\":\"azurerm.vmwarePrivateCloud.VmwarePrivateCloudManagementCluster\"}")]
         public azurerm.VmwarePrivateCloud.IVmwarePrivateCloudManagementCluster ManagementCluster
@@ -28,7 +31,10 @@ namespace azurerm.VmwarePrivateCloud
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#name VmwarePrivateCloud#name}.</summary>
+        /// <summary>The name which should be used for this Azure VMware Solution Private Cloud.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#name VmwarePrivateCloud#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -36,7 +42,10 @@ namespace azurerm.VmwarePrivateCloud
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#network_subnet_cidr VmwarePrivateCloud#network_subnet_cidr}.</summary>
+        /// <summary>The subnet which should be unique across Virtual Network in your subscription as well as on-premises.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#network_subnet_cidr VmwarePrivateCloud#network_subnet_cidr}
+        /// </remarks>
         [JsiiProperty(name: "networkSubnetCidr", typeJson: "{\"primitive\":\"string\"}")]
         public string NetworkSubnetCidr
         {
@@ -44,7 +53,10 @@ namespace azurerm.VmwarePrivateCloud
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#resource_group_name VmwarePrivateCloud#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#resource_group_name VmwarePrivateCloud#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -52,7 +64,10 @@ namespace azurerm.VmwarePrivateCloud
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#sku_name VmwarePrivateCloud#sku_name}.</summary>
+        /// <summary>The Name of the SKU used for this Azure VMware Solution Private Cloud.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#sku_name VmwarePrivateCloud#sku_name}
+        /// </remarks>
         [JsiiProperty(name: "skuName", typeJson: "{\"primitive\":\"string\"}")]
         public string SkuName
         {
@@ -60,7 +75,7 @@ namespace azurerm.VmwarePrivateCloud
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#id VmwarePrivateCloud#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#id VmwarePrivateCloud#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -75,8 +90,11 @@ namespace azurerm.VmwarePrivateCloud
 
         private object? _internetConnectionEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#internet_connection_enabled VmwarePrivateCloud#internet_connection_enabled}.</summary>
+        /// <summary>Whether the Azure VMware Solution Private Cloud should be connected to the internet.</summary>
         /// <remarks>
+        /// This field can not be updated with <c>management_cluster[0].size</c> together.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#internet_connection_enabled VmwarePrivateCloud#internet_connection_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -107,7 +125,10 @@ namespace azurerm.VmwarePrivateCloud
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#nsxt_password VmwarePrivateCloud#nsxt_password}.</summary>
+        /// <summary>The password of the VMware NSX Manager cloudadmin.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#nsxt_password VmwarePrivateCloud#nsxt_password}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "nsxtPassword", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? NsxtPassword
@@ -116,7 +137,10 @@ namespace azurerm.VmwarePrivateCloud
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#tags VmwarePrivateCloud#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#tags VmwarePrivateCloud#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -127,7 +151,7 @@ namespace azurerm.VmwarePrivateCloud
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#timeouts VmwarePrivateCloud#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#timeouts VmwarePrivateCloud#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.vmwarePrivateCloud.VmwarePrivateCloudTimeouts\"}", isOptional: true)]
@@ -137,7 +161,10 @@ namespace azurerm.VmwarePrivateCloud
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#vcenter_password VmwarePrivateCloud#vcenter_password}.</summary>
+        /// <summary>The password of the VMware vCenter Server cloudadmin.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#vcenter_password VmwarePrivateCloud#vcenter_password}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "vcenterPassword", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? VcenterPassword

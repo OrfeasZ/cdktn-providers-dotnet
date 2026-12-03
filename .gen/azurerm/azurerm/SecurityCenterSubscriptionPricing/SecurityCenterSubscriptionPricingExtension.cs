@@ -9,7 +9,10 @@ namespace azurerm.SecurityCenterSubscriptionPricing
     [JsiiByValue(fqn: "azurerm.securityCenterSubscriptionPricing.SecurityCenterSubscriptionPricingExtension")]
     public class SecurityCenterSubscriptionPricingExtension : azurerm.SecurityCenterSubscriptionPricing.ISecurityCenterSubscriptionPricingExtension
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_subscription_pricing#name SecurityCenterSubscriptionPricing#name}.</summary>
+        /// <summary>The name of extension.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_subscription_pricing#name SecurityCenterSubscriptionPricing#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.SecurityCenterSubscriptionPricing
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_subscription_pricing#additional_extension_properties SecurityCenterSubscriptionPricing#additional_extension_properties}.</summary>
+        /// <summary>Key/Value pairs that are required for some extensions.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_subscription_pricing#additional_extension_properties SecurityCenterSubscriptionPricing#additional_extension_properties}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "additionalExtensionProperties", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? AdditionalExtensionProperties

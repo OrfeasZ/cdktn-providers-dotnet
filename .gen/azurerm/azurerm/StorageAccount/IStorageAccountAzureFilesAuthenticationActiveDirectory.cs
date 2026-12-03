@@ -7,21 +7,30 @@ namespace azurerm.StorageAccount
     [JsiiInterface(nativeType: typeof(IStorageAccountAzureFilesAuthenticationActiveDirectory), fullyQualifiedName: "azurerm.storageAccount.StorageAccountAzureFilesAuthenticationActiveDirectory")]
     public interface IStorageAccountAzureFilesAuthenticationActiveDirectory
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#domain_guid StorageAccount#domain_guid}.</summary>
+        /// <summary>The domain GUID.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_guid StorageAccount#domain_guid}
+        /// </remarks>
         [JsiiProperty(name: "domainGuid", typeJson: "{\"primitive\":\"string\"}")]
         string DomainGuid
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#domain_name StorageAccount#domain_name}.</summary>
+        /// <summary>The primary domain that the AD DNS server is authoritative for.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_name StorageAccount#domain_name}
+        /// </remarks>
         [JsiiProperty(name: "domainName", typeJson: "{\"primitive\":\"string\"}")]
         string DomainName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#domain_sid StorageAccount#domain_sid}.</summary>
+        /// <summary>The security identifier (SID).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_sid StorageAccount#domain_sid}
+        /// </remarks>
         [JsiiProperty(name: "domainSid", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? DomainSid
@@ -32,7 +41,10 @@ namespace azurerm.StorageAccount
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#forest_name StorageAccount#forest_name}.</summary>
+        /// <summary>The Active Directory forest.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#forest_name StorageAccount#forest_name}
+        /// </remarks>
         [JsiiProperty(name: "forestName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? ForestName
@@ -43,7 +55,10 @@ namespace azurerm.StorageAccount
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#netbios_domain_name StorageAccount#netbios_domain_name}.</summary>
+        /// <summary>The NetBIOS domain name.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#netbios_domain_name StorageAccount#netbios_domain_name}
+        /// </remarks>
         [JsiiProperty(name: "netbiosDomainName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? NetbiosDomainName
@@ -54,7 +69,10 @@ namespace azurerm.StorageAccount
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#storage_sid StorageAccount#storage_sid}.</summary>
+        /// <summary>The security identifier (SID) for Azure Storage.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#storage_sid StorageAccount#storage_sid}
+        /// </remarks>
         [JsiiProperty(name: "storageSid", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? StorageSid
@@ -72,21 +90,30 @@ namespace azurerm.StorageAccount
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#domain_guid StorageAccount#domain_guid}.</summary>
+            /// <summary>The domain GUID.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_guid StorageAccount#domain_guid}
+            /// </remarks>
             [JsiiProperty(name: "domainGuid", typeJson: "{\"primitive\":\"string\"}")]
             public string DomainGuid
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#domain_name StorageAccount#domain_name}.</summary>
+            /// <summary>The primary domain that the AD DNS server is authoritative for.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_name StorageAccount#domain_name}
+            /// </remarks>
             [JsiiProperty(name: "domainName", typeJson: "{\"primitive\":\"string\"}")]
             public string DomainName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#domain_sid StorageAccount#domain_sid}.</summary>
+            /// <summary>The security identifier (SID).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#domain_sid StorageAccount#domain_sid}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "domainSid", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? DomainSid
@@ -94,7 +121,10 @@ namespace azurerm.StorageAccount
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#forest_name StorageAccount#forest_name}.</summary>
+            /// <summary>The Active Directory forest.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#forest_name StorageAccount#forest_name}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "forestName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? ForestName
@@ -102,7 +132,10 @@ namespace azurerm.StorageAccount
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#netbios_domain_name StorageAccount#netbios_domain_name}.</summary>
+            /// <summary>The NetBIOS domain name.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#netbios_domain_name StorageAccount#netbios_domain_name}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "netbiosDomainName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? NetbiosDomainName
@@ -110,7 +143,10 @@ namespace azurerm.StorageAccount
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#storage_sid StorageAccount#storage_sid}.</summary>
+            /// <summary>The security identifier (SID) for Azure Storage.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#storage_sid StorageAccount#storage_sid}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "storageSid", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? StorageSid

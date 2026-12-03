@@ -9,7 +9,10 @@ namespace azurerm.StreamAnalyticsOutputSynapse
     [JsiiByValue(fqn: "azurerm.streamAnalyticsOutputSynapse.StreamAnalyticsOutputSynapseConfig")]
     public class StreamAnalyticsOutputSynapseConfig : azurerm.StreamAnalyticsOutputSynapse.IStreamAnalyticsOutputSynapseConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#database StreamAnalyticsOutputSynapse#database}.</summary>
+        /// <summary>The name of the Azure SQL database.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#database StreamAnalyticsOutputSynapse#database}
+        /// </remarks>
         [JsiiProperty(name: "database", typeJson: "{\"primitive\":\"string\"}")]
         public string Database
         {
@@ -17,7 +20,10 @@ namespace azurerm.StreamAnalyticsOutputSynapse
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#name StreamAnalyticsOutputSynapse#name}.</summary>
+        /// <summary>The name of the Stream Output.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#name StreamAnalyticsOutputSynapse#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.StreamAnalyticsOutputSynapse
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#password StreamAnalyticsOutputSynapse#password}.</summary>
+        /// <summary>The password that will be used to connect to the Azure SQL database.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#password StreamAnalyticsOutputSynapse#password}
+        /// </remarks>
         [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}")]
         public string Password
         {
@@ -33,7 +42,10 @@ namespace azurerm.StreamAnalyticsOutputSynapse
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#resource_group_name StreamAnalyticsOutputSynapse#resource_group_name}.</summary>
+        /// <summary>The name of the Resource Group where the Stream Analytics Job exists.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#resource_group_name StreamAnalyticsOutputSynapse#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -41,7 +53,10 @@ namespace azurerm.StreamAnalyticsOutputSynapse
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#server StreamAnalyticsOutputSynapse#server}.</summary>
+        /// <summary>The name of the SQL server containing the Azure SQL database.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#server StreamAnalyticsOutputSynapse#server}
+        /// </remarks>
         [JsiiProperty(name: "server", typeJson: "{\"primitive\":\"string\"}")]
         public string Server
         {
@@ -49,7 +64,10 @@ namespace azurerm.StreamAnalyticsOutputSynapse
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#stream_analytics_job_name StreamAnalyticsOutputSynapse#stream_analytics_job_name}.</summary>
+        /// <summary>The name of the Stream Analytics Job.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#stream_analytics_job_name StreamAnalyticsOutputSynapse#stream_analytics_job_name}
+        /// </remarks>
         [JsiiProperty(name: "streamAnalyticsJobName", typeJson: "{\"primitive\":\"string\"}")]
         public string StreamAnalyticsJobName
         {
@@ -57,7 +75,10 @@ namespace azurerm.StreamAnalyticsOutputSynapse
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#table StreamAnalyticsOutputSynapse#table}.</summary>
+        /// <summary>The name of the table in the Azure SQL database.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#table StreamAnalyticsOutputSynapse#table}
+        /// </remarks>
         [JsiiProperty(name: "table", typeJson: "{\"primitive\":\"string\"}")]
         public string Table
         {
@@ -65,7 +86,10 @@ namespace azurerm.StreamAnalyticsOutputSynapse
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#user StreamAnalyticsOutputSynapse#user}.</summary>
+        /// <summary>The user name that will be used to connect to the Azure SQL database.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#user StreamAnalyticsOutputSynapse#user}
+        /// </remarks>
         [JsiiProperty(name: "user", typeJson: "{\"primitive\":\"string\"}")]
         public string User
         {
@@ -73,7 +97,7 @@ namespace azurerm.StreamAnalyticsOutputSynapse
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#id StreamAnalyticsOutputSynapse#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#id StreamAnalyticsOutputSynapse#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -88,7 +112,7 @@ namespace azurerm.StreamAnalyticsOutputSynapse
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/stream_analytics_output_synapse#timeouts StreamAnalyticsOutputSynapse#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/stream_analytics_output_synapse#timeouts StreamAnalyticsOutputSynapse#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.streamAnalyticsOutputSynapse.StreamAnalyticsOutputSynapseTimeouts\"}", isOptional: true)]

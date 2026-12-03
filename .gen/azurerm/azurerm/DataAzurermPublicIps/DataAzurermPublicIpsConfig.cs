@@ -9,7 +9,10 @@ namespace azurerm.DataAzurermPublicIps
     [JsiiByValue(fqn: "azurerm.dataAzurermPublicIps.DataAzurermPublicIpsConfig")]
     public class DataAzurermPublicIpsConfig : azurerm.DataAzurermPublicIps.IDataAzurermPublicIpsConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#resource_group_name DataAzurermPublicIps#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which the resource is located.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#resource_group_name DataAzurermPublicIps#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataAzurermPublicIps
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#allocation_type DataAzurermPublicIps#allocation_type}.</summary>
+        /// <summary>The Allocation Type for the Public IP Address.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#allocation_type DataAzurermPublicIps#allocation_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "allocationType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? AllocationType
@@ -26,7 +32,10 @@ namespace azurerm.DataAzurermPublicIps
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#attachment_status DataAzurermPublicIps#attachment_status}.</summary>
+        /// <summary>Filter to include IP Addresses which are attached to a device, such as a VM/LB (`Attached`) or unattached (`Unattached`).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#attachment_status DataAzurermPublicIps#attachment_status}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "attachmentStatus", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? AttachmentStatus
@@ -35,7 +44,7 @@ namespace azurerm.DataAzurermPublicIps
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#id DataAzurermPublicIps#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#id DataAzurermPublicIps#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -48,7 +57,10 @@ namespace azurerm.DataAzurermPublicIps
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#name_prefix DataAzurermPublicIps#name_prefix}.</summary>
+        /// <summary>A prefix match used for the IP Addresses `name` field, case sensitive.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#name_prefix DataAzurermPublicIps#name_prefix}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "namePrefix", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? NamePrefix
@@ -59,7 +71,7 @@ namespace azurerm.DataAzurermPublicIps
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/public_ips#timeouts DataAzurermPublicIps#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/public_ips#timeouts DataAzurermPublicIps#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermPublicIps.DataAzurermPublicIpsTimeouts\"}", isOptional: true)]

@@ -9,7 +9,10 @@ namespace azurerm.ContainerAppEnvironment
     [JsiiByValue(fqn: "azurerm.containerAppEnvironment.ContainerAppEnvironmentWorkloadProfile")]
     public class ContainerAppEnvironmentWorkloadProfile : azurerm.ContainerAppEnvironment.IContainerAppEnvironmentWorkloadProfile
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment#name ContainerAppEnvironment#name}.</summary>
+        /// <summary>The name of the workload profile.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment#name ContainerAppEnvironment#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.ContainerAppEnvironment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment#workload_profile_type ContainerAppEnvironment#workload_profile_type}.</summary>
+        /// <summary>Workload profile type for the workloads to run on.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment#workload_profile_type ContainerAppEnvironment#workload_profile_type}
+        /// </remarks>
         [JsiiProperty(name: "workloadProfileType", typeJson: "{\"primitive\":\"string\"}")]
         public string WorkloadProfileType
         {
@@ -25,7 +31,10 @@ namespace azurerm.ContainerAppEnvironment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment#maximum_count ContainerAppEnvironment#maximum_count}.</summary>
+        /// <summary>The maximum number of instances of workload profile that can be deployed in the Container App Environment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment#maximum_count ContainerAppEnvironment#maximum_count}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maximumCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? MaximumCount
@@ -34,7 +43,10 @@ namespace azurerm.ContainerAppEnvironment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment#minimum_count ContainerAppEnvironment#minimum_count}.</summary>
+        /// <summary>The minimum number of instances of workload profile that can be deployed in the Container App Environment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment#minimum_count ContainerAppEnvironment#minimum_count}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "minimumCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? MinimumCount

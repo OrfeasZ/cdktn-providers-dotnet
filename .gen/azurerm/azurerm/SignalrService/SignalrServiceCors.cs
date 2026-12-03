@@ -9,7 +9,12 @@ namespace azurerm.SignalrService
     [JsiiByValue(fqn: "azurerm.signalrService.SignalrServiceCors")]
     public class SignalrServiceCors : azurerm.SignalrService.ISignalrServiceCors
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/signalr_service#allowed_origins SignalrService#allowed_origins}.</summary>
+        /// <summary>A list of origins which should be able to make cross-origin calls.</summary>
+        /// <remarks>
+        /// <c>*</c> can be used to allow all calls.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/signalr_service#allowed_origins SignalrService#allowed_origins}
+        /// </remarks>
         [JsiiProperty(name: "allowedOrigins", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] AllowedOrigins
         {

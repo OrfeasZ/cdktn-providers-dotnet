@@ -7,8 +7,9 @@ namespace azurerm.NginxDeployment
     [JsiiInterface(nativeType: typeof(INginxDeploymentWebApplicationFirewall), fullyQualifiedName: "azurerm.nginxDeployment.NginxDeploymentWebApplicationFirewall")]
     public interface INginxDeploymentWebApplicationFirewall
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_deployment#activation_state_enabled NginxDeployment#activation_state_enabled}.</summary>
+        /// <summary>Whether WAF is enabled/disabled for this NGINX Deployment.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_deployment#activation_state_enabled NginxDeployment#activation_state_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "activationStateEnabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -24,8 +25,9 @@ namespace azurerm.NginxDeployment
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_deployment#activation_state_enabled NginxDeployment#activation_state_enabled}.</summary>
+            /// <summary>Whether WAF is enabled/disabled for this NGINX Deployment.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_deployment#activation_state_enabled NginxDeployment#activation_state_enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiProperty(name: "activationStateEnabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]

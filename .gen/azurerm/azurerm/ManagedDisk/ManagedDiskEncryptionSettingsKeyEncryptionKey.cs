@@ -9,7 +9,12 @@ namespace azurerm.ManagedDisk
     [JsiiByValue(fqn: "azurerm.managedDisk.ManagedDiskEncryptionSettingsKeyEncryptionKey")]
     public class ManagedDiskEncryptionSettingsKeyEncryptionKey : azurerm.ManagedDisk.IManagedDiskEncryptionSettingsKeyEncryptionKey
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/managed_disk#key_url ManagedDisk#key_url}.</summary>
+        /// <summary>The URL to the Key Vault Key used as the Key Encryption Key.</summary>
+        /// <remarks>
+        /// This can be found as <c>id</c> on the <c>azurerm_key_vault_key</c> resource.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk#key_url ManagedDisk#key_url}
+        /// </remarks>
         [JsiiProperty(name: "keyUrl", typeJson: "{\"primitive\":\"string\"}")]
         public string KeyUrl
         {
@@ -17,7 +22,10 @@ namespace azurerm.ManagedDisk
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/managed_disk#source_vault_id ManagedDisk#source_vault_id}.</summary>
+        /// <summary>The ID of the source Key Vault. This can be found as `id` on the `azurerm_key_vault` resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_disk#source_vault_id ManagedDisk#source_vault_id}
+        /// </remarks>
         [JsiiProperty(name: "sourceVaultId", typeJson: "{\"primitive\":\"string\"}")]
         public string SourceVaultId
         {

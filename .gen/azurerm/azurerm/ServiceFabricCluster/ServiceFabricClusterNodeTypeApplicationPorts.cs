@@ -9,7 +9,10 @@ namespace azurerm.ServiceFabricCluster
     [JsiiByValue(fqn: "azurerm.serviceFabricCluster.ServiceFabricClusterNodeTypeApplicationPorts")]
     public class ServiceFabricClusterNodeTypeApplicationPorts : azurerm.ServiceFabricCluster.IServiceFabricClusterNodeTypeApplicationPorts
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/service_fabric_cluster#end_port ServiceFabricCluster#end_port}.</summary>
+        /// <summary>The end of the Application Port Range on this Node Type.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/service_fabric_cluster#end_port ServiceFabricCluster#end_port}
+        /// </remarks>
         [JsiiProperty(name: "endPort", typeJson: "{\"primitive\":\"number\"}")]
         public double EndPort
         {
@@ -17,7 +20,10 @@ namespace azurerm.ServiceFabricCluster
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/service_fabric_cluster#start_port ServiceFabricCluster#start_port}.</summary>
+        /// <summary>The start of the Application Port Range on this Node Type.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/service_fabric_cluster#start_port ServiceFabricCluster#start_port}
+        /// </remarks>
         [JsiiProperty(name: "startPort", typeJson: "{\"primitive\":\"number\"}")]
         public double StartPort
         {

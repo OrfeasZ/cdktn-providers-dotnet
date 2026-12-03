@@ -9,7 +9,10 @@ namespace azurerm.StorageAccount
     [JsiiByValue(fqn: "azurerm.storageAccount.StorageAccountCustomDomain")]
     public class StorageAccountCustomDomain : azurerm.StorageAccount.IStorageAccountCustomDomain
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#name StorageAccount#name}.</summary>
+        /// <summary>The Custom Domain Name to use for the Storage Account, which will be validated by Azure.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#name StorageAccount#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -19,8 +22,9 @@ namespace azurerm.StorageAccount
 
         private object? _useSubdomain;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account#use_subdomain StorageAccount#use_subdomain}.</summary>
+        /// <summary>Whether the Custom Domain Name should be validated by using indirect CNAME validation.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account#use_subdomain StorageAccount#use_subdomain}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

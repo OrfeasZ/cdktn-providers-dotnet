@@ -9,7 +9,10 @@ namespace azurerm.CognitiveDeployment
     [JsiiByValue(fqn: "azurerm.cognitiveDeployment.CognitiveDeploymentModel")]
     public class CognitiveDeploymentModel : azurerm.CognitiveDeployment.ICognitiveDeploymentModel
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#format CognitiveDeployment#format}.</summary>
+        /// <summary>The format of the Cognitive Services Account Deployment model.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#format CognitiveDeployment#format}
+        /// </remarks>
         [JsiiProperty(name: "format", typeJson: "{\"primitive\":\"string\"}")]
         public string Format
         {
@@ -17,7 +20,10 @@ namespace azurerm.CognitiveDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#name CognitiveDeployment#name}.</summary>
+        /// <summary>The name of the Cognitive Services Account Deployment model.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#name CognitiveDeployment#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,12 @@ namespace azurerm.CognitiveDeployment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cognitive_deployment#version CognitiveDeployment#version}.</summary>
+        /// <summary>The version of Cognitive Services Account Deployment model.</summary>
+        /// <remarks>
+        /// If <c>version</c> is not specified, the default version of the model at the time will be assigned.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cognitive_deployment#version CognitiveDeployment#version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "version", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Version

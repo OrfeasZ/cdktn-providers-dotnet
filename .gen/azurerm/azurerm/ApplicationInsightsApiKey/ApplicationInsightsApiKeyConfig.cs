@@ -9,7 +9,10 @@ namespace azurerm.ApplicationInsightsApiKey
     [JsiiByValue(fqn: "azurerm.applicationInsightsApiKey.ApplicationInsightsApiKeyConfig")]
     public class ApplicationInsightsApiKeyConfig : azurerm.ApplicationInsightsApiKey.IApplicationInsightsApiKeyConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_api_key#application_insights_id ApplicationInsightsApiKey#application_insights_id}.</summary>
+        /// <summary>The ID of the Application Insights component on which the API key operates.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_api_key#application_insights_id ApplicationInsightsApiKey#application_insights_id}
+        /// </remarks>
         [JsiiProperty(name: "applicationInsightsId", typeJson: "{\"primitive\":\"string\"}")]
         public string ApplicationInsightsId
         {
@@ -17,7 +20,10 @@ namespace azurerm.ApplicationInsightsApiKey
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_api_key#name ApplicationInsightsApiKey#name}.</summary>
+        /// <summary>The name of the Application Insights API key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_api_key#name ApplicationInsightsApiKey#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,7 @@ namespace azurerm.ApplicationInsightsApiKey
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_api_key#id ApplicationInsightsApiKey#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_api_key#id ApplicationInsightsApiKey#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -38,7 +44,10 @@ namespace azurerm.ApplicationInsightsApiKey
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_api_key#read_permissions ApplicationInsightsApiKey#read_permissions}.</summary>
+        /// <summary>The list of read permissions granted to the API key. These values are case sensitive.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_api_key#read_permissions ApplicationInsightsApiKey#read_permissions}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "readPermissions", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? ReadPermissions
@@ -49,7 +58,7 @@ namespace azurerm.ApplicationInsightsApiKey
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_api_key#timeouts ApplicationInsightsApiKey#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_api_key#timeouts ApplicationInsightsApiKey#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.applicationInsightsApiKey.ApplicationInsightsApiKeyTimeouts\"}", isOptional: true)]
@@ -59,7 +68,10 @@ namespace azurerm.ApplicationInsightsApiKey
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_api_key#write_permissions ApplicationInsightsApiKey#write_permissions}.</summary>
+        /// <summary>The list of write permissions granted to the API key. These values are case sensitive.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_api_key#write_permissions ApplicationInsightsApiKey#write_permissions}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "writePermissions", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? WritePermissions

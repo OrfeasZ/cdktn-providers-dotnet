@@ -9,7 +9,10 @@ namespace azurerm.MongoClusterUser
     [JsiiByValue(fqn: "azurerm.mongoClusterUser.MongoClusterUserRole")]
     public class MongoClusterUserRole : azurerm.MongoClusterUser.IMongoClusterUserRole
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mongo_cluster_user#database MongoClusterUser#database}.</summary>
+        /// <summary>The name of the database to which the role will be applied.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mongo_cluster_user#database MongoClusterUser#database}
+        /// </remarks>
         [JsiiProperty(name: "database", typeJson: "{\"primitive\":\"string\"}")]
         public string Database
         {
@@ -17,7 +20,10 @@ namespace azurerm.MongoClusterUser
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/mongo_cluster_user#name MongoClusterUser#name}.</summary>
+        /// <summary>The role name.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/mongo_cluster_user#name MongoClusterUser#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {

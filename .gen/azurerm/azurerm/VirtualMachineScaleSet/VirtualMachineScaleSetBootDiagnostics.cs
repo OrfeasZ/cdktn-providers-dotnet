@@ -9,7 +9,12 @@ namespace azurerm.VirtualMachineScaleSet
     [JsiiByValue(fqn: "azurerm.virtualMachineScaleSet.VirtualMachineScaleSetBootDiagnostics")]
     public class VirtualMachineScaleSetBootDiagnostics : azurerm.VirtualMachineScaleSet.IVirtualMachineScaleSetBootDiagnostics
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#storage_uri VirtualMachineScaleSet#storage_uri}.</summary>
+        /// <summary>Blob endpoint for the Storage Account to hold the Virtual Machine's diagnostic files.</summary>
+        /// <remarks>
+        /// This must be the root of a Storage Account, and not a Storage Container.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#storage_uri VirtualMachineScaleSet#storage_uri}
+        /// </remarks>
         [JsiiProperty(name: "storageUri", typeJson: "{\"primitive\":\"string\"}")]
         public string StorageUri
         {
@@ -19,8 +24,9 @@ namespace azurerm.VirtualMachineScaleSet
 
         private object? _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#enabled VirtualMachineScaleSet#enabled}.</summary>
+        /// <summary>Whether to enable boot diagnostics for the Virtual Machine.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#enabled VirtualMachineScaleSet#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

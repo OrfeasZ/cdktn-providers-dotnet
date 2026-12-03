@@ -9,7 +9,10 @@ namespace azurerm.DataFactoryDatasetBinary
     [JsiiByValue(fqn: "azurerm.dataFactoryDatasetBinary.DataFactoryDatasetBinarySftpServerLocation")]
     public class DataFactoryDatasetBinarySftpServerLocation : azurerm.DataFactoryDatasetBinary.IDataFactoryDatasetBinarySftpServerLocation
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_binary#filename DataFactoryDatasetBinary#filename}.</summary>
+        /// <summary>The filename of the file on the SFTP server.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_binary#filename DataFactoryDatasetBinary#filename}
+        /// </remarks>
         [JsiiProperty(name: "filename", typeJson: "{\"primitive\":\"string\"}")]
         public string Filename
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataFactoryDatasetBinary
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_binary#path DataFactoryDatasetBinary#path}.</summary>
+        /// <summary>The folder path to the file on the SFTP server.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_binary#path DataFactoryDatasetBinary#path}
+        /// </remarks>
         [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}")]
         public string Path
         {
@@ -27,8 +33,9 @@ namespace azurerm.DataFactoryDatasetBinary
 
         private object? _dynamicFilenameEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_binary#dynamic_filename_enabled DataFactoryDatasetBinary#dynamic_filename_enabled}.</summary>
+        /// <summary>Whether the `filename` is using dynamic expression, function or system variables.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_binary#dynamic_filename_enabled DataFactoryDatasetBinary#dynamic_filename_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -61,8 +68,9 @@ namespace azurerm.DataFactoryDatasetBinary
 
         private object? _dynamicPathEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_dataset_binary#dynamic_path_enabled DataFactoryDatasetBinary#dynamic_path_enabled}.</summary>
+        /// <summary>Whether the `path` is using dynamic expression, function or system variables.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_dataset_binary#dynamic_path_enabled DataFactoryDatasetBinary#dynamic_path_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

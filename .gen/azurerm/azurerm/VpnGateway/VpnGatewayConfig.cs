@@ -9,7 +9,10 @@ namespace azurerm.VpnGateway
     [JsiiByValue(fqn: "azurerm.vpnGateway.VpnGatewayConfig")]
     public class VpnGatewayConfig : azurerm.VpnGateway.IVpnGatewayConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#location VpnGateway#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#location VpnGateway#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -17,7 +20,10 @@ namespace azurerm.VpnGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#name VpnGateway#name}.</summary>
+        /// <summary>The name which should be used for this VPN Gateway.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#name VpnGateway#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.VpnGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#resource_group_name VpnGateway#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#resource_group_name VpnGateway#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -33,7 +42,10 @@ namespace azurerm.VpnGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#virtual_hub_id VpnGateway#virtual_hub_id}.</summary>
+        /// <summary>The ID of the Virtual Hub within which this VPN Gateway should be created.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#virtual_hub_id VpnGateway#virtual_hub_id}
+        /// </remarks>
         [JsiiProperty(name: "virtualHubId", typeJson: "{\"primitive\":\"string\"}")]
         public string VirtualHubId
         {
@@ -43,8 +55,9 @@ namespace azurerm.VpnGateway
 
         private object? _bgpRouteTranslationForNatEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#bgp_route_translation_for_nat_enabled VpnGateway#bgp_route_translation_for_nat_enabled}.</summary>
+        /// <summary>Whether BGP route translation for NAT on this VPN Gateway is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#bgp_route_translation_for_nat_enabled VpnGateway#bgp_route_translation_for_nat_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -77,7 +90,7 @@ namespace azurerm.VpnGateway
 
         /// <summary>bgp_settings block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#bgp_settings VpnGateway#bgp_settings}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#bgp_settings VpnGateway#bgp_settings}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bgpSettings", typeJson: "{\"fqn\":\"azurerm.vpnGateway.VpnGatewayBgpSettings\"}", isOptional: true)]
@@ -87,7 +100,7 @@ namespace azurerm.VpnGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#id VpnGateway#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#id VpnGateway#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -100,7 +113,12 @@ namespace azurerm.VpnGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#routing_preference VpnGateway#routing_preference}.</summary>
+        /// <summary>Azure routing preference lets you choose how your traffic routes between Azure and the internet.</summary>
+        /// <remarks>
+        /// You can choose to route traffic either via the Microsoft network (default value, <c>Microsoft Network</c>), or via the ISP network (public internet, set to <c>Internet</c>). More context of the configuration can be found in the <a href="https://learn.microsoft.com/azure/virtual-wan/virtual-wan-site-to-site-portal#gateway">Microsoft Docs</a> to create a VPN Gateway.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#routing_preference VpnGateway#routing_preference}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "routingPreference", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RoutingPreference
@@ -109,7 +127,10 @@ namespace azurerm.VpnGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#scale_unit VpnGateway#scale_unit}.</summary>
+        /// <summary>The Scale Unit for this VPN Gateway.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#scale_unit VpnGateway#scale_unit}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "scaleUnit", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? ScaleUnit
@@ -118,7 +139,10 @@ namespace azurerm.VpnGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#tags VpnGateway#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#tags VpnGateway#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -129,7 +153,7 @@ namespace azurerm.VpnGateway
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#timeouts VpnGateway#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#timeouts VpnGateway#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.vpnGateway.VpnGatewayTimeouts\"}", isOptional: true)]

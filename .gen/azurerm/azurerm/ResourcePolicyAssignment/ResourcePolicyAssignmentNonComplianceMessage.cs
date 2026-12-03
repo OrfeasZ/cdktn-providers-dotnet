@@ -9,7 +9,12 @@ namespace azurerm.ResourcePolicyAssignment
     [JsiiByValue(fqn: "azurerm.resourcePolicyAssignment.ResourcePolicyAssignmentNonComplianceMessage")]
     public class ResourcePolicyAssignmentNonComplianceMessage : azurerm.ResourcePolicyAssignment.IResourcePolicyAssignmentNonComplianceMessage
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/resource_policy_assignment#content ResourcePolicyAssignment#content}.</summary>
+        /// <summary>The non-compliance message text.</summary>
+        /// <remarks>
+        /// When assigning policy sets (initiatives), unless <c>policy_definition_reference_id</c> is specified then this message will be the default for all policies.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_policy_assignment#content ResourcePolicyAssignment#content}
+        /// </remarks>
         [JsiiProperty(name: "content", typeJson: "{\"primitive\":\"string\"}")]
         public string Content
         {
@@ -17,7 +22,10 @@ namespace azurerm.ResourcePolicyAssignment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/resource_policy_assignment#policy_definition_reference_id ResourcePolicyAssignment#policy_definition_reference_id}.</summary>
+        /// <summary>When assigning policy sets (initiatives), this is the ID of the policy definition that the non-compliance message applies to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_policy_assignment#policy_definition_reference_id ResourcePolicyAssignment#policy_definition_reference_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "policyDefinitionReferenceId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PolicyDefinitionReferenceId

@@ -9,7 +9,10 @@ namespace azurerm.BatchAccount
     [JsiiByValue(fqn: "azurerm.batchAccount.BatchAccountNetworkProfileAccountAccessIpRule")]
     public class BatchAccountNetworkProfileAccountAccessIpRule : azurerm.BatchAccount.IBatchAccountNetworkProfileAccountAccessIpRule
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_account#ip_range BatchAccount#ip_range}.</summary>
+        /// <summary>The CIDR block from which requests will match the rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_account#ip_range BatchAccount#ip_range}
+        /// </remarks>
         [JsiiProperty(name: "ipRange", typeJson: "{\"primitive\":\"string\"}")]
         public string IpRange
         {
@@ -17,7 +20,10 @@ namespace azurerm.BatchAccount
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_account#action BatchAccount#action}.</summary>
+        /// <summary>The action of the IP rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_account#action BatchAccount#action}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "action", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Action

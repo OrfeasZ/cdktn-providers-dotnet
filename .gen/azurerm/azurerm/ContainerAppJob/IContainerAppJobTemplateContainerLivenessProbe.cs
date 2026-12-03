@@ -9,7 +9,7 @@ namespace azurerm.ContainerAppJob
     {
         /// <summary>The port number on which to connect.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#port ContainerAppJob#port}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#port ContainerAppJob#port}
         /// </remarks>
         [JsiiProperty(name: "port", typeJson: "{\"primitive\":\"number\"}")]
         double Port
@@ -19,7 +19,7 @@ namespace azurerm.ContainerAppJob
 
         /// <summary>Type of probe.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#transport ContainerAppJob#transport}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#transport ContainerAppJob#transport}
         /// </remarks>
         [JsiiProperty(name: "transport", typeJson: "{\"primitive\":\"string\"}")]
         string Transport
@@ -29,7 +29,7 @@ namespace azurerm.ContainerAppJob
 
         /// <summary>The number of consecutive failures required to consider this probe as failed.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#failure_count_threshold ContainerAppJob#failure_count_threshold}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#failure_count_threshold ContainerAppJob#failure_count_threshold}
         /// </remarks>
         [JsiiProperty(name: "failureCountThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -43,7 +43,7 @@ namespace azurerm.ContainerAppJob
 
         /// <summary>header block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#header ContainerAppJob#header}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#header ContainerAppJob#header}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ContainerAppJob.IContainerAppJobTemplateContainerLivenessProbeHeader" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "header", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"azurerm.containerAppJob.ContainerAppJobTemplateContainerLivenessProbeHeader\"},\"kind\":\"array\"}}]}}", isOptional: true)]
@@ -58,9 +58,9 @@ namespace azurerm.ContainerAppJob
 
         /// <summary>The probe hostname.</summary>
         /// <remarks>
-        /// Defaults to the pod IP address. Setting a value for <c>Host</c> in <c>headers</c> can be used to override this for <c>http</c> and <c>https</c> type probes.
+        /// Setting a value for <c>Host</c> in <c>headers</c> can be used to override this for <c>HTTP</c> and <c>HTTPS</c> type probes.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#host ContainerAppJob#host}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#host ContainerAppJob#host}
         /// </remarks>
         [JsiiProperty(name: "host", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -72,9 +72,9 @@ namespace azurerm.ContainerAppJob
             }
         }
 
-        /// <summary>The number of seconds elapsed after the container has started before the probe is initiated.</summary>
+        /// <summary>The time in seconds to wait after the container has started before the probe is started.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#initial_delay ContainerAppJob#initial_delay}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#initial_delay ContainerAppJob#initial_delay}
         /// </remarks>
         [JsiiProperty(name: "initialDelay", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -88,7 +88,7 @@ namespace azurerm.ContainerAppJob
 
         /// <summary>How often, in seconds, the probe should run.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#interval_seconds ContainerAppJob#interval_seconds}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#interval_seconds ContainerAppJob#interval_seconds}
         /// </remarks>
         [JsiiProperty(name: "intervalSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -102,7 +102,7 @@ namespace azurerm.ContainerAppJob
 
         /// <summary>The URI to use with the `host` for HTTP type probes. Not valid for `TCP` type probes.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#path ContainerAppJob#path}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#path ContainerAppJob#path}
         /// </remarks>
         [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -116,7 +116,7 @@ namespace azurerm.ContainerAppJob
 
         /// <summary>Time in seconds after which the probe times out.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#timeout ContainerAppJob#timeout}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#timeout ContainerAppJob#timeout}
         /// </remarks>
         [JsiiProperty(name: "timeout", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -137,7 +137,7 @@ namespace azurerm.ContainerAppJob
 
             /// <summary>The port number on which to connect.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#port ContainerAppJob#port}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#port ContainerAppJob#port}
             /// </remarks>
             [JsiiProperty(name: "port", typeJson: "{\"primitive\":\"number\"}")]
             public double Port
@@ -147,7 +147,7 @@ namespace azurerm.ContainerAppJob
 
             /// <summary>Type of probe.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#transport ContainerAppJob#transport}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#transport ContainerAppJob#transport}
             /// </remarks>
             [JsiiProperty(name: "transport", typeJson: "{\"primitive\":\"string\"}")]
             public string Transport
@@ -157,7 +157,7 @@ namespace azurerm.ContainerAppJob
 
             /// <summary>The number of consecutive failures required to consider this probe as failed.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#failure_count_threshold ContainerAppJob#failure_count_threshold}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#failure_count_threshold ContainerAppJob#failure_count_threshold}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "failureCountThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -168,7 +168,7 @@ namespace azurerm.ContainerAppJob
 
             /// <summary>header block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#header ContainerAppJob#header}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#header ContainerAppJob#header}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ContainerAppJob.IContainerAppJobTemplateContainerLivenessProbeHeader" />)[]</para>
             /// </remarks>
             [JsiiOptional]
@@ -180,9 +180,9 @@ namespace azurerm.ContainerAppJob
 
             /// <summary>The probe hostname.</summary>
             /// <remarks>
-            /// Defaults to the pod IP address. Setting a value for <c>Host</c> in <c>headers</c> can be used to override this for <c>http</c> and <c>https</c> type probes.
+            /// Setting a value for <c>Host</c> in <c>headers</c> can be used to override this for <c>HTTP</c> and <c>HTTPS</c> type probes.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#host ContainerAppJob#host}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#host ContainerAppJob#host}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "host", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -191,9 +191,9 @@ namespace azurerm.ContainerAppJob
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>The number of seconds elapsed after the container has started before the probe is initiated.</summary>
+            /// <summary>The time in seconds to wait after the container has started before the probe is started.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#initial_delay ContainerAppJob#initial_delay}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#initial_delay ContainerAppJob#initial_delay}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "initialDelay", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -204,7 +204,7 @@ namespace azurerm.ContainerAppJob
 
             /// <summary>How often, in seconds, the probe should run.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#interval_seconds ContainerAppJob#interval_seconds}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#interval_seconds ContainerAppJob#interval_seconds}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "intervalSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -215,7 +215,7 @@ namespace azurerm.ContainerAppJob
 
             /// <summary>The URI to use with the `host` for HTTP type probes. Not valid for `TCP` type probes.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#path ContainerAppJob#path}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#path ContainerAppJob#path}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "path", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -226,7 +226,7 @@ namespace azurerm.ContainerAppJob
 
             /// <summary>Time in seconds after which the probe times out.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_job#timeout ContainerAppJob#timeout}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_job#timeout ContainerAppJob#timeout}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeout", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]

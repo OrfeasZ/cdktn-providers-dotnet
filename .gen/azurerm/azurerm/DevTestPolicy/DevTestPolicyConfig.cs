@@ -9,7 +9,10 @@ namespace azurerm.DevTestPolicy
     [JsiiByValue(fqn: "azurerm.devTestPolicy.DevTestPolicyConfig")]
     public class DevTestPolicyConfig : azurerm.DevTestPolicy.IDevTestPolicyConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#evaluator_type DevTestPolicy#evaluator_type}.</summary>
+        /// <summary>The Evaluation Type used for this Policy.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#evaluator_type DevTestPolicy#evaluator_type}
+        /// </remarks>
         [JsiiProperty(name: "evaluatorType", typeJson: "{\"primitive\":\"string\"}")]
         public string EvaluatorType
         {
@@ -17,7 +20,10 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#lab_name DevTestPolicy#lab_name}.</summary>
+        /// <summary>The name of the Dev Test Lab in which the Policy should be created.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#lab_name DevTestPolicy#lab_name}
+        /// </remarks>
         [JsiiProperty(name: "labName", typeJson: "{\"primitive\":\"string\"}")]
         public string LabName
         {
@@ -25,7 +31,10 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#name DevTestPolicy#name}.</summary>
+        /// <summary>The name of the Dev Test Policy.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#name DevTestPolicy#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#policy_set_name DevTestPolicy#policy_set_name}.</summary>
+        /// <summary>The name of the Policy Set within the Dev Test Lab where this policy should be created.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#policy_set_name DevTestPolicy#policy_set_name}
+        /// </remarks>
         [JsiiProperty(name: "policySetName", typeJson: "{\"primitive\":\"string\"}")]
         public string PolicySetName
         {
@@ -41,7 +53,7 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#resource_group_name DevTestPolicy#resource_group_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#resource_group_name DevTestPolicy#resource_group_name}.</summary>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -49,7 +61,10 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#threshold DevTestPolicy#threshold}.</summary>
+        /// <summary>The Threshold for this Policy.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#threshold DevTestPolicy#threshold}
+        /// </remarks>
         [JsiiProperty(name: "threshold", typeJson: "{\"primitive\":\"string\"}")]
         public string Threshold
         {
@@ -57,7 +72,10 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#description DevTestPolicy#description}.</summary>
+        /// <summary>A description for the Policy.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#description DevTestPolicy#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -66,7 +84,10 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#fact_data DevTestPolicy#fact_data}.</summary>
+        /// <summary>The Fact Data for this Policy.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#fact_data DevTestPolicy#fact_data}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "factData", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? FactData
@@ -75,7 +96,7 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#id DevTestPolicy#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#id DevTestPolicy#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -88,7 +109,10 @@ namespace azurerm.DevTestPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#tags DevTestPolicy#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#tags DevTestPolicy#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -99,7 +123,7 @@ namespace azurerm.DevTestPolicy
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_test_policy#timeouts DevTestPolicy#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_test_policy#timeouts DevTestPolicy#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.devTestPolicy.DevTestPolicyTimeouts\"}", isOptional: true)]

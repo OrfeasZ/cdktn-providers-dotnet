@@ -11,7 +11,7 @@ namespace azurerm.ApiManagementPolicy
     {
         /// <summary>The ID of the API Management service.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_policy#api_management_id ApiManagementPolicy#api_management_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy#api_management_id ApiManagementPolicy#api_management_id}
         /// </remarks>
         [JsiiProperty(name: "apiManagementId", typeJson: "{\"primitive\":\"string\"}")]
         public string ApiManagementId
@@ -20,7 +20,7 @@ namespace azurerm.ApiManagementPolicy
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_policy#id ApiManagementPolicy#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy#id ApiManagementPolicy#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -35,7 +35,7 @@ namespace azurerm.ApiManagementPolicy
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_policy#timeouts ApiManagementPolicy#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy#timeouts ApiManagementPolicy#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.apiManagementPolicy.ApiManagementPolicyTimeouts\"}", isOptional: true)]
@@ -49,7 +49,7 @@ namespace azurerm.ApiManagementPolicy
         /// <remarks>
         /// An XML file can be used here with Terraform's <a href="https://developer.hashicorp.com/terraform/language/functions/file">file function</a> that is similar to Microsoft's <c>PolicyFilePath</c> option. To integrate frontend and backend services in Azure API Management, utilize the <a href="https://learn.microsoft.com/azure/api-management/set-backend-service-policy"><c>set-backend-service</c></a> policy, specifying the <c>base-url</c> value. Typically, this value corresponds to the <c>url</c> property defined in the <a href="https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_backend"><c>azurerm_api_management_backend</c></a> configuration.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_policy#xml_content ApiManagementPolicy#xml_content}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy#xml_content ApiManagementPolicy#xml_content}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "xmlContent", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -61,7 +61,7 @@ namespace azurerm.ApiManagementPolicy
 
         /// <summary>A link to a Policy XML Document, which must be publicly available.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_policy#xml_link ApiManagementPolicy#xml_link}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_policy#xml_link ApiManagementPolicy#xml_link}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "xmlLink", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

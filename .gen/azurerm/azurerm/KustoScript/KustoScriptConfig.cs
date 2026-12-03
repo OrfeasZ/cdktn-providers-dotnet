@@ -9,7 +9,10 @@ namespace azurerm.KustoScript
     [JsiiByValue(fqn: "azurerm.kustoScript.KustoScriptConfig")]
     public class KustoScriptConfig : azurerm.KustoScript.IKustoScriptConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#database_id KustoScript#database_id}.</summary>
+        /// <summary>The ID of the Kusto Database.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#database_id KustoScript#database_id}
+        /// </remarks>
         [JsiiProperty(name: "databaseId", typeJson: "{\"primitive\":\"string\"}")]
         public string DatabaseId
         {
@@ -17,7 +20,10 @@ namespace azurerm.KustoScript
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#name KustoScript#name}.</summary>
+        /// <summary>The name which should be used for this Kusto Script.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#name KustoScript#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -27,8 +33,9 @@ namespace azurerm.KustoScript
 
         private object? _continueOnErrorsEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#continue_on_errors_enabled KustoScript#continue_on_errors_enabled}.</summary>
+        /// <summary>Flag that indicates whether to continue if one of the command fails.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#continue_on_errors_enabled KustoScript#continue_on_errors_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -59,7 +66,10 @@ namespace azurerm.KustoScript
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#force_an_update_when_value_changed KustoScript#force_an_update_when_value_changed}.</summary>
+        /// <summary>A unique string. If changed the script will be applied again.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#force_an_update_when_value_changed KustoScript#force_an_update_when_value_changed}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "forceAnUpdateWhenValueChanged", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ForceAnUpdateWhenValueChanged
@@ -68,7 +78,7 @@ namespace azurerm.KustoScript
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#id KustoScript#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#id KustoScript#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -81,7 +91,10 @@ namespace azurerm.KustoScript
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#principal_permissions_action KustoScript#principal_permissions_action}.</summary>
+        /// <summary>Whether the script caller's permissions remain in effect after the script has finished running.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#principal_permissions_action KustoScript#principal_permissions_action}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "principalPermissionsAction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PrincipalPermissionsAction
@@ -90,7 +103,10 @@ namespace azurerm.KustoScript
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#sas_token KustoScript#sas_token}.</summary>
+        /// <summary>The SAS token used to access the script.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#sas_token KustoScript#sas_token}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sasToken", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SasToken
@@ -99,7 +115,12 @@ namespace azurerm.KustoScript
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#script_content KustoScript#script_content}.</summary>
+        /// <summary>The script content.</summary>
+        /// <remarks>
+        /// This property should be used when the script is provided inline and not through file in an SA. Must not be used together with <c>url</c> and <c>sas_token</c> properties.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#script_content KustoScript#script_content}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "scriptContent", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ScriptContent
@@ -108,7 +129,10 @@ namespace azurerm.KustoScript
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#script_level KustoScript#script_level}.</summary>
+        /// <summary>The type of script commands.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#script_level KustoScript#script_level}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "scriptLevel", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ScriptLevel
@@ -119,7 +143,7 @@ namespace azurerm.KustoScript
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#timeouts KustoScript#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#timeouts KustoScript#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.kustoScript.KustoScriptTimeouts\"}", isOptional: true)]
@@ -129,7 +153,12 @@ namespace azurerm.KustoScript
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_script#url KustoScript#url}.</summary>
+        /// <summary>The URL to the KQL script blob file.</summary>
+        /// <remarks>
+        /// Must not be used together with scriptContent property. Reference <a href="https://learn.microsoft.com/azure/data-explorer/database-script">this documentation</a> that describes the commands that are allowed in the script.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_script#url KustoScript#url}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "url", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Url

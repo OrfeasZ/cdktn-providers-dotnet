@@ -7,9 +7,9 @@ namespace azurerm.ContainerApp
     [JsiiInterface(nativeType: typeof(IContainerAppIngressTrafficWeight), fullyQualifiedName: "azurerm.containerApp.ContainerAppIngressTrafficWeight")]
     public interface IContainerAppIngressTrafficWeight
     {
-        /// <summary>The percentage of traffic to send to this revision.</summary>
+        /// <summary>The percentage of traffic which should be sent this revision.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#percentage ContainerApp#percentage}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#percentage ContainerApp#percentage}
         /// </remarks>
         [JsiiProperty(name: "percentage", typeJson: "{\"primitive\":\"number\"}")]
         double Percentage
@@ -19,7 +19,7 @@ namespace azurerm.ContainerApp
 
         /// <summary>The label to apply to the revision as a name prefix for routing traffic.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#label ContainerApp#label}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#label ContainerApp#label}
         /// </remarks>
         [JsiiProperty(name: "label", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -31,9 +31,11 @@ namespace azurerm.ContainerApp
             }
         }
 
-        /// <summary>This traffic Weight relates to the latest stable Container Revision.</summary>
+        /// <summary>This traffic Weight applies to the latest stable Container Revision.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#latest_revision ContainerApp#latest_revision}
+        /// At most only one <c>traffic_weight</c> block can have the <c>latest_revision</c> set to <c>true</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#latest_revision ContainerApp#latest_revision}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "latestRevision", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -46,11 +48,9 @@ namespace azurerm.ContainerApp
             }
         }
 
-        /// <summary>The suffix string to append to the revision.</summary>
+        /// <summary>The suffix string to which this `traffic_weight` applies.</summary>
         /// <remarks>
-        /// This must be unique for the Container App's lifetime. A default hash created by the service will be used if this value is omitted.
-        ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#revision_suffix ContainerApp#revision_suffix}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#revision_suffix ContainerApp#revision_suffix}
         /// </remarks>
         [JsiiProperty(name: "revisionSuffix", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -69,9 +69,9 @@ namespace azurerm.ContainerApp
             {
             }
 
-            /// <summary>The percentage of traffic to send to this revision.</summary>
+            /// <summary>The percentage of traffic which should be sent this revision.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#percentage ContainerApp#percentage}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#percentage ContainerApp#percentage}
             /// </remarks>
             [JsiiProperty(name: "percentage", typeJson: "{\"primitive\":\"number\"}")]
             public double Percentage
@@ -81,7 +81,7 @@ namespace azurerm.ContainerApp
 
             /// <summary>The label to apply to the revision as a name prefix for routing traffic.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#label ContainerApp#label}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#label ContainerApp#label}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "label", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -90,9 +90,11 @@ namespace azurerm.ContainerApp
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>This traffic Weight relates to the latest stable Container Revision.</summary>
+            /// <summary>This traffic Weight applies to the latest stable Container Revision.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#latest_revision ContainerApp#latest_revision}
+            /// At most only one <c>traffic_weight</c> block can have the <c>latest_revision</c> set to <c>true</c>.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#latest_revision ContainerApp#latest_revision}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]
@@ -102,11 +104,9 @@ namespace azurerm.ContainerApp
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>The suffix string to append to the revision.</summary>
+            /// <summary>The suffix string to which this `traffic_weight` applies.</summary>
             /// <remarks>
-            /// This must be unique for the Container App's lifetime. A default hash created by the service will be used if this value is omitted.
-            ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#revision_suffix ContainerApp#revision_suffix}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#revision_suffix ContainerApp#revision_suffix}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "revisionSuffix", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

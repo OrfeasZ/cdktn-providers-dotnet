@@ -9,7 +9,10 @@ namespace azurerm.PolicyDefinition
     [JsiiByValue(fqn: "azurerm.policyDefinition.PolicyDefinitionConfig")]
     public class PolicyDefinitionConfig : azurerm.PolicyDefinition.IPolicyDefinitionConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#display_name PolicyDefinition#display_name}.</summary>
+        /// <summary>The display name of the policy definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#display_name PolicyDefinition#display_name}
+        /// </remarks>
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}")]
         public string DisplayName
         {
@@ -17,7 +20,10 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#mode PolicyDefinition#mode}.</summary>
+        /// <summary>The policy Resource Manager mode that allows you to specify which resource types will be evaluated.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#mode PolicyDefinition#mode}
+        /// </remarks>
         [JsiiProperty(name: "mode", typeJson: "{\"primitive\":\"string\"}")]
         public string Mode
         {
@@ -25,7 +31,10 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#name PolicyDefinition#name}.</summary>
+        /// <summary>The name of the policy definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#name PolicyDefinition#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#policy_type PolicyDefinition#policy_type}.</summary>
+        /// <summary>The policy type.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#policy_type PolicyDefinition#policy_type}
+        /// </remarks>
         [JsiiProperty(name: "policyType", typeJson: "{\"primitive\":\"string\"}")]
         public string PolicyType
         {
@@ -41,7 +53,10 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#description PolicyDefinition#description}.</summary>
+        /// <summary>The description of the policy definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#description PolicyDefinition#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -50,7 +65,7 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#id PolicyDefinition#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#id PolicyDefinition#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -63,7 +78,10 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#management_group_id PolicyDefinition#management_group_id}.</summary>
+        /// <summary>The ID of the Management Group where this policy should be defined.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#management_group_id PolicyDefinition#management_group_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "managementGroupId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ManagementGroupId
@@ -72,7 +90,10 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#metadata PolicyDefinition#metadata}.</summary>
+        /// <summary>A JSON string representing additional metadata to include.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#metadata PolicyDefinition#metadata}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "metadata", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Metadata
@@ -81,7 +102,12 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#parameters PolicyDefinition#parameters}.</summary>
+        /// <summary>Parameters for the policy definition.</summary>
+        /// <remarks>
+        /// This field is a JSON string that allows you to parameterize your policy definition. Reducing the number of parameters forces a new resource to be created.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#parameters PolicyDefinition#parameters}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "parameters", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Parameters
@@ -90,7 +116,12 @@ namespace azurerm.PolicyDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#policy_rule PolicyDefinition#policy_rule}.</summary>
+        /// <summary>The policy rule for the policy definition.</summary>
+        /// <remarks>
+        /// This is a JSON string representing the rule that contains an if and a then block.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#policy_rule PolicyDefinition#policy_rule}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "policyRule", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PolicyRule
@@ -101,7 +132,7 @@ namespace azurerm.PolicyDefinition
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/policy_definition#timeouts PolicyDefinition#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/policy_definition#timeouts PolicyDefinition#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.policyDefinition.PolicyDefinitionTimeouts\"}", isOptional: true)]

@@ -9,7 +9,10 @@ namespace azurerm.ManagedRedis
     [JsiiByValue(fqn: "azurerm.managedRedis.ManagedRedisDefaultDatabaseModule")]
     public class ManagedRedisDefaultDatabaseModule : azurerm.ManagedRedis.IManagedRedisDefaultDatabaseModule
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/managed_redis#name ManagedRedis#name}.</summary>
+        /// <summary>The name which should be used for this module.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_redis#name ManagedRedis#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.ManagedRedis
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/managed_redis#args ManagedRedis#args}.</summary>
+        /// <summary>Configuration options for the module (e.g. `ERROR_RATE 0.00 INITIAL_SIZE 400`).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/managed_redis#args ManagedRedis#args}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "args", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Args

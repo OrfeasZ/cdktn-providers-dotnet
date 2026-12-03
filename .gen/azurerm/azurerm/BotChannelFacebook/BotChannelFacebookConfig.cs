@@ -9,7 +9,10 @@ namespace azurerm.BotChannelFacebook
     [JsiiByValue(fqn: "azurerm.botChannelFacebook.BotChannelFacebookConfig")]
     public class BotChannelFacebookConfig : azurerm.BotChannelFacebook.IBotChannelFacebookConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_facebook#bot_name BotChannelFacebook#bot_name}.</summary>
+        /// <summary>The name of the Bot Resource this channel will be associated with.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_facebook#bot_name BotChannelFacebook#bot_name}
+        /// </remarks>
         [JsiiProperty(name: "botName", typeJson: "{\"primitive\":\"string\"}")]
         public string BotName
         {
@@ -17,7 +20,10 @@ namespace azurerm.BotChannelFacebook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_facebook#facebook_application_id BotChannelFacebook#facebook_application_id}.</summary>
+        /// <summary>The Facebook Application ID for the Facebook Channel.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_facebook#facebook_application_id BotChannelFacebook#facebook_application_id}
+        /// </remarks>
         [JsiiProperty(name: "facebookApplicationId", typeJson: "{\"primitive\":\"string\"}")]
         public string FacebookApplicationId
         {
@@ -25,7 +31,10 @@ namespace azurerm.BotChannelFacebook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_facebook#facebook_application_secret BotChannelFacebook#facebook_application_secret}.</summary>
+        /// <summary>The Facebook Application Secret for the Facebook Channel.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_facebook#facebook_application_secret BotChannelFacebook#facebook_application_secret}
+        /// </remarks>
         [JsiiProperty(name: "facebookApplicationSecret", typeJson: "{\"primitive\":\"string\"}")]
         public string FacebookApplicationSecret
         {
@@ -33,7 +42,10 @@ namespace azurerm.BotChannelFacebook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_facebook#location BotChannelFacebook#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_facebook#location BotChannelFacebook#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -45,7 +57,7 @@ namespace azurerm.BotChannelFacebook
 
         /// <summary>page block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_facebook#page BotChannelFacebook#page}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_facebook#page BotChannelFacebook#page}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.BotChannelFacebook.IBotChannelFacebookPage" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "page", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"azurerm.botChannelFacebook.BotChannelFacebookPage\"},\"kind\":\"array\"}}]}}")]
@@ -75,7 +87,10 @@ namespace azurerm.BotChannelFacebook
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_facebook#resource_group_name BotChannelFacebook#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_facebook#resource_group_name BotChannelFacebook#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -83,7 +98,7 @@ namespace azurerm.BotChannelFacebook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_facebook#id BotChannelFacebook#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_facebook#id BotChannelFacebook#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -98,7 +113,7 @@ namespace azurerm.BotChannelFacebook
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_facebook#timeouts BotChannelFacebook#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_facebook#timeouts BotChannelFacebook#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.botChannelFacebook.BotChannelFacebookTimeouts\"}", isOptional: true)]

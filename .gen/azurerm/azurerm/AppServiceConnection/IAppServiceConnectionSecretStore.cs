@@ -7,7 +7,10 @@ namespace azurerm.AppServiceConnection
     [JsiiInterface(nativeType: typeof(IAppServiceConnectionSecretStore), fullyQualifiedName: "azurerm.appServiceConnection.AppServiceConnectionSecretStore")]
     public interface IAppServiceConnectionSecretStore
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#key_vault_id AppServiceConnection#key_vault_id}.</summary>
+        /// <summary>The Key Vault ID to store secret.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#key_vault_id AppServiceConnection#key_vault_id}
+        /// </remarks>
         [JsiiProperty(name: "keyVaultId", typeJson: "{\"primitive\":\"string\"}")]
         string KeyVaultId
         {
@@ -21,7 +24,10 @@ namespace azurerm.AppServiceConnection
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/app_service_connection#key_vault_id AppServiceConnection#key_vault_id}.</summary>
+            /// <summary>The Key Vault ID to store secret.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/app_service_connection#key_vault_id AppServiceConnection#key_vault_id}
+            /// </remarks>
             [JsiiProperty(name: "keyVaultId", typeJson: "{\"primitive\":\"string\"}")]
             public string KeyVaultId
             {

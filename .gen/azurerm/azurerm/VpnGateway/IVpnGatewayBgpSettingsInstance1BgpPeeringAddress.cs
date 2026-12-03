@@ -7,7 +7,10 @@ namespace azurerm.VpnGateway
     [JsiiInterface(nativeType: typeof(IVpnGatewayBgpSettingsInstance1BgpPeeringAddress), fullyQualifiedName: "azurerm.vpnGateway.VpnGatewayBgpSettingsInstance1BgpPeeringAddress")]
     public interface IVpnGatewayBgpSettingsInstance1BgpPeeringAddress
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#custom_ips VpnGateway#custom_ips}.</summary>
+        /// <summary>A list of custom BGP peering addresses to assign to this instance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#custom_ips VpnGateway#custom_ips}
+        /// </remarks>
         [JsiiProperty(name: "customIps", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] CustomIps
         {
@@ -21,7 +24,10 @@ namespace azurerm.VpnGateway
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway#custom_ips VpnGateway#custom_ips}.</summary>
+            /// <summary>A list of custom BGP peering addresses to assign to this instance.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway#custom_ips VpnGateway#custom_ips}
+            /// </remarks>
             [JsiiProperty(name: "customIps", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] CustomIps
             {

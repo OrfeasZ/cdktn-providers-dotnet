@@ -9,7 +9,10 @@ namespace azurerm.HealthcareService
     [JsiiByValue(fqn: "azurerm.healthcareService.HealthcareServiceIdentity")]
     public class HealthcareServiceIdentity : azurerm.HealthcareService.IHealthcareServiceIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/healthcare_service#type HealthcareService#type}.</summary>
+        /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/healthcare_service#type HealthcareService#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {

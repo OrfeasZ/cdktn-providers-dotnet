@@ -9,7 +9,10 @@ namespace azurerm.DnsMxRecord
     [JsiiByValue(fqn: "azurerm.dnsMxRecord.DnsMxRecordRecord")]
     public class DnsMxRecordRecord : azurerm.DnsMxRecord.IDnsMxRecordRecord
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_mx_record#exchange DnsMxRecord#exchange}.</summary>
+        /// <summary>The mail server responsible for the domain covered by the MX record.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_mx_record#exchange DnsMxRecord#exchange}
+        /// </remarks>
         [JsiiProperty(name: "exchange", typeJson: "{\"primitive\":\"string\"}")]
         public string Exchange
         {
@@ -17,7 +20,10 @@ namespace azurerm.DnsMxRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_mx_record#preference DnsMxRecord#preference}.</summary>
+        /// <summary>String representing the `preference` value of the MX records. Records with lower preference value take priority.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_mx_record#preference DnsMxRecord#preference}
+        /// </remarks>
         [JsiiProperty(name: "preference", typeJson: "{\"primitive\":\"string\"}")]
         public string Preference
         {

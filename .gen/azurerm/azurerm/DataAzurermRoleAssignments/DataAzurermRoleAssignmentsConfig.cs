@@ -9,7 +9,10 @@ namespace azurerm.DataAzurermRoleAssignments
     [JsiiByValue(fqn: "azurerm.dataAzurermRoleAssignments.DataAzurermRoleAssignmentsConfig")]
     public class DataAzurermRoleAssignmentsConfig : azurerm.DataAzurermRoleAssignments.IDataAzurermRoleAssignmentsConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_assignments#scope DataAzurermRoleAssignments#scope}.</summary>
+        /// <summary>The scope at which to list Role Assignments.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_assignments#scope DataAzurermRoleAssignments#scope}
+        /// </remarks>
         [JsiiProperty(name: "scope", typeJson: "{\"primitive\":\"string\"}")]
         public string Scope
         {
@@ -17,7 +20,7 @@ namespace azurerm.DataAzurermRoleAssignments
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_assignments#id DataAzurermRoleAssignments#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_assignments#id DataAzurermRoleAssignments#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -32,8 +35,9 @@ namespace azurerm.DataAzurermRoleAssignments
 
         private object? _limitAtScope;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_assignments#limit_at_scope DataAzurermRoleAssignments#limit_at_scope}.</summary>
+        /// <summary>Whether to limit the result exactly at the specified scope and not above or below it.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_assignments#limit_at_scope DataAzurermRoleAssignments#limit_at_scope}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -64,7 +68,10 @@ namespace azurerm.DataAzurermRoleAssignments
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_assignments#principal_id DataAzurermRoleAssignments#principal_id}.</summary>
+        /// <summary>The principal ID to filter the list of Role Assignments against.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_assignments#principal_id DataAzurermRoleAssignments#principal_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "principalId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PrincipalId
@@ -73,7 +80,10 @@ namespace azurerm.DataAzurermRoleAssignments
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_assignments#tenant_id DataAzurermRoleAssignments#tenant_id}.</summary>
+        /// <summary>The tenant ID for cross-tenant requests.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_assignments#tenant_id DataAzurermRoleAssignments#tenant_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tenantId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? TenantId
@@ -84,7 +94,7 @@ namespace azurerm.DataAzurermRoleAssignments
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/role_assignments#timeouts DataAzurermRoleAssignments#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/role_assignments#timeouts DataAzurermRoleAssignments#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermRoleAssignments.DataAzurermRoleAssignmentsTimeouts\"}", isOptional: true)]

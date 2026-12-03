@@ -9,7 +9,10 @@ namespace azurerm.MonitorAadDiagnosticSetting
     [JsiiByValue(fqn: "azurerm.monitorAadDiagnosticSetting.MonitorAadDiagnosticSettingEnabledLog")]
     public class MonitorAadDiagnosticSettingEnabledLog : azurerm.MonitorAadDiagnosticSetting.IMonitorAadDiagnosticSettingEnabledLog
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_aad_diagnostic_setting#category MonitorAadDiagnosticSetting#category}.</summary>
+        /// <summary>The log category for the Azure Active Directory Diagnostic.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_aad_diagnostic_setting#category MonitorAadDiagnosticSetting#category}
+        /// </remarks>
         [JsiiProperty(name: "category", typeJson: "{\"primitive\":\"string\"}")]
         public string Category
         {

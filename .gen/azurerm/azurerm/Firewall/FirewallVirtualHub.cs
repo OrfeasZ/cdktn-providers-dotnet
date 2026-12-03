@@ -9,7 +9,10 @@ namespace azurerm.Firewall
     [JsiiByValue(fqn: "azurerm.firewall.FirewallVirtualHub")]
     public class FirewallVirtualHub : azurerm.Firewall.IFirewallVirtualHub
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/firewall#virtual_hub_id Firewall#virtual_hub_id}.</summary>
+        /// <summary>The ID of the Virtual Hub where the Firewall resides in.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/firewall#virtual_hub_id Firewall#virtual_hub_id}
+        /// </remarks>
         [JsiiProperty(name: "virtualHubId", typeJson: "{\"primitive\":\"string\"}")]
         public string VirtualHubId
         {
@@ -17,7 +20,10 @@ namespace azurerm.Firewall
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/firewall#public_ip_count Firewall#public_ip_count}.</summary>
+        /// <summary>The number of public IPs to assign to the Firewall.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/firewall#public_ip_count Firewall#public_ip_count}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "publicIpCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? PublicIpCount

@@ -9,7 +9,12 @@ namespace azurerm.DataAzurermStorageAccountSas
     [JsiiByValue(fqn: "azurerm.dataAzurermStorageAccountSas.DataAzurermStorageAccountSasConfig")]
     public class DataAzurermStorageAccountSasConfig : azurerm.DataAzurermStorageAccountSas.IDataAzurermStorageAccountSasConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#connection_string DataAzurermStorageAccountSas#connection_string}.</summary>
+        /// <summary>The connection string for the Storage Account to which this SAS applies.</summary>
+        /// <remarks>
+        /// Typically directly from the <c>primary_connection_string</c> attribute of a terraform created <c>azurerm_storage_account</c> resource.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#connection_string DataAzurermStorageAccountSas#connection_string}
+        /// </remarks>
         [JsiiProperty(name: "connectionString", typeJson: "{\"primitive\":\"string\"}")]
         public string ConnectionString
         {
@@ -17,7 +22,10 @@ namespace azurerm.DataAzurermStorageAccountSas
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#expiry DataAzurermStorageAccountSas#expiry}.</summary>
+        /// <summary>The expiration time and date of this SAS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#expiry DataAzurermStorageAccountSas#expiry}
+        /// </remarks>
         [JsiiProperty(name: "expiry", typeJson: "{\"primitive\":\"string\"}")]
         public string Expiry
         {
@@ -27,7 +35,7 @@ namespace azurerm.DataAzurermStorageAccountSas
 
         /// <summary>resource_types block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#resource_types DataAzurermStorageAccountSas#resource_types}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#resource_types DataAzurermStorageAccountSas#resource_types}
         /// </remarks>
         [JsiiProperty(name: "resourceTypes", typeJson: "{\"fqn\":\"azurerm.dataAzurermStorageAccountSas.DataAzurermStorageAccountSasResourceTypes\"}")]
         public azurerm.DataAzurermStorageAccountSas.IDataAzurermStorageAccountSasResourceTypes ResourceTypes
@@ -38,7 +46,7 @@ namespace azurerm.DataAzurermStorageAccountSas
 
         /// <summary>services block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#services DataAzurermStorageAccountSas#services}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#services DataAzurermStorageAccountSas#services}
         /// </remarks>
         [JsiiProperty(name: "services", typeJson: "{\"fqn\":\"azurerm.dataAzurermStorageAccountSas.DataAzurermStorageAccountSasServices\"}")]
         public azurerm.DataAzurermStorageAccountSas.IDataAzurermStorageAccountSasServices Services
@@ -47,7 +55,10 @@ namespace azurerm.DataAzurermStorageAccountSas
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#start DataAzurermStorageAccountSas#start}.</summary>
+        /// <summary>The starting time and date of validity of this SAS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#start DataAzurermStorageAccountSas#start}
+        /// </remarks>
         [JsiiProperty(name: "start", typeJson: "{\"primitive\":\"string\"}")]
         public string Start
         {
@@ -57,8 +68,9 @@ namespace azurerm.DataAzurermStorageAccountSas
 
         private object? _httpsOnly;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#https_only DataAzurermStorageAccountSas#https_only}.</summary>
+        /// <summary>Only permit `https` access. If `false`, both `http` and `https` are permitted.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#https_only DataAzurermStorageAccountSas#https_only}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -89,7 +101,7 @@ namespace azurerm.DataAzurermStorageAccountSas
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#id DataAzurermStorageAccountSas#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#id DataAzurermStorageAccountSas#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -102,7 +114,12 @@ namespace azurerm.DataAzurermStorageAccountSas
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#ip_addresses DataAzurermStorageAccountSas#ip_addresses}.</summary>
+        /// <summary>IP address, or a range of IP addresses, from which to accept requests.</summary>
+        /// <remarks>
+        /// When specifying a range, the range is inclusive.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#ip_addresses DataAzurermStorageAccountSas#ip_addresses}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "ipAddresses", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? IpAddresses
@@ -113,7 +130,7 @@ namespace azurerm.DataAzurermStorageAccountSas
 
         /// <summary>permissions block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#permissions DataAzurermStorageAccountSas#permissions}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#permissions DataAzurermStorageAccountSas#permissions}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "permissions", typeJson: "{\"fqn\":\"azurerm.dataAzurermStorageAccountSas.DataAzurermStorageAccountSasPermissions\"}", isOptional: true)]
@@ -123,7 +140,10 @@ namespace azurerm.DataAzurermStorageAccountSas
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#signed_version DataAzurermStorageAccountSas#signed_version}.</summary>
+        /// <summary>The signed storage service version to use to authorize requests made with this account SAS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#signed_version DataAzurermStorageAccountSas#signed_version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "signedVersion", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SignedVersion
@@ -134,7 +154,7 @@ namespace azurerm.DataAzurermStorageAccountSas
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/storage_account_sas#timeouts DataAzurermStorageAccountSas#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/storage_account_sas#timeouts DataAzurermStorageAccountSas#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermStorageAccountSas.DataAzurermStorageAccountSasTimeouts\"}", isOptional: true)]

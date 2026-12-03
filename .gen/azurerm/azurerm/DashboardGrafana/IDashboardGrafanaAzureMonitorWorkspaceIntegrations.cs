@@ -7,7 +7,10 @@ namespace azurerm.DashboardGrafana
     [JsiiInterface(nativeType: typeof(IDashboardGrafanaAzureMonitorWorkspaceIntegrations), fullyQualifiedName: "azurerm.dashboardGrafana.DashboardGrafanaAzureMonitorWorkspaceIntegrations")]
     public interface IDashboardGrafanaAzureMonitorWorkspaceIntegrations
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#resource_id DashboardGrafana#resource_id}.</summary>
+        /// <summary>The resource ID of the connected Azure Monitor Workspace.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#resource_id DashboardGrafana#resource_id}
+        /// </remarks>
         [JsiiProperty(name: "resourceId", typeJson: "{\"primitive\":\"string\"}")]
         string ResourceId
         {
@@ -21,7 +24,10 @@ namespace azurerm.DashboardGrafana
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dashboard_grafana#resource_id DashboardGrafana#resource_id}.</summary>
+            /// <summary>The resource ID of the connected Azure Monitor Workspace.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dashboard_grafana#resource_id DashboardGrafana#resource_id}
+            /// </remarks>
             [JsiiProperty(name: "resourceId", typeJson: "{\"primitive\":\"string\"}")]
             public string ResourceId
             {

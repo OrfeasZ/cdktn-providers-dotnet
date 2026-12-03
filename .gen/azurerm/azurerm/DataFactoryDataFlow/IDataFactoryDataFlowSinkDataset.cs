@@ -7,14 +7,20 @@ namespace azurerm.DataFactoryDataFlow
     [JsiiInterface(nativeType: typeof(IDataFactoryDataFlowSinkDataset), fullyQualifiedName: "azurerm.dataFactoryDataFlow.DataFactoryDataFlowSinkDataset")]
     public interface IDataFactoryDataFlowSinkDataset
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#name DataFactoryDataFlow#name}.</summary>
+        /// <summary>The name for the Data Factory Dataset.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#name DataFactoryDataFlow#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#parameters DataFactoryDataFlow#parameters}.</summary>
+        /// <summary>A map of parameters to associate with the Data Factory dataset.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#parameters DataFactoryDataFlow#parameters}
+        /// </remarks>
         [JsiiProperty(name: "parameters", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         System.Collections.Generic.IDictionary<string, string>? Parameters
@@ -32,14 +38,20 @@ namespace azurerm.DataFactoryDataFlow
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#name DataFactoryDataFlow#name}.</summary>
+            /// <summary>The name for the Data Factory Dataset.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#name DataFactoryDataFlow#name}
+            /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_data_flow#parameters DataFactoryDataFlow#parameters}.</summary>
+            /// <summary>A map of parameters to associate with the Data Factory dataset.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_data_flow#parameters DataFactoryDataFlow#parameters}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "parameters", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
             public System.Collections.Generic.IDictionary<string, string>? Parameters

@@ -7,7 +7,10 @@ namespace azurerm.OracleExascaleDatabaseStorageVault
     [JsiiInterface(nativeType: typeof(IOracleExascaleDatabaseStorageVaultHighCapacityDatabaseStorage), fullyQualifiedName: "azurerm.oracleExascaleDatabaseStorageVault.OracleExascaleDatabaseStorageVaultHighCapacityDatabaseStorage")]
     public interface IOracleExascaleDatabaseStorageVaultHighCapacityDatabaseStorage
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/oracle_exascale_database_storage_vault#total_size_in_gb OracleExascaleDatabaseStorageVault#total_size_in_gb}.</summary>
+        /// <summary>Total capacity in gigabytes.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/oracle_exascale_database_storage_vault#total_size_in_gb OracleExascaleDatabaseStorageVault#total_size_in_gb}
+        /// </remarks>
         [JsiiProperty(name: "totalSizeInGb", typeJson: "{\"primitive\":\"number\"}")]
         double TotalSizeInGb
         {
@@ -21,7 +24,10 @@ namespace azurerm.OracleExascaleDatabaseStorageVault
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/oracle_exascale_database_storage_vault#total_size_in_gb OracleExascaleDatabaseStorageVault#total_size_in_gb}.</summary>
+            /// <summary>Total capacity in gigabytes.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/oracle_exascale_database_storage_vault#total_size_in_gb OracleExascaleDatabaseStorageVault#total_size_in_gb}
+            /// </remarks>
             [JsiiProperty(name: "totalSizeInGb", typeJson: "{\"primitive\":\"number\"}")]
             public double TotalSizeInGb
             {

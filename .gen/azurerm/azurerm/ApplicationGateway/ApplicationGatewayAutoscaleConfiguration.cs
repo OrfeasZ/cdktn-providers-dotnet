@@ -9,7 +9,10 @@ namespace azurerm.ApplicationGateway
     [JsiiByValue(fqn: "azurerm.applicationGateway.ApplicationGatewayAutoscaleConfiguration")]
     public class ApplicationGatewayAutoscaleConfiguration : azurerm.ApplicationGateway.IApplicationGatewayAutoscaleConfiguration
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#min_capacity ApplicationGateway#min_capacity}.</summary>
+        /// <summary>Minimum capacity for autoscaling.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#min_capacity ApplicationGateway#min_capacity}
+        /// </remarks>
         [JsiiProperty(name: "minCapacity", typeJson: "{\"primitive\":\"number\"}")]
         public double MinCapacity
         {
@@ -17,7 +20,10 @@ namespace azurerm.ApplicationGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#max_capacity ApplicationGateway#max_capacity}.</summary>
+        /// <summary>Maximum capacity for autoscaling.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#max_capacity ApplicationGateway#max_capacity}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maxCapacity", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? MaxCapacity

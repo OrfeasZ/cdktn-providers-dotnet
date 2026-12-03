@@ -7,14 +7,22 @@ namespace azurerm.ApplicationGateway
     [JsiiInterface(nativeType: typeof(IApplicationGatewayWafConfigurationDisabledRuleGroup), fullyQualifiedName: "azurerm.applicationGateway.ApplicationGatewayWafConfigurationDisabledRuleGroup")]
     public interface IApplicationGatewayWafConfigurationDisabledRuleGroup
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#rule_group_name ApplicationGateway#rule_group_name}.</summary>
+        /// <summary>The rule group where specific rules should be disabled.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_group_name ApplicationGateway#rule_group_name}
+        /// </remarks>
         [JsiiProperty(name: "ruleGroupName", typeJson: "{\"primitive\":\"string\"}")]
         string RuleGroupName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#rules ApplicationGateway#rules}.</summary>
+        /// <summary>A list of rules which should be disabled in that group.</summary>
+        /// <remarks>
+        /// Disables all rules in the specified group if <c>rules</c> is not specified.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rules ApplicationGateway#rules}
+        /// </remarks>
         [JsiiProperty(name: "rules", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"number\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double[]? Rules
@@ -32,14 +40,22 @@ namespace azurerm.ApplicationGateway
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#rule_group_name ApplicationGateway#rule_group_name}.</summary>
+            /// <summary>The rule group where specific rules should be disabled.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rule_group_name ApplicationGateway#rule_group_name}
+            /// </remarks>
             [JsiiProperty(name: "ruleGroupName", typeJson: "{\"primitive\":\"string\"}")]
             public string RuleGroupName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_gateway#rules ApplicationGateway#rules}.</summary>
+            /// <summary>A list of rules which should be disabled in that group.</summary>
+            /// <remarks>
+            /// Disables all rules in the specified group if <c>rules</c> is not specified.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_gateway#rules ApplicationGateway#rules}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "rules", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"number\"},\"kind\":\"array\"}}", isOptional: true)]
             public double[]? Rules

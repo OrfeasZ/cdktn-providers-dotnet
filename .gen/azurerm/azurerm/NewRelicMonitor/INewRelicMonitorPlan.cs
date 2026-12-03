@@ -7,14 +7,20 @@ namespace azurerm.NewRelicMonitor
     [JsiiInterface(nativeType: typeof(INewRelicMonitorPlan), fullyQualifiedName: "azurerm.newRelicMonitor.NewRelicMonitorPlan")]
     public interface INewRelicMonitorPlan
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#effective_date NewRelicMonitor#effective_date}.</summary>
+        /// <summary>The date when plan was applied.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#effective_date NewRelicMonitor#effective_date}
+        /// </remarks>
         [JsiiProperty(name: "effectiveDate", typeJson: "{\"primitive\":\"string\"}")]
         string EffectiveDate
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#billing_cycle NewRelicMonitor#billing_cycle}.</summary>
+        /// <summary>The billing cycles.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#billing_cycle NewRelicMonitor#billing_cycle}
+        /// </remarks>
         [JsiiProperty(name: "billingCycle", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? BillingCycle
@@ -25,7 +31,10 @@ namespace azurerm.NewRelicMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#plan_id NewRelicMonitor#plan_id}.</summary>
+        /// <summary>The plan ID published by NewRelic.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#plan_id NewRelicMonitor#plan_id}
+        /// </remarks>
         [JsiiProperty(name: "planId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? PlanId
@@ -36,7 +45,10 @@ namespace azurerm.NewRelicMonitor
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#usage_type NewRelicMonitor#usage_type}.</summary>
+        /// <summary>The usage type.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#usage_type NewRelicMonitor#usage_type}
+        /// </remarks>
         [JsiiProperty(name: "usageType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? UsageType
@@ -54,14 +66,20 @@ namespace azurerm.NewRelicMonitor
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#effective_date NewRelicMonitor#effective_date}.</summary>
+            /// <summary>The date when plan was applied.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#effective_date NewRelicMonitor#effective_date}
+            /// </remarks>
             [JsiiProperty(name: "effectiveDate", typeJson: "{\"primitive\":\"string\"}")]
             public string EffectiveDate
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#billing_cycle NewRelicMonitor#billing_cycle}.</summary>
+            /// <summary>The billing cycles.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#billing_cycle NewRelicMonitor#billing_cycle}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "billingCycle", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? BillingCycle
@@ -69,7 +87,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#plan_id NewRelicMonitor#plan_id}.</summary>
+            /// <summary>The plan ID published by NewRelic.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#plan_id NewRelicMonitor#plan_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "planId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? PlanId
@@ -77,7 +98,10 @@ namespace azurerm.NewRelicMonitor
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/new_relic_monitor#usage_type NewRelicMonitor#usage_type}.</summary>
+            /// <summary>The usage type.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/new_relic_monitor#usage_type NewRelicMonitor#usage_type}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "usageType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? UsageType

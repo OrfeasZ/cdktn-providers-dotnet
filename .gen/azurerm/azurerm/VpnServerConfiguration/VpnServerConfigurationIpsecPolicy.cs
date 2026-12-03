@@ -9,7 +9,10 @@ namespace azurerm.VpnServerConfiguration
     [JsiiByValue(fqn: "azurerm.vpnServerConfiguration.VpnServerConfigurationIpsecPolicy")]
     public class VpnServerConfigurationIpsecPolicy : azurerm.VpnServerConfiguration.IVpnServerConfigurationIpsecPolicy
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#dh_group VpnServerConfiguration#dh_group}.</summary>
+        /// <summary>The DH Group, used in IKE Phase 1.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#dh_group VpnServerConfiguration#dh_group}
+        /// </remarks>
         [JsiiProperty(name: "dhGroup", typeJson: "{\"primitive\":\"string\"}")]
         public string DhGroup
         {
@@ -17,7 +20,10 @@ namespace azurerm.VpnServerConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#ike_encryption VpnServerConfiguration#ike_encryption}.</summary>
+        /// <summary>The IKE encryption algorithm, used for IKE Phase 2.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#ike_encryption VpnServerConfiguration#ike_encryption}
+        /// </remarks>
         [JsiiProperty(name: "ikeEncryption", typeJson: "{\"primitive\":\"string\"}")]
         public string IkeEncryption
         {
@@ -25,7 +31,10 @@ namespace azurerm.VpnServerConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#ike_integrity VpnServerConfiguration#ike_integrity}.</summary>
+        /// <summary>The IKE encryption integrity algorithm, used for IKE Phase 2.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#ike_integrity VpnServerConfiguration#ike_integrity}
+        /// </remarks>
         [JsiiProperty(name: "ikeIntegrity", typeJson: "{\"primitive\":\"string\"}")]
         public string IkeIntegrity
         {
@@ -33,7 +42,10 @@ namespace azurerm.VpnServerConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#ipsec_encryption VpnServerConfiguration#ipsec_encryption}.</summary>
+        /// <summary>The IPSec encryption algorithm, used for IKE phase 1.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#ipsec_encryption VpnServerConfiguration#ipsec_encryption}
+        /// </remarks>
         [JsiiProperty(name: "ipsecEncryption", typeJson: "{\"primitive\":\"string\"}")]
         public string IpsecEncryption
         {
@@ -41,7 +53,10 @@ namespace azurerm.VpnServerConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#ipsec_integrity VpnServerConfiguration#ipsec_integrity}.</summary>
+        /// <summary>The IPSec integrity algorithm, used for IKE phase 1.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#ipsec_integrity VpnServerConfiguration#ipsec_integrity}
+        /// </remarks>
         [JsiiProperty(name: "ipsecIntegrity", typeJson: "{\"primitive\":\"string\"}")]
         public string IpsecIntegrity
         {
@@ -49,7 +64,10 @@ namespace azurerm.VpnServerConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#pfs_group VpnServerConfiguration#pfs_group}.</summary>
+        /// <summary>The Pfs Group, used in IKE Phase 2.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#pfs_group VpnServerConfiguration#pfs_group}
+        /// </remarks>
         [JsiiProperty(name: "pfsGroup", typeJson: "{\"primitive\":\"string\"}")]
         public string PfsGroup
         {
@@ -57,7 +75,10 @@ namespace azurerm.VpnServerConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#sa_data_size_kilobytes VpnServerConfiguration#sa_data_size_kilobytes}.</summary>
+        /// <summary>The IPSec Security Association payload size in KB for a Site-to-Site VPN tunnel.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#sa_data_size_kilobytes VpnServerConfiguration#sa_data_size_kilobytes}
+        /// </remarks>
         [JsiiProperty(name: "saDataSizeKilobytes", typeJson: "{\"primitive\":\"number\"}")]
         public double SaDataSizeKilobytes
         {
@@ -65,7 +86,10 @@ namespace azurerm.VpnServerConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#sa_lifetime_seconds VpnServerConfiguration#sa_lifetime_seconds}.</summary>
+        /// <summary>The IPSec Security Association lifetime in seconds for a Site-to-Site VPN tunnel.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#sa_lifetime_seconds VpnServerConfiguration#sa_lifetime_seconds}
+        /// </remarks>
         [JsiiProperty(name: "saLifetimeSeconds", typeJson: "{\"primitive\":\"number\"}")]
         public double SaLifetimeSeconds
         {

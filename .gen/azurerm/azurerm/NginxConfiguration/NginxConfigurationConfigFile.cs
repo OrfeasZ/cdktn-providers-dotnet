@@ -9,7 +9,10 @@ namespace azurerm.NginxConfiguration
     [JsiiByValue(fqn: "azurerm.nginxConfiguration.NginxConfigurationConfigFile")]
     public class NginxConfigurationConfigFile : azurerm.NginxConfiguration.INginxConfigurationConfigFile
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_configuration#content NginxConfiguration#content}.</summary>
+        /// <summary>The base-64 encoded contents of this config file.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_configuration#content NginxConfiguration#content}
+        /// </remarks>
         [JsiiProperty(name: "content", typeJson: "{\"primitive\":\"string\"}")]
         public string Content
         {
@@ -17,7 +20,10 @@ namespace azurerm.NginxConfiguration
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/nginx_configuration#virtual_path NginxConfiguration#virtual_path}.</summary>
+        /// <summary>The path of this config file.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/nginx_configuration#virtual_path NginxConfiguration#virtual_path}
+        /// </remarks>
         [JsiiProperty(name: "virtualPath", typeJson: "{\"primitive\":\"string\"}")]
         public string VirtualPath
         {

@@ -9,7 +9,10 @@ namespace azurerm.ContainerApp
     [JsiiByValue(fqn: "azurerm.containerApp.ContainerAppTemplateAzureQueueScaleRuleAuthentication")]
     public class ContainerAppTemplateAzureQueueScaleRuleAuthentication : azurerm.ContainerApp.IContainerAppTemplateAzureQueueScaleRuleAuthentication
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#secret_name ContainerApp#secret_name}.</summary>
+        /// <summary>The name of the Container App Secret to use for this Scale Rule Authentication.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#secret_name ContainerApp#secret_name}
+        /// </remarks>
         [JsiiProperty(name: "secretName", typeJson: "{\"primitive\":\"string\"}")]
         public string SecretName
         {
@@ -17,7 +20,10 @@ namespace azurerm.ContainerApp
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app#trigger_parameter ContainerApp#trigger_parameter}.</summary>
+        /// <summary>The Trigger Parameter name to use to supply the value retrieved from the `secret_name`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app#trigger_parameter ContainerApp#trigger_parameter}
+        /// </remarks>
         [JsiiProperty(name: "triggerParameter", typeJson: "{\"primitive\":\"string\"}")]
         public string TriggerParameter
         {

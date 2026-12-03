@@ -9,7 +9,7 @@ namespace azurerm.ApiManagementEmailTemplate
     [JsiiByValue(fqn: "azurerm.apiManagementEmailTemplate.ApiManagementEmailTemplateConfig")]
     public class ApiManagementEmailTemplateConfig : azurerm.ApiManagementEmailTemplate.IApiManagementEmailTemplateConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_email_template#api_management_name ApiManagementEmailTemplate#api_management_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_email_template#api_management_name ApiManagementEmailTemplate#api_management_name}.</summary>
         [JsiiProperty(name: "apiManagementName", typeJson: "{\"primitive\":\"string\"}")]
         public string ApiManagementName
         {
@@ -19,7 +19,7 @@ namespace azurerm.ApiManagementEmailTemplate
 
         /// <summary>The body of the Email. Its format has to be a well-formed HTML document.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_email_template#body ApiManagementEmailTemplate#body}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_email_template#body ApiManagementEmailTemplate#body}
         /// </remarks>
         [JsiiProperty(name: "body", typeJson: "{\"primitive\":\"string\"}")]
         public string Body
@@ -28,7 +28,10 @@ namespace azurerm.ApiManagementEmailTemplate
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_email_template#resource_group_name ApiManagementEmailTemplate#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_email_template#resource_group_name ApiManagementEmailTemplate#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -38,7 +41,7 @@ namespace azurerm.ApiManagementEmailTemplate
 
         /// <summary>The subject of the Email.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_email_template#subject ApiManagementEmailTemplate#subject}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_email_template#subject ApiManagementEmailTemplate#subject}
         /// </remarks>
         [JsiiProperty(name: "subject", typeJson: "{\"primitive\":\"string\"}")]
         public string Subject
@@ -49,7 +52,7 @@ namespace azurerm.ApiManagementEmailTemplate
 
         /// <summary>The name of the Email Template.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_email_template#template_name ApiManagementEmailTemplate#template_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_email_template#template_name ApiManagementEmailTemplate#template_name}
         /// </remarks>
         [JsiiProperty(name: "templateName", typeJson: "{\"primitive\":\"string\"}")]
         public string TemplateName
@@ -58,7 +61,7 @@ namespace azurerm.ApiManagementEmailTemplate
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_email_template#id ApiManagementEmailTemplate#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_email_template#id ApiManagementEmailTemplate#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -73,7 +76,7 @@ namespace azurerm.ApiManagementEmailTemplate
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_email_template#timeouts ApiManagementEmailTemplate#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_email_template#timeouts ApiManagementEmailTemplate#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.apiManagementEmailTemplate.ApiManagementEmailTemplateTimeouts\"}", isOptional: true)]

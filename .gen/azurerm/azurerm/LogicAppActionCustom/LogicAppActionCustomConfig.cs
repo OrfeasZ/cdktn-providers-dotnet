@@ -9,7 +9,10 @@ namespace azurerm.LogicAppActionCustom
     [JsiiByValue(fqn: "azurerm.logicAppActionCustom.LogicAppActionCustomConfig")]
     public class LogicAppActionCustomConfig : azurerm.LogicAppActionCustom.ILogicAppActionCustomConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_action_custom#body LogicAppActionCustom#body}.</summary>
+        /// <summary>The JSON Blob defining the Body of this Custom Action.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#body LogicAppActionCustom#body}
+        /// </remarks>
         [JsiiProperty(name: "body", typeJson: "{\"primitive\":\"string\"}")]
         public string Body
         {
@@ -17,7 +20,10 @@ namespace azurerm.LogicAppActionCustom
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_action_custom#logic_app_id LogicAppActionCustom#logic_app_id}.</summary>
+        /// <summary>The ID of the Logic App Workflow.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#logic_app_id LogicAppActionCustom#logic_app_id}
+        /// </remarks>
         [JsiiProperty(name: "logicAppId", typeJson: "{\"primitive\":\"string\"}")]
         public string LogicAppId
         {
@@ -25,7 +31,10 @@ namespace azurerm.LogicAppActionCustom
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_action_custom#name LogicAppActionCustom#name}.</summary>
+        /// <summary>The name of the HTTP Action to be created within the Logic App Workflow.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#name LogicAppActionCustom#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,7 @@ namespace azurerm.LogicAppActionCustom
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_action_custom#id LogicAppActionCustom#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#id LogicAppActionCustom#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -48,7 +57,7 @@ namespace azurerm.LogicAppActionCustom
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/logic_app_action_custom#timeouts LogicAppActionCustom#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/logic_app_action_custom#timeouts LogicAppActionCustom#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.logicAppActionCustom.LogicAppActionCustomTimeouts\"}", isOptional: true)]

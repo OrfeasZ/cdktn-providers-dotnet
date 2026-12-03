@@ -9,7 +9,10 @@ namespace azurerm.DevCenterGallery
     [JsiiByValue(fqn: "azurerm.devCenterGallery.DevCenterGalleryConfig")]
     public class DevCenterGalleryConfig : azurerm.DevCenterGallery.IDevCenterGalleryConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_center_gallery#dev_center_id DevCenterGallery#dev_center_id}.</summary>
+        /// <summary>The ID of the Dev Center within which this Dev Center Gallery should exist.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_center_gallery#dev_center_id DevCenterGallery#dev_center_id}
+        /// </remarks>
         [JsiiProperty(name: "devCenterId", typeJson: "{\"primitive\":\"string\"}")]
         public string DevCenterId
         {
@@ -17,7 +20,10 @@ namespace azurerm.DevCenterGallery
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_center_gallery#name DevCenterGallery#name}.</summary>
+        /// <summary>The name of this Dev Center Gallery.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_center_gallery#name DevCenterGallery#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.DevCenterGallery
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_center_gallery#shared_gallery_id DevCenterGallery#shared_gallery_id}.</summary>
+        /// <summary>The ID of the Shared Gallery which should be connected to the Dev Center Gallery.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_center_gallery#shared_gallery_id DevCenterGallery#shared_gallery_id}
+        /// </remarks>
         [JsiiProperty(name: "sharedGalleryId", typeJson: "{\"primitive\":\"string\"}")]
         public string SharedGalleryId
         {
@@ -33,7 +42,7 @@ namespace azurerm.DevCenterGallery
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_center_gallery#id DevCenterGallery#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_center_gallery#id DevCenterGallery#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -48,7 +57,7 @@ namespace azurerm.DevCenterGallery
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dev_center_gallery#timeouts DevCenterGallery#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dev_center_gallery#timeouts DevCenterGallery#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.devCenterGallery.DevCenterGalleryTimeouts\"}", isOptional: true)]

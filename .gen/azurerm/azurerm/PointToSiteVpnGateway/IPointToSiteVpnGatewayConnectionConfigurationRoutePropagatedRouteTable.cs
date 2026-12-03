@@ -7,14 +7,20 @@ namespace azurerm.PointToSiteVpnGateway
     [JsiiInterface(nativeType: typeof(IPointToSiteVpnGatewayConnectionConfigurationRoutePropagatedRouteTable), fullyQualifiedName: "azurerm.pointToSiteVpnGateway.PointToSiteVpnGatewayConnectionConfigurationRoutePropagatedRouteTable")]
     public interface IPointToSiteVpnGatewayConnectionConfigurationRoutePropagatedRouteTable
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/point_to_site_vpn_gateway#ids PointToSiteVpnGateway#ids}.</summary>
+        /// <summary>The list of Virtual Hub Route Table resource ID which the routes will be propagated to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/point_to_site_vpn_gateway#ids PointToSiteVpnGateway#ids}
+        /// </remarks>
         [JsiiProperty(name: "ids", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] Ids
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/point_to_site_vpn_gateway#labels PointToSiteVpnGateway#labels}.</summary>
+        /// <summary>The list of labels to logically group Virtual Hub Route Tables which the routes will be propagated to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/point_to_site_vpn_gateway#labels PointToSiteVpnGateway#labels}
+        /// </remarks>
         [JsiiProperty(name: "labels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string[]? Labels
@@ -32,14 +38,20 @@ namespace azurerm.PointToSiteVpnGateway
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/point_to_site_vpn_gateway#ids PointToSiteVpnGateway#ids}.</summary>
+            /// <summary>The list of Virtual Hub Route Table resource ID which the routes will be propagated to.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/point_to_site_vpn_gateway#ids PointToSiteVpnGateway#ids}
+            /// </remarks>
             [JsiiProperty(name: "ids", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] Ids
             {
                 get => GetInstanceProperty<string[]>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/point_to_site_vpn_gateway#labels PointToSiteVpnGateway#labels}.</summary>
+            /// <summary>The list of labels to logically group Virtual Hub Route Tables which the routes will be propagated to.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/point_to_site_vpn_gateway#labels PointToSiteVpnGateway#labels}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "labels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
             public string[]? Labels

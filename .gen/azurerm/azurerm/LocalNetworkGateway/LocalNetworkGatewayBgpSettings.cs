@@ -9,7 +9,10 @@ namespace azurerm.LocalNetworkGateway
     [JsiiByValue(fqn: "azurerm.localNetworkGateway.LocalNetworkGatewayBgpSettings")]
     public class LocalNetworkGatewayBgpSettings : azurerm.LocalNetworkGateway.ILocalNetworkGatewayBgpSettings
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/local_network_gateway#asn LocalNetworkGateway#asn}.</summary>
+        /// <summary>The BGP speaker's ASN.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/local_network_gateway#asn LocalNetworkGateway#asn}
+        /// </remarks>
         [JsiiProperty(name: "asn", typeJson: "{\"primitive\":\"number\"}")]
         public double Asn
         {
@@ -17,7 +20,10 @@ namespace azurerm.LocalNetworkGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/local_network_gateway#bgp_peering_address LocalNetworkGateway#bgp_peering_address}.</summary>
+        /// <summary>The BGP peering address and BGP identifier of this BGP speaker.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/local_network_gateway#bgp_peering_address LocalNetworkGateway#bgp_peering_address}
+        /// </remarks>
         [JsiiProperty(name: "bgpPeeringAddress", typeJson: "{\"primitive\":\"string\"}")]
         public string BgpPeeringAddress
         {
@@ -25,7 +31,10 @@ namespace azurerm.LocalNetworkGateway
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/local_network_gateway#peer_weight LocalNetworkGateway#peer_weight}.</summary>
+        /// <summary>The weight added to routes learned from this BGP speaker.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/local_network_gateway#peer_weight LocalNetworkGateway#peer_weight}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "peerWeight", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? PeerWeight

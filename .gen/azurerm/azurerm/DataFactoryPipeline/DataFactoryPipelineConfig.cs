@@ -9,7 +9,10 @@ namespace azurerm.DataFactoryPipeline
     [JsiiByValue(fqn: "azurerm.dataFactoryPipeline.DataFactoryPipelineConfig")]
     public class DataFactoryPipelineConfig : azurerm.DataFactoryPipeline.IDataFactoryPipelineConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#data_factory_id DataFactoryPipeline#data_factory_id}.</summary>
+        /// <summary>The Data Factory ID in which to associate the Linked Service with.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#data_factory_id DataFactoryPipeline#data_factory_id}
+        /// </remarks>
         [JsiiProperty(name: "dataFactoryId", typeJson: "{\"primitive\":\"string\"}")]
         public string DataFactoryId
         {
@@ -17,7 +20,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#name DataFactoryPipeline#name}.</summary>
+        /// <summary>The name of the Data Factory Pipeline. See the [Microsoft documentation](https://learn.microsoft.com/azure/data-factory/naming-rules) for all restrictions.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#name DataFactoryPipeline#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#activities_json DataFactoryPipeline#activities_json}.</summary>
+        /// <summary>A JSON object that contains the activities that will be associated with the Data Factory Pipeline.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#activities_json DataFactoryPipeline#activities_json}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "activitiesJson", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ActivitiesJson
@@ -34,7 +43,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#annotations DataFactoryPipeline#annotations}.</summary>
+        /// <summary>List of tags that can be used for describing the Data Factory Pipeline.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#annotations DataFactoryPipeline#annotations}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "annotations", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? Annotations
@@ -43,7 +55,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#concurrency DataFactoryPipeline#concurrency}.</summary>
+        /// <summary>The max number of concurrent runs for the Data Factory Pipeline.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#concurrency DataFactoryPipeline#concurrency}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "concurrency", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? Concurrency
@@ -52,7 +67,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#description DataFactoryPipeline#description}.</summary>
+        /// <summary>The description for the Data Factory Pipeline.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#description DataFactoryPipeline#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -61,7 +79,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#folder DataFactoryPipeline#folder}.</summary>
+        /// <summary>The folder that this Pipeline is in. If not specified, the Pipeline will appear at the root level.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#folder DataFactoryPipeline#folder}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "folder", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Folder
@@ -70,7 +91,7 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#id DataFactoryPipeline#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#id DataFactoryPipeline#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -83,7 +104,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#monitor_metrics_after_duration DataFactoryPipeline#monitor_metrics_after_duration}.</summary>
+        /// <summary>The TimeSpan value after which an Azure Monitoring Metric is fired.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#monitor_metrics_after_duration DataFactoryPipeline#monitor_metrics_after_duration}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "monitorMetricsAfterDuration", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? MonitorMetricsAfterDuration
@@ -92,7 +116,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#parameters DataFactoryPipeline#parameters}.</summary>
+        /// <summary>A map of parameters to associate with the Data Factory Pipeline.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#parameters DataFactoryPipeline#parameters}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "parameters", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Parameters
@@ -103,7 +130,7 @@ namespace azurerm.DataFactoryPipeline
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#timeouts DataFactoryPipeline#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#timeouts DataFactoryPipeline#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataFactoryPipeline.DataFactoryPipelineTimeouts\"}", isOptional: true)]
@@ -113,7 +140,10 @@ namespace azurerm.DataFactoryPipeline
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/data_factory_pipeline#variables DataFactoryPipeline#variables}.</summary>
+        /// <summary>A map of variables to associate with the Data Factory Pipeline.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/data_factory_pipeline#variables DataFactoryPipeline#variables}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "variables", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Variables

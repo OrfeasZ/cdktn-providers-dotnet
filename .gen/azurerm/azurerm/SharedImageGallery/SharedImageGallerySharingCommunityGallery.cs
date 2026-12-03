@@ -9,7 +9,10 @@ namespace azurerm.SharedImageGallery
     [JsiiByValue(fqn: "azurerm.sharedImageGallery.SharedImageGallerySharingCommunityGallery")]
     public class SharedImageGallerySharingCommunityGallery : azurerm.SharedImageGallery.ISharedImageGallerySharingCommunityGallery
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/shared_image_gallery#eula SharedImageGallery#eula}.</summary>
+        /// <summary>The End User Licence Agreement for the Shared Image Gallery.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/shared_image_gallery#eula SharedImageGallery#eula}
+        /// </remarks>
         [JsiiProperty(name: "eula", typeJson: "{\"primitive\":\"string\"}")]
         public string Eula
         {
@@ -17,7 +20,10 @@ namespace azurerm.SharedImageGallery
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/shared_image_gallery#prefix SharedImageGallery#prefix}.</summary>
+        /// <summary>Prefix of the community public name for the Shared Image Gallery.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/shared_image_gallery#prefix SharedImageGallery#prefix}
+        /// </remarks>
         [JsiiProperty(name: "prefix", typeJson: "{\"primitive\":\"string\"}")]
         public string Prefix
         {
@@ -25,7 +31,10 @@ namespace azurerm.SharedImageGallery
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/shared_image_gallery#publisher_email SharedImageGallery#publisher_email}.</summary>
+        /// <summary>Email of the publisher for the Shared Image Gallery.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/shared_image_gallery#publisher_email SharedImageGallery#publisher_email}
+        /// </remarks>
         [JsiiProperty(name: "publisherEmail", typeJson: "{\"primitive\":\"string\"}")]
         public string PublisherEmail
         {
@@ -33,7 +42,10 @@ namespace azurerm.SharedImageGallery
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/shared_image_gallery#publisher_uri SharedImageGallery#publisher_uri}.</summary>
+        /// <summary>URI of the publisher for the Shared Image Gallery.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/shared_image_gallery#publisher_uri SharedImageGallery#publisher_uri}
+        /// </remarks>
         [JsiiProperty(name: "publisherUri", typeJson: "{\"primitive\":\"string\"}")]
         public string PublisherUri
         {

@@ -7,21 +7,30 @@ namespace azurerm.VpnServerConfiguration
     [JsiiInterface(nativeType: typeof(IVpnServerConfigurationRadiusServer), fullyQualifiedName: "azurerm.vpnServerConfiguration.VpnServerConfigurationRadiusServer")]
     public interface IVpnServerConfigurationRadiusServer
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#address VpnServerConfiguration#address}.</summary>
+        /// <summary>The Address of the Radius Server.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#address VpnServerConfiguration#address}
+        /// </remarks>
         [JsiiProperty(name: "address", typeJson: "{\"primitive\":\"string\"}")]
         string Address
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#score VpnServerConfiguration#score}.</summary>
+        /// <summary>The Score of the Radius Server determines the priority of the server. Ranges from 1 to 30.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#score VpnServerConfiguration#score}
+        /// </remarks>
         [JsiiProperty(name: "score", typeJson: "{\"primitive\":\"number\"}")]
         double Score
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#secret VpnServerConfiguration#secret}.</summary>
+        /// <summary>The Secret used to communicate with the Radius Server.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#secret VpnServerConfiguration#secret}
+        /// </remarks>
         [JsiiProperty(name: "secret", typeJson: "{\"primitive\":\"string\"}")]
         string Secret
         {
@@ -35,21 +44,30 @@ namespace azurerm.VpnServerConfiguration
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#address VpnServerConfiguration#address}.</summary>
+            /// <summary>The Address of the Radius Server.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#address VpnServerConfiguration#address}
+            /// </remarks>
             [JsiiProperty(name: "address", typeJson: "{\"primitive\":\"string\"}")]
             public string Address
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#score VpnServerConfiguration#score}.</summary>
+            /// <summary>The Score of the Radius Server determines the priority of the server. Ranges from 1 to 30.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#score VpnServerConfiguration#score}
+            /// </remarks>
             [JsiiProperty(name: "score", typeJson: "{\"primitive\":\"number\"}")]
             public double Score
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_server_configuration#secret VpnServerConfiguration#secret}.</summary>
+            /// <summary>The Secret used to communicate with the Radius Server.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_server_configuration#secret VpnServerConfiguration#secret}
+            /// </remarks>
             [JsiiProperty(name: "secret", typeJson: "{\"primitive\":\"string\"}")]
             public string Secret
             {

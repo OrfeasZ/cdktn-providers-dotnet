@@ -7,14 +7,20 @@ namespace azurerm.VirtualNetworkGatewayNatRule
     [JsiiInterface(nativeType: typeof(IVirtualNetworkGatewayNatRuleExternalMapping), fullyQualifiedName: "azurerm.virtualNetworkGatewayNatRule.VirtualNetworkGatewayNatRuleExternalMapping")]
     public interface IVirtualNetworkGatewayNatRuleExternalMapping
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_nat_rule#address_space VirtualNetworkGatewayNatRule#address_space}.</summary>
+        /// <summary>The string CIDR representing the address space for the Virtual Network Gateway NAT Rule external mapping.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_nat_rule#address_space VirtualNetworkGatewayNatRule#address_space}
+        /// </remarks>
         [JsiiProperty(name: "addressSpace", typeJson: "{\"primitive\":\"string\"}")]
         string AddressSpace
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_nat_rule#port_range VirtualNetworkGatewayNatRule#port_range}.</summary>
+        /// <summary>The single port range for the Virtual Network Gateway NAT Rule external mapping.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_nat_rule#port_range VirtualNetworkGatewayNatRule#port_range}
+        /// </remarks>
         [JsiiProperty(name: "portRange", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? PortRange
@@ -32,14 +38,20 @@ namespace azurerm.VirtualNetworkGatewayNatRule
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_nat_rule#address_space VirtualNetworkGatewayNatRule#address_space}.</summary>
+            /// <summary>The string CIDR representing the address space for the Virtual Network Gateway NAT Rule external mapping.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_nat_rule#address_space VirtualNetworkGatewayNatRule#address_space}
+            /// </remarks>
             [JsiiProperty(name: "addressSpace", typeJson: "{\"primitive\":\"string\"}")]
             public string AddressSpace
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_nat_rule#port_range VirtualNetworkGatewayNatRule#port_range}.</summary>
+            /// <summary>The single port range for the Virtual Network Gateway NAT Rule external mapping.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_nat_rule#port_range VirtualNetworkGatewayNatRule#port_range}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "portRange", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? PortRange

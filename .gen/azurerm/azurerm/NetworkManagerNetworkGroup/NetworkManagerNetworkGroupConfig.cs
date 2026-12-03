@@ -9,7 +9,10 @@ namespace azurerm.NetworkManagerNetworkGroup
     [JsiiByValue(fqn: "azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupConfig")]
     public class NetworkManagerNetworkGroupConfig : azurerm.NetworkManagerNetworkGroup.INetworkManagerNetworkGroupConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_network_group#name NetworkManagerNetworkGroup#name}.</summary>
+        /// <summary>The name which should be used for this Network Manager Network Group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#name NetworkManagerNetworkGroup#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.NetworkManagerNetworkGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_network_group#network_manager_id NetworkManagerNetworkGroup#network_manager_id}.</summary>
+        /// <summary>The ID of the Network Manager.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#network_manager_id NetworkManagerNetworkGroup#network_manager_id}
+        /// </remarks>
         [JsiiProperty(name: "networkManagerId", typeJson: "{\"primitive\":\"string\"}")]
         public string NetworkManagerId
         {
@@ -25,7 +31,10 @@ namespace azurerm.NetworkManagerNetworkGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_network_group#description NetworkManagerNetworkGroup#description}.</summary>
+        /// <summary>A description of the Network Manager Network Group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#description NetworkManagerNetworkGroup#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -34,7 +43,7 @@ namespace azurerm.NetworkManagerNetworkGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_network_group#id NetworkManagerNetworkGroup#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#id NetworkManagerNetworkGroup#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -47,7 +56,10 @@ namespace azurerm.NetworkManagerNetworkGroup
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_network_group#member_type NetworkManagerNetworkGroup#member_type}.</summary>
+        /// <summary>The member type for the network group.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#member_type NetworkManagerNetworkGroup#member_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "memberType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? MemberType
@@ -58,7 +70,7 @@ namespace azurerm.NetworkManagerNetworkGroup
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_network_group#timeouts NetworkManagerNetworkGroup#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_network_group#timeouts NetworkManagerNetworkGroup#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.networkManagerNetworkGroup.NetworkManagerNetworkGroupTimeouts\"}", isOptional: true)]

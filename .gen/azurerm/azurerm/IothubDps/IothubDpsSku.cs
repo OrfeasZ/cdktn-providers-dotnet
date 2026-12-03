@@ -9,7 +9,10 @@ namespace azurerm.IothubDps
     [JsiiByValue(fqn: "azurerm.iothubDps.IothubDpsSku")]
     public class IothubDpsSku : azurerm.IothubDps.IIothubDpsSku
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_dps#capacity IothubDps#capacity}.</summary>
+        /// <summary>The number of provisioned IoT Device Provisioning Service units.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#capacity IothubDps#capacity}
+        /// </remarks>
         [JsiiProperty(name: "capacity", typeJson: "{\"primitive\":\"number\"}")]
         public double Capacity
         {
@@ -17,7 +20,10 @@ namespace azurerm.IothubDps
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/iothub_dps#name IothubDps#name}.</summary>
+        /// <summary>The name of the SKU. Currently can only be set to `S1`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/iothub_dps#name IothubDps#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {

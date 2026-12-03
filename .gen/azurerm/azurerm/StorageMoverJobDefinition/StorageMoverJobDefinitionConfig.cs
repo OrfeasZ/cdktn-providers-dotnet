@@ -9,7 +9,10 @@ namespace azurerm.StorageMoverJobDefinition
     [JsiiByValue(fqn: "azurerm.storageMoverJobDefinition.StorageMoverJobDefinitionConfig")]
     public class StorageMoverJobDefinitionConfig : azurerm.StorageMoverJobDefinition.IStorageMoverJobDefinitionConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#copy_mode StorageMoverJobDefinition#copy_mode}.</summary>
+        /// <summary>The strategy to use for copy.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#copy_mode StorageMoverJobDefinition#copy_mode}
+        /// </remarks>
         [JsiiProperty(name: "copyMode", typeJson: "{\"primitive\":\"string\"}")]
         public string CopyMode
         {
@@ -17,7 +20,10 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#name StorageMoverJobDefinition#name}.</summary>
+        /// <summary>The name which should be used for this Storage Mover Job Definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#name StorageMoverJobDefinition#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#source_name StorageMoverJobDefinition#source_name}.</summary>
+        /// <summary>The name of the Storage Mover Source Endpoint.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#source_name StorageMoverJobDefinition#source_name}
+        /// </remarks>
         [JsiiProperty(name: "sourceName", typeJson: "{\"primitive\":\"string\"}")]
         public string SourceName
         {
@@ -33,7 +42,10 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#storage_mover_project_id StorageMoverJobDefinition#storage_mover_project_id}.</summary>
+        /// <summary>The ID of the Storage Mover Project.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#storage_mover_project_id StorageMoverJobDefinition#storage_mover_project_id}
+        /// </remarks>
         [JsiiProperty(name: "storageMoverProjectId", typeJson: "{\"primitive\":\"string\"}")]
         public string StorageMoverProjectId
         {
@@ -41,7 +53,10 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#target_name StorageMoverJobDefinition#target_name}.</summary>
+        /// <summary>The name of the Storage Mover Target Endpoint.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#target_name StorageMoverJobDefinition#target_name}
+        /// </remarks>
         [JsiiProperty(name: "targetName", typeJson: "{\"primitive\":\"string\"}")]
         public string TargetName
         {
@@ -49,7 +64,10 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#agent_name StorageMoverJobDefinition#agent_name}.</summary>
+        /// <summary>The name of the Storage Mover Agent to assign for new Job Runs of this Storage Mover Job Definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#agent_name StorageMoverJobDefinition#agent_name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "agentName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? AgentName
@@ -58,7 +76,10 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#description StorageMoverJobDefinition#description}.</summary>
+        /// <summary>A description for this Storage Mover Job Definition.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#description StorageMoverJobDefinition#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -67,7 +88,7 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#id StorageMoverJobDefinition#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#id StorageMoverJobDefinition#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -80,7 +101,10 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#source_sub_path StorageMoverJobDefinition#source_sub_path}.</summary>
+        /// <summary>The sub path to use when reading from the Storage Mover Source Endpoint.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#source_sub_path StorageMoverJobDefinition#source_sub_path}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sourceSubPath", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SourceSubPath
@@ -89,7 +113,10 @@ namespace azurerm.StorageMoverJobDefinition
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#target_sub_path StorageMoverJobDefinition#target_sub_path}.</summary>
+        /// <summary>The sub path to use when writing to the Storage Mover Target Endpoint.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#target_sub_path StorageMoverJobDefinition#target_sub_path}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "targetSubPath", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? TargetSubPath
@@ -100,7 +127,7 @@ namespace azurerm.StorageMoverJobDefinition
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_mover_job_definition#timeouts StorageMoverJobDefinition#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_mover_job_definition#timeouts StorageMoverJobDefinition#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.storageMoverJobDefinition.StorageMoverJobDefinitionTimeouts\"}", isOptional: true)]

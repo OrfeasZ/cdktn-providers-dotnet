@@ -9,7 +9,10 @@ namespace azurerm.SpringCloudService
     [JsiiByValue(fqn: "azurerm.springCloudService.SpringCloudServiceConfigServerGitSettingRepositorySshAuth")]
     public class SpringCloudServiceConfigServerGitSettingRepositorySshAuth : azurerm.SpringCloudService.ISpringCloudServiceConfigServerGitSettingRepositorySshAuth
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#private_key SpringCloudService#private_key}.</summary>
+        /// <summary>The SSH private key to access the Git repository, required when the URI starts with `git@` or `ssh://`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#private_key SpringCloudService#private_key}
+        /// </remarks>
         [JsiiProperty(name: "privateKey", typeJson: "{\"primitive\":\"string\"}")]
         public string PrivateKey
         {
@@ -17,7 +20,10 @@ namespace azurerm.SpringCloudService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#host_key SpringCloudService#host_key}.</summary>
+        /// <summary>The host key of the Git repository server, should not include the algorithm prefix as covered by `host-key-algorithm`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#host_key SpringCloudService#host_key}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "hostKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? HostKey
@@ -26,7 +32,10 @@ namespace azurerm.SpringCloudService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#host_key_algorithm SpringCloudService#host_key_algorithm}.</summary>
+        /// <summary>The host key algorithm. Required only if `host-key` exists.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#host_key_algorithm SpringCloudService#host_key_algorithm}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "hostKeyAlgorithm", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? HostKeyAlgorithm
@@ -37,8 +46,9 @@ namespace azurerm.SpringCloudService
 
         private object? _strictHostKeyCheckingEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_service#strict_host_key_checking_enabled SpringCloudService#strict_host_key_checking_enabled}.</summary>
+        /// <summary>Whether the Config Server instance will fail to start if the host_key does not match.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_service#strict_host_key_checking_enabled SpringCloudService#strict_host_key_checking_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

@@ -9,7 +9,10 @@ namespace azurerm.TrafficManagerAzureEndpoint
     [JsiiByValue(fqn: "azurerm.trafficManagerAzureEndpoint.TrafficManagerAzureEndpointSubnet")]
     public class TrafficManagerAzureEndpointSubnet : azurerm.TrafficManagerAzureEndpoint.ITrafficManagerAzureEndpointSubnet
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_azure_endpoint#first TrafficManagerAzureEndpoint#first}.</summary>
+        /// <summary>The first IP Address in this subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_azure_endpoint#first TrafficManagerAzureEndpoint#first}
+        /// </remarks>
         [JsiiProperty(name: "first", typeJson: "{\"primitive\":\"string\"}")]
         public string First
         {
@@ -17,7 +20,10 @@ namespace azurerm.TrafficManagerAzureEndpoint
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_azure_endpoint#last TrafficManagerAzureEndpoint#last}.</summary>
+        /// <summary>The last IP Address in this subnet.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_azure_endpoint#last TrafficManagerAzureEndpoint#last}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "last", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Last
@@ -26,7 +32,10 @@ namespace azurerm.TrafficManagerAzureEndpoint
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/traffic_manager_azure_endpoint#scope TrafficManagerAzureEndpoint#scope}.</summary>
+        /// <summary>The block size (number of leading bits in the subnet mask).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/traffic_manager_azure_endpoint#scope TrafficManagerAzureEndpoint#scope}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "scope", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? Scope

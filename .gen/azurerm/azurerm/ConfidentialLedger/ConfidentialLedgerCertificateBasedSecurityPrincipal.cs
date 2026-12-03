@@ -9,7 +9,10 @@ namespace azurerm.ConfidentialLedger
     [JsiiByValue(fqn: "azurerm.confidentialLedger.ConfidentialLedgerCertificateBasedSecurityPrincipal")]
     public class ConfidentialLedgerCertificateBasedSecurityPrincipal : azurerm.ConfidentialLedger.IConfidentialLedgerCertificateBasedSecurityPrincipal
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/confidential_ledger#ledger_role_name ConfidentialLedger#ledger_role_name}.</summary>
+        /// <summary>The Ledger Role to grant this Certificate Security Principal.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/confidential_ledger#ledger_role_name ConfidentialLedger#ledger_role_name}
+        /// </remarks>
         [JsiiProperty(name: "ledgerRoleName", typeJson: "{\"primitive\":\"string\"}")]
         public string LedgerRoleName
         {
@@ -17,7 +20,10 @@ namespace azurerm.ConfidentialLedger
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/confidential_ledger#pem_public_key ConfidentialLedger#pem_public_key}.</summary>
+        /// <summary>The public key, in PEM format, of the certificate used by this identity to authenticate with the Confidential Ledger.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/confidential_ledger#pem_public_key ConfidentialLedger#pem_public_key}
+        /// </remarks>
         [JsiiProperty(name: "pemPublicKey", typeJson: "{\"primitive\":\"string\"}")]
         public string PemPublicKey
         {

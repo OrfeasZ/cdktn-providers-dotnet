@@ -9,7 +9,10 @@ namespace azurerm.KubernetesCluster
     [JsiiByValue(fqn: "azurerm.kubernetesCluster.KubernetesClusterMaintenanceWindowNodeOsNotAllowed")]
     public class KubernetesClusterMaintenanceWindowNodeOsNotAllowed : azurerm.KubernetesCluster.IKubernetesClusterMaintenanceWindowNodeOsNotAllowed
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#end KubernetesCluster#end}.</summary>
+        /// <summary>The end of a time span, formatted as an RFC3339 string.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#end KubernetesCluster#end}
+        /// </remarks>
         [JsiiProperty(name: "end", typeJson: "{\"primitive\":\"string\"}")]
         public string End
         {
@@ -17,7 +20,10 @@ namespace azurerm.KubernetesCluster
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#start KubernetesCluster#start}.</summary>
+        /// <summary>The start of a time span, formatted as an RFC3339 string.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#start KubernetesCluster#start}
+        /// </remarks>
         [JsiiProperty(name: "start", typeJson: "{\"primitive\":\"string\"}")]
         public string Start
         {

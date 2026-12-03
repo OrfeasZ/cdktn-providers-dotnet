@@ -9,7 +9,10 @@ namespace azurerm.StorageAccountLocalUser
     [JsiiByValue(fqn: "azurerm.storageAccountLocalUser.StorageAccountLocalUserSshAuthorizedKey")]
     public class StorageAccountLocalUserSshAuthorizedKey : azurerm.StorageAccountLocalUser.IStorageAccountLocalUserSshAuthorizedKey
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#key StorageAccountLocalUser#key}.</summary>
+        /// <summary>The public key value of this SSH authorized key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#key StorageAccountLocalUser#key}
+        /// </remarks>
         [JsiiProperty(name: "key", typeJson: "{\"primitive\":\"string\"}")]
         public string Key
         {
@@ -17,7 +20,10 @@ namespace azurerm.StorageAccountLocalUser
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#description StorageAccountLocalUser#description}.</summary>
+        /// <summary>The description of this SSH authorized key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#description StorageAccountLocalUser#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description

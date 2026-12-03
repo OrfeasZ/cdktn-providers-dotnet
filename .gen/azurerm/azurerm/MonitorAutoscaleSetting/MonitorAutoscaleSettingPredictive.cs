@@ -9,7 +9,10 @@ namespace azurerm.MonitorAutoscaleSetting
     [JsiiByValue(fqn: "azurerm.monitorAutoscaleSetting.MonitorAutoscaleSettingPredictive")]
     public class MonitorAutoscaleSettingPredictive : azurerm.MonitorAutoscaleSetting.IMonitorAutoscaleSettingPredictive
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_autoscale_setting#scale_mode MonitorAutoscaleSetting#scale_mode}.</summary>
+        /// <summary>The predictive scale mode.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_autoscale_setting#scale_mode MonitorAutoscaleSetting#scale_mode}
+        /// </remarks>
         [JsiiProperty(name: "scaleMode", typeJson: "{\"primitive\":\"string\"}")]
         public string ScaleMode
         {
@@ -17,7 +20,10 @@ namespace azurerm.MonitorAutoscaleSetting
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/monitor_autoscale_setting#look_ahead_time MonitorAutoscaleSetting#look_ahead_time}.</summary>
+        /// <summary>The amount of time by which instances are launched in advance.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/monitor_autoscale_setting#look_ahead_time MonitorAutoscaleSetting#look_ahead_time}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "lookAheadTime", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? LookAheadTime

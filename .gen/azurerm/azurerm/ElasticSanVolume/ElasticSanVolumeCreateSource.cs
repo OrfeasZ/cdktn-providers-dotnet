@@ -9,7 +9,10 @@ namespace azurerm.ElasticSanVolume
     [JsiiByValue(fqn: "azurerm.elasticSanVolume.ElasticSanVolumeCreateSource")]
     public class ElasticSanVolumeCreateSource : azurerm.ElasticSanVolume.IElasticSanVolumeCreateSource
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/elastic_san_volume#source_id ElasticSanVolume#source_id}.</summary>
+        /// <summary>The ID of the source to create the Elastic SAN Volume from.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san_volume#source_id ElasticSanVolume#source_id}
+        /// </remarks>
         [JsiiProperty(name: "sourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string SourceId
         {
@@ -17,7 +20,10 @@ namespace azurerm.ElasticSanVolume
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/elastic_san_volume#source_type ElasticSanVolume#source_type}.</summary>
+        /// <summary>The type of the source to create the Elastic SAN Volume from.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/elastic_san_volume#source_type ElasticSanVolume#source_type}
+        /// </remarks>
         [JsiiProperty(name: "sourceType", typeJson: "{\"primitive\":\"string\"}")]
         public string SourceType
         {

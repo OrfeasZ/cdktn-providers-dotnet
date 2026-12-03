@@ -9,7 +9,10 @@ namespace azurerm.ContainerRegistryTask
     [JsiiByValue(fqn: "azurerm.containerRegistryTask.ContainerRegistryTaskAgentSetting")]
     public class ContainerRegistryTaskAgentSetting : azurerm.ContainerRegistryTask.IContainerRegistryTaskAgentSetting
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_registry_task#cpu ContainerRegistryTask#cpu}.</summary>
+        /// <summary>The number of cores required for the Container Registry Task.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_registry_task#cpu ContainerRegistryTask#cpu}
+        /// </remarks>
         [JsiiProperty(name: "cpu", typeJson: "{\"primitive\":\"number\"}")]
         public double Cpu
         {

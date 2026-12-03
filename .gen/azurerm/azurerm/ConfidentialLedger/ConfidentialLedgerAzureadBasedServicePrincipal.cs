@@ -9,7 +9,10 @@ namespace azurerm.ConfidentialLedger
     [JsiiByValue(fqn: "azurerm.confidentialLedger.ConfidentialLedgerAzureadBasedServicePrincipal")]
     public class ConfidentialLedgerAzureadBasedServicePrincipal : azurerm.ConfidentialLedger.IConfidentialLedgerAzureadBasedServicePrincipal
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/confidential_ledger#ledger_role_name ConfidentialLedger#ledger_role_name}.</summary>
+        /// <summary>The Ledger Role to grant this AzureAD Service Principal.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/confidential_ledger#ledger_role_name ConfidentialLedger#ledger_role_name}
+        /// </remarks>
         [JsiiProperty(name: "ledgerRoleName", typeJson: "{\"primitive\":\"string\"}")]
         public string LedgerRoleName
         {
@@ -17,7 +20,10 @@ namespace azurerm.ConfidentialLedger
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/confidential_ledger#principal_id ConfidentialLedger#principal_id}.</summary>
+        /// <summary>The Principal ID of the AzureAD Service Principal.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/confidential_ledger#principal_id ConfidentialLedger#principal_id}
+        /// </remarks>
         [JsiiProperty(name: "principalId", typeJson: "{\"primitive\":\"string\"}")]
         public string PrincipalId
         {
@@ -25,7 +31,10 @@ namespace azurerm.ConfidentialLedger
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/confidential_ledger#tenant_id ConfidentialLedger#tenant_id}.</summary>
+        /// <summary>The Tenant ID for this AzureAD Service Principal.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/confidential_ledger#tenant_id ConfidentialLedger#tenant_id}
+        /// </remarks>
         [JsiiProperty(name: "tenantId", typeJson: "{\"primitive\":\"string\"}")]
         public string TenantId
         {

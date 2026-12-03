@@ -9,7 +9,10 @@ namespace azurerm.VmwarePrivateCloud
     [JsiiByValue(fqn: "azurerm.vmwarePrivateCloud.VmwarePrivateCloudManagementCluster")]
     public class VmwarePrivateCloudManagementCluster : azurerm.VmwarePrivateCloud.IVmwarePrivateCloudManagementCluster
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vmware_private_cloud#size VmwarePrivateCloud#size}.</summary>
+        /// <summary>The size of the management cluster. This field can not be updated with `internet_connection_enabled` together.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vmware_private_cloud#size VmwarePrivateCloud#size}
+        /// </remarks>
         [JsiiProperty(name: "size", typeJson: "{\"primitive\":\"number\"}")]
         public double Size
         {

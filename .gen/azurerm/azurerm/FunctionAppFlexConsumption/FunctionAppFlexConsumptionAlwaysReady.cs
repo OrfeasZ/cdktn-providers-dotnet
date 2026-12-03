@@ -9,7 +9,10 @@ namespace azurerm.FunctionAppFlexConsumption
     [JsiiByValue(fqn: "azurerm.functionAppFlexConsumption.FunctionAppFlexConsumptionAlwaysReady")]
     public class FunctionAppFlexConsumptionAlwaysReady : azurerm.FunctionAppFlexConsumption.IFunctionAppFlexConsumptionAlwaysReady
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_flex_consumption#name FunctionAppFlexConsumption#name}.</summary>
+        /// <summary>The name of the `always_ready` of the Function App.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_flex_consumption#name FunctionAppFlexConsumption#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,12 @@ namespace azurerm.FunctionAppFlexConsumption
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_flex_consumption#instance_count FunctionAppFlexConsumption#instance_count}.</summary>
+        /// <summary>The instance count of the `always_ready` of the Function App.</summary>
+        /// <remarks>
+        /// The minimum number is <c>0</c>. The total number of <c>instance_count</c> should not exceed the <c>maximum_instance_count</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_flex_consumption#instance_count FunctionAppFlexConsumption#instance_count}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "instanceCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? InstanceCount

@@ -9,8 +9,9 @@ namespace azurerm.StorageAccountLocalUser
     {
         private object? _create;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#create StorageAccountLocalUser#create}.</summary>
+        /// <summary>Whether the Local User has the create permission for this scope.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#create StorageAccountLocalUser#create}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -43,8 +44,9 @@ namespace azurerm.StorageAccountLocalUser
 
         private object? _delete;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#delete StorageAccountLocalUser#delete}.</summary>
+        /// <summary>Whether the Local User has the delete permission for this scope.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#delete StorageAccountLocalUser#delete}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -77,8 +79,9 @@ namespace azurerm.StorageAccountLocalUser
 
         private object? _list;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#list StorageAccountLocalUser#list}.</summary>
+        /// <summary>Whether the Local User has the list permission for this scope.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#list StorageAccountLocalUser#list}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -111,8 +114,9 @@ namespace azurerm.StorageAccountLocalUser
 
         private object? _read;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#read StorageAccountLocalUser#read}.</summary>
+        /// <summary>Whether the Local User has the read permission for this scope.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#read StorageAccountLocalUser#read}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -145,8 +149,9 @@ namespace azurerm.StorageAccountLocalUser
 
         private object? _write;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_local_user#write StorageAccountLocalUser#write}.</summary>
+        /// <summary>Whether the Local User has the write permission for this scope.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_local_user#write StorageAccountLocalUser#write}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]

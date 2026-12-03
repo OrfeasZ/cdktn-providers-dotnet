@@ -9,7 +9,10 @@ namespace azurerm.DnsCaaRecord
     [JsiiByValue(fqn: "azurerm.dnsCaaRecord.DnsCaaRecordRecord")]
     public class DnsCaaRecordRecord : azurerm.DnsCaaRecord.IDnsCaaRecordRecord
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_caa_record#flags DnsCaaRecord#flags}.</summary>
+        /// <summary>Extensible CAA flags, currently only 1 is implemented to set the issuer critical flag.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_caa_record#flags DnsCaaRecord#flags}
+        /// </remarks>
         [JsiiProperty(name: "flags", typeJson: "{\"primitive\":\"number\"}")]
         public double Flags
         {
@@ -17,7 +20,10 @@ namespace azurerm.DnsCaaRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_caa_record#tag DnsCaaRecord#tag}.</summary>
+        /// <summary>A property tag, options are `issue`, `issuewild`, `iodef`, and `contactemail`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_caa_record#tag DnsCaaRecord#tag}
+        /// </remarks>
         [JsiiProperty(name: "tag", typeJson: "{\"primitive\":\"string\"}")]
         public string Tag
         {
@@ -25,7 +31,10 @@ namespace azurerm.DnsCaaRecord
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dns_caa_record#value DnsCaaRecord#value}.</summary>
+        /// <summary>A property value such as a registrar domain.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dns_caa_record#value DnsCaaRecord#value}
+        /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
         public string Value
         {

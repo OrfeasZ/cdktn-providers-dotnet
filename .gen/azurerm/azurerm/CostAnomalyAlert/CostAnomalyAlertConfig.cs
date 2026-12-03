@@ -9,7 +9,10 @@ namespace azurerm.CostAnomalyAlert
     [JsiiByValue(fqn: "azurerm.costAnomalyAlert.CostAnomalyAlertConfig")]
     public class CostAnomalyAlertConfig : azurerm.CostAnomalyAlert.ICostAnomalyAlertConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#display_name CostAnomalyAlert#display_name}.</summary>
+        /// <summary>The display name which should be used for this Cost Anomaly Alert.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#display_name CostAnomalyAlert#display_name}
+        /// </remarks>
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}")]
         public string DisplayName
         {
@@ -17,7 +20,10 @@ namespace azurerm.CostAnomalyAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#email_addresses CostAnomalyAlert#email_addresses}.</summary>
+        /// <summary>A list of email addresses which the Anomaly Alerts are sent to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#email_addresses CostAnomalyAlert#email_addresses}
+        /// </remarks>
         [JsiiProperty(name: "emailAddresses", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] EmailAddresses
         {
@@ -25,7 +31,10 @@ namespace azurerm.CostAnomalyAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#email_subject CostAnomalyAlert#email_subject}.</summary>
+        /// <summary>The email subject of the Cost Anomaly Alerts. Maximum length of the subject is 50.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#email_subject CostAnomalyAlert#email_subject}
+        /// </remarks>
         [JsiiProperty(name: "emailSubject", typeJson: "{\"primitive\":\"string\"}")]
         public string EmailSubject
         {
@@ -33,7 +42,12 @@ namespace azurerm.CostAnomalyAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#name CostAnomalyAlert#name}.</summary>
+        /// <summary>The name which should be used for this Cost Anomaly Alert.</summary>
+        /// <remarks>
+        /// The name can contain only lowercase letters, numbers and hyphens.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#name CostAnomalyAlert#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -41,7 +55,7 @@ namespace azurerm.CostAnomalyAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#id CostAnomalyAlert#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#id CostAnomalyAlert#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -54,7 +68,10 @@ namespace azurerm.CostAnomalyAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#message CostAnomalyAlert#message}.</summary>
+        /// <summary>The message of the Cost Anomaly Alert. Maximum length of the message is 100.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#message CostAnomalyAlert#message}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "message", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Message
@@ -63,7 +80,10 @@ namespace azurerm.CostAnomalyAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#notification_email CostAnomalyAlert#notification_email}.</summary>
+        /// <summary>The email address of the point of contact that should get the unsubscribe requests and notification emails.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#notification_email CostAnomalyAlert#notification_email}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "notificationEmail", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? NotificationEmail
@@ -72,7 +92,10 @@ namespace azurerm.CostAnomalyAlert
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#subscription_id CostAnomalyAlert#subscription_id}.</summary>
+        /// <summary>The ID of the Subscription this Cost Anomaly Alert is scoped to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#subscription_id CostAnomalyAlert#subscription_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "subscriptionId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SubscriptionId
@@ -83,7 +106,7 @@ namespace azurerm.CostAnomalyAlert
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cost_anomaly_alert#timeouts CostAnomalyAlert#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cost_anomaly_alert#timeouts CostAnomalyAlert#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.costAnomalyAlert.CostAnomalyAlertTimeouts\"}", isOptional: true)]

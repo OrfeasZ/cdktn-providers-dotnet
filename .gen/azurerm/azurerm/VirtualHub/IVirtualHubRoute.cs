@@ -7,14 +7,20 @@ namespace azurerm.VirtualHub
     [JsiiInterface(nativeType: typeof(IVirtualHubRoute), fullyQualifiedName: "azurerm.virtualHub.VirtualHubRoute")]
     public interface IVirtualHubRoute
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub#address_prefixes VirtualHub#address_prefixes}.</summary>
+        /// <summary>A list of Address Prefixes.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#address_prefixes VirtualHub#address_prefixes}
+        /// </remarks>
         [JsiiProperty(name: "addressPrefixes", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] AddressPrefixes
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub#next_hop_ip_address VirtualHub#next_hop_ip_address}.</summary>
+        /// <summary>The IP Address that packets should be forwarded to as the Next Hop.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#next_hop_ip_address VirtualHub#next_hop_ip_address}
+        /// </remarks>
         [JsiiProperty(name: "nextHopIpAddress", typeJson: "{\"primitive\":\"string\"}")]
         string NextHopIpAddress
         {
@@ -28,14 +34,20 @@ namespace azurerm.VirtualHub
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub#address_prefixes VirtualHub#address_prefixes}.</summary>
+            /// <summary>A list of Address Prefixes.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#address_prefixes VirtualHub#address_prefixes}
+            /// </remarks>
             [JsiiProperty(name: "addressPrefixes", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] AddressPrefixes
             {
                 get => GetInstanceProperty<string[]>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_hub#next_hop_ip_address VirtualHub#next_hop_ip_address}.</summary>
+            /// <summary>The IP Address that packets should be forwarded to as the Next Hop.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_hub#next_hop_ip_address VirtualHub#next_hop_ip_address}
+            /// </remarks>
             [JsiiProperty(name: "nextHopIpAddress", typeJson: "{\"primitive\":\"string\"}")]
             public string NextHopIpAddress
             {

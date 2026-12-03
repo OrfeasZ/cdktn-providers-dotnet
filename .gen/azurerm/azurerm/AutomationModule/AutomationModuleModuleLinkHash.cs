@@ -9,7 +9,10 @@ namespace azurerm.AutomationModule
     [JsiiByValue(fqn: "azurerm.automationModule.AutomationModuleModuleLinkHash")]
     public class AutomationModuleModuleLinkHash : azurerm.AutomationModule.IAutomationModuleModuleLinkHash
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#algorithm AutomationModule#algorithm}.</summary>
+        /// <summary>The algorithm used for the hash content.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#algorithm AutomationModule#algorithm}
+        /// </remarks>
         [JsiiProperty(name: "algorithm", typeJson: "{\"primitive\":\"string\"}")]
         public string Algorithm
         {
@@ -17,7 +20,10 @@ namespace azurerm.AutomationModule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_module#value AutomationModule#value}.</summary>
+        /// <summary>The hash value of the content.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_module#value AutomationModule#value}
+        /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
         public string Value
         {

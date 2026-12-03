@@ -9,7 +9,10 @@ namespace azurerm.KeyVaultCertificateContacts
     [JsiiByValue(fqn: "azurerm.keyVaultCertificateContacts.KeyVaultCertificateContactsContact")]
     public class KeyVaultCertificateContactsContact : azurerm.KeyVaultCertificateContacts.IKeyVaultCertificateContactsContact
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate_contacts#email KeyVaultCertificateContacts#email}.</summary>
+        /// <summary>E-mail address of the contact.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate_contacts#email KeyVaultCertificateContacts#email}
+        /// </remarks>
         [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
         public string Email
         {
@@ -17,7 +20,10 @@ namespace azurerm.KeyVaultCertificateContacts
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate_contacts#name KeyVaultCertificateContacts#name}.</summary>
+        /// <summary>Name of the contact.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate_contacts#name KeyVaultCertificateContacts#name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Name
@@ -26,7 +32,10 @@ namespace azurerm.KeyVaultCertificateContacts
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_certificate_contacts#phone KeyVaultCertificateContacts#phone}.</summary>
+        /// <summary>Phone number of the contact.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_certificate_contacts#phone KeyVaultCertificateContacts#phone}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "phone", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Phone

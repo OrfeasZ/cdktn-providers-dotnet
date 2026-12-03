@@ -9,7 +9,10 @@ namespace azurerm.ApplicationInsightsWorkbook
     [JsiiByValue(fqn: "azurerm.applicationInsightsWorkbook.ApplicationInsightsWorkbookConfig")]
     public class ApplicationInsightsWorkbookConfig : azurerm.ApplicationInsightsWorkbook.IApplicationInsightsWorkbookConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#data_json ApplicationInsightsWorkbook#data_json}.</summary>
+        /// <summary>Configuration of this particular workbook. Configuration data is a string containing valid JSON.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#data_json ApplicationInsightsWorkbook#data_json}
+        /// </remarks>
         [JsiiProperty(name: "dataJson", typeJson: "{\"primitive\":\"string\"}")]
         public string DataJson
         {
@@ -17,7 +20,10 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#display_name ApplicationInsightsWorkbook#display_name}.</summary>
+        /// <summary>The user-defined name (display name) of the workbook.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#display_name ApplicationInsightsWorkbook#display_name}
+        /// </remarks>
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}")]
         public string DisplayName
         {
@@ -25,7 +31,10 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#location ApplicationInsightsWorkbook#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#location ApplicationInsightsWorkbook#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -33,7 +42,10 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#name ApplicationInsightsWorkbook#name}.</summary>
+        /// <summary>The name of this Workbook as a UUID/GUID. It should not contain any uppercase letters.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#name ApplicationInsightsWorkbook#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -41,7 +53,10 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#resource_group_name ApplicationInsightsWorkbook#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#resource_group_name ApplicationInsightsWorkbook#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -49,7 +64,12 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#category ApplicationInsightsWorkbook#category}.</summary>
+        /// <summary>Workbook category, as defined by the user at creation time.</summary>
+        /// <remarks>
+        /// There may be additional category types beyond the following: <c>workbook</c>, <c>sentinel</c>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#category ApplicationInsightsWorkbook#category}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "category", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Category
@@ -58,7 +78,10 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#description ApplicationInsightsWorkbook#description}.</summary>
+        /// <summary>The description of the workbook.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#description ApplicationInsightsWorkbook#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -67,7 +90,7 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#id ApplicationInsightsWorkbook#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#id ApplicationInsightsWorkbook#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -82,7 +105,7 @@ namespace azurerm.ApplicationInsightsWorkbook
 
         /// <summary>identity block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#identity ApplicationInsightsWorkbook#identity}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#identity ApplicationInsightsWorkbook#identity}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "identity", typeJson: "{\"fqn\":\"azurerm.applicationInsightsWorkbook.ApplicationInsightsWorkbookIdentity\"}", isOptional: true)]
@@ -92,7 +115,10 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#source_id ApplicationInsightsWorkbook#source_id}.</summary>
+        /// <summary>Resource ID for a source resource. It should not contain any uppercase letters.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#source_id ApplicationInsightsWorkbook#source_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sourceId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SourceId
@@ -101,7 +127,10 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#storage_container_id ApplicationInsightsWorkbook#storage_container_id}.</summary>
+        /// <summary>The Resource Manager ID of the Storage Container when bring your own storage is used.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#storage_container_id ApplicationInsightsWorkbook#storage_container_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "storageContainerId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? StorageContainerId
@@ -110,7 +139,10 @@ namespace azurerm.ApplicationInsightsWorkbook
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#tags ApplicationInsightsWorkbook#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the Workbook.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#tags ApplicationInsightsWorkbook#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -121,7 +153,7 @@ namespace azurerm.ApplicationInsightsWorkbook
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/application_insights_workbook#timeouts ApplicationInsightsWorkbook#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/application_insights_workbook#timeouts ApplicationInsightsWorkbook#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.applicationInsightsWorkbook.ApplicationInsightsWorkbookTimeouts\"}", isOptional: true)]

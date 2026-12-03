@@ -9,7 +9,10 @@ namespace azurerm.StorageShare
     [JsiiByValue(fqn: "azurerm.storageShare.StorageShareConfig")]
     public class StorageShareConfig : azurerm.StorageShare.IStorageShareConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#name StorageShare#name}.</summary>
+        /// <summary>The name of the share.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#name StorageShare#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +20,10 @@ namespace azurerm.StorageShare
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#quota StorageShare#quota}.</summary>
+        /// <summary>The maximum size of the share, in gigabytes.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#quota StorageShare#quota}
+        /// </remarks>
         [JsiiProperty(name: "quota", typeJson: "{\"primitive\":\"number\"}")]
         public double Quota
         {
@@ -25,7 +31,10 @@ namespace azurerm.StorageShare
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#storage_account_id StorageShare#storage_account_id}.</summary>
+        /// <summary>The ID of the Storage Account in which to create the share.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#storage_account_id StorageShare#storage_account_id}
+        /// </remarks>
         [JsiiProperty(name: "storageAccountId", typeJson: "{\"primitive\":\"string\"}")]
         public string StorageAccountId
         {
@@ -33,7 +42,10 @@ namespace azurerm.StorageShare
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#access_tier StorageShare#access_tier}.</summary>
+        /// <summary>The access tier of the File Share.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#access_tier StorageShare#access_tier}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "accessTier", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? AccessTier
@@ -46,7 +58,7 @@ namespace azurerm.StorageShare
 
         /// <summary>acl block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#acl StorageShare#acl}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#acl StorageShare#acl}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.StorageShare.IStorageShareAcl" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -77,7 +89,12 @@ namespace azurerm.StorageShare
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#enabled_protocol StorageShare#enabled_protocol}.</summary>
+        /// <summary>The protocol used for the share.</summary>
+        /// <remarks>
+        /// The <c>SMB</c> indicates the share can be accessed by SMBv3.0, SMBv2.1 and REST. The <c>NFS</c> indicates the share can be accessed by NFSv4.1.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#enabled_protocol StorageShare#enabled_protocol}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "enabledProtocol", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? EnabledProtocol
@@ -86,7 +103,7 @@ namespace azurerm.StorageShare
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#id StorageShare#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#id StorageShare#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -99,7 +116,10 @@ namespace azurerm.StorageShare
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#metadata StorageShare#metadata}.</summary>
+        /// <summary>A mapping of metadata to assign to this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#metadata StorageShare#metadata}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "metadata", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Metadata
@@ -110,7 +130,7 @@ namespace azurerm.StorageShare
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_share#timeouts StorageShare#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_share#timeouts StorageShare#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.storageShare.StorageShareTimeouts\"}", isOptional: true)]

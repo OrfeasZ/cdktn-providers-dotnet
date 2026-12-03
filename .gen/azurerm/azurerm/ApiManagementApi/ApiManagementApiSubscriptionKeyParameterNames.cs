@@ -11,7 +11,7 @@ namespace azurerm.ApiManagementApi
     {
         /// <summary>The name of the HTTP Header which should be used for the Subscription Key.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_api#header ApiManagementApi#header}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_api#header ApiManagementApi#header}
         /// </remarks>
         [JsiiProperty(name: "header", typeJson: "{\"primitive\":\"string\"}")]
         public string Header
@@ -22,7 +22,7 @@ namespace azurerm.ApiManagementApi
 
         /// <summary>The name of the QueryString parameter which should be used for the Subscription Key.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_api#query ApiManagementApi#query}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_api#query ApiManagementApi#query}
         /// </remarks>
         [JsiiProperty(name: "query", typeJson: "{\"primitive\":\"string\"}")]
         public string Query

@@ -7,9 +7,9 @@ namespace azurerm.ApiManagement
     [JsiiInterface(nativeType: typeof(IApiManagementProtocols), fullyQualifiedName: "azurerm.apiManagement.ApiManagementProtocols")]
     public interface IApiManagementProtocols
     {
-        /// <summary>Should HTTP/2 be supported by the API Management Service?</summary>
+        /// <summary>Whether HTTP/2 should be supported by the API Management Service.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#http2_enabled ApiManagement#http2_enabled}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#http2_enabled ApiManagement#http2_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "http2Enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -29,9 +29,9 @@ namespace azurerm.ApiManagement
             {
             }
 
-            /// <summary>Should HTTP/2 be supported by the API Management Service?</summary>
+            /// <summary>Whether HTTP/2 should be supported by the API Management Service.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#http2_enabled ApiManagement#http2_enabled}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#http2_enabled ApiManagement#http2_enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]

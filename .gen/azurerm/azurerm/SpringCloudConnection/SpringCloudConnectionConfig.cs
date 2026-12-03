@@ -11,7 +11,7 @@ namespace azurerm.SpringCloudConnection
     {
         /// <summary>authentication block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#authentication SpringCloudConnection#authentication}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#authentication SpringCloudConnection#authentication}
         /// </remarks>
         [JsiiProperty(name: "authentication", typeJson: "{\"fqn\":\"azurerm.springCloudConnection.SpringCloudConnectionAuthentication\"}")]
         public azurerm.SpringCloudConnection.ISpringCloudConnectionAuthentication Authentication
@@ -20,7 +20,10 @@ namespace azurerm.SpringCloudConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#name SpringCloudConnection#name}.</summary>
+        /// <summary>The name of the service connection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#name SpringCloudConnection#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -28,7 +31,10 @@ namespace azurerm.SpringCloudConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#spring_cloud_id SpringCloudConnection#spring_cloud_id}.</summary>
+        /// <summary>The ID of the data source Spring Cloud.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#spring_cloud_id SpringCloudConnection#spring_cloud_id}
+        /// </remarks>
         [JsiiProperty(name: "springCloudId", typeJson: "{\"primitive\":\"string\"}")]
         public string SpringCloudId
         {
@@ -36,7 +42,12 @@ namespace azurerm.SpringCloudConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#target_resource_id SpringCloudConnection#target_resource_id}.</summary>
+        /// <summary>The ID of the target resource.</summary>
+        /// <remarks>
+        /// Possible target resources are <c>Postgres</c>, <c>PostgresFlexible</c>, <c>Mysql</c>, <c>Sql</c>, <c>Redis</c>, <c>RedisEnterprise</c>, <c>CosmosCassandra</c>, <c>CosmosGremlin</c>, <c>CosmosMongo</c>, <c>CosmosSql</c>, <c>CosmosTable</c>, <c>StorageBlob</c>, <c>StorageQueue</c>, <c>StorageFile</c>, <c>StorageTable</c>, <c>AppConfig</c>, <c>EventHub</c>, <c>ServiceBus</c>, <c>SignalR</c>, <c>WebPubSub</c>, <c>ConfluentKafka</c>. The integration guide can be found <a href="https://learn.microsoft.com/azure/service-connector/how-to-integrate-postgres">here</a>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#target_resource_id SpringCloudConnection#target_resource_id}
+        /// </remarks>
         [JsiiProperty(name: "targetResourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string TargetResourceId
         {
@@ -44,7 +55,7 @@ namespace azurerm.SpringCloudConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#client_type SpringCloudConnection#client_type}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#client_type SpringCloudConnection#client_type}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "clientType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ClientType
@@ -53,7 +64,7 @@ namespace azurerm.SpringCloudConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#id SpringCloudConnection#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#id SpringCloudConnection#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -68,7 +79,7 @@ namespace azurerm.SpringCloudConnection
 
         /// <summary>secret_store block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#secret_store SpringCloudConnection#secret_store}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#secret_store SpringCloudConnection#secret_store}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "secretStore", typeJson: "{\"fqn\":\"azurerm.springCloudConnection.SpringCloudConnectionSecretStore\"}", isOptional: true)]
@@ -80,7 +91,7 @@ namespace azurerm.SpringCloudConnection
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#timeouts SpringCloudConnection#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#timeouts SpringCloudConnection#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.springCloudConnection.SpringCloudConnectionTimeouts\"}", isOptional: true)]
@@ -90,7 +101,7 @@ namespace azurerm.SpringCloudConnection
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/spring_cloud_connection#vnet_solution SpringCloudConnection#vnet_solution}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/spring_cloud_connection#vnet_solution SpringCloudConnection#vnet_solution}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "vnetSolution", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? VnetSolution

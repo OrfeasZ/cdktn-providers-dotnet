@@ -7,21 +7,30 @@ namespace azurerm.HorizondbCluster
     [JsiiInterface(nativeType: typeof(IHorizondbClusterReadWritePoolCompute), fullyQualifiedName: "azurerm.horizondbCluster.HorizondbClusterReadWritePoolCompute")]
     public interface IHorizondbClusterReadWritePoolCompute
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster#generation HorizondbCluster#generation}.</summary>
+        /// <summary>The compute generation.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster#generation HorizondbCluster#generation}
+        /// </remarks>
         [JsiiProperty(name: "generation", typeJson: "{\"primitive\":\"number\"}")]
         double Generation
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster#processor HorizondbCluster#processor}.</summary>
+        /// <summary>The processor type.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster#processor HorizondbCluster#processor}
+        /// </remarks>
         [JsiiProperty(name: "processor", typeJson: "{\"primitive\":\"string\"}")]
         string Processor
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster#vcores HorizondbCluster#vcores}.</summary>
+        /// <summary>The provisioned compute capacity in vCores.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster#vcores HorizondbCluster#vcores}
+        /// </remarks>
         [JsiiProperty(name: "vcores", typeJson: "{\"primitive\":\"number\"}")]
         double Vcores
         {
@@ -35,21 +44,30 @@ namespace azurerm.HorizondbCluster
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster#generation HorizondbCluster#generation}.</summary>
+            /// <summary>The compute generation.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster#generation HorizondbCluster#generation}
+            /// </remarks>
             [JsiiProperty(name: "generation", typeJson: "{\"primitive\":\"number\"}")]
             public double Generation
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster#processor HorizondbCluster#processor}.</summary>
+            /// <summary>The processor type.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster#processor HorizondbCluster#processor}
+            /// </remarks>
             [JsiiProperty(name: "processor", typeJson: "{\"primitive\":\"string\"}")]
             public string Processor
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/horizondb_cluster#vcores HorizondbCluster#vcores}.</summary>
+            /// <summary>The provisioned compute capacity in vCores.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/horizondb_cluster#vcores HorizondbCluster#vcores}
+            /// </remarks>
             [JsiiProperty(name: "vcores", typeJson: "{\"primitive\":\"number\"}")]
             public double Vcores
             {

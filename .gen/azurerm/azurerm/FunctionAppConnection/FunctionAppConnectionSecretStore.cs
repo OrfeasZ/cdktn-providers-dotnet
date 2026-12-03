@@ -9,7 +9,10 @@ namespace azurerm.FunctionAppConnection
     [JsiiByValue(fqn: "azurerm.functionAppConnection.FunctionAppConnectionSecretStore")]
     public class FunctionAppConnectionSecretStore : azurerm.FunctionAppConnection.IFunctionAppConnectionSecretStore
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/function_app_connection#key_vault_id FunctionAppConnection#key_vault_id}.</summary>
+        /// <summary>The Key Vault ID to store secret.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/function_app_connection#key_vault_id FunctionAppConnection#key_vault_id}
+        /// </remarks>
         [JsiiProperty(name: "keyVaultId", typeJson: "{\"primitive\":\"string\"}")]
         public string KeyVaultId
         {

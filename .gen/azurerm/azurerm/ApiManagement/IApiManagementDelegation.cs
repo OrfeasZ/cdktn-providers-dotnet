@@ -7,9 +7,9 @@ namespace azurerm.ApiManagement
     [JsiiInterface(nativeType: typeof(IApiManagementDelegation), fullyQualifiedName: "azurerm.apiManagement.ApiManagementDelegation")]
     public interface IApiManagementDelegation
     {
-        /// <summary>Should subscription requests be delegated to an external URL?</summary>
+        /// <summary>Whether subscription requests should be delegated to an external URL.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#subscriptions_enabled ApiManagement#subscriptions_enabled}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#subscriptions_enabled ApiManagement#subscriptions_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "subscriptionsEnabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -24,7 +24,7 @@ namespace azurerm.ApiManagement
 
         /// <summary>The delegation URL.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#url ApiManagement#url}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#url ApiManagement#url}
         /// </remarks>
         [JsiiProperty(name: "url", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -36,9 +36,9 @@ namespace azurerm.ApiManagement
             }
         }
 
-        /// <summary>Should user registration requests be delegated to an external URL?</summary>
+        /// <summary>Whether user registration requests should be delegated to an external URL.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#user_registration_enabled ApiManagement#user_registration_enabled}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#user_registration_enabled ApiManagement#user_registration_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "userRegistrationEnabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -53,7 +53,7 @@ namespace azurerm.ApiManagement
 
         /// <summary>A base64-encoded validation key to validate, that a request is coming from Azure API Management.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#validation_key ApiManagement#validation_key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#validation_key ApiManagement#validation_key}
         /// </remarks>
         [JsiiProperty(name: "validationKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -72,9 +72,9 @@ namespace azurerm.ApiManagement
             {
             }
 
-            /// <summary>Should subscription requests be delegated to an external URL?</summary>
+            /// <summary>Whether subscription requests should be delegated to an external URL.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#subscriptions_enabled ApiManagement#subscriptions_enabled}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#subscriptions_enabled ApiManagement#subscriptions_enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]
@@ -86,7 +86,7 @@ namespace azurerm.ApiManagement
 
             /// <summary>The delegation URL.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#url ApiManagement#url}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#url ApiManagement#url}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "url", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -95,9 +95,9 @@ namespace azurerm.ApiManagement
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Should user registration requests be delegated to an external URL?</summary>
+            /// <summary>Whether user registration requests should be delegated to an external URL.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#user_registration_enabled ApiManagement#user_registration_enabled}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#user_registration_enabled ApiManagement#user_registration_enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]
@@ -109,7 +109,7 @@ namespace azurerm.ApiManagement
 
             /// <summary>A base64-encoded validation key to validate, that a request is coming from Azure API Management.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management#validation_key ApiManagement#validation_key}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management#validation_key ApiManagement#validation_key}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "validationKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

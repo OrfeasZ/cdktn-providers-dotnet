@@ -11,8 +11,9 @@ namespace azurerm.OracleAutonomousDatabase
     {
         private object _enabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/oracle_autonomous_database#enabled OracleAutonomousDatabase#enabled}.</summary>
+        /// <summary>A boolean value that indicates whether the long term backup schedule is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/oracle_autonomous_database#enabled OracleAutonomousDatabase#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -42,7 +43,12 @@ namespace azurerm.OracleAutonomousDatabase
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/oracle_autonomous_database#repeat_cadence OracleAutonomousDatabase#repeat_cadence}.</summary>
+        /// <summary>The schedule for automated long-term backups.</summary>
+        /// <remarks>
+        /// For example, if the Backup date and Time is <c>Jan 24, 2025 00:09:00 UTC</c> and this is a Tuesday, and Weekly is selected, the long-term backup will happen every Tuesday.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/oracle_autonomous_database#repeat_cadence OracleAutonomousDatabase#repeat_cadence}
+        /// </remarks>
         [JsiiProperty(name: "repeatCadence", typeJson: "{\"primitive\":\"string\"}")]
         public string RepeatCadence
         {
@@ -50,7 +56,10 @@ namespace azurerm.OracleAutonomousDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/oracle_autonomous_database#retention_period_in_days OracleAutonomousDatabase#retention_period_in_days}.</summary>
+        /// <summary>The retention period in days for the Autonomous Database Backup.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/oracle_autonomous_database#retention_period_in_days OracleAutonomousDatabase#retention_period_in_days}
+        /// </remarks>
         [JsiiProperty(name: "retentionPeriodInDays", typeJson: "{\"primitive\":\"number\"}")]
         public double RetentionPeriodInDays
         {
@@ -58,7 +67,10 @@ namespace azurerm.OracleAutonomousDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/oracle_autonomous_database#time_of_backup OracleAutonomousDatabase#time_of_backup}.</summary>
+        /// <summary>The date and time in which the backup should be taken in ISO8601 Date Time format.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/oracle_autonomous_database#time_of_backup OracleAutonomousDatabase#time_of_backup}
+        /// </remarks>
         [JsiiProperty(name: "timeOfBackup", typeJson: "{\"primitive\":\"string\"}")]
         public string TimeOfBackup
         {

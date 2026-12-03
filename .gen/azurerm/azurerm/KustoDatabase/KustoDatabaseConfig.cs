@@ -9,7 +9,10 @@ namespace azurerm.KustoDatabase
     [JsiiByValue(fqn: "azurerm.kustoDatabase.KustoDatabaseConfig")]
     public class KustoDatabaseConfig : azurerm.KustoDatabase.IKustoDatabaseConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_database#cluster_name KustoDatabase#cluster_name}.</summary>
+        /// <summary>The name of the Kusto Cluster this database will be added to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_database#cluster_name KustoDatabase#cluster_name}
+        /// </remarks>
         [JsiiProperty(name: "clusterName", typeJson: "{\"primitive\":\"string\"}")]
         public string ClusterName
         {
@@ -17,7 +20,10 @@ namespace azurerm.KustoDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_database#location KustoDatabase#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_database#location KustoDatabase#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -25,7 +31,10 @@ namespace azurerm.KustoDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_database#name KustoDatabase#name}.</summary>
+        /// <summary>The name of the Kusto Database to create.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_database#name KustoDatabase#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.KustoDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_database#resource_group_name KustoDatabase#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_database#resource_group_name KustoDatabase#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -41,7 +53,12 @@ namespace azurerm.KustoDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_database#hot_cache_period KustoDatabase#hot_cache_period}.</summary>
+        /// <summary>The time the data that should be kept in cache for fast queries as ISO 8601 timespan.</summary>
+        /// <remarks>
+        /// For more information see: <a href="https://en.wikipedia.org/wiki/ISO_8601#Durations">ISO 8601 Timespan</a>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_database#hot_cache_period KustoDatabase#hot_cache_period}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "hotCachePeriod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? HotCachePeriod
@@ -50,7 +67,7 @@ namespace azurerm.KustoDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_database#id KustoDatabase#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_database#id KustoDatabase#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -63,7 +80,12 @@ namespace azurerm.KustoDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_database#soft_delete_period KustoDatabase#soft_delete_period}.</summary>
+        /// <summary>The time the data should be kept before it stops being accessible to queries as ISO 8601 timespan.</summary>
+        /// <remarks>
+        /// For more information see: <a href="https://en.wikipedia.org/wiki/ISO_8601#Durations">ISO 8601 Timespan</a>.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_database#soft_delete_period KustoDatabase#soft_delete_period}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "softDeletePeriod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SoftDeletePeriod
@@ -74,7 +96,7 @@ namespace azurerm.KustoDatabase
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kusto_database#timeouts KustoDatabase#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kusto_database#timeouts KustoDatabase#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.kustoDatabase.KustoDatabaseTimeouts\"}", isOptional: true)]

@@ -9,7 +9,7 @@ namespace azurerm.LinuxWebApp
     {
         /// <summary>The name which should be used for this Backup.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_web_app#name LinuxWebApp#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_web_app#name LinuxWebApp#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
@@ -19,7 +19,7 @@ namespace azurerm.LinuxWebApp
 
         /// <summary>schedule block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_web_app#schedule LinuxWebApp#schedule}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_web_app#schedule LinuxWebApp#schedule}
         /// </remarks>
         [JsiiProperty(name: "schedule", typeJson: "{\"fqn\":\"azurerm.linuxWebApp.LinuxWebAppBackupSchedule\"}")]
         azurerm.LinuxWebApp.ILinuxWebAppBackupSchedule Schedule
@@ -29,7 +29,7 @@ namespace azurerm.LinuxWebApp
 
         /// <summary>The SAS URL to the container.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_web_app#storage_account_url LinuxWebApp#storage_account_url}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_web_app#storage_account_url LinuxWebApp#storage_account_url}
         /// </remarks>
         [JsiiProperty(name: "storageAccountUrl", typeJson: "{\"primitive\":\"string\"}")]
         string StorageAccountUrl
@@ -37,9 +37,9 @@ namespace azurerm.LinuxWebApp
             get;
         }
 
-        /// <summary>Should this backup job be enabled?</summary>
+        /// <summary>Whether this backup job should be enabled.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_web_app#enabled LinuxWebApp#enabled}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_web_app#enabled LinuxWebApp#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -61,7 +61,7 @@ namespace azurerm.LinuxWebApp
 
             /// <summary>The name which should be used for this Backup.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_web_app#name LinuxWebApp#name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_web_app#name LinuxWebApp#name}
             /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
@@ -71,7 +71,7 @@ namespace azurerm.LinuxWebApp
 
             /// <summary>schedule block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_web_app#schedule LinuxWebApp#schedule}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_web_app#schedule LinuxWebApp#schedule}
             /// </remarks>
             [JsiiProperty(name: "schedule", typeJson: "{\"fqn\":\"azurerm.linuxWebApp.LinuxWebAppBackupSchedule\"}")]
             public azurerm.LinuxWebApp.ILinuxWebAppBackupSchedule Schedule
@@ -81,7 +81,7 @@ namespace azurerm.LinuxWebApp
 
             /// <summary>The SAS URL to the container.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_web_app#storage_account_url LinuxWebApp#storage_account_url}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_web_app#storage_account_url LinuxWebApp#storage_account_url}
             /// </remarks>
             [JsiiProperty(name: "storageAccountUrl", typeJson: "{\"primitive\":\"string\"}")]
             public string StorageAccountUrl
@@ -89,9 +89,9 @@ namespace azurerm.LinuxWebApp
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Should this backup job be enabled?</summary>
+            /// <summary>Whether this backup job should be enabled.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/linux_web_app#enabled LinuxWebApp#enabled}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/linux_web_app#enabled LinuxWebApp#enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]

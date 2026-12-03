@@ -9,7 +9,10 @@ namespace azurerm.ArcResourceBridgeAppliance
     [JsiiByValue(fqn: "azurerm.arcResourceBridgeAppliance.ArcResourceBridgeApplianceIdentity")]
     public class ArcResourceBridgeApplianceIdentity : azurerm.ArcResourceBridgeAppliance.IArcResourceBridgeApplianceIdentity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/arc_resource_bridge_appliance#type ArcResourceBridgeAppliance#type}.</summary>
+        /// <summary>The type of Managed Service Identity to configure on this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/arc_resource_bridge_appliance#type ArcResourceBridgeAppliance#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {

@@ -9,7 +9,10 @@ namespace azurerm.DataAzurermOracleGiVersions
     [JsiiByValue(fqn: "azurerm.dataAzurermOracleGiVersions.DataAzurermOracleGiVersionsConfig")]
     public class DataAzurermOracleGiVersionsConfig : azurerm.DataAzurermOracleGiVersions.IDataAzurermOracleGiVersionsConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#location DataAzurermOracleGiVersions#location}.</summary>
+        /// <summary>The Azure Region in which to provision the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#location DataAzurermOracleGiVersions#location}
+        /// </remarks>
         [JsiiProperty(name: "location", typeJson: "{\"primitive\":\"string\"}")]
         public string Location
         {
@@ -17,7 +20,7 @@ namespace azurerm.DataAzurermOracleGiVersions
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#id DataAzurermOracleGiVersions#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#id DataAzurermOracleGiVersions#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -30,9 +33,11 @@ namespace azurerm.DataAzurermOracleGiVersions
             set;
         }
 
-        /// <summary>Filter the versions by system shape.</summary>
+        /// <summary>The model name of the Cloud Exadata Infrastructure resource.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#shape DataAzurermOracleGiVersions#shape}
+        /// This is used to filter out the available GI versions compatible with the given model.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#shape DataAzurermOracleGiVersions#shape}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "shape", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -44,7 +49,7 @@ namespace azurerm.DataAzurermOracleGiVersions
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#timeouts DataAzurermOracleGiVersions#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#timeouts DataAzurermOracleGiVersions#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.dataAzurermOracleGiVersions.DataAzurermOracleGiVersionsTimeouts\"}", isOptional: true)]
@@ -54,9 +59,9 @@ namespace azurerm.DataAzurermOracleGiVersions
             set;
         }
 
-        /// <summary>Filter the versions by zone.</summary>
+        /// <summary>The Azure zone for the Cloud Exadata Infrastructure, used to filter the available GI versions within a given zone.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/data-sources/oracle_gi_versions#zone DataAzurermOracleGiVersions#zone}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/data-sources/oracle_gi_versions#zone DataAzurermOracleGiVersions#zone}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "zone", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

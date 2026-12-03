@@ -9,7 +9,12 @@ namespace azurerm.KubernetesCluster
     [JsiiByValue(fqn: "azurerm.kubernetesCluster.KubernetesClusterWindowsProfileGmsa")]
     public class KubernetesClusterWindowsProfileGmsa : azurerm.KubernetesCluster.IKubernetesClusterWindowsProfileGmsa
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#dns_server KubernetesCluster#dns_server}.</summary>
+        /// <summary>The DNS server for Windows gMSA.</summary>
+        /// <remarks>
+        /// Set this to an empty string if you have configured the DNS server in the VNet which was used to create the managed cluster.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#dns_server KubernetesCluster#dns_server}
+        /// </remarks>
         [JsiiProperty(name: "dnsServer", typeJson: "{\"primitive\":\"string\"}")]
         public string DnsServer
         {
@@ -17,7 +22,12 @@ namespace azurerm.KubernetesCluster
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#root_domain KubernetesCluster#root_domain}.</summary>
+        /// <summary>The root domain name for Windows gMSA.</summary>
+        /// <remarks>
+        /// Set this to an empty string if you have configured the DNS server in the VNet which was used to create the managed cluster.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#root_domain KubernetesCluster#root_domain}
+        /// </remarks>
         [JsiiProperty(name: "rootDomain", typeJson: "{\"primitive\":\"string\"}")]
         public string RootDomain
         {

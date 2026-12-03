@@ -7,14 +7,20 @@ namespace azurerm.NetappVolumeBucket
     [JsiiInterface(nativeType: typeof(INetappVolumeBucketFileSystemNfsUser), fullyQualifiedName: "azurerm.netappVolumeBucket.NetappVolumeBucketFileSystemNfsUser")]
     public interface INetappVolumeBucketFileSystemNfsUser
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#group_id NetappVolumeBucket#group_id}.</summary>
+        /// <summary>The POSIX group ID used by the bucket when accessing volume data over NFS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#group_id NetappVolumeBucket#group_id}
+        /// </remarks>
         [JsiiProperty(name: "groupId", typeJson: "{\"primitive\":\"number\"}")]
         double GroupId
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#user_id NetappVolumeBucket#user_id}.</summary>
+        /// <summary>The POSIX user ID used by the bucket when accessing volume data over NFS.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#user_id NetappVolumeBucket#user_id}
+        /// </remarks>
         [JsiiProperty(name: "userId", typeJson: "{\"primitive\":\"number\"}")]
         double UserId
         {
@@ -28,14 +34,20 @@ namespace azurerm.NetappVolumeBucket
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#group_id NetappVolumeBucket#group_id}.</summary>
+            /// <summary>The POSIX group ID used by the bucket when accessing volume data over NFS.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#group_id NetappVolumeBucket#group_id}
+            /// </remarks>
             [JsiiProperty(name: "groupId", typeJson: "{\"primitive\":\"number\"}")]
             public double GroupId
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume_bucket#user_id NetappVolumeBucket#user_id}.</summary>
+            /// <summary>The POSIX user ID used by the bucket when accessing volume data over NFS.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume_bucket#user_id NetappVolumeBucket#user_id}
+            /// </remarks>
             [JsiiProperty(name: "userId", typeJson: "{\"primitive\":\"number\"}")]
             public double UserId
             {

@@ -9,7 +9,10 @@ namespace azurerm.StorageAccountNetworkRules
     [JsiiByValue(fqn: "azurerm.storageAccountNetworkRules.StorageAccountNetworkRulesPrivateLinkAccessA")]
     public class StorageAccountNetworkRulesPrivateLinkAccessA : azurerm.StorageAccountNetworkRules.IStorageAccountNetworkRulesPrivateLinkAccessA
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_network_rules#endpoint_resource_id StorageAccountNetworkRulesA#endpoint_resource_id}.</summary>
+        /// <summary>The resource ID of the resource access rule to be granted access.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_network_rules#endpoint_resource_id StorageAccountNetworkRulesA#endpoint_resource_id}
+        /// </remarks>
         [JsiiProperty(name: "endpointResourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string EndpointResourceId
         {
@@ -17,7 +20,10 @@ namespace azurerm.StorageAccountNetworkRules
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/storage_account_network_rules#endpoint_tenant_id StorageAccountNetworkRulesA#endpoint_tenant_id}.</summary>
+        /// <summary>The tenant ID of the resource of the resource access rule to be granted access.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/storage_account_network_rules#endpoint_tenant_id StorageAccountNetworkRulesA#endpoint_tenant_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "endpointTenantId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? EndpointTenantId

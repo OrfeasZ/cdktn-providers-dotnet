@@ -11,7 +11,7 @@ namespace azurerm.NetworkManagerRoutingRule
     {
         /// <summary>destination block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#destination NetworkManagerRoutingRule#destination}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#destination NetworkManagerRoutingRule#destination}
         /// </remarks>
         [JsiiProperty(name: "destination", typeJson: "{\"fqn\":\"azurerm.networkManagerRoutingRule.NetworkManagerRoutingRuleDestination\"}")]
         public azurerm.NetworkManagerRoutingRule.INetworkManagerRoutingRuleDestination Destination
@@ -20,7 +20,10 @@ namespace azurerm.NetworkManagerRoutingRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#name NetworkManagerRoutingRule#name}.</summary>
+        /// <summary>The name of the Network Manager Routing Rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#name NetworkManagerRoutingRule#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -30,7 +33,7 @@ namespace azurerm.NetworkManagerRoutingRule
 
         /// <summary>next_hop block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#next_hop NetworkManagerRoutingRule#next_hop}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#next_hop NetworkManagerRoutingRule#next_hop}
         /// </remarks>
         [JsiiProperty(name: "nextHop", typeJson: "{\"fqn\":\"azurerm.networkManagerRoutingRule.NetworkManagerRoutingRuleNextHop\"}")]
         public azurerm.NetworkManagerRoutingRule.INetworkManagerRoutingRuleNextHop NextHop
@@ -39,7 +42,10 @@ namespace azurerm.NetworkManagerRoutingRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#rule_collection_id NetworkManagerRoutingRule#rule_collection_id}.</summary>
+        /// <summary>The ID of the Network Manager Routing Rule Collection.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#rule_collection_id NetworkManagerRoutingRule#rule_collection_id}
+        /// </remarks>
         [JsiiProperty(name: "ruleCollectionId", typeJson: "{\"primitive\":\"string\"}")]
         public string RuleCollectionId
         {
@@ -47,7 +53,10 @@ namespace azurerm.NetworkManagerRoutingRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#description NetworkManagerRoutingRule#description}.</summary>
+        /// <summary>A description for the routing rule.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#description NetworkManagerRoutingRule#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -56,7 +65,7 @@ namespace azurerm.NetworkManagerRoutingRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#id NetworkManagerRoutingRule#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#id NetworkManagerRoutingRule#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -71,7 +80,7 @@ namespace azurerm.NetworkManagerRoutingRule
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/network_manager_routing_rule#timeouts NetworkManagerRoutingRule#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/network_manager_routing_rule#timeouts NetworkManagerRoutingRule#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.networkManagerRoutingRule.NetworkManagerRoutingRuleTimeouts\"}", isOptional: true)]

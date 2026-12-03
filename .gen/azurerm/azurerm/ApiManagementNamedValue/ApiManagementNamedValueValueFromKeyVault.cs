@@ -11,7 +11,7 @@ namespace azurerm.ApiManagementNamedValue
     {
         /// <summary>The resource ID of the Key Vault Secret.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_named_value#secret_id ApiManagementNamedValue#secret_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_named_value#secret_id ApiManagementNamedValue#secret_id}
         /// </remarks>
         [JsiiProperty(name: "secretId", typeJson: "{\"primitive\":\"string\"}")]
         public string SecretId
@@ -24,7 +24,7 @@ namespace azurerm.ApiManagementNamedValue
         /// <remarks>
         /// The System Assigned Identity will be used in absence.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_named_value#identity_client_id ApiManagementNamedValue#identity_client_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_named_value#identity_client_id ApiManagementNamedValue#identity_client_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "identityClientId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

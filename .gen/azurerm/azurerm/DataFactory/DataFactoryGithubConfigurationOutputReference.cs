@@ -39,6 +39,12 @@ namespace azurerm.DataFactory
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetLastCommitId")]
+        public virtual void ResetLastCommitId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetPublishingEnabled")]
         public virtual void ResetPublishingEnabled()
         {
@@ -62,6 +68,13 @@ namespace azurerm.DataFactory
         [JsiiOptional]
         [JsiiProperty(name: "gitUrlInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? GitUrlInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "lastCommitIdInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? LastCommitIdInput
         {
             get => GetInstanceProperty<string?>();
         }
@@ -106,6 +119,13 @@ namespace azurerm.DataFactory
 
         [JsiiProperty(name: "gitUrl", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string GitUrl
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "lastCommitId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string LastCommitId
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);

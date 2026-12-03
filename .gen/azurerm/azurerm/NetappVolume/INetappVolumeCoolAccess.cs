@@ -7,21 +7,30 @@ namespace azurerm.NetappVolume
     [JsiiInterface(nativeType: typeof(INetappVolumeCoolAccess), fullyQualifiedName: "azurerm.netappVolume.NetappVolumeCoolAccess")]
     public interface INetappVolumeCoolAccess
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume#coolness_period_in_days NetappVolume#coolness_period_in_days}.</summary>
+        /// <summary>The coolness period in days for the volume. Possible vales are between `2` and `183`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume#coolness_period_in_days NetappVolume#coolness_period_in_days}
+        /// </remarks>
         [JsiiProperty(name: "coolnessPeriodInDays", typeJson: "{\"primitive\":\"number\"}")]
         double CoolnessPeriodInDays
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume#retrieval_policy NetappVolume#retrieval_policy}.</summary>
+        /// <summary>The cool access retrieval policy for the volume.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume#retrieval_policy NetappVolume#retrieval_policy}
+        /// </remarks>
         [JsiiProperty(name: "retrievalPolicy", typeJson: "{\"primitive\":\"string\"}")]
         string RetrievalPolicy
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume#tiering_policy NetappVolume#tiering_policy}.</summary>
+        /// <summary>The cool access tiering policy for the volume.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume#tiering_policy NetappVolume#tiering_policy}
+        /// </remarks>
         [JsiiProperty(name: "tieringPolicy", typeJson: "{\"primitive\":\"string\"}")]
         string TieringPolicy
         {
@@ -35,21 +44,30 @@ namespace azurerm.NetappVolume
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume#coolness_period_in_days NetappVolume#coolness_period_in_days}.</summary>
+            /// <summary>The coolness period in days for the volume. Possible vales are between `2` and `183`.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume#coolness_period_in_days NetappVolume#coolness_period_in_days}
+            /// </remarks>
             [JsiiProperty(name: "coolnessPeriodInDays", typeJson: "{\"primitive\":\"number\"}")]
             public double CoolnessPeriodInDays
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume#retrieval_policy NetappVolume#retrieval_policy}.</summary>
+            /// <summary>The cool access retrieval policy for the volume.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume#retrieval_policy NetappVolume#retrieval_policy}
+            /// </remarks>
             [JsiiProperty(name: "retrievalPolicy", typeJson: "{\"primitive\":\"string\"}")]
             public string RetrievalPolicy
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/netapp_volume#tiering_policy NetappVolume#tiering_policy}.</summary>
+            /// <summary>The cool access tiering policy for the volume.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/netapp_volume#tiering_policy NetappVolume#tiering_policy}
+            /// </remarks>
             [JsiiProperty(name: "tieringPolicy", typeJson: "{\"primitive\":\"string\"}")]
             public string TieringPolicy
             {

@@ -7,7 +7,10 @@ namespace azurerm.HdinsightHbaseCluster
     [JsiiInterface(nativeType: typeof(IHdinsightHbaseClusterComponentVersion), fullyQualifiedName: "azurerm.hdinsightHbaseCluster.HdinsightHbaseClusterComponentVersion")]
     public interface IHdinsightHbaseClusterComponentVersion
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_hbase_cluster#hbase HdinsightHbaseCluster#hbase}.</summary>
+        /// <summary>The version of HBase which should be used for this HDInsight HBase Cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_hbase_cluster#hbase HdinsightHbaseCluster#hbase}
+        /// </remarks>
         [JsiiProperty(name: "hbase", typeJson: "{\"primitive\":\"string\"}")]
         string Hbase
         {
@@ -21,7 +24,10 @@ namespace azurerm.HdinsightHbaseCluster
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/hdinsight_hbase_cluster#hbase HdinsightHbaseCluster#hbase}.</summary>
+            /// <summary>The version of HBase which should be used for this HDInsight HBase Cluster.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/hdinsight_hbase_cluster#hbase HdinsightHbaseCluster#hbase}
+            /// </remarks>
             [JsiiProperty(name: "hbase", typeJson: "{\"primitive\":\"string\"}")]
             public string Hbase
             {

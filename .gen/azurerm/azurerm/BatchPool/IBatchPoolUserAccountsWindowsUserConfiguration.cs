@@ -7,7 +7,10 @@ namespace azurerm.BatchPool
     [JsiiInterface(nativeType: typeof(IBatchPoolUserAccountsWindowsUserConfiguration), fullyQualifiedName: "azurerm.batchPool.BatchPoolUserAccountsWindowsUserConfiguration")]
     public interface IBatchPoolUserAccountsWindowsUserConfiguration
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#login_mode BatchPool#login_mode}.</summary>
+        /// <summary>The login mode for the user.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#login_mode BatchPool#login_mode}
+        /// </remarks>
         [JsiiProperty(name: "loginMode", typeJson: "{\"primitive\":\"string\"}")]
         string LoginMode
         {
@@ -21,7 +24,10 @@ namespace azurerm.BatchPool
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_pool#login_mode BatchPool#login_mode}.</summary>
+            /// <summary>The login mode for the user.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_pool#login_mode BatchPool#login_mode}
+            /// </remarks>
             [JsiiProperty(name: "loginMode", typeJson: "{\"primitive\":\"string\"}")]
             public string LoginMode
             {

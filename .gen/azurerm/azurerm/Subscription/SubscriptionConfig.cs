@@ -9,9 +9,9 @@ namespace azurerm.Subscription
     [JsiiByValue(fqn: "azurerm.subscription.SubscriptionConfig")]
     public class SubscriptionConfig : azurerm.Subscription.ISubscriptionConfig
     {
-        /// <summary>The Display Name for the Subscription.</summary>
+        /// <summary>The name of the Subscription. This is the Display Name in the portal.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subscription#subscription_name Subscription#subscription_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription#subscription_name Subscription#subscription_name}
         /// </remarks>
         [JsiiProperty(name: "subscriptionName", typeJson: "{\"primitive\":\"string\"}")]
         public string SubscriptionName
@@ -20,9 +20,9 @@ namespace azurerm.Subscription
             set;
         }
 
-        /// <summary>The Alias Name of the subscription. If omitted a new UUID will be generated for this property.</summary>
+        /// <summary>The Alias name for the subscription. Terraform will generate a new GUID if this is not supplied.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subscription#alias Subscription#alias}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription#alias Subscription#alias}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "alias", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -32,7 +32,12 @@ namespace azurerm.Subscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subscription#billing_scope_id Subscription#billing_scope_id}.</summary>
+        /// <summary>The Azure Billing Scope ID.</summary>
+        /// <remarks>
+        /// Can be a Microsoft Customer Account Billing Scope ID, a Microsoft Partner Account Billing Scope ID or an Enrollment Billing Scope ID.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription#billing_scope_id Subscription#billing_scope_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "billingScopeId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? BillingScopeId
@@ -41,7 +46,7 @@ namespace azurerm.Subscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subscription#id Subscription#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription#id Subscription#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -54,9 +59,9 @@ namespace azurerm.Subscription
             set;
         }
 
-        /// <summary>The GUID of the Subscription.</summary>
+        /// <summary>The ID of the Subscription.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subscription#subscription_id Subscription#subscription_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription#subscription_id Subscription#subscription_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "subscriptionId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -66,7 +71,10 @@ namespace azurerm.Subscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subscription#tags Subscription#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription#tags Subscription#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -77,7 +85,7 @@ namespace azurerm.Subscription
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subscription#timeouts Subscription#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription#timeouts Subscription#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.subscription.SubscriptionTimeouts\"}", isOptional: true)]
@@ -87,9 +95,9 @@ namespace azurerm.Subscription
             set;
         }
 
-        /// <summary>The workload type for the Subscription.</summary>
+        /// <summary>The workload type of the Subscription.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/subscription#workload Subscription#workload}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/subscription#workload Subscription#workload}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "workload", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

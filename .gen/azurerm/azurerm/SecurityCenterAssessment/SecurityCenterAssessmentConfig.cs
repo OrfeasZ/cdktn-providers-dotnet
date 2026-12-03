@@ -9,7 +9,10 @@ namespace azurerm.SecurityCenterAssessment
     [JsiiByValue(fqn: "azurerm.securityCenterAssessment.SecurityCenterAssessmentConfig")]
     public class SecurityCenterAssessmentConfig : azurerm.SecurityCenterAssessment.ISecurityCenterAssessmentConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#assessment_policy_id SecurityCenterAssessment#assessment_policy_id}.</summary>
+        /// <summary>The ID of the security Assessment policy to apply to this resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#assessment_policy_id SecurityCenterAssessment#assessment_policy_id}
+        /// </remarks>
         [JsiiProperty(name: "assessmentPolicyId", typeJson: "{\"primitive\":\"string\"}")]
         public string AssessmentPolicyId
         {
@@ -19,7 +22,7 @@ namespace azurerm.SecurityCenterAssessment
 
         /// <summary>status block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#status SecurityCenterAssessment#status}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#status SecurityCenterAssessment#status}
         /// </remarks>
         [JsiiProperty(name: "status", typeJson: "{\"fqn\":\"azurerm.securityCenterAssessment.SecurityCenterAssessmentStatus\"}")]
         public azurerm.SecurityCenterAssessment.ISecurityCenterAssessmentStatus Status
@@ -28,7 +31,10 @@ namespace azurerm.SecurityCenterAssessment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#target_resource_id SecurityCenterAssessment#target_resource_id}.</summary>
+        /// <summary>The ID of the target resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#target_resource_id SecurityCenterAssessment#target_resource_id}
+        /// </remarks>
         [JsiiProperty(name: "targetResourceId", typeJson: "{\"primitive\":\"string\"}")]
         public string TargetResourceId
         {
@@ -36,7 +42,10 @@ namespace azurerm.SecurityCenterAssessment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#additional_data SecurityCenterAssessment#additional_data}.</summary>
+        /// <summary>A map of additional data to associate with the assessment.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#additional_data SecurityCenterAssessment#additional_data}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "additionalData", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? AdditionalData
@@ -45,7 +54,7 @@ namespace azurerm.SecurityCenterAssessment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#id SecurityCenterAssessment#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#id SecurityCenterAssessment#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -60,7 +69,7 @@ namespace azurerm.SecurityCenterAssessment
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/security_center_assessment#timeouts SecurityCenterAssessment#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/security_center_assessment#timeouts SecurityCenterAssessment#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.securityCenterAssessment.SecurityCenterAssessmentTimeouts\"}", isOptional: true)]

@@ -9,7 +9,10 @@ namespace azurerm.KeyVaultSecret
     [JsiiByValue(fqn: "azurerm.keyVaultSecret.KeyVaultSecretConfig")]
     public class KeyVaultSecretConfig : azurerm.KeyVaultSecret.IKeyVaultSecretConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#key_vault_id KeyVaultSecret#key_vault_id}.</summary>
+        /// <summary>The ID of the Key Vault.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#key_vault_id KeyVaultSecret#key_vault_id}
+        /// </remarks>
         [JsiiProperty(name: "keyVaultId", typeJson: "{\"primitive\":\"string\"}")]
         public string KeyVaultId
         {
@@ -17,7 +20,10 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#name KeyVaultSecret#name}.</summary>
+        /// <summary>The name of the Key Vault Secret.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#name KeyVaultSecret#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#content_type KeyVaultSecret#content_type}.</summary>
+        /// <summary>The content type for the Key Vault Secret.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#content_type KeyVaultSecret#content_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "contentType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ContentType
@@ -34,7 +43,10 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#expiration_date KeyVaultSecret#expiration_date}.</summary>
+        /// <summary>Expiration UTC datetime (Y-m-d'T'H:M:S'Z').</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#expiration_date KeyVaultSecret#expiration_date}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "expirationDate", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ExpirationDate
@@ -43,7 +55,7 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#id KeyVaultSecret#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#id KeyVaultSecret#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -56,7 +68,10 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#not_before_date KeyVaultSecret#not_before_date}.</summary>
+        /// <summary>Key not usable before the provided UTC datetime (Y-m-d'T'H:M:S'Z').</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#not_before_date KeyVaultSecret#not_before_date}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "notBeforeDate", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? NotBeforeDate
@@ -65,7 +80,10 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#tags KeyVaultSecret#tags}.</summary>
+        /// <summary>A mapping of tags which should be assigned to the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#tags KeyVaultSecret#tags}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         public System.Collections.Generic.IDictionary<string, string>? Tags
@@ -76,7 +94,7 @@ namespace azurerm.KeyVaultSecret
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#timeouts KeyVaultSecret#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#timeouts KeyVaultSecret#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.keyVaultSecret.KeyVaultSecretTimeouts\"}", isOptional: true)]
@@ -86,7 +104,10 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#value KeyVaultSecret#value}.</summary>
+        /// <summary>The value of the Key Vault Secret.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#value KeyVaultSecret#value}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Value
@@ -95,7 +116,10 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#value_wo KeyVaultSecret#value_wo}.</summary>
+        /// <summary>The value of the Key Vault Secret.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#value_wo KeyVaultSecret#value_wo}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "valueWo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ValueWo
@@ -104,7 +128,10 @@ namespace azurerm.KeyVaultSecret
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/key_vault_secret#value_wo_version KeyVaultSecret#value_wo_version}.</summary>
+        /// <summary>An integer value used to trigger an update for `value_wo`. This property should be incremented when updating `value_wo`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/key_vault_secret#value_wo_version KeyVaultSecret#value_wo_version}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "valueWoVersion", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? ValueWoVersion

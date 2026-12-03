@@ -9,7 +9,10 @@ namespace azurerm.ResourceProviderRegistration
     [JsiiByValue(fqn: "azurerm.resourceProviderRegistration.ResourceProviderRegistrationFeature")]
     public class ResourceProviderRegistrationFeature : azurerm.ResourceProviderRegistration.IResourceProviderRegistrationFeature
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/resource_provider_registration#name ResourceProviderRegistration#name}.</summary>
+        /// <summary>The name of the feature to register.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_provider_registration#name ResourceProviderRegistration#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -19,8 +22,9 @@ namespace azurerm.ResourceProviderRegistration
 
         private object _registered;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/resource_provider_registration#registered ResourceProviderRegistration#registered}.</summary>
+        /// <summary>Whether this feature should be Registered or Unregistered.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/resource_provider_registration#registered ResourceProviderRegistration#registered}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "registered", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]

@@ -9,7 +9,10 @@ namespace azurerm.SynapseSparkPool
     [JsiiByValue(fqn: "azurerm.synapseSparkPool.SynapseSparkPoolAutoScale")]
     public class SynapseSparkPoolAutoScale : azurerm.SynapseSparkPool.ISynapseSparkPoolAutoScale
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_spark_pool#max_node_count SynapseSparkPool#max_node_count}.</summary>
+        /// <summary>The maximum number of nodes the Spark Pool can support.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_spark_pool#max_node_count SynapseSparkPool#max_node_count}
+        /// </remarks>
         [JsiiProperty(name: "maxNodeCount", typeJson: "{\"primitive\":\"number\"}")]
         public double MaxNodeCount
         {
@@ -17,7 +20,10 @@ namespace azurerm.SynapseSparkPool
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/synapse_spark_pool#min_node_count SynapseSparkPool#min_node_count}.</summary>
+        /// <summary>The minimum number of nodes the Spark Pool can support.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/synapse_spark_pool#min_node_count SynapseSparkPool#min_node_count}
+        /// </remarks>
         [JsiiProperty(name: "minNodeCount", typeJson: "{\"primitive\":\"number\"}")]
         public double MinNodeCount
         {

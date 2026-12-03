@@ -9,7 +9,7 @@ namespace azurerm.ApiManagementUser
     [JsiiByValue(fqn: "azurerm.apiManagementUser.ApiManagementUserConfig")]
     public class ApiManagementUserConfig : azurerm.ApiManagementUser.IApiManagementUserConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#api_management_name ApiManagementUser#api_management_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#api_management_name ApiManagementUser#api_management_name}.</summary>
         [JsiiProperty(name: "apiManagementName", typeJson: "{\"primitive\":\"string\"}")]
         public string ApiManagementName
         {
@@ -19,7 +19,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>The email address associated with this user.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#email ApiManagementUser#email}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#email ApiManagementUser#email}
         /// </remarks>
         [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}")]
         public string Email
@@ -30,7 +30,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>The first name for this user.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#first_name ApiManagementUser#first_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#first_name ApiManagementUser#first_name}
         /// </remarks>
         [JsiiProperty(name: "firstName", typeJson: "{\"primitive\":\"string\"}")]
         public string FirstName
@@ -41,7 +41,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>The last name for this user.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#last_name ApiManagementUser#last_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#last_name ApiManagementUser#last_name}
         /// </remarks>
         [JsiiProperty(name: "lastName", typeJson: "{\"primitive\":\"string\"}")]
         public string LastName
@@ -50,7 +50,10 @@ namespace azurerm.ApiManagementUser
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#resource_group_name ApiManagementUser#resource_group_name}.</summary>
+        /// <summary>The name of the resource group in which to create the resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#resource_group_name ApiManagementUser#resource_group_name}
+        /// </remarks>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -60,7 +63,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>The Identifier for this User, which must be unique within the API Management Service.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#user_id ApiManagementUser#user_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#user_id ApiManagementUser#user_id}
         /// </remarks>
         [JsiiProperty(name: "userId", typeJson: "{\"primitive\":\"string\"}")]
         public string UserId
@@ -71,7 +74,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>The kind of confirmation email which will be sent to this user.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#confirmation ApiManagementUser#confirmation}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#confirmation ApiManagementUser#confirmation}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "confirmation", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -81,7 +84,7 @@ namespace azurerm.ApiManagementUser
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#id ApiManagementUser#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#id ApiManagementUser#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -96,7 +99,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>A note about this user.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#note ApiManagementUser#note}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#note ApiManagementUser#note}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "note", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -108,7 +111,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>The password associated with this user.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#password ApiManagementUser#password}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#password ApiManagementUser#password}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -120,7 +123,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>The state of this user.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#state ApiManagementUser#state}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#state ApiManagementUser#state}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "state", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -132,7 +135,7 @@ namespace azurerm.ApiManagementUser
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/api_management_user#timeouts ApiManagementUser#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/api_management_user#timeouts ApiManagementUser#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.apiManagementUser.ApiManagementUserTimeouts\"}", isOptional: true)]

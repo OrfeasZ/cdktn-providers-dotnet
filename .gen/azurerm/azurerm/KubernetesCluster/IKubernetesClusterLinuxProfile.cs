@@ -7,7 +7,10 @@ namespace azurerm.KubernetesCluster
     [JsiiInterface(nativeType: typeof(IKubernetesClusterLinuxProfile), fullyQualifiedName: "azurerm.kubernetesCluster.KubernetesClusterLinuxProfile")]
     public interface IKubernetesClusterLinuxProfile
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#admin_username KubernetesCluster#admin_username}.</summary>
+        /// <summary>The Admin Username for the Cluster.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_username KubernetesCluster#admin_username}
+        /// </remarks>
         [JsiiProperty(name: "adminUsername", typeJson: "{\"primitive\":\"string\"}")]
         string AdminUsername
         {
@@ -16,7 +19,7 @@ namespace azurerm.KubernetesCluster
 
         /// <summary>ssh_key block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#ssh_key KubernetesCluster#ssh_key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ssh_key KubernetesCluster#ssh_key}
         /// </remarks>
         [JsiiProperty(name: "sshKey", typeJson: "{\"fqn\":\"azurerm.kubernetesCluster.KubernetesClusterLinuxProfileSshKey\"}")]
         azurerm.KubernetesCluster.IKubernetesClusterLinuxProfileSshKey SshKey
@@ -31,7 +34,10 @@ namespace azurerm.KubernetesCluster
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#admin_username KubernetesCluster#admin_username}.</summary>
+            /// <summary>The Admin Username for the Cluster.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#admin_username KubernetesCluster#admin_username}
+            /// </remarks>
             [JsiiProperty(name: "adminUsername", typeJson: "{\"primitive\":\"string\"}")]
             public string AdminUsername
             {
@@ -40,7 +46,7 @@ namespace azurerm.KubernetesCluster
 
             /// <summary>ssh_key block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/kubernetes_cluster#ssh_key KubernetesCluster#ssh_key}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/kubernetes_cluster#ssh_key KubernetesCluster#ssh_key}
             /// </remarks>
             [JsiiProperty(name: "sshKey", typeJson: "{\"fqn\":\"azurerm.kubernetesCluster.KubernetesClusterLinuxProfileSshKey\"}")]
             public azurerm.KubernetesCluster.IKubernetesClusterLinuxProfileSshKey SshKey

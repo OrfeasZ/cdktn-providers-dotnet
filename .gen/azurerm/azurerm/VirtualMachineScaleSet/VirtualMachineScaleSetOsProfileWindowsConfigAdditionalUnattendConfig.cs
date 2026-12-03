@@ -9,7 +9,10 @@ namespace azurerm.VirtualMachineScaleSet
     [JsiiByValue(fqn: "azurerm.virtualMachineScaleSet.VirtualMachineScaleSetOsProfileWindowsConfigAdditionalUnattendConfig")]
     public class VirtualMachineScaleSetOsProfileWindowsConfigAdditionalUnattendConfig : azurerm.VirtualMachineScaleSet.IVirtualMachineScaleSetOsProfileWindowsConfigAdditionalUnattendConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#component VirtualMachineScaleSet#component}.</summary>
+        /// <summary>The name of the component to configure with the added content. The only allowable value is `Microsoft-Windows-Shell-Setup`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#component VirtualMachineScaleSet#component}
+        /// </remarks>
         [JsiiProperty(name: "component", typeJson: "{\"primitive\":\"string\"}")]
         public string Component
         {
@@ -17,7 +20,10 @@ namespace azurerm.VirtualMachineScaleSet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#content VirtualMachineScaleSet#content}.</summary>
+        /// <summary>The base-64 encoded XML formatted content that is added to the unattend.xml file for the specified path and component.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#content VirtualMachineScaleSet#content}
+        /// </remarks>
         [JsiiProperty(name: "content", typeJson: "{\"primitive\":\"string\"}")]
         public string Content
         {
@@ -25,7 +31,10 @@ namespace azurerm.VirtualMachineScaleSet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#pass VirtualMachineScaleSet#pass}.</summary>
+        /// <summary>The name of the pass that the content applies to. The only allowable value is `oobeSystem`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#pass VirtualMachineScaleSet#pass}
+        /// </remarks>
         [JsiiProperty(name: "pass", typeJson: "{\"primitive\":\"string\"}")]
         public string Pass
         {
@@ -33,7 +42,10 @@ namespace azurerm.VirtualMachineScaleSet
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_machine_scale_set#setting_name VirtualMachineScaleSet#setting_name}.</summary>
+        /// <summary>The name of the setting to which the content applies.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_machine_scale_set#setting_name VirtualMachineScaleSet#setting_name}
+        /// </remarks>
         [JsiiProperty(name: "settingName", typeJson: "{\"primitive\":\"string\"}")]
         public string SettingName
         {

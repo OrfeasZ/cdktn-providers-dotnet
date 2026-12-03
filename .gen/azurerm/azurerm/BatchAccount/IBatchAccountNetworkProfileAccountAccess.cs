@@ -7,7 +7,10 @@ namespace azurerm.BatchAccount
     [JsiiInterface(nativeType: typeof(IBatchAccountNetworkProfileAccountAccess), fullyQualifiedName: "azurerm.batchAccount.BatchAccountNetworkProfileAccountAccess")]
     public interface IBatchAccountNetworkProfileAccountAccess
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_account#default_action BatchAccount#default_action}.</summary>
+        /// <summary>The default action.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_account#default_action BatchAccount#default_action}
+        /// </remarks>
         [JsiiProperty(name: "defaultAction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? DefaultAction
@@ -20,7 +23,7 @@ namespace azurerm.BatchAccount
 
         /// <summary>ip_rule block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_account#ip_rule BatchAccount#ip_rule}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_account#ip_rule BatchAccount#ip_rule}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.BatchAccount.IBatchAccountNetworkProfileAccountAccessIpRule" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "ipRule", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"azurerm.batchAccount.BatchAccountNetworkProfileAccountAccessIpRule\"},\"kind\":\"array\"}}]}}", isOptional: true)]
@@ -40,7 +43,10 @@ namespace azurerm.BatchAccount
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_account#default_action BatchAccount#default_action}.</summary>
+            /// <summary>The default action.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_account#default_action BatchAccount#default_action}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "defaultAction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? DefaultAction
@@ -50,7 +56,7 @@ namespace azurerm.BatchAccount
 
             /// <summary>ip_rule block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/batch_account#ip_rule BatchAccount#ip_rule}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/batch_account#ip_rule BatchAccount#ip_rule}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.BatchAccount.IBatchAccountNetworkProfileAccountAccessIpRule" />)[]</para>
             /// </remarks>
             [JsiiOptional]

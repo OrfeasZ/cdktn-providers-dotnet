@@ -9,7 +9,10 @@ namespace azurerm.VpnGatewayNatRule
     [JsiiByValue(fqn: "azurerm.vpnGatewayNatRule.VpnGatewayNatRuleInternalMapping")]
     public class VpnGatewayNatRuleInternalMapping : azurerm.VpnGatewayNatRule.IVpnGatewayNatRuleInternalMapping
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway_nat_rule#address_space VpnGatewayNatRule#address_space}.</summary>
+        /// <summary>The string CIDR representing the address space for the VPN Gateway NAT Rule internal mapping.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway_nat_rule#address_space VpnGatewayNatRule#address_space}
+        /// </remarks>
         [JsiiProperty(name: "addressSpace", typeJson: "{\"primitive\":\"string\"}")]
         public string AddressSpace
         {
@@ -17,7 +20,10 @@ namespace azurerm.VpnGatewayNatRule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/vpn_gateway_nat_rule#port_range VpnGatewayNatRule#port_range}.</summary>
+        /// <summary>The single port range for the VPN Gateway NAT Rule internal mapping.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/vpn_gateway_nat_rule#port_range VpnGatewayNatRule#port_range}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "portRange", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PortRange

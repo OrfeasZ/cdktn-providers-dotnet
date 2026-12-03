@@ -9,7 +9,10 @@ namespace azurerm.LbProbe
     [JsiiByValue(fqn: "azurerm.lbProbe.LbProbeConfig")]
     public class LbProbeConfig : azurerm.LbProbe.ILbProbeConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#loadbalancer_id LbProbe#loadbalancer_id}.</summary>
+        /// <summary>The ID of the LoadBalancer in which to create the Probe.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#loadbalancer_id LbProbe#loadbalancer_id}
+        /// </remarks>
         [JsiiProperty(name: "loadbalancerId", typeJson: "{\"primitive\":\"string\"}")]
         public string LoadbalancerId
         {
@@ -17,7 +20,10 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#name LbProbe#name}.</summary>
+        /// <summary>The name of the Probe.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#name LbProbe#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -25,7 +31,10 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#port LbProbe#port}.</summary>
+        /// <summary>Port on which the Probe queries the backend endpoint.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#port LbProbe#port}
+        /// </remarks>
         [JsiiProperty(name: "port", typeJson: "{\"primitive\":\"number\"}")]
         public double Port
         {
@@ -33,7 +42,7 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#id LbProbe#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#id LbProbe#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -46,7 +55,10 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#interval_in_seconds LbProbe#interval_in_seconds}.</summary>
+        /// <summary>The interval, in seconds between probes to the backend endpoint for health status.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#interval_in_seconds LbProbe#interval_in_seconds}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "intervalInSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? IntervalInSeconds
@@ -55,7 +67,10 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#no_healthy_backends_behavior LbProbe#no_healthy_backends_behavior}.</summary>
+        /// <summary>How new connections are handled by the load balancer when all backend instances are probed down.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#no_healthy_backends_behavior LbProbe#no_healthy_backends_behavior}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "noHealthyBackendsBehavior", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? NoHealthyBackendsBehavior
@@ -64,7 +79,12 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#number_of_probes LbProbe#number_of_probes}.</summary>
+        /// <summary>The number of failed probe attempts after which the backend endpoint is removed from rotation.</summary>
+        /// <remarks>
+        /// NumberOfProbes multiplied by intervalInSeconds value must be greater or equal to 10. Endpoints are returned to rotation when at least one probe is successful.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#number_of_probes LbProbe#number_of_probes}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "numberOfProbes", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? NumberOfProbes
@@ -73,7 +93,10 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#probe_threshold LbProbe#probe_threshold}.</summary>
+        /// <summary>The number of consecutive successful or failed probes that allow or deny traffic to this endpoint.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#probe_threshold LbProbe#probe_threshold}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "probeThreshold", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? ProbeThreshold
@@ -82,7 +105,12 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#protocol LbProbe#protocol}.</summary>
+        /// <summary>The protocol of the end point.</summary>
+        /// <remarks>
+        /// If TCP is specified, a received ACK is required for the probe to be successful. If HTTP is specified, a 200 OK response from the specified URI is required for the probe to be successful.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#protocol LbProbe#protocol}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "protocol", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Protocol
@@ -91,7 +119,10 @@ namespace azurerm.LbProbe
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#request_path LbProbe#request_path}.</summary>
+        /// <summary>The URI used for requesting health status from the backend endpoint. Otherwise, it is not allowed.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#request_path LbProbe#request_path}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "requestPath", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? RequestPath
@@ -102,7 +133,7 @@ namespace azurerm.LbProbe
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/lb_probe#timeouts LbProbe#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/lb_probe#timeouts LbProbe#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.lbProbe.LbProbeTimeouts\"}", isOptional: true)]

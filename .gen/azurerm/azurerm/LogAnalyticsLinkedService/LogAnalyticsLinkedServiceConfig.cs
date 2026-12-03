@@ -9,7 +9,7 @@ namespace azurerm.LogAnalyticsLinkedService
     [JsiiByValue(fqn: "azurerm.logAnalyticsLinkedService.LogAnalyticsLinkedServiceConfig")]
     public class LogAnalyticsLinkedServiceConfig : azurerm.LogAnalyticsLinkedService.ILogAnalyticsLinkedServiceConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/log_analytics_linked_service#resource_group_name LogAnalyticsLinkedService#resource_group_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/log_analytics_linked_service#resource_group_name LogAnalyticsLinkedService#resource_group_name}.</summary>
         [JsiiProperty(name: "resourceGroupName", typeJson: "{\"primitive\":\"string\"}")]
         public string ResourceGroupName
         {
@@ -17,7 +17,10 @@ namespace azurerm.LogAnalyticsLinkedService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/log_analytics_linked_service#workspace_id LogAnalyticsLinkedService#workspace_id}.</summary>
+        /// <summary>The ID of the Log Analytics Workspace that will contain the Log Analytics Linked Service resource.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/log_analytics_linked_service#workspace_id LogAnalyticsLinkedService#workspace_id}
+        /// </remarks>
         [JsiiProperty(name: "workspaceId", typeJson: "{\"primitive\":\"string\"}")]
         public string WorkspaceId
         {
@@ -25,7 +28,7 @@ namespace azurerm.LogAnalyticsLinkedService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/log_analytics_linked_service#id LogAnalyticsLinkedService#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/log_analytics_linked_service#id LogAnalyticsLinkedService#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -38,7 +41,12 @@ namespace azurerm.LogAnalyticsLinkedService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/log_analytics_linked_service#read_access_id LogAnalyticsLinkedService#read_access_id}.</summary>
+        /// <summary>The ID of the readable Resource that will be linked to the workspace.</summary>
+        /// <remarks>
+        /// This should be used for linking to an Automation Account resource.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/log_analytics_linked_service#read_access_id LogAnalyticsLinkedService#read_access_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "readAccessId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? ReadAccessId
@@ -49,7 +57,7 @@ namespace azurerm.LogAnalyticsLinkedService
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/log_analytics_linked_service#timeouts LogAnalyticsLinkedService#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/log_analytics_linked_service#timeouts LogAnalyticsLinkedService#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.logAnalyticsLinkedService.LogAnalyticsLinkedServiceTimeouts\"}", isOptional: true)]
@@ -59,7 +67,12 @@ namespace azurerm.LogAnalyticsLinkedService
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/log_analytics_linked_service#write_access_id LogAnalyticsLinkedService#write_access_id}.</summary>
+        /// <summary>The ID of the writable Resource that will be linked to the workspace.</summary>
+        /// <remarks>
+        /// This should be used for linking to a Log Analytics Cluster resource.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/log_analytics_linked_service#write_access_id LogAnalyticsLinkedService#write_access_id}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "writeAccessId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? WriteAccessId

@@ -11,7 +11,7 @@ namespace azurerm.ContainerAppEnvironmentStorage
     {
         /// <summary>The access mode to connect this storage to the Container App.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#access_mode ContainerAppEnvironmentStorage#access_mode}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#access_mode ContainerAppEnvironmentStorage#access_mode}
         /// </remarks>
         [JsiiProperty(name: "accessMode", typeJson: "{\"primitive\":\"string\"}")]
         public string AccessMode
@@ -22,7 +22,7 @@ namespace azurerm.ContainerAppEnvironmentStorage
 
         /// <summary>The ID of the Container App Environment to which this storage belongs.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#container_app_environment_id ContainerAppEnvironmentStorage#container_app_environment_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#container_app_environment_id ContainerAppEnvironmentStorage#container_app_environment_id}
         /// </remarks>
         [JsiiProperty(name: "containerAppEnvironmentId", typeJson: "{\"primitive\":\"string\"}")]
         public string ContainerAppEnvironmentId
@@ -31,9 +31,9 @@ namespace azurerm.ContainerAppEnvironmentStorage
             set;
         }
 
-        /// <summary>The name for this Storage.</summary>
+        /// <summary>The name for this Container App Environment Storage.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#name ContainerAppEnvironmentStorage#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#name ContainerAppEnvironmentStorage#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
@@ -44,7 +44,7 @@ namespace azurerm.ContainerAppEnvironmentStorage
 
         /// <summary>The name of the Azure Storage Share to use.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#share_name ContainerAppEnvironmentStorage#share_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#share_name ContainerAppEnvironmentStorage#share_name}
         /// </remarks>
         [JsiiProperty(name: "shareName", typeJson: "{\"primitive\":\"string\"}")]
         public string ShareName
@@ -55,7 +55,7 @@ namespace azurerm.ContainerAppEnvironmentStorage
 
         /// <summary>The Storage Account Access Key.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#access_key ContainerAppEnvironmentStorage#access_key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#access_key ContainerAppEnvironmentStorage#access_key}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "accessKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -67,7 +67,7 @@ namespace azurerm.ContainerAppEnvironmentStorage
 
         /// <summary>The Azure Storage Account in which the Share to be used is located.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#account_name ContainerAppEnvironmentStorage#account_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#account_name ContainerAppEnvironmentStorage#account_name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "accountName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -77,7 +77,7 @@ namespace azurerm.ContainerAppEnvironmentStorage
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#id ContainerAppEnvironmentStorage#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#id ContainerAppEnvironmentStorage#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -90,7 +90,10 @@ namespace azurerm.ContainerAppEnvironmentStorage
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#nfs_server_url ContainerAppEnvironmentStorage#nfs_server_url}.</summary>
+        /// <summary>The NFS server to use for the Azure File Share, the format will be `yourstorageaccountname.file.core.windows.net`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#nfs_server_url ContainerAppEnvironmentStorage#nfs_server_url}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "nfsServerUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? NfsServerUrl
@@ -101,7 +104,7 @@ namespace azurerm.ContainerAppEnvironmentStorage
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/container_app_environment_storage#timeouts ContainerAppEnvironmentStorage#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/container_app_environment_storage#timeouts ContainerAppEnvironmentStorage#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.containerAppEnvironmentStorage.ContainerAppEnvironmentStorageTimeouts\"}", isOptional: true)]

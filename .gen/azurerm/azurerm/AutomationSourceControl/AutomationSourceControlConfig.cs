@@ -9,7 +9,10 @@ namespace azurerm.AutomationSourceControl
     [JsiiByValue(fqn: "azurerm.automationSourceControl.AutomationSourceControlConfig")]
     public class AutomationSourceControlConfig : azurerm.AutomationSourceControl.IAutomationSourceControlConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#automation_account_id AutomationSourceControl#automation_account_id}.</summary>
+        /// <summary>The ID of Automation Account to manage this Source Control.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#automation_account_id AutomationSourceControl#automation_account_id}
+        /// </remarks>
         [JsiiProperty(name: "automationAccountId", typeJson: "{\"primitive\":\"string\"}")]
         public string AutomationAccountId
         {
@@ -17,7 +20,10 @@ namespace azurerm.AutomationSourceControl
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#folder_path AutomationSourceControl#folder_path}.</summary>
+        /// <summary>The folder path of the source control. This Path must be relative.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#folder_path AutomationSourceControl#folder_path}
+        /// </remarks>
         [JsiiProperty(name: "folderPath", typeJson: "{\"primitive\":\"string\"}")]
         public string FolderPath
         {
@@ -25,7 +31,10 @@ namespace azurerm.AutomationSourceControl
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#name AutomationSourceControl#name}.</summary>
+        /// <summary>The name which should be used for this Automation Source Control.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#name AutomationSourceControl#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -33,7 +42,10 @@ namespace azurerm.AutomationSourceControl
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#repository_url AutomationSourceControl#repository_url}.</summary>
+        /// <summary>The Repository URL of the source control.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#repository_url AutomationSourceControl#repository_url}
+        /// </remarks>
         [JsiiProperty(name: "repositoryUrl", typeJson: "{\"primitive\":\"string\"}")]
         public string RepositoryUrl
         {
@@ -43,7 +55,7 @@ namespace azurerm.AutomationSourceControl
 
         /// <summary>security block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#security AutomationSourceControl#security}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#security AutomationSourceControl#security}
         /// </remarks>
         [JsiiProperty(name: "security", typeJson: "{\"fqn\":\"azurerm.automationSourceControl.AutomationSourceControlSecurity\"}")]
         public azurerm.AutomationSourceControl.IAutomationSourceControlSecurity Security
@@ -52,7 +64,10 @@ namespace azurerm.AutomationSourceControl
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#source_control_type AutomationSourceControl#source_control_type}.</summary>
+        /// <summary>The source type of Source Control.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#source_control_type AutomationSourceControl#source_control_type}
+        /// </remarks>
         [JsiiProperty(name: "sourceControlType", typeJson: "{\"primitive\":\"string\"}")]
         public string SourceControlType
         {
@@ -62,8 +77,9 @@ namespace azurerm.AutomationSourceControl
 
         private object? _automaticSync;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#automatic_sync AutomationSourceControl#automatic_sync}.</summary>
+        /// <summary>Whether to automatically sync the Source Control.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#automatic_sync AutomationSourceControl#automatic_sync}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -94,7 +110,10 @@ namespace azurerm.AutomationSourceControl
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#branch AutomationSourceControl#branch}.</summary>
+        /// <summary>The repo branch of the Source Control. Empty value is valid only for `VsoTfvc`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#branch AutomationSourceControl#branch}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "branch", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Branch
@@ -103,7 +122,10 @@ namespace azurerm.AutomationSourceControl
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#description AutomationSourceControl#description}.</summary>
+        /// <summary>A short description of the Source Control.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#description AutomationSourceControl#description}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Description
@@ -112,7 +134,7 @@ namespace azurerm.AutomationSourceControl
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#id AutomationSourceControl#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#id AutomationSourceControl#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -127,8 +149,9 @@ namespace azurerm.AutomationSourceControl
 
         private object? _publishRunbookEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#publish_runbook_enabled AutomationSourceControl#publish_runbook_enabled}.</summary>
+        /// <summary>Whether auto publish the Source Control.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#publish_runbook_enabled AutomationSourceControl#publish_runbook_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -161,7 +184,7 @@ namespace azurerm.AutomationSourceControl
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/automation_source_control#timeouts AutomationSourceControl#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/automation_source_control#timeouts AutomationSourceControl#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"azurerm.automationSourceControl.AutomationSourceControlTimeouts\"}", isOptional: true)]

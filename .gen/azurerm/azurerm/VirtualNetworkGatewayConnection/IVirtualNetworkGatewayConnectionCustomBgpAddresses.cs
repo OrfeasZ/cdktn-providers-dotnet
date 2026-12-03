@@ -7,14 +7,20 @@ namespace azurerm.VirtualNetworkGatewayConnection
     [JsiiInterface(nativeType: typeof(IVirtualNetworkGatewayConnectionCustomBgpAddresses), fullyQualifiedName: "azurerm.virtualNetworkGatewayConnection.VirtualNetworkGatewayConnectionCustomBgpAddresses")]
     public interface IVirtualNetworkGatewayConnectionCustomBgpAddresses
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_connection#primary VirtualNetworkGatewayConnection#primary}.</summary>
+        /// <summary>Single IP address that is part of the `azurerm_virtual_network_gateway` ip_configuration (first one).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_connection#primary VirtualNetworkGatewayConnection#primary}
+        /// </remarks>
         [JsiiProperty(name: "primary", typeJson: "{\"primitive\":\"string\"}")]
         string Primary
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_connection#secondary VirtualNetworkGatewayConnection#secondary}.</summary>
+        /// <summary>Single IP address that is part of the `azurerm_virtual_network_gateway` ip_configuration (second one).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_connection#secondary VirtualNetworkGatewayConnection#secondary}
+        /// </remarks>
         [JsiiProperty(name: "secondary", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Secondary
@@ -32,14 +38,20 @@ namespace azurerm.VirtualNetworkGatewayConnection
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_connection#primary VirtualNetworkGatewayConnection#primary}.</summary>
+            /// <summary>Single IP address that is part of the `azurerm_virtual_network_gateway` ip_configuration (first one).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_connection#primary VirtualNetworkGatewayConnection#primary}
+            /// </remarks>
             [JsiiProperty(name: "primary", typeJson: "{\"primitive\":\"string\"}")]
             public string Primary
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_network_gateway_connection#secondary VirtualNetworkGatewayConnection#secondary}.</summary>
+            /// <summary>Single IP address that is part of the `azurerm_virtual_network_gateway` ip_configuration (second one).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_network_gateway_connection#secondary VirtualNetworkGatewayConnection#secondary}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "secondary", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Secondary

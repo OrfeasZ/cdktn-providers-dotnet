@@ -9,7 +9,7 @@ namespace azurerm.ServiceFabricCluster
     {
         /// <summary>common_names block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/service_fabric_cluster#common_names ServiceFabricCluster#common_names}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/service_fabric_cluster#common_names ServiceFabricCluster#common_names}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ServiceFabricCluster.IServiceFabricClusterCertificateCommonNamesCommonNames" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "commonNames", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"azurerm.serviceFabricCluster.ServiceFabricClusterCertificateCommonNamesCommonNames\"},\"kind\":\"array\"}}]}}")]
@@ -18,7 +18,10 @@ namespace azurerm.ServiceFabricCluster
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/service_fabric_cluster#x509_store_name ServiceFabricCluster#x509_store_name}.</summary>
+        /// <summary>The X509 Store where the Certificate Exists, such as `My`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/service_fabric_cluster#x509_store_name ServiceFabricCluster#x509_store_name}
+        /// </remarks>
         [JsiiProperty(name: "x509StoreName", typeJson: "{\"primitive\":\"string\"}")]
         string X509StoreName
         {
@@ -34,7 +37,7 @@ namespace azurerm.ServiceFabricCluster
 
             /// <summary>common_names block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/service_fabric_cluster#common_names ServiceFabricCluster#common_names}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/service_fabric_cluster#common_names ServiceFabricCluster#common_names}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="azurerm.ServiceFabricCluster.IServiceFabricClusterCertificateCommonNamesCommonNames" />)[]</para>
             /// </remarks>
             [JsiiProperty(name: "commonNames", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"azurerm.serviceFabricCluster.ServiceFabricClusterCertificateCommonNamesCommonNames\"},\"kind\":\"array\"}}]}}")]
@@ -43,7 +46,10 @@ namespace azurerm.ServiceFabricCluster
                 get => GetInstanceProperty<object>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/service_fabric_cluster#x509_store_name ServiceFabricCluster#x509_store_name}.</summary>
+            /// <summary>The X509 Store where the Certificate Exists, such as `My`.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/service_fabric_cluster#x509_store_name ServiceFabricCluster#x509_store_name}
+            /// </remarks>
             [JsiiProperty(name: "x509StoreName", typeJson: "{\"primitive\":\"string\"}")]
             public string X509StoreName
             {

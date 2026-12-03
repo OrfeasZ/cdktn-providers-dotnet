@@ -9,7 +9,10 @@ namespace azurerm.CosmosdbAccount
     [JsiiByValue(fqn: "azurerm.cosmosdbAccount.CosmosdbAccountAnalyticalStorage")]
     public class CosmosdbAccountAnalyticalStorage : azurerm.CosmosdbAccount.ICosmosdbAccountAnalyticalStorage
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/cosmosdb_account#schema_type CosmosdbAccount#schema_type}.</summary>
+        /// <summary>The schema type of the Analytical Storage for this Cosmos DB account.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/cosmosdb_account#schema_type CosmosdbAccount#schema_type}
+        /// </remarks>
         [JsiiProperty(name: "schemaType", typeJson: "{\"primitive\":\"string\"}")]
         public string SchemaType
         {

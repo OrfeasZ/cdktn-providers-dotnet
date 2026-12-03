@@ -9,7 +9,10 @@ namespace azurerm.VirtualDesktopScalingPlan
     [JsiiByValue(fqn: "azurerm.virtualDesktopScalingPlan.VirtualDesktopScalingPlanHostPool")]
     public class VirtualDesktopScalingPlanHostPool : azurerm.VirtualDesktopScalingPlan.IVirtualDesktopScalingPlanHostPool
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_desktop_scaling_plan#hostpool_id VirtualDesktopScalingPlan#hostpool_id}.</summary>
+        /// <summary>The ID of the HostPool to assign the Scaling Plan to.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_desktop_scaling_plan#hostpool_id VirtualDesktopScalingPlan#hostpool_id}
+        /// </remarks>
         [JsiiProperty(name: "hostpoolId", typeJson: "{\"primitive\":\"string\"}")]
         public string HostpoolId
         {
@@ -19,8 +22,9 @@ namespace azurerm.VirtualDesktopScalingPlan
 
         private object _scalingPlanEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/virtual_desktop_scaling_plan#scaling_plan_enabled VirtualDesktopScalingPlan#scaling_plan_enabled}.</summary>
+        /// <summary>Whether the scaling plan is enabled or disabled for the HostPool.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/virtual_desktop_scaling_plan#scaling_plan_enabled VirtualDesktopScalingPlan#scaling_plan_enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "scalingPlanEnabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]

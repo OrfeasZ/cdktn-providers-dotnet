@@ -7,14 +7,20 @@ namespace azurerm.BotChannelLine
     [JsiiInterface(nativeType: typeof(IBotChannelLineLineChannel), fullyQualifiedName: "azurerm.botChannelLine.BotChannelLineLineChannel")]
     public interface IBotChannelLineLineChannel
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_line#access_token BotChannelLine#access_token}.</summary>
+        /// <summary>The access token which is used to call the Line Channel API.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_line#access_token BotChannelLine#access_token}
+        /// </remarks>
         [JsiiProperty(name: "accessToken", typeJson: "{\"primitive\":\"string\"}")]
         string AccessToken
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_line#secret BotChannelLine#secret}.</summary>
+        /// <summary>The secret which is used to access the Line Channel.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_line#secret BotChannelLine#secret}
+        /// </remarks>
         [JsiiProperty(name: "secret", typeJson: "{\"primitive\":\"string\"}")]
         string Secret
         {
@@ -28,14 +34,20 @@ namespace azurerm.BotChannelLine
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_line#access_token BotChannelLine#access_token}.</summary>
+            /// <summary>The access token which is used to call the Line Channel API.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_line#access_token BotChannelLine#access_token}
+            /// </remarks>
             [JsiiProperty(name: "accessToken", typeJson: "{\"primitive\":\"string\"}")]
             public string AccessToken
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/bot_channel_line#secret BotChannelLine#secret}.</summary>
+            /// <summary>The secret which is used to access the Line Channel.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/bot_channel_line#secret BotChannelLine#secret}
+            /// </remarks>
             [JsiiProperty(name: "secret", typeJson: "{\"primitive\":\"string\"}")]
             public string Secret
             {

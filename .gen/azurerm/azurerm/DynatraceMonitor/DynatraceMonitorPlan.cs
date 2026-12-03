@@ -9,7 +9,10 @@ namespace azurerm.DynatraceMonitor
     [JsiiByValue(fqn: "azurerm.dynatraceMonitor.DynatraceMonitorPlan")]
     public class DynatraceMonitorPlan : azurerm.DynatraceMonitor.IDynatraceMonitorPlan
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#plan DynatraceMonitor#plan}.</summary>
+        /// <summary>Plan ID as published by Dynatrace.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#plan DynatraceMonitor#plan}
+        /// </remarks>
         [JsiiProperty(name: "plan", typeJson: "{\"primitive\":\"string\"}")]
         public string Plan
         {
@@ -17,7 +20,10 @@ namespace azurerm.DynatraceMonitor
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#billing_cycle DynatraceMonitor#billing_cycle}.</summary>
+        /// <summary>Different billing cycles.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#billing_cycle DynatraceMonitor#billing_cycle}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "billingCycle", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? BillingCycle
@@ -26,7 +32,10 @@ namespace azurerm.DynatraceMonitor
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/dynatrace_monitor#usage_type DynatraceMonitor#usage_type}.</summary>
+        /// <summary>Different usage type.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/dynatrace_monitor#usage_type DynatraceMonitor#usage_type}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "usageType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? UsageType

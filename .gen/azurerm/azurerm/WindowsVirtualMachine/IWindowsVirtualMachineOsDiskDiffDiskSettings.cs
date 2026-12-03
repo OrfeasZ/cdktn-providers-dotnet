@@ -7,14 +7,20 @@ namespace azurerm.WindowsVirtualMachine
     [JsiiInterface(nativeType: typeof(IWindowsVirtualMachineOsDiskDiffDiskSettings), fullyQualifiedName: "azurerm.windowsVirtualMachine.WindowsVirtualMachineOsDiskDiffDiskSettings")]
     public interface IWindowsVirtualMachineOsDiskDiffDiskSettings
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/windows_virtual_machine#option WindowsVirtualMachine#option}.</summary>
+        /// <summary>The Ephemeral Disk Settings for the OS Disk.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/windows_virtual_machine#option WindowsVirtualMachine#option}
+        /// </remarks>
         [JsiiProperty(name: "option", typeJson: "{\"primitive\":\"string\"}")]
         string Option
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/windows_virtual_machine#placement WindowsVirtualMachine#placement}.</summary>
+        /// <summary>Where to store the Ephemeral Disk.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/windows_virtual_machine#placement WindowsVirtualMachine#placement}
+        /// </remarks>
         [JsiiProperty(name: "placement", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Placement
@@ -32,14 +38,20 @@ namespace azurerm.WindowsVirtualMachine
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/windows_virtual_machine#option WindowsVirtualMachine#option}.</summary>
+            /// <summary>The Ephemeral Disk Settings for the OS Disk.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/windows_virtual_machine#option WindowsVirtualMachine#option}
+            /// </remarks>
             [JsiiProperty(name: "option", typeJson: "{\"primitive\":\"string\"}")]
             public string Option
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.15.0/docs/resources/windows_virtual_machine#placement WindowsVirtualMachine#placement}.</summary>
+            /// <summary>Where to store the Ephemeral Disk.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/azurerm/5.16.0/docs/resources/windows_virtual_machine#placement WindowsVirtualMachine#placement}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "placement", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Placement
