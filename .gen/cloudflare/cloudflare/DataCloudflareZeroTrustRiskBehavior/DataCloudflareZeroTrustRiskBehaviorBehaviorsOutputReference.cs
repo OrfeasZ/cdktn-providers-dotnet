@@ -52,6 +52,12 @@ namespace cloudflare.DataCloudflareZeroTrustRiskBehavior
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "points", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double Points
+        {
+            get => GetInstanceProperty<double>()!;
+        }
+
         [JsiiProperty(name: "riskLevel", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string RiskLevel
         {

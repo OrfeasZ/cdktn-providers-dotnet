@@ -33,6 +33,12 @@ namespace cloudflare.Worker
         {
         }
 
+        [JsiiMethod(name: "putAgents", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"cloudflare.worker.WorkerPreviewsBaseConfigObservabilityAgents\"}}]")]
+        public virtual void PutAgents(cloudflare.Worker.IWorkerPreviewsBaseConfigObservabilityAgents @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(cloudflare.Worker.IWorkerPreviewsBaseConfigObservabilityAgents)}, new object[]{@value});
+        }
+
         [JsiiMethod(name: "putIssues", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"cloudflare.worker.WorkerPreviewsBaseConfigObservabilityIssues\"}}]")]
         public virtual void PutIssues(cloudflare.Worker.IWorkerPreviewsBaseConfigObservabilityIssues @value)
         {
@@ -49,6 +55,12 @@ namespace cloudflare.Worker
         public virtual void PutTraces(cloudflare.Worker.IWorkerPreviewsBaseConfigObservabilityTraces @value)
         {
             InvokeInstanceVoidMethod(new System.Type[]{typeof(cloudflare.Worker.IWorkerPreviewsBaseConfigObservabilityTraces)}, new object[]{@value});
+        }
+
+        [JsiiMethod(name: "resetAgents")]
+        public virtual void ResetAgents()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
         [JsiiMethod(name: "resetEnabled")]
@@ -87,6 +99,12 @@ namespace cloudflare.Worker
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiProperty(name: "agents", typeJson: "{\"fqn\":\"cloudflare.worker.WorkerPreviewsBaseConfigObservabilityAgentsOutputReference\"}")]
+        public virtual cloudflare.Worker.WorkerPreviewsBaseConfigObservabilityAgentsOutputReference Agents
+        {
+            get => GetInstanceProperty<cloudflare.Worker.WorkerPreviewsBaseConfigObservabilityAgentsOutputReference>()!;
+        }
+
         [JsiiProperty(name: "issues", typeJson: "{\"fqn\":\"cloudflare.worker.WorkerPreviewsBaseConfigObservabilityIssuesOutputReference\"}")]
         public virtual cloudflare.Worker.WorkerPreviewsBaseConfigObservabilityIssuesOutputReference Issues
         {
@@ -103,6 +121,16 @@ namespace cloudflare.Worker
         public virtual cloudflare.Worker.WorkerPreviewsBaseConfigObservabilityTracesOutputReference Traces
         {
             get => GetInstanceProperty<cloudflare.Worker.WorkerPreviewsBaseConfigObservabilityTracesOutputReference>()!;
+        }
+
+        /// <remarks>
+        /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or <see cref="cloudflare.Worker.IWorkerPreviewsBaseConfigObservabilityAgents" /></para>
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "agentsInput", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"fqn\":\"cloudflare.worker.WorkerPreviewsBaseConfigObservabilityAgents\"}]}}", isOptional: true)]
+        public virtual object? AgentsInput
+        {
+            get => GetInstanceProperty<object?>();
         }
 
         /// <remarks>

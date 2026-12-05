@@ -15,7 +15,7 @@ namespace cloudflare.ZeroTrustDlpProximityValidator
         /// word is, not how confident the resulting match is.
         /// Available values: "strong", "moderate", "weak".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_dlp_proximity_validator#weight ZeroTrustDlpProximityValidator#weight}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#weight ZeroTrustDlpProximityValidator#weight}
         /// </remarks>
         [JsiiProperty(name: "weight", typeJson: "{\"primitive\":\"string\"}")]
         public string Weight
@@ -26,7 +26,7 @@ namespace cloudflare.ZeroTrustDlpProximityValidator
 
         /// <summary>The word or phrase to look for. Must contain 1–128 characters and is matched case-insensitively.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_dlp_proximity_validator#word ZeroTrustDlpProximityValidator#word}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#word ZeroTrustDlpProximityValidator#word}
         /// </remarks>
         [JsiiProperty(name: "word", typeJson: "{\"primitive\":\"string\"}")]
         public string Word

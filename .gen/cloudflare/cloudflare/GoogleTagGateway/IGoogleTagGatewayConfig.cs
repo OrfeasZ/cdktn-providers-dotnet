@@ -9,7 +9,7 @@ namespace cloudflare.GoogleTagGateway
     {
         /// <summary>Enables or disables Google Tag Gateway for this zone.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#enabled GoogleTagGateway#enabled}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#enabled GoogleTagGateway#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -22,7 +22,7 @@ namespace cloudflare.GoogleTagGateway
         /// <remarks>
         /// Use an absolute path starting with '/', with no nested paths and alphanumeric characters only (e.g. /metrics).
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#endpoint GoogleTagGateway#endpoint}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#endpoint GoogleTagGateway#endpoint}
         /// </remarks>
         [JsiiProperty(name: "endpoint", typeJson: "{\"primitive\":\"string\"}")]
         string Endpoint
@@ -30,20 +30,9 @@ namespace cloudflare.GoogleTagGateway
             get;
         }
 
-        /// <summary>Hides the original client IP address from Google when enabled.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#hide_original_ip GoogleTagGateway#hide_original_ip}
-        /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
-        /// </remarks>
-        [JsiiProperty(name: "hideOriginalIp", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
-        object HideOriginalIp
-        {
-            get;
-        }
-
         /// <summary>Specify the Google Tag Manager container or measurement ID (e.g. GTM-XXXXXXX or G-XXXXXXXXXX).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#measurement_id GoogleTagGateway#measurement_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#measurement_id GoogleTagGateway#measurement_id}
         /// </remarks>
         [JsiiProperty(name: "measurementId", typeJson: "{\"primitive\":\"string\"}")]
         string MeasurementId
@@ -53,7 +42,7 @@ namespace cloudflare.GoogleTagGateway
 
         /// <summary>Identifier.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#zone_id GoogleTagGateway#zone_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#zone_id GoogleTagGateway#zone_id}
         /// </remarks>
         [JsiiProperty(name: "zoneId", typeJson: "{\"primitive\":\"string\"}")]
         string ZoneId
@@ -61,9 +50,26 @@ namespace cloudflare.GoogleTagGateway
             get;
         }
 
+        /// <summary>Deprecated.</summary>
+        /// <remarks>
+        /// This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#hide_original_ip GoogleTagGateway#hide_original_ip}
+        /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
+        /// </remarks>
+        [JsiiProperty(name: "hideOriginalIp", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        object? HideOriginalIp
+        {
+            get
+            {
+                return null;
+            }
+        }
+
         /// <summary>Set up the associated Google Tag on the zone automatically when enabled.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#set_up_tag GoogleTagGateway#set_up_tag}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#set_up_tag GoogleTagGateway#set_up_tag}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "setUpTag", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -85,7 +91,7 @@ namespace cloudflare.GoogleTagGateway
 
             /// <summary>Enables or disables Google Tag Gateway for this zone.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#enabled GoogleTagGateway#enabled}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#enabled GoogleTagGateway#enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -98,7 +104,7 @@ namespace cloudflare.GoogleTagGateway
             /// <remarks>
             /// Use an absolute path starting with '/', with no nested paths and alphanumeric characters only (e.g. /metrics).
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#endpoint GoogleTagGateway#endpoint}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#endpoint GoogleTagGateway#endpoint}
             /// </remarks>
             [JsiiProperty(name: "endpoint", typeJson: "{\"primitive\":\"string\"}")]
             public string Endpoint
@@ -106,20 +112,9 @@ namespace cloudflare.GoogleTagGateway
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Hides the original client IP address from Google when enabled.</summary>
-            /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#hide_original_ip GoogleTagGateway#hide_original_ip}
-            /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
-            /// </remarks>
-            [JsiiProperty(name: "hideOriginalIp", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
-            public object HideOriginalIp
-            {
-                get => GetInstanceProperty<object>()!;
-            }
-
             /// <summary>Specify the Google Tag Manager container or measurement ID (e.g. GTM-XXXXXXX or G-XXXXXXXXXX).</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#measurement_id GoogleTagGateway#measurement_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#measurement_id GoogleTagGateway#measurement_id}
             /// </remarks>
             [JsiiProperty(name: "measurementId", typeJson: "{\"primitive\":\"string\"}")]
             public string MeasurementId
@@ -129,7 +124,7 @@ namespace cloudflare.GoogleTagGateway
 
             /// <summary>Identifier.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#zone_id GoogleTagGateway#zone_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#zone_id GoogleTagGateway#zone_id}
             /// </remarks>
             [JsiiProperty(name: "zoneId", typeJson: "{\"primitive\":\"string\"}")]
             public string ZoneId
@@ -137,9 +132,23 @@ namespace cloudflare.GoogleTagGateway
                 get => GetInstanceProperty<string>()!;
             }
 
+            /// <summary>Deprecated.</summary>
+            /// <remarks>
+            /// This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#hide_original_ip GoogleTagGateway#hide_original_ip}
+            /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "hideOriginalIp", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
+            public object? HideOriginalIp
+            {
+                get => GetInstanceProperty<object?>();
+            }
+
             /// <summary>Set up the associated Google Tag on the zone automatically when enabled.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#set_up_tag GoogleTagGateway#set_up_tag}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#set_up_tag GoogleTagGateway#set_up_tag}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]

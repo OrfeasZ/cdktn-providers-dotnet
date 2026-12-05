@@ -11,7 +11,7 @@ namespace cloudflare.LoadBalancer
 
         /// <summary>Disable this specific pool set. It will no longer be evaluated.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/load_balancer#disabled LoadBalancer#disabled}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/load_balancer#disabled LoadBalancer#disabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -46,7 +46,7 @@ namespace cloudflare.LoadBalancer
         /// <remarks>
         /// When supplied on a rule, that rule stops further rule evaluation.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/load_balancer#fixed_response LoadBalancer#fixed_response}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/load_balancer#fixed_response LoadBalancer#fixed_response}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "fixedResponse", typeJson: "{\"fqn\":\"cloudflare.loadBalancer.LoadBalancerPoolSetsFixedResponse\"}", isOptional: true)]
@@ -60,7 +60,7 @@ namespace cloudflare.LoadBalancer
         /// <remarks>
         /// Set <c>topology</c> to match by location or <c>default: true</c> to match all requests; the two are mutually exclusive. A pool set with no <c>match</c> matches all requests.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/load_balancer#match LoadBalancer#match}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/load_balancer#match LoadBalancer#match}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "match", typeJson: "{\"fqn\":\"cloudflare.loadBalancer.LoadBalancerPoolSetsMatch\"}", isOptional: true)]
@@ -72,7 +72,7 @@ namespace cloudflare.LoadBalancer
 
         /// <summary>A human-readable name for this pool set.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/load_balancer#name LoadBalancer#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/load_balancer#name LoadBalancer#name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -86,7 +86,7 @@ namespace cloudflare.LoadBalancer
         /// <remarks>
         /// A strict subset of a rule's <c>overrides</c>: a pool set replaces the topology wholesale with a flat pool list (<c>pools</c>), so only the declarative pool-routing fields plus <c>fallback_pool</c> and <c>steering_policy</c> are settable. All fields are optional.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/load_balancer#overrides LoadBalancer#overrides}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/load_balancer#overrides LoadBalancer#overrides}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "overrides", typeJson: "{\"fqn\":\"cloudflare.loadBalancer.LoadBalancerPoolSetsOverrides\"}", isOptional: true)]

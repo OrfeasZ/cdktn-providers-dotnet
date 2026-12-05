@@ -59,6 +59,12 @@ namespace cloudflare.DataCloudflareZeroTrustAccessAiControlsMcpPortals
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "portalEnabled", typeJson: "{\"fqn\":\"cdktn.IResolvable\"}")]
+        public virtual Io.Cdktn.IResolvable PortalEnabled
+        {
+            get => GetInstanceProperty<Io.Cdktn.IResolvable>()!;
+        }
+
         [JsiiProperty(name: "serverAlias", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string ServerAlias
         {
@@ -69,6 +75,12 @@ namespace cloudflare.DataCloudflareZeroTrustAccessAiControlsMcpPortals
         public virtual string ServerDescription
         {
             get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "serverEnabled", typeJson: "{\"fqn\":\"cdktn.IResolvable\"}")]
+        public virtual Io.Cdktn.IResolvable ServerEnabled
+        {
+            get => GetInstanceProperty<Io.Cdktn.IResolvable>()!;
         }
 
         [JsiiOptional]

@@ -33,6 +33,12 @@ namespace cloudflare.DataCloudflareAiSearchInstances
         {
         }
 
+        [JsiiProperty(name: "browserRenderingWaitUntil", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string BrowserRenderingWaitUntil
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "contentSelector", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareAiSearchInstances.DataCloudflareAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsContentSelectorList\"}")]
         public virtual cloudflare.DataCloudflareAiSearchInstances.DataCloudflareAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsContentSelectorList ContentSelector
         {

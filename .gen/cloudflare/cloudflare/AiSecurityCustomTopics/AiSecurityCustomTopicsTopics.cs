@@ -11,7 +11,7 @@ namespace cloudflare.AiSecurityCustomTopics
     {
         /// <summary>Unique label identifier. Must contain only lowercase letters (a–z), digits (0–9), and hyphens.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_security_custom_topics#label AiSecurityCustomTopics#label}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#label AiSecurityCustomTopics#label}
         /// </remarks>
         [JsiiProperty(name: "label", typeJson: "{\"primitive\":\"string\"}")]
         public string Label
@@ -24,7 +24,7 @@ namespace cloudflare.AiSecurityCustomTopics
         /// <remarks>
         /// Must contain 2–50 UTF-8 bytes. Text in any language is supported, including spaces, numbers, punctuation, and symbols. Tabs, line breaks, invalid text, and invisible formatting characters are not allowed.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_security_custom_topics#topic AiSecurityCustomTopics#topic}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#topic AiSecurityCustomTopics#topic}
         /// </remarks>
         [JsiiProperty(name: "topic", typeJson: "{\"primitive\":\"string\"}")]
         public string Topic

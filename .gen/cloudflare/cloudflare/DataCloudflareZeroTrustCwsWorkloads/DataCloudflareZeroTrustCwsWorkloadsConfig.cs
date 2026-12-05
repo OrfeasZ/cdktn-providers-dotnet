@@ -11,7 +11,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsWorkloads
     {
         /// <summary>Cloudflare account ID (32-character hexadecimal string).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_workloads#account_id DataCloudflareZeroTrustCwsWorkloads#account_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_workloads#account_id DataCloudflareZeroTrustCwsWorkloads#account_id}
         /// </remarks>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountId
@@ -22,7 +22,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsWorkloads
 
         /// <summary>Sort direction (default: asc) Available values: "asc", "desc".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_workloads#direction DataCloudflareZeroTrustCwsWorkloads#direction}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_workloads#direction DataCloudflareZeroTrustCwsWorkloads#direction}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "direction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -34,7 +34,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsWorkloads
 
         /// <summary>Max items to fetch, default: 1000.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_workloads#max_items DataCloudflareZeroTrustCwsWorkloads#max_items}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_workloads#max_items DataCloudflareZeroTrustCwsWorkloads#max_items}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maxItems", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -46,7 +46,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsWorkloads
 
         /// <summary>Filter by workload name (case-insensitive substring match).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_workloads#name DataCloudflareZeroTrustCwsWorkloads#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_workloads#name DataCloudflareZeroTrustCwsWorkloads#name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -58,7 +58,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsWorkloads
 
         /// <summary>Field to order results by (default: created_at) Available values: "name", "created_at", "updated_at".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_workloads#order DataCloudflareZeroTrustCwsWorkloads#order}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_workloads#order DataCloudflareZeroTrustCwsWorkloads#order}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -70,7 +70,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsWorkloads
 
         /// <summary>Filter to workloads attached to this policy set.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_workloads#policy_set_id DataCloudflareZeroTrustCwsWorkloads#policy_set_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_workloads#policy_set_id DataCloudflareZeroTrustCwsWorkloads#policy_set_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "policySetId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

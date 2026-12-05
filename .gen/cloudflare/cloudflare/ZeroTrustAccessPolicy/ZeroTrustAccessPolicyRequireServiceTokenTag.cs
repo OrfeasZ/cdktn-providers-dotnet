@@ -11,7 +11,7 @@ namespace cloudflare.ZeroTrustAccessPolicy
     {
         /// <summary>The tag key to match. Keys are case-sensitive and may contain Unicode letters and digits, underscores, periods, and hyphens.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_access_policy#key ZeroTrustAccessPolicy#key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_access_policy#key ZeroTrustAccessPolicy#key}
         /// </remarks>
         [JsiiProperty(name: "key", typeJson: "{\"primitive\":\"string\"}")]
         public string Key
@@ -22,7 +22,7 @@ namespace cloudflare.ZeroTrustAccessPolicy
 
         /// <summary>The tag value to match. Values are case-sensitive, preserve whitespace, and must not contain NUL characters.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_access_policy#value ZeroTrustAccessPolicy#value}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_access_policy#value ZeroTrustAccessPolicy#value}
         /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
         public string Value

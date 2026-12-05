@@ -11,7 +11,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsRegoModules
     {
         /// <summary>Cloudflare account ID (32-character hexadecimal string).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_modules#account_id DataCloudflareZeroTrustCwsRegoModules#account_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_modules#account_id DataCloudflareZeroTrustCwsRegoModules#account_id}
         /// </remarks>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountId
@@ -22,7 +22,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsRegoModules
 
         /// <summary>Sort direction (default: asc) Available values: "asc", "desc".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_modules#direction DataCloudflareZeroTrustCwsRegoModules#direction}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_modules#direction DataCloudflareZeroTrustCwsRegoModules#direction}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "direction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -34,7 +34,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsRegoModules
 
         /// <summary>Max items to fetch, default: 1000.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_modules#max_items DataCloudflareZeroTrustCwsRegoModules#max_items}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_modules#max_items DataCloudflareZeroTrustCwsRegoModules#max_items}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maxItems", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -46,7 +46,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsRegoModules
 
         /// <summary>Filter by Rego module name (case-insensitive substring match).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_modules#name DataCloudflareZeroTrustCwsRegoModules#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_modules#name DataCloudflareZeroTrustCwsRegoModules#name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -58,7 +58,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsRegoModules
 
         /// <summary>Field to order results by (default: created_at) Available values: "name", "created_at", "updated_at".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_modules#order DataCloudflareZeroTrustCwsRegoModules#order}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_modules#order DataCloudflareZeroTrustCwsRegoModules#order}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -70,7 +70,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsRegoModules
 
         /// <summary>Filter by package path (case-sensitive literal substring match).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_modules#package_path DataCloudflareZeroTrustCwsRegoModules#package_path}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_modules#package_path DataCloudflareZeroTrustCwsRegoModules#package_path}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "packagePath", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

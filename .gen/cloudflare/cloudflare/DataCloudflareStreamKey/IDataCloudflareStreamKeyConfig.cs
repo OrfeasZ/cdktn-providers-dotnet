@@ -9,11 +9,27 @@ namespace cloudflare.DataCloudflareStreamKey
     {
         /// <summary>Identifier.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key#account_id DataCloudflareStreamKey#account_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#account_id DataCloudflareStreamKey#account_id}
         /// </remarks>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? AccountId
+        {
+            get
+            {
+                return null;
+            }
+        }
+
+        /// <summary>The unique identifier for the signing key.</summary>
+        /// <remarks>
+        /// Set it to select a key of the account. When it is not set, the account's only key is used. It is required when the account has several keys, since none is preferred.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#key_id DataCloudflareStreamKey#key_id}
+        /// </remarks>
+        [JsiiProperty(name: "keyId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        string? KeyId
         {
             get
             {
@@ -30,11 +46,24 @@ namespace cloudflare.DataCloudflareStreamKey
 
             /// <summary>Identifier.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key#account_id DataCloudflareStreamKey#account_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#account_id DataCloudflareStreamKey#account_id}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? AccountId
+            {
+                get => GetInstanceProperty<string?>();
+            }
+
+            /// <summary>The unique identifier for the signing key.</summary>
+            /// <remarks>
+            /// Set it to select a key of the account. When it is not set, the account's only key is used. It is required when the account has several keys, since none is preferred.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#key_id DataCloudflareStreamKey#key_id}
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "keyId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+            public string? KeyId
             {
                 get => GetInstanceProperty<string?>();
             }

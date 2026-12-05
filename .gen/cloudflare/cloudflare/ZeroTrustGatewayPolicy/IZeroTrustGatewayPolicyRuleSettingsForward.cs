@@ -9,7 +9,7 @@ namespace cloudflare.ZeroTrustGatewayPolicy
     {
         /// <summary>Specify the public Worker ID of the target Worker.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_gateway_policy#worker_id ZeroTrustGatewayPolicy#worker_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_gateway_policy#worker_id ZeroTrustGatewayPolicy#worker_id}
         /// </remarks>
         [JsiiProperty(name: "workerId", typeJson: "{\"primitive\":\"string\"}")]
         string WorkerId
@@ -26,7 +26,7 @@ namespace cloudflare.ZeroTrustGatewayPolicy
 
             /// <summary>Specify the public Worker ID of the target Worker.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_gateway_policy#worker_id ZeroTrustGatewayPolicy#worker_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_gateway_policy#worker_id ZeroTrustGatewayPolicy#worker_id}
             /// </remarks>
             [JsiiProperty(name: "workerId", typeJson: "{\"primitive\":\"string\"}")]
             public string WorkerId

@@ -11,7 +11,7 @@ namespace cloudflare.ZeroTrustCwsRegoMetadata
     {
         /// <summary>Cloudflare account ID (32-character hexadecimal string).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_rego_metadata#account_id ZeroTrustCwsRegoMetadata#account_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#account_id ZeroTrustCwsRegoMetadata#account_id}
         /// </remarks>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountId
@@ -20,7 +20,7 @@ namespace cloudflare.ZeroTrustCwsRegoMetadata
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_rego_metadata#data ZeroTrustCwsRegoMetadata#data}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data ZeroTrustCwsRegoMetadata#data}.</summary>
         [JsiiProperty(name: "data", typeJson: "{\"primitive\":\"string\"}")]
         public string Data
         {
@@ -30,7 +30,7 @@ namespace cloudflare.ZeroTrustCwsRegoMetadata
 
         /// <summary>Unique Rego import path in the form metadata.&lt;segment&gt;, with one alphanumeric or underscore segment. Reference it as data.&lt;import_path&gt;.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_rego_metadata#import_path ZeroTrustCwsRegoMetadata#import_path}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#import_path ZeroTrustCwsRegoMetadata#import_path}
         /// </remarks>
         [JsiiProperty(name: "importPath", typeJson: "{\"primitive\":\"string\"}")]
         public string ImportPath
@@ -41,7 +41,7 @@ namespace cloudflare.ZeroTrustCwsRegoMetadata
 
         /// <summary>Name of the rego metadata document (unique per account).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_rego_metadata#name ZeroTrustCwsRegoMetadata#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#name ZeroTrustCwsRegoMetadata#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name

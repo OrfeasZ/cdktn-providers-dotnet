@@ -41,6 +41,12 @@ namespace cloudflare.DataCloudflareD1Databases
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "fileSize", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double FileSize
+        {
+            get => GetInstanceProperty<double>()!;
+        }
+
         [JsiiProperty(name: "id", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Id
         {
@@ -57,6 +63,18 @@ namespace cloudflare.DataCloudflareD1Databases
         public virtual string Name
         {
             get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "numTables", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double NumTables
+        {
+            get => GetInstanceProperty<double>()!;
+        }
+
+        [JsiiProperty(name: "recommendationCount", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double RecommendationCount
+        {
+            get => GetInstanceProperty<double>()!;
         }
 
         [JsiiProperty(name: "uuid", typeJson: "{\"primitive\":\"string\"}")]

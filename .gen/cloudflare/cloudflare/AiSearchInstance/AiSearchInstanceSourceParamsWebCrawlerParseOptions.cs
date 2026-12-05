@@ -7,13 +7,28 @@ namespace cloudflare.AiSearchInstance
     [JsiiByValue(fqn: "cloudflare.aiSearchInstance.AiSearchInstanceSourceParamsWebCrawlerParseOptions")]
     public class AiSearchInstanceSourceParamsWebCrawlerParseOptions : cloudflare.AiSearchInstance.IAiSearchInstanceSourceParamsWebCrawlerParseOptions
     {
+        /// <summary>Page load event Browser Rendering waits for before capturing content.</summary>
+        /// <remarks>
+        /// Defaults to <c>networkidle2</c> when omitted. Use <c>load</c> or <c>domcontentloaded</c> for pages that keep network connections open and never reach network idle. Ignored when <c>use_browser_rendering</c> is false.
+        /// Available values: "load", "domcontentloaded", "networkidle0", "networkidle2".
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_search_instance#browser_rendering_wait_until AiSearchInstance#browser_rendering_wait_until}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "browserRenderingWaitUntil", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? BrowserRenderingWaitUntil
+        {
+            get;
+            set;
+        }
+
         private object? _contentSelector;
 
         /// <summary>List of path-to-selector mappings for extracting specific content from crawled pages.</summary>
         /// <remarks>
         /// Each entry pairs a URL glob pattern with a CSS selector. The first matching path wins. The crawler stores and indexes only the matched HTML fragment. Omit the field to disable content selection; the API rejects empty arrays.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_search_instance#content_selector AiSearchInstance#content_selector}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_search_instance#content_selector AiSearchInstance#content_selector}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="cloudflare.AiSearchInstance.IAiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelector" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -48,7 +63,7 @@ namespace cloudflare.AiSearchInstance
         /// <remarks>
         /// Names must use RFC-7230 token characters, excluding spaces, colons, and control characters. Values must use HTAB and printable ASCII only, excluding CR and LF.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_search_instance#include_headers AiSearchInstance#include_headers}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_search_instance#include_headers AiSearchInstance#include_headers}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "includeHeaders", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
@@ -60,7 +75,7 @@ namespace cloudflare.AiSearchInstance
 
         private object? _includeImages;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_search_instance#include_images AiSearchInstance#include_images}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_search_instance#include_images AiSearchInstance#include_images}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -94,7 +109,7 @@ namespace cloudflare.AiSearchInstance
 
         /// <summary>List of specific sitemap URLs to use for crawling. Only valid when parse_type is 'sitemap'.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_search_instance#specific_sitemaps AiSearchInstance#specific_sitemaps}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_search_instance#specific_sitemaps AiSearchInstance#specific_sitemaps}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "specificSitemaps", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
@@ -106,7 +121,7 @@ namespace cloudflare.AiSearchInstance
 
         private object? _useBrowserRendering;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_search_instance#use_browser_rendering AiSearchInstance#use_browser_rendering}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_search_instance#use_browser_rendering AiSearchInstance#use_browser_rendering}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>

@@ -59,6 +59,12 @@ namespace cloudflare.DataCloudflareZeroTrustAccessApplication
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "overrides", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareZeroTrustAccessApplication.DataCloudflareZeroTrustAccessApplicationDestinationsOverridesList\"}")]
+        public virtual cloudflare.DataCloudflareZeroTrustAccessApplication.DataCloudflareZeroTrustAccessApplicationDestinationsOverridesList Overrides
+        {
+            get => GetInstanceProperty<cloudflare.DataCloudflareZeroTrustAccessApplication.DataCloudflareZeroTrustAccessApplicationDestinationsOverridesList>()!;
+        }
+
         [JsiiProperty(name: "portRange", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string PortRange
         {

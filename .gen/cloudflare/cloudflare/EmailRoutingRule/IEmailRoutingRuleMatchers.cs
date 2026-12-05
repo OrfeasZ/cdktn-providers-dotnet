@@ -9,7 +9,7 @@ namespace cloudflare.EmailRoutingRule
     {
         /// <summary>Type of matcher. Available values: "all", "literal".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/email_routing_rule#type EmailRoutingRule#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/email_routing_rule#type EmailRoutingRule#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
@@ -17,9 +17,9 @@ namespace cloudflare.EmailRoutingRule
             get;
         }
 
-        /// <summary>Field for type matcher. Available values: "to".</summary>
+        /// <summary>Field for type matcher. Required for `literal` matchers, and must be `to`. Available values: "to".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/email_routing_rule#field EmailRoutingRule#field}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/email_routing_rule#field EmailRoutingRule#field}
         /// </remarks>
         [JsiiProperty(name: "field", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -33,7 +33,7 @@ namespace cloudflare.EmailRoutingRule
 
         /// <summary>Value for matcher.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/email_routing_rule#value EmailRoutingRule#value}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/email_routing_rule#value EmailRoutingRule#value}
         /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -54,7 +54,7 @@ namespace cloudflare.EmailRoutingRule
 
             /// <summary>Type of matcher. Available values: "all", "literal".</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/email_routing_rule#type EmailRoutingRule#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/email_routing_rule#type EmailRoutingRule#type}
             /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
@@ -62,9 +62,9 @@ namespace cloudflare.EmailRoutingRule
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Field for type matcher. Available values: "to".</summary>
+            /// <summary>Field for type matcher. Required for `literal` matchers, and must be `to`. Available values: "to".</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/email_routing_rule#field EmailRoutingRule#field}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/email_routing_rule#field EmailRoutingRule#field}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "field", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -75,7 +75,7 @@ namespace cloudflare.EmailRoutingRule
 
             /// <summary>Value for matcher.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/email_routing_rule#value EmailRoutingRule#value}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/email_routing_rule#value EmailRoutingRule#value}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

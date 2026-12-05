@@ -33,6 +33,12 @@ namespace cloudflare.WorkersScript
         {
         }
 
+        [JsiiMethod(name: "putAgents", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"cloudflare.workersScript.WorkersScriptObservabilityAgents\"}}]")]
+        public virtual void PutAgents(cloudflare.WorkersScript.IWorkersScriptObservabilityAgents @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(cloudflare.WorkersScript.IWorkersScriptObservabilityAgents)}, new object[]{@value});
+        }
+
         [JsiiMethod(name: "putIssues", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"cloudflare.workersScript.WorkersScriptObservabilityIssues\"}}]")]
         public virtual void PutIssues(cloudflare.WorkersScript.IWorkersScriptObservabilityIssues @value)
         {
@@ -49,6 +55,12 @@ namespace cloudflare.WorkersScript
         public virtual void PutTraces(cloudflare.WorkersScript.IWorkersScriptObservabilityTraces @value)
         {
             InvokeInstanceVoidMethod(new System.Type[]{typeof(cloudflare.WorkersScript.IWorkersScriptObservabilityTraces)}, new object[]{@value});
+        }
+
+        [JsiiMethod(name: "resetAgents")]
+        public virtual void ResetAgents()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
         [JsiiMethod(name: "resetHeadSamplingRate")]
@@ -69,10 +81,22 @@ namespace cloudflare.WorkersScript
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetRedactQueryString")]
+        public virtual void ResetRedactQueryString()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetTraces")]
         public virtual void ResetTraces()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiProperty(name: "agents", typeJson: "{\"fqn\":\"cloudflare.workersScript.WorkersScriptObservabilityAgentsOutputReference\"}")]
+        public virtual cloudflare.WorkersScript.WorkersScriptObservabilityAgentsOutputReference Agents
+        {
+            get => GetInstanceProperty<cloudflare.WorkersScript.WorkersScriptObservabilityAgentsOutputReference>()!;
         }
 
         [JsiiProperty(name: "issues", typeJson: "{\"fqn\":\"cloudflare.workersScript.WorkersScriptObservabilityIssuesOutputReference\"}")]
@@ -91,6 +115,16 @@ namespace cloudflare.WorkersScript
         public virtual cloudflare.WorkersScript.WorkersScriptObservabilityTracesOutputReference Traces
         {
             get => GetInstanceProperty<cloudflare.WorkersScript.WorkersScriptObservabilityTracesOutputReference>()!;
+        }
+
+        /// <remarks>
+        /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or <see cref="cloudflare.WorkersScript.IWorkersScriptObservabilityAgents" /></para>
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "agentsInput", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"fqn\":\"cloudflare.workersScript.WorkersScriptObservabilityAgents\"}]}}", isOptional: true)]
+        public virtual object? AgentsInput
+        {
+            get => GetInstanceProperty<object?>();
         }
 
         /// <remarks>
@@ -126,6 +160,16 @@ namespace cloudflare.WorkersScript
         [JsiiOptional]
         [JsiiProperty(name: "logsInput", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"fqn\":\"cloudflare.workersScript.WorkersScriptObservabilityLogs\"}]}}", isOptional: true)]
         public virtual object? LogsInput
+        {
+            get => GetInstanceProperty<object?>();
+        }
+
+        /// <remarks>
+        /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "redactQueryStringInput", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
+        public virtual object? RedactQueryStringInput
         {
             get => GetInstanceProperty<object?>();
         }
@@ -175,6 +219,36 @@ namespace cloudflare.WorkersScript
         {
             get => GetInstanceProperty<double>()!;
             set => SetInstanceProperty(value);
+        }
+
+        /// <remarks>
+        /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
+        /// </remarks>
+        [JsiiProperty(name: "redactQueryString", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
+        public virtual object RedactQueryString
+        {
+            get => GetInstanceProperty<object>()!;
+            set
+            {
+                if (Amazon.JSII.Runtime.Configuration.RuntimeTypeChecking)
+                {
+                    switch (value)
+                    {
+                        case bool cast_cd4240:
+                            break;
+                        case Io.Cdktn.IResolvable cast_cd4240:
+                            break;
+                        case Amazon.JSII.Runtime.Deputy.AnonymousObject cast_cd4240:
+                            // Not enough information to type-check...
+                            break;
+                        case null:
+                            throw new System.ArgumentException($"Expected {nameof(value)} to be one of: bool, {typeof(Io.Cdktn.IResolvable).FullName}; received null", nameof(value));
+                        default:
+                            throw new System.ArgumentException($"Expected {nameof(value)} to be one of: bool, {typeof(Io.Cdktn.IResolvable).FullName}; received {value.GetType().FullName}", nameof(value));
+                    }
+                }
+                SetInstanceProperty(value);
+            }
         }
 
         /// <remarks>

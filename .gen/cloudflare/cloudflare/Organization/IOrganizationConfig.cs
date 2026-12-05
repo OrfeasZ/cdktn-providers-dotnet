@@ -9,7 +9,7 @@ namespace cloudflare.Organization
     {
         /// <summary>The Organization name, limited to 65 UTF-8 bytes.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#name Organization#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#name Organization#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
@@ -17,7 +17,7 @@ namespace cloudflare.Organization
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#parent Organization#parent}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#parent Organization#parent}.</summary>
         [JsiiProperty(name: "parent", typeJson: "{\"fqn\":\"cloudflare.organization.OrganizationParent\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         cloudflare.Organization.IOrganizationParent? Parent
@@ -30,7 +30,7 @@ namespace cloudflare.Organization
 
         /// <summary>The current parent Organization ID. A different value is rejected; this endpoint cannot move an Organization.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#parent_id Organization#parent_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#parent_id Organization#parent_id}
         /// </remarks>
         [JsiiProperty(name: "parentId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -44,7 +44,7 @@ namespace cloudflare.Organization
 
         /// <summary>Optional profile fields, each limited to 1,000 UTF-8 bytes. An empty profile is ignored.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#profile Organization#profile}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#profile Organization#profile}
         /// </remarks>
         [JsiiProperty(name: "profile", typeJson: "{\"fqn\":\"cloudflare.organization.OrganizationProfile\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -65,7 +65,7 @@ namespace cloudflare.Organization
 
             /// <summary>The Organization name, limited to 65 UTF-8 bytes.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#name Organization#name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#name Organization#name}
             /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
@@ -73,7 +73,7 @@ namespace cloudflare.Organization
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#parent Organization#parent}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#parent Organization#parent}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "parent", typeJson: "{\"fqn\":\"cloudflare.organization.OrganizationParent\"}", isOptional: true)]
             public cloudflare.Organization.IOrganizationParent? Parent
@@ -83,7 +83,7 @@ namespace cloudflare.Organization
 
             /// <summary>The current parent Organization ID. A different value is rejected; this endpoint cannot move an Organization.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#parent_id Organization#parent_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#parent_id Organization#parent_id}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "parentId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -94,7 +94,7 @@ namespace cloudflare.Organization
 
             /// <summary>Optional profile fields, each limited to 1,000 UTF-8 bytes. An empty profile is ignored.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#profile Organization#profile}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#profile Organization#profile}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "profile", typeJson: "{\"fqn\":\"cloudflare.organization.OrganizationProfile\"}", isOptional: true)]

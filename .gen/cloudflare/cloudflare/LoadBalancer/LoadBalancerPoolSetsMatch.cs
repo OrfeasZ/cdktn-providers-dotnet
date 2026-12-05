@@ -11,7 +11,7 @@ namespace cloudflare.LoadBalancer
 
         /// <summary>When true, matches every request. Cannot be combined with `topology`.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/load_balancer#default LoadBalancer#default}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/load_balancer#default LoadBalancer#default}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -46,7 +46,7 @@ namespace cloudflare.LoadBalancer
         /// <remarks>
         /// Set any combination of <c>pops</c>, <c>countries</c>, and <c>regions</c> (at least one is required); a request matches when its value appears in any populated list (e.g. <c>regions: ["WNAM"]</c> with <c>countries: ["US"]</c> matches a request in either WNAM or the US).
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/load_balancer#topology LoadBalancer#topology}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/load_balancer#topology LoadBalancer#topology}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "topology", typeJson: "{\"fqn\":\"cloudflare.loadBalancer.LoadBalancerPoolSetsMatchTopology\"}", isOptional: true)]

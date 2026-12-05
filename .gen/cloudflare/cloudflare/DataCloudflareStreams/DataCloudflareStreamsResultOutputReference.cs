@@ -59,10 +59,22 @@ namespace cloudflare.DataCloudflareStreams
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "customerCode", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string CustomerCode
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "duration", typeJson: "{\"primitive\":\"number\"}")]
         public virtual double Duration
         {
             get => GetInstanceProperty<double>()!;
+        }
+
+        [JsiiProperty(name: "encodingMode", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string EncodingMode
+        {
+            get => GetInstanceProperty<string>()!;
         }
 
         [JsiiProperty(name: "input", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareStreams.DataCloudflareStreamsResultInputOutputReference\"}")]
@@ -109,6 +121,12 @@ namespace cloudflare.DataCloudflareStreams
 
         [JsiiProperty(name: "preview", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Preview
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "previewStatus", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string PreviewStatus
         {
             get => GetInstanceProperty<string>()!;
         }

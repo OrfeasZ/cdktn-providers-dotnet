@@ -9,7 +9,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
     {
         /// <summary>Cloudflare account ID (32-character hexadecimal string).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#account_id DataCloudflareZeroTrustCwsBasicAuthSecrets#account_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#account_id DataCloudflareZeroTrustCwsBasicAuthSecrets#account_id}
         /// </remarks>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}")]
         string AccountId
@@ -19,7 +19,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
         /// <summary>ID of the parent credential.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#credential_id DataCloudflareZeroTrustCwsBasicAuthSecrets#credential_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#credential_id DataCloudflareZeroTrustCwsBasicAuthSecrets#credential_id}
         /// </remarks>
         [JsiiProperty(name: "credentialId", typeJson: "{\"primitive\":\"string\"}")]
         string CredentialId
@@ -29,7 +29,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
         /// <summary>Sort direction (default: asc) Available values: "asc", "desc".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#direction DataCloudflareZeroTrustCwsBasicAuthSecrets#direction}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#direction DataCloudflareZeroTrustCwsBasicAuthSecrets#direction}
         /// </remarks>
         [JsiiProperty(name: "direction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -43,7 +43,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
         /// <summary>Max items to fetch, default: 1000.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#max_items DataCloudflareZeroTrustCwsBasicAuthSecrets#max_items}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#max_items DataCloudflareZeroTrustCwsBasicAuthSecrets#max_items}
         /// </remarks>
         [JsiiProperty(name: "maxItems", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -57,7 +57,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
         /// <summary>Field to order results by (default: created_at) Available values: "created_at".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#order DataCloudflareZeroTrustCwsBasicAuthSecrets#order}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#order DataCloudflareZeroTrustCwsBasicAuthSecrets#order}
         /// </remarks>
         [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -78,7 +78,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
             /// <summary>Cloudflare account ID (32-character hexadecimal string).</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#account_id DataCloudflareZeroTrustCwsBasicAuthSecrets#account_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#account_id DataCloudflareZeroTrustCwsBasicAuthSecrets#account_id}
             /// </remarks>
             [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}")]
             public string AccountId
@@ -88,7 +88,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
             /// <summary>ID of the parent credential.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#credential_id DataCloudflareZeroTrustCwsBasicAuthSecrets#credential_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#credential_id DataCloudflareZeroTrustCwsBasicAuthSecrets#credential_id}
             /// </remarks>
             [JsiiProperty(name: "credentialId", typeJson: "{\"primitive\":\"string\"}")]
             public string CredentialId
@@ -98,7 +98,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
             /// <summary>Sort direction (default: asc) Available values: "asc", "desc".</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#direction DataCloudflareZeroTrustCwsBasicAuthSecrets#direction}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#direction DataCloudflareZeroTrustCwsBasicAuthSecrets#direction}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "direction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -109,7 +109,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
             /// <summary>Max items to fetch, default: 1000.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#max_items DataCloudflareZeroTrustCwsBasicAuthSecrets#max_items}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#max_items DataCloudflareZeroTrustCwsBasicAuthSecrets#max_items}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "maxItems", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -120,7 +120,7 @@ namespace cloudflare.DataCloudflareZeroTrustCwsBasicAuthSecrets
 
             /// <summary>Field to order results by (default: created_at) Available values: "created_at".</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#order DataCloudflareZeroTrustCwsBasicAuthSecrets#order}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_secrets#order DataCloudflareZeroTrustCwsBasicAuthSecrets#order}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

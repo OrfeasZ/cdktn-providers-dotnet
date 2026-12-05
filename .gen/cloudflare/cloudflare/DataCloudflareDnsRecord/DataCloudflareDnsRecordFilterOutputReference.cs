@@ -69,6 +69,12 @@ namespace cloudflare.DataCloudflareDnsRecord
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetCursor")]
+        public virtual void ResetCursor()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetDirection")]
         public virtual void ResetDirection()
         {
@@ -89,6 +95,12 @@ namespace cloudflare.DataCloudflareDnsRecord
 
         [JsiiMethod(name: "resetOrder")]
         public virtual void ResetOrder()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetPrevCursor")]
+        public virtual void ResetPrevCursor()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -180,6 +192,13 @@ namespace cloudflare.DataCloudflareDnsRecord
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "cursorInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? CursorInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "directionInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? DirectionInput
         {
@@ -206,6 +225,13 @@ namespace cloudflare.DataCloudflareDnsRecord
         [JsiiOptional]
         [JsiiProperty(name: "orderInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? OrderInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "prevCursorInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? PrevCursorInput
         {
             get => GetInstanceProperty<string?>();
         }
@@ -265,6 +291,13 @@ namespace cloudflare.DataCloudflareDnsRecord
             get => GetInstanceProperty<string?>();
         }
 
+        [JsiiProperty(name: "cursor", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string Cursor
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
         [JsiiProperty(name: "direction", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Direction
         {
@@ -281,6 +314,13 @@ namespace cloudflare.DataCloudflareDnsRecord
 
         [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Order
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "prevCursor", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string PrevCursor
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);

@@ -7,7 +7,7 @@ namespace cloudflare.Organization
     [JsiiInterface(nativeType: typeof(IOrganizationProfile), fullyQualifiedName: "cloudflare.organization.OrganizationProfile")]
     public interface IOrganizationProfile
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#business_address Organization#business_address}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#business_address Organization#business_address}.</summary>
         [JsiiProperty(name: "businessAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? BusinessAddress
@@ -18,7 +18,7 @@ namespace cloudflare.Organization
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#business_email Organization#business_email}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#business_email Organization#business_email}.</summary>
         [JsiiProperty(name: "businessEmail", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? BusinessEmail
@@ -29,7 +29,7 @@ namespace cloudflare.Organization
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#business_name Organization#business_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#business_name Organization#business_name}.</summary>
         [JsiiProperty(name: "businessName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? BusinessName
@@ -40,7 +40,7 @@ namespace cloudflare.Organization
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#business_phone Organization#business_phone}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#business_phone Organization#business_phone}.</summary>
         [JsiiProperty(name: "businessPhone", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? BusinessPhone
@@ -51,7 +51,7 @@ namespace cloudflare.Organization
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#external_metadata Organization#external_metadata}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#external_metadata Organization#external_metadata}.</summary>
         [JsiiProperty(name: "externalMetadata", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? ExternalMetadata
@@ -69,7 +69,7 @@ namespace cloudflare.Organization
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#business_address Organization#business_address}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#business_address Organization#business_address}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "businessAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? BusinessAddress
@@ -77,7 +77,7 @@ namespace cloudflare.Organization
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#business_email Organization#business_email}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#business_email Organization#business_email}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "businessEmail", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? BusinessEmail
@@ -85,7 +85,7 @@ namespace cloudflare.Organization
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#business_name Organization#business_name}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#business_name Organization#business_name}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "businessName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? BusinessName
@@ -93,7 +93,7 @@ namespace cloudflare.Organization
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#business_phone Organization#business_phone}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#business_phone Organization#business_phone}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "businessPhone", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? BusinessPhone
@@ -101,7 +101,7 @@ namespace cloudflare.Organization
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/organization#external_metadata Organization#external_metadata}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/organization#external_metadata Organization#external_metadata}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "externalMetadata", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? ExternalMetadata

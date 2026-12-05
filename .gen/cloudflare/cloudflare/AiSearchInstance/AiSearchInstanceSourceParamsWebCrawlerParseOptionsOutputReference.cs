@@ -57,6 +57,12 @@ namespace cloudflare.AiSearchInstance
             InvokeInstanceVoidMethod(new System.Type[]{typeof(object)}, new object[]{@value});
         }
 
+        [JsiiMethod(name: "resetBrowserRenderingWaitUntil")]
+        public virtual void ResetBrowserRenderingWaitUntil()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetContentSelector")]
         public virtual void ResetContentSelector()
         {
@@ -91,6 +97,13 @@ namespace cloudflare.AiSearchInstance
         public virtual cloudflare.AiSearchInstance.AiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelectorList ContentSelector
         {
             get => GetInstanceProperty<cloudflare.AiSearchInstance.AiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelectorList>()!;
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "browserRenderingWaitUntilInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? BrowserRenderingWaitUntilInput
+        {
+            get => GetInstanceProperty<string?>();
         }
 
         /// <remarks>
@@ -135,6 +148,13 @@ namespace cloudflare.AiSearchInstance
         public virtual object? UseBrowserRenderingInput
         {
             get => GetInstanceProperty<object?>();
+        }
+
+        [JsiiProperty(name: "browserRenderingWaitUntil", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string BrowserRenderingWaitUntil
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
         }
 
         [JsiiProperty(name: "includeHeaders", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}")]

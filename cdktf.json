@@ -6,7 +6,7 @@
   "terraformProviders": [
     "vancluever/acme@3.6.0",
     "hashicorp/aws@6.75.0",
-    "cloudflare/cloudflare@5.29.0",
+    "cloudflare/cloudflare@5.30.0",
     "digitalocean/digitalocean@2.109.0",
     "hashicorp/random@3.9.1",
     "hetznercloud/hcloud@1.71.0",

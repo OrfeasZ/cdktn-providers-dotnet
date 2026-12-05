@@ -33,6 +33,12 @@ namespace cloudflare.DataCloudflareWorkers
         {
         }
 
+        [JsiiProperty(name: "agents", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareWorkers.DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgentsOutputReference\"}")]
+        public virtual cloudflare.DataCloudflareWorkers.DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgentsOutputReference Agents
+        {
+            get => GetInstanceProperty<cloudflare.DataCloudflareWorkers.DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgentsOutputReference>()!;
+        }
+
         [JsiiProperty(name: "enabled", typeJson: "{\"fqn\":\"cdktn.IResolvable\"}")]
         public virtual Io.Cdktn.IResolvable Enabled
         {

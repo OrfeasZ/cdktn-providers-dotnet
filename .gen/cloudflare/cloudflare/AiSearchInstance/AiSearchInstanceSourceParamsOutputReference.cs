@@ -33,10 +33,22 @@ namespace cloudflare.AiSearchInstance
         {
         }
 
+        [JsiiMethod(name: "putD1", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"cloudflare.aiSearchInstance.AiSearchInstanceSourceParamsD1\"}}]")]
+        public virtual void PutD1(cloudflare.AiSearchInstance.IAiSearchInstanceSourceParamsD1 @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(cloudflare.AiSearchInstance.IAiSearchInstanceSourceParamsD1)}, new object[]{@value});
+        }
+
         [JsiiMethod(name: "putWebCrawler", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"cloudflare.aiSearchInstance.AiSearchInstanceSourceParamsWebCrawler\"}}]")]
         public virtual void PutWebCrawler(cloudflare.AiSearchInstance.IAiSearchInstanceSourceParamsWebCrawler @value)
         {
             InvokeInstanceVoidMethod(new System.Type[]{typeof(cloudflare.AiSearchInstance.IAiSearchInstanceSourceParamsWebCrawler)}, new object[]{@value});
+        }
+
+        [JsiiMethod(name: "resetD1")]
+        public virtual void ResetD1()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
         [JsiiMethod(name: "resetExcludeItems")]
@@ -69,10 +81,26 @@ namespace cloudflare.AiSearchInstance
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiProperty(name: "d1", typeJson: "{\"fqn\":\"cloudflare.aiSearchInstance.AiSearchInstanceSourceParamsD1OutputReference\"}")]
+        public virtual cloudflare.AiSearchInstance.AiSearchInstanceSourceParamsD1OutputReference D1
+        {
+            get => GetInstanceProperty<cloudflare.AiSearchInstance.AiSearchInstanceSourceParamsD1OutputReference>()!;
+        }
+
         [JsiiProperty(name: "webCrawler", typeJson: "{\"fqn\":\"cloudflare.aiSearchInstance.AiSearchInstanceSourceParamsWebCrawlerOutputReference\"}")]
         public virtual cloudflare.AiSearchInstance.AiSearchInstanceSourceParamsWebCrawlerOutputReference WebCrawler
         {
             get => GetInstanceProperty<cloudflare.AiSearchInstance.AiSearchInstanceSourceParamsWebCrawlerOutputReference>()!;
+        }
+
+        /// <remarks>
+        /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or <see cref="cloudflare.AiSearchInstance.IAiSearchInstanceSourceParamsD1" /></para>
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "d1Input", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"fqn\":\"cloudflare.aiSearchInstance.AiSearchInstanceSourceParamsD1\"}]}}", isOptional: true)]
+        public virtual object? D1Input
+        {
+            get => GetInstanceProperty<object?>();
         }
 
         [JsiiOptional]

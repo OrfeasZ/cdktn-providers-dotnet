@@ -7,7 +7,7 @@ namespace cloudflare.DataCloudflareDnsRecords
     [JsiiByValue(fqn: "cloudflare.dataCloudflareDnsRecords.DataCloudflareDnsRecordsConfig")]
     public class DataCloudflareDnsRecordsConfig : cloudflare.DataCloudflareDnsRecords.IDataCloudflareDnsRecordsConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#comment DataCloudflareDnsRecords#comment}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#comment DataCloudflareDnsRecords#comment}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "comment", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareDnsRecords.DataCloudflareDnsRecordsComment\"}", isOptional: true)]
         public cloudflare.DataCloudflareDnsRecords.IDataCloudflareDnsRecordsComment? Comment
@@ -16,7 +16,7 @@ namespace cloudflare.DataCloudflareDnsRecords
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#content DataCloudflareDnsRecords#content}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#content DataCloudflareDnsRecords#content}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "content", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareDnsRecords.DataCloudflareDnsRecordsContent\"}", isOptional: true)]
         public cloudflare.DataCloudflareDnsRecords.IDataCloudflareDnsRecordsContent? Content
@@ -25,9 +25,21 @@ namespace cloudflare.DataCloudflareDnsRecords
             set;
         }
 
+        /// <summary>Opaque token for cursor pagination, obtained from `result_info.cursor` of the previous response. An empty value starts cursor pagination. Mutually exclusive with `page` and `prev_cursor`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#cursor DataCloudflareDnsRecords#cursor}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "cursor", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? Cursor
+        {
+            get;
+            set;
+        }
+
         /// <summary>Direction to order DNS records in. Available values: "asc", "desc".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#direction DataCloudflareDnsRecords#direction}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#direction DataCloudflareDnsRecords#direction}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "direction", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -41,7 +53,7 @@ namespace cloudflare.DataCloudflareDnsRecords
 
         /// <summary>Whether to include shadow metadata in the `meta` field of each record in the response. See [Shadowed records](https://developers.cloudflare.com/dns/manage-dns-records/reference/shadowed-records).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#include_shadow_metadata DataCloudflareDnsRecords#include_shadow_metadata}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#include_shadow_metadata DataCloudflareDnsRecords#include_shadow_metadata}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -77,7 +89,7 @@ namespace cloudflare.DataCloudflareDnsRecords
         /// If set to <c>all</c>, acts like a logical AND between filters. If set to <c>any</c>, acts like a logical OR instead. Note that the interaction between tag filters is controlled by the <c>tag-match</c> parameter instead.
         /// Available values: "any", "all".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#match DataCloudflareDnsRecords#match}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#match DataCloudflareDnsRecords#match}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "match", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -89,7 +101,7 @@ namespace cloudflare.DataCloudflareDnsRecords
 
         /// <summary>Max items to fetch, default: 1000.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#max_items DataCloudflareDnsRecords#max_items}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#max_items DataCloudflareDnsRecords#max_items}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maxItems", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -99,7 +111,7 @@ namespace cloudflare.DataCloudflareDnsRecords
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#name DataCloudflareDnsRecords#name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#name DataCloudflareDnsRecords#name}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareDnsRecords.DataCloudflareDnsRecordsName\"}", isOptional: true)]
         public cloudflare.DataCloudflareDnsRecords.IDataCloudflareDnsRecordsName? Name
@@ -108,9 +120,9 @@ namespace cloudflare.DataCloudflareDnsRecords
             set;
         }
 
-        /// <summary>Field to order DNS records by. Available values: "type", "name", "content", "ttl", "proxied".</summary>
+        /// <summary>Field to order DNS records by. Available values: "type", "name", "content", "ttl", "proxied", "created_on", "modified_on".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#order DataCloudflareDnsRecords#order}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#order DataCloudflareDnsRecords#order}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "order", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -120,11 +132,23 @@ namespace cloudflare.DataCloudflareDnsRecords
             set;
         }
 
+        /// <summary>Opaque token for requesting the previous page in cursor pagination, obtained from `result_info.prev_cursor` of the previous response. Mutually exclusive with `page` and `cursor`.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#prev_cursor DataCloudflareDnsRecords#prev_cursor}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "prevCursor", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? PrevCursor
+        {
+            get;
+            set;
+        }
+
         private object? _proxied;
 
         /// <summary>Whether the record is receiving the performance and security benefits of Cloudflare.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#proxied DataCloudflareDnsRecords#proxied}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#proxied DataCloudflareDnsRecords#proxied}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -159,7 +183,7 @@ namespace cloudflare.DataCloudflareDnsRecords
         /// <remarks>
         /// This parameter is intended for human users, not automation. Its exact behavior is intentionally left unspecified and is subject to change in the future. This parameter works independently of the <c>match</c> setting. For automated searches, please use the other available parameters.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#search DataCloudflareDnsRecords#search}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#search DataCloudflareDnsRecords#search}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "search", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -173,7 +197,7 @@ namespace cloudflare.DataCloudflareDnsRecords
         /// <remarks>
         /// NS, DS, and NSEC records at the delegation name are excluded because they are not shadowed by that delegation. Those record types are included only when they exist below the delegation. The value must be a non-apex subdomain of the zone. Requires <c>include_shadow_metadata=true</c>. See <a href="https://developers.cloudflare.com/dns/manage-dns-records/reference/shadowed-records">Shadowed records</a>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#shadowed_by_name DataCloudflareDnsRecords#shadowed_by_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#shadowed_by_name DataCloudflareDnsRecords#shadowed_by_name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "shadowedByName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -187,7 +211,7 @@ namespace cloudflare.DataCloudflareDnsRecords
         /// <remarks>
         /// The value must be a subdomain of the zone; the zone apex is not accepted. See <a href="https://developers.cloudflare.com/dns/manage-dns-records/reference/shadowed-records">Shadowed records</a>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#shadowing_name DataCloudflareDnsRecords#shadowing_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#shadowing_name DataCloudflareDnsRecords#shadowing_name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "shadowingName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -197,7 +221,7 @@ namespace cloudflare.DataCloudflareDnsRecords
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#tag DataCloudflareDnsRecords#tag}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#tag DataCloudflareDnsRecords#tag}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "tag", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareDnsRecords.DataCloudflareDnsRecordsTag\"}", isOptional: true)]
         public cloudflare.DataCloudflareDnsRecords.IDataCloudflareDnsRecordsTag? Tag
@@ -208,10 +232,10 @@ namespace cloudflare.DataCloudflareDnsRecords
 
         /// <summary>Whether to match all tag search requirements or at least one (any).</summary>
         /// <remarks>
-        /// If set to <c>all</c>, acts like a logical AND between tag filters. If set to <c>any</c>, acts like a logical OR instead. Note that the regular <c>match</c> parameter is still used to combine the resulting condition with other filters that aren't related to tags.
+        /// If set to <c>all</c>, acts like a logical AND between tag filters. If set to <c>any</c>, acts like a logical OR instead. Note that the regular <c>match</c> parameter is still used to combine the resulting condition with other filters that aren't related to tags. The legacy <c>tag-match</c> parameter is an alias for this parameter.
         /// Available values: "any", "all".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#tag_match DataCloudflareDnsRecords#tag_match}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#tag_match DataCloudflareDnsRecords#tag_match}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tagMatch", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -225,7 +249,7 @@ namespace cloudflare.DataCloudflareDnsRecords
         /// <remarks>
         /// Available values: "A", "AAAA", "CAA", "CERT", "CNAME", "DNSKEY", "DS", "HTTPS", "LOC", "MX", "NAPTR", "NS", "OPENPGPKEY", "PTR", "SMIMEA", "SRV", "SSHFP", "SVCB", "TLSA", "TXT", "URI".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#type DataCloudflareDnsRecords#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#type DataCloudflareDnsRecords#type}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -237,7 +261,7 @@ namespace cloudflare.DataCloudflareDnsRecords
 
         /// <summary>Identifier.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/dns_records#zone_id DataCloudflareDnsRecords#zone_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/dns_records#zone_id DataCloudflareDnsRecords#zone_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "zoneId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

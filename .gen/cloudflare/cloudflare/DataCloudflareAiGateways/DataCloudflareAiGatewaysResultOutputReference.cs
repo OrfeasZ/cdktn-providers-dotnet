@@ -101,6 +101,12 @@ namespace cloudflare.DataCloudflareAiGateways
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "internalId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string InternalId
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "isDefault", typeJson: "{\"fqn\":\"cdktn.IResolvable\"}")]
         public virtual Io.Cdktn.IResolvable IsDefault
         {
@@ -141,6 +147,12 @@ namespace cloudflare.DataCloudflareAiGateways
         public virtual string ModifiedAt
         {
             get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "multiproviderEnabled", typeJson: "{\"fqn\":\"cdktn.IResolvable\"}")]
+        public virtual Io.Cdktn.IResolvable MultiproviderEnabled
+        {
+            get => GetInstanceProperty<Io.Cdktn.IResolvable>()!;
         }
 
         [JsiiProperty(name: "otel", typeJson: "{\"fqn\":\"cloudflare.dataCloudflareAiGateways.DataCloudflareAiGatewaysResultOtelList\"}")]

@@ -9,7 +9,7 @@ namespace cloudflare.DataCloudflareAiSecurityCustomTopics
     {
         /// <summary>Defines the zone.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/ai_security_custom_topics#zone_id DataCloudflareAiSecurityCustomTopics#zone_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics#zone_id DataCloudflareAiSecurityCustomTopics#zone_id}
         /// </remarks>
         [JsiiProperty(name: "zoneId", typeJson: "{\"primitive\":\"string\"}")]
         string ZoneId
@@ -26,7 +26,7 @@ namespace cloudflare.DataCloudflareAiSecurityCustomTopics
 
             /// <summary>Defines the zone.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/ai_security_custom_topics#zone_id DataCloudflareAiSecurityCustomTopics#zone_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics#zone_id DataCloudflareAiSecurityCustomTopics#zone_id}
             /// </remarks>
             [JsiiProperty(name: "zoneId", typeJson: "{\"primitive\":\"string\"}")]
             public string ZoneId

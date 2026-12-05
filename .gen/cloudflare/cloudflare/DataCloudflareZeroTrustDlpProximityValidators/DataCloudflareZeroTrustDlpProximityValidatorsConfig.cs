@@ -9,7 +9,7 @@ namespace cloudflare.DataCloudflareZeroTrustDlpProximityValidators
     [JsiiByValue(fqn: "cloudflare.dataCloudflareZeroTrustDlpProximityValidators.DataCloudflareZeroTrustDlpProximityValidatorsConfig")]
     public class DataCloudflareZeroTrustDlpProximityValidatorsConfig : cloudflare.DataCloudflareZeroTrustDlpProximityValidators.IDataCloudflareZeroTrustDlpProximityValidatorsConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_dlp_proximity_validators#account_id DataCloudflareZeroTrustDlpProximityValidators#account_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_dlp_proximity_validators#account_id DataCloudflareZeroTrustDlpProximityValidators#account_id}.</summary>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountId
         {
@@ -19,7 +19,7 @@ namespace cloudflare.DataCloudflareZeroTrustDlpProximityValidators
 
         /// <summary>Max items to fetch, default: 1000.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_dlp_proximity_validators#max_items DataCloudflareZeroTrustDlpProximityValidators#max_items}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_dlp_proximity_validators#max_items DataCloudflareZeroTrustDlpProximityValidators#max_items}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "maxItems", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]

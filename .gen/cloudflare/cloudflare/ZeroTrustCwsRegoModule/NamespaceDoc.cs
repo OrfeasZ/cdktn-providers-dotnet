@@ -5,7 +5,7 @@ namespace cloudflare.ZeroTrustCwsRegoModule
     /// <remarks>
     /// <h1><c>cloudflare_zero_trust_cws_rego_module</c></h1>
     ///
-    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_rego_module"><c>cloudflare_zero_trust_cws_rego_module</c></a>.
+    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module"><c>cloudflare_zero_trust_cws_rego_module</c></a>.
     /// </remarks>
     [System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]
     public class NamespaceDoc

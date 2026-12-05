@@ -33,6 +33,12 @@ namespace cloudflare.WorkersScript
         {
         }
 
+        [JsiiMethod(name: "resetEntrypoint")]
+        public virtual void ResetEntrypoint()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetEnvironment")]
         public virtual void ResetEnvironment()
         {
@@ -43,6 +49,13 @@ namespace cloudflare.WorkersScript
         public virtual void ResetService()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "entrypointInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? EntrypointInput
+        {
+            get => GetInstanceProperty<string?>();
         }
 
         [JsiiOptional]
@@ -57,6 +70,13 @@ namespace cloudflare.WorkersScript
         public virtual string? ServiceInput
         {
             get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiProperty(name: "entrypoint", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string Entrypoint
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
         }
 
         [JsiiProperty(name: "environment", typeJson: "{\"primitive\":\"string\"}")]

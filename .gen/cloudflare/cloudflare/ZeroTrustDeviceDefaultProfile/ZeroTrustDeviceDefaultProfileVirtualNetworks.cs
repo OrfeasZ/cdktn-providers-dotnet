@@ -4,8 +4,6 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace cloudflare.ZeroTrustDeviceDefaultProfile
 {
-    #pragma warning disable CS8618
-
     [JsiiByValue(fqn: "cloudflare.zeroTrustDeviceDefaultProfile.ZeroTrustDeviceDefaultProfileVirtualNetworks")]
     public class ZeroTrustDeviceDefaultProfileVirtualNetworks : cloudflare.ZeroTrustDeviceDefaultProfile.IZeroTrustDeviceDefaultProfileVirtualNetworks
     {
@@ -13,10 +11,11 @@ namespace cloudflare.ZeroTrustDeviceDefaultProfile
         /// <remarks>
         /// When virtual_networks is set, at least one entry is required.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_device_default_profile#allowed ZeroTrustDeviceDefaultProfile#allowed}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_device_default_profile#allowed ZeroTrustDeviceDefaultProfile#allowed}
         /// </remarks>
-        [JsiiProperty(name: "allowed", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
-        public string[] Allowed
+        [JsiiOptional]
+        [JsiiProperty(name: "allowed", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public string[]? Allowed
         {
             get;
             set;
@@ -24,10 +23,11 @@ namespace cloudflare.ZeroTrustDeviceDefaultProfile
 
         /// <summary>The default virtual network ID. Must be included in the `allowed` list.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_device_default_profile#default ZeroTrustDeviceDefaultProfile#default}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_device_default_profile#default ZeroTrustDeviceDefaultProfile#default}
         /// </remarks>
-        [JsiiProperty(name: "default", typeJson: "{\"primitive\":\"string\"}")]
-        public string Default
+        [JsiiOptional]
+        [JsiiProperty(name: "default", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? Default
         {
             get;
             set;

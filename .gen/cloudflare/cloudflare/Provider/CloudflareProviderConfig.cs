@@ -9,7 +9,7 @@ namespace cloudflare.Provider
     {
         /// <summary>Alias name.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#alias CloudflareProvider#alias}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#alias CloudflareProvider#alias}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "alias", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -23,7 +23,7 @@ namespace cloudflare.Provider
         /// <remarks>
         /// Alternatively, can be configured using the <c>CLOUDFLARE_API_KEY</c> environment variable. API keys are <a href="https://developers.cloudflare.com/fundamentals/api/get-started/keys/#limitations">now considered legacy by Cloudflare</a>, API tokens should be used instead. Must provide only one of <c>api_key</c>, <c>api_token</c>, <c>api_user_service_key</c>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_key CloudflareProvider#api_key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_key CloudflareProvider#api_key}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "apiKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -37,7 +37,7 @@ namespace cloudflare.Provider
         /// <remarks>
         /// Alternatively, can be configured using the <c>CLOUDFLARE_API_TOKEN</c> environment variable. Must provide only one of <c>api_key</c>, <c>api_token</c>, <c>api_user_service_key</c>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_token CloudflareProvider#api_token}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_token CloudflareProvider#api_token}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "apiToken", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -51,7 +51,7 @@ namespace cloudflare.Provider
         /// <remarks>
         /// Alternatively, can be configured using the <c>CLOUDFLARE_API_USER_SERVICE_KEY</c> environment variable. Must provide only one of <c>api_key</c>, <c>api_token</c>, <c>api_user_service_key</c>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_user_service_key CloudflareProvider#api_user_service_key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_user_service_key CloudflareProvider#api_user_service_key}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "apiUserServiceKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -63,7 +63,7 @@ namespace cloudflare.Provider
 
         /// <summary>Value to override the default HTTP client base URL. Alternatively, can be configured using the `base_url` environment variable.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#base_url CloudflareProvider#base_url}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#base_url CloudflareProvider#base_url}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "baseUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -77,7 +77,7 @@ namespace cloudflare.Provider
         /// <remarks>
         /// Alternatively, can be configured using the <c>CLOUDFLARE_EMAIL</c> environment variable. Required when using <c>api_key</c>. Conflicts with <c>api_token</c>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#email CloudflareProvider#email}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#email CloudflareProvider#email}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "email", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -87,11 +87,67 @@ namespace cloudflare.Provider
             set;
         }
 
+        /// <summary>Maximum retry delay in whole seconds.</summary>
+        /// <remarks>
+        /// Defaults to 30. Must be at least min_backoff. A <c>Retry-After</c> or <c>Retry-After-Ms</c> header from the API takes precedence and is not capped. Alternatively, can be configured using the <c>CLOUDFLARE_V5_MAX_BACKOFF</c> environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#max_backoff CloudflareProvider#max_backoff}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "maxBackoff", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public double? MaxBackoff
+        {
+            get;
+            set;
+        }
+
+        /// <summary>Initial retry delay in whole seconds.</summary>
+        /// <remarks>
+        /// Defaults to 1. The delay doubles on each retry up to max_backoff, less up to a quarter of it as jitter. A <c>Retry-After</c> or <c>Retry-After-Ms</c> header from the API takes precedence. Set both min_backoff and max_backoff to 0 for immediate retries. Alternatively, can be configured using the <c>CLOUDFLARE_V5_MIN_BACKOFF</c> environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#min_backoff CloudflareProvider#min_backoff}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "minBackoff", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public double? MinBackoff
+        {
+            get;
+            set;
+        }
+
+        /// <summary>Maximum retries after the initial attempt (0 through 35) for connection errors and 408, 409, 429 and 5xx responses.</summary>
+        /// <remarks>
+        /// Defaults to 4. Set to 0 to turn retries off. The upper bound prevents duration overflow in the current SDK's connection-error backoff. Alternatively, can be configured using the <c>CLOUDFLARE_V5_RETRIES</c> environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#retries CloudflareProvider#retries}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "retries", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public double? Retries
+        {
+            get;
+            set;
+        }
+
+        /// <summary>Requests per second, shared by every resource, data source and retry in this provider instance, with a burst of one.</summary>
+        /// <remarks>
+        /// Defaults to 4, which matches the API limit of 1200 requests per 5 minutes per user. Set to 0 to turn pacing off. Alternatively, can be configured using the <c>CLOUDFLARE_V5_RPS</c> environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#rps CloudflareProvider#rps}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "rps", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public double? Rps
+        {
+            get;
+            set;
+        }
+
         /// <summary>A value to append to the HTTP User Agent for all API calls.</summary>
         /// <remarks>
         /// This value is not something most users need to modify however, if you are using a non-standard provider or operator configuration, this is recommended to assist in uniquely identifying your traffic. <strong>Setting this value will remove the Terraform version from the HTTP User Agent string and may have unintended consequences</strong>. Alternatively, can be configured using the <c>CLOUDFLARE_USER_AGENT_OPERATOR_SUFFIX</c> environment variable.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#user_agent_operator_suffix CloudflareProvider#user_agent_operator_suffix}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#user_agent_operator_suffix CloudflareProvider#user_agent_operator_suffix}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "userAgentOperatorSuffix", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

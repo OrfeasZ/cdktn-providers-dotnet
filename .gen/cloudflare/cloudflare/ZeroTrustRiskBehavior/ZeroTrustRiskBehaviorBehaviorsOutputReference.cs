@@ -34,6 +34,18 @@ namespace cloudflare.ZeroTrustRiskBehavior
         {
         }
 
+        [JsiiMethod(name: "resetPoints")]
+        public virtual void ResetPoints()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetRiskLevel")]
+        public virtual void ResetRiskLevel()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -42,6 +54,13 @@ namespace cloudflare.ZeroTrustRiskBehavior
         public virtual object? EnabledInput
         {
             get => GetInstanceProperty<object?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "pointsInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? PointsInput
+        {
+            get => GetInstanceProperty<double?>();
         }
 
         [JsiiOptional]
@@ -79,6 +98,13 @@ namespace cloudflare.ZeroTrustRiskBehavior
                 }
                 SetInstanceProperty(value);
             }
+        }
+
+        [JsiiProperty(name: "points", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double Points
+        {
+            get => GetInstanceProperty<double>()!;
+            set => SetInstanceProperty(value);
         }
 
         [JsiiProperty(name: "riskLevel", typeJson: "{\"primitive\":\"string\"}")]

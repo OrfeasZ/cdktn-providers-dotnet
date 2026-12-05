@@ -11,7 +11,7 @@ namespace cloudflare.ZeroTrustGatewayCertificate
     {
         /// <summary>Specify the Cloudflare account identifier.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_gateway_certificate#account_id ZeroTrustGatewayCertificate#account_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_gateway_certificate#account_id ZeroTrustGatewayCertificate#account_id}
         /// </remarks>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountId
@@ -26,7 +26,7 @@ namespace cloudflare.ZeroTrustGatewayCertificate
         /// <remarks>
         /// When true, the certificate will be activated. When false, the certificate will be deactivated at the edge. This is a Terraform-only field and does not appear in the API response. Monitor <c>binding_status</c> for the activation status. Once a certificate is activated, you may use the certificate to intercept traffic
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_gateway_certificate#activate ZeroTrustGatewayCertificate#activate}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_gateway_certificate#activate ZeroTrustGatewayCertificate#activate}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -57,11 +57,25 @@ namespace cloudflare.ZeroTrustGatewayCertificate
             }
         }
 
+        /// <summary>Pin the generated certificate authority's key material to one of the account's selected Data Localization Suite regions.</summary>
+        /// <remarks>
+        /// <strong>Important</strong>: This field is only settable during certificate creation. Certificates become immutable after creation - use the <c>/activate</c> and <c>/deactivate</c> endpoints to manage certificate lifecycle.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_gateway_certificate#region ZeroTrustGatewayCertificate#region}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? Region
+        {
+            get;
+            set;
+        }
+
         /// <summary>Sets the certificate validity period in days (range: 1-10,950 days / ~30 years).</summary>
         /// <remarks>
-        /// Defaults to 1,825 days (5 years). <strong>Important</strong>: This field is only settable during the certificate creation.  Certificates becomes immutable after creation - use the <c>/activate</c> and <c>/deactivate</c> endpoints to manage certificate lifecycle.
+        /// Defaults to 1,825 days (5 years). <strong>Important</strong>: This field is only settable during the certificate creation. Certificates becomes immutable after creation - use the <c>/activate</c> and <c>/deactivate</c> endpoints to manage certificate lifecycle.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_gateway_certificate#validity_period_days ZeroTrustGatewayCertificate#validity_period_days}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_gateway_certificate#validity_period_days ZeroTrustGatewayCertificate#validity_period_days}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "validityPeriodDays", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]

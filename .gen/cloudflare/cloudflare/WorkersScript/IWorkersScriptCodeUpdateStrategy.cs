@@ -9,7 +9,7 @@ namespace cloudflare.WorkersScript
     {
         /// <summary>Apply Durable Object code updates immediately. Available values: "immediate", "deferred".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_script#mode WorkersScript#mode}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_script#mode WorkersScript#mode}
         /// </remarks>
         [JsiiProperty(name: "mode", typeJson: "{\"primitive\":\"string\"}")]
         string Mode
@@ -19,7 +19,7 @@ namespace cloudflare.WorkersScript
 
         /// <summary>Set the maximum number of seconds to wait before forcing the update. When omitted, the default maximum delay applies.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_script#max_delay WorkersScript#max_delay}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_script#max_delay WorkersScript#max_delay}
         /// </remarks>
         [JsiiProperty(name: "maxDelay", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -40,7 +40,7 @@ namespace cloudflare.WorkersScript
 
             /// <summary>Apply Durable Object code updates immediately. Available values: "immediate", "deferred".</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_script#mode WorkersScript#mode}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_script#mode WorkersScript#mode}
             /// </remarks>
             [JsiiProperty(name: "mode", typeJson: "{\"primitive\":\"string\"}")]
             public string Mode
@@ -50,7 +50,7 @@ namespace cloudflare.WorkersScript
 
             /// <summary>Set the maximum number of seconds to wait before forcing the update. When omitted, the default maximum delay applies.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_script#max_delay WorkersScript#max_delay}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_script#max_delay WorkersScript#max_delay}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "maxDelay", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]

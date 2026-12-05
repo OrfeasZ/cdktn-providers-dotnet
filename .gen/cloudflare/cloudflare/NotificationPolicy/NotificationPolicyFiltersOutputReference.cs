@@ -69,8 +69,38 @@ namespace cloudflare.NotificationPolicy
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetAlertTriggerPreferencesLongWindow")]
+        public virtual void ResetAlertTriggerPreferencesLongWindow()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetAlertTriggerPreferencesMinimumThreshold")]
+        public virtual void ResetAlertTriggerPreferencesMinimumThreshold()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetAlertTriggerPreferencesOperator")]
+        public virtual void ResetAlertTriggerPreferencesOperator()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetAlertTriggerPreferencesShortWindow")]
+        public virtual void ResetAlertTriggerPreferencesShortWindow()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetAlertTriggerPreferencesValue")]
         public virtual void ResetAlertTriggerPreferencesValue()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetCheckId")]
+        public virtual void ResetCheckId()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -101,6 +131,12 @@ namespace cloudflare.NotificationPolicy
 
         [JsiiMethod(name: "resetEventType")]
         public virtual void ResetEventType()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetExecutionInterval")]
+        public virtual void ResetExecutionInterval()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -201,6 +237,12 @@ namespace cloudflare.NotificationPolicy
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetQueryId")]
+        public virtual void ResetQueryId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetQueryTag")]
         public virtual void ResetQueryTag()
         {
@@ -231,6 +273,12 @@ namespace cloudflare.NotificationPolicy
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetSource")]
+        public virtual void ResetSource()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetStatus")]
         public virtual void ResetStatus()
         {
@@ -257,6 +305,12 @@ namespace cloudflare.NotificationPolicy
 
         [JsiiMethod(name: "resetTokenId")]
         public virtual void ResetTokenId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetTotalSpendDollars")]
+        public virtual void ResetTotalSpendDollars()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -340,8 +394,43 @@ namespace cloudflare.NotificationPolicy
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "alertTriggerPreferencesLongWindowInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? AlertTriggerPreferencesLongWindowInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "alertTriggerPreferencesMinimumThresholdInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? AlertTriggerPreferencesMinimumThresholdInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "alertTriggerPreferencesOperatorInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? AlertTriggerPreferencesOperatorInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "alertTriggerPreferencesShortWindowInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? AlertTriggerPreferencesShortWindowInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "alertTriggerPreferencesValueInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public virtual string[]? AlertTriggerPreferencesValueInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "checkIdInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? CheckIdInput
         {
             get => GetInstanceProperty<string[]?>();
         }
@@ -377,6 +466,13 @@ namespace cloudflare.NotificationPolicy
         [JsiiOptional]
         [JsiiProperty(name: "eventTypeInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public virtual string[]? EventTypeInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "executionIntervalInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? ExecutionIntervalInput
         {
             get => GetInstanceProperty<string[]?>();
         }
@@ -494,6 +590,13 @@ namespace cloudflare.NotificationPolicy
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "queryIdInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? QueryIdInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "queryTagInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public virtual string[]? QueryTagInput
         {
@@ -529,6 +632,13 @@ namespace cloudflare.NotificationPolicy
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "sourceInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? SourceInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "statusInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public virtual string[]? StatusInput
         {
@@ -559,6 +669,13 @@ namespace cloudflare.NotificationPolicy
         [JsiiOptional]
         [JsiiProperty(name: "tokenIdInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public virtual string[]? TokenIdInput
+        {
+            get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "totalSpendDollarsInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? TotalSpendDollarsInput
         {
             get => GetInstanceProperty<string[]?>();
         }
@@ -647,8 +764,43 @@ namespace cloudflare.NotificationPolicy
             set => SetInstanceProperty(value);
         }
 
+        [JsiiProperty(name: "alertTriggerPreferencesLongWindow", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] AlertTriggerPreferencesLongWindow
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "alertTriggerPreferencesMinimumThreshold", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] AlertTriggerPreferencesMinimumThreshold
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "alertTriggerPreferencesOperator", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] AlertTriggerPreferencesOperator
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "alertTriggerPreferencesShortWindow", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] AlertTriggerPreferencesShortWindow
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
         [JsiiProperty(name: "alertTriggerPreferencesValue", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] AlertTriggerPreferencesValue
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "checkId", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] CheckId
         {
             get => GetInstanceProperty<string[]>()!;
             set => SetInstanceProperty(value);
@@ -684,6 +836,13 @@ namespace cloudflare.NotificationPolicy
 
         [JsiiProperty(name: "eventType", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] EventType
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "executionInterval", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] ExecutionInterval
         {
             get => GetInstanceProperty<string[]>()!;
             set => SetInstanceProperty(value);
@@ -801,6 +960,13 @@ namespace cloudflare.NotificationPolicy
             set => SetInstanceProperty(value);
         }
 
+        [JsiiProperty(name: "queryId", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] QueryId
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
         [JsiiProperty(name: "queryTag", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] QueryTag
         {
@@ -836,6 +1002,13 @@ namespace cloudflare.NotificationPolicy
             set => SetInstanceProperty(value);
         }
 
+        [JsiiProperty(name: "source", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] Source
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
         [JsiiProperty(name: "status", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] Status
         {
@@ -866,6 +1039,13 @@ namespace cloudflare.NotificationPolicy
 
         [JsiiProperty(name: "tokenId", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] TokenId
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "totalSpendDollars", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] TotalSpendDollars
         {
             get => GetInstanceProperty<string[]>()!;
             set => SetInstanceProperty(value);

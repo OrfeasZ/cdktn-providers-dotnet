@@ -47,6 +47,12 @@ namespace cloudflare.DataCloudflareLogpushJobs
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "destinationName", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string DestinationName
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "enabled", typeJson: "{\"fqn\":\"cdktn.IResolvable\"}")]
         public virtual Io.Cdktn.IResolvable Enabled
         {

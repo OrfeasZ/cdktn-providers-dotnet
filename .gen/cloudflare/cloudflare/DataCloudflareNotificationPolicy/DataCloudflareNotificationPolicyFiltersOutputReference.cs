@@ -69,8 +69,38 @@ namespace cloudflare.DataCloudflareNotificationPolicy
             get => GetInstanceProperty<string[]>()!;
         }
 
+        [JsiiProperty(name: "alertTriggerPreferencesLongWindow", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] AlertTriggerPreferencesLongWindow
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "alertTriggerPreferencesMinimumThreshold", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] AlertTriggerPreferencesMinimumThreshold
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "alertTriggerPreferencesOperator", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] AlertTriggerPreferencesOperator
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "alertTriggerPreferencesShortWindow", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] AlertTriggerPreferencesShortWindow
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
         [JsiiProperty(name: "alertTriggerPreferencesValue", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] AlertTriggerPreferencesValue
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "checkId", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] CheckId
         {
             get => GetInstanceProperty<string[]>()!;
         }
@@ -101,6 +131,12 @@ namespace cloudflare.DataCloudflareNotificationPolicy
 
         [JsiiProperty(name: "eventType", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] EventType
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "executionInterval", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] ExecutionInterval
         {
             get => GetInstanceProperty<string[]>()!;
         }
@@ -201,6 +237,12 @@ namespace cloudflare.DataCloudflareNotificationPolicy
             get => GetInstanceProperty<string[]>()!;
         }
 
+        [JsiiProperty(name: "queryId", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] QueryId
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
         [JsiiProperty(name: "queryTag", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] QueryTag
         {
@@ -231,6 +273,12 @@ namespace cloudflare.DataCloudflareNotificationPolicy
             get => GetInstanceProperty<string[]>()!;
         }
 
+        [JsiiProperty(name: "source", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] Source
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
         [JsiiProperty(name: "status", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] Status
         {
@@ -257,6 +305,12 @@ namespace cloudflare.DataCloudflareNotificationPolicy
 
         [JsiiProperty(name: "tokenId", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] TokenId
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "totalSpendDollars", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] TotalSpendDollars
         {
             get => GetInstanceProperty<string[]>()!;
         }

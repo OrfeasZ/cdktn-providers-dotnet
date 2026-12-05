@@ -33,6 +33,18 @@ namespace cloudflare.ZeroTrustDeviceDefaultProfile
         {
         }
 
+        [JsiiMethod(name: "resetAllowed")]
+        public virtual void ResetAllowed()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetDefault")]
+        public virtual void ResetDefault()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiOptional]
         [JsiiProperty(name: "allowedInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public virtual string[]? AllowedInput

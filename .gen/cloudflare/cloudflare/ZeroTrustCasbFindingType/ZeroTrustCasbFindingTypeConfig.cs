@@ -9,7 +9,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
     [JsiiByValue(fqn: "cloudflare.zeroTrustCasbFindingType.ZeroTrustCasbFindingTypeConfig")]
     public class ZeroTrustCasbFindingTypeConfig : cloudflare.ZeroTrustCasbFindingType.IZeroTrustCasbFindingTypeConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#account_id ZeroTrustCasbFindingType#account_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#account_id ZeroTrustCasbFindingType#account_id}.</summary>
         [JsiiProperty(name: "accountId", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountId
         {
@@ -21,7 +21,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
 
         /// <summary>When true, this finding type applies to every current and future integration of the vendor.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#applies_to_all_integrations ZeroTrustCasbFindingType#applies_to_all_integrations}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#applies_to_all_integrations ZeroTrustCasbFindingType#applies_to_all_integrations}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "appliesToAllIntegrations", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}")]
@@ -53,7 +53,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
 
         /// <summary>Asset class this finding type applies to (PascalCase, e.g. GoogleWorkspaceFile).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#asset_class ZeroTrustCasbFindingType#asset_class}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#asset_class ZeroTrustCasbFindingType#asset_class}
         /// </remarks>
         [JsiiProperty(name: "assetClass", typeJson: "{\"primitive\":\"string\"}")]
         public string AssetClass
@@ -66,7 +66,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
         /// <remarks>
         /// Available values: "ANTHROPIC", "AWS", "BITBUCKET", "BOX", "CONFLUENCE", "DROPBOX", "GITHUB", "GOOGLE_CLOUD_PLATFORM", "GOOGLE_WORKSPACE", "JIRA", "MICROSOFT", "OPENAI", "SALESFORCE", "SERVICENOW", "SLACK", "ZOOM".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#asset_vendor ZeroTrustCasbFindingType#asset_vendor}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#asset_vendor ZeroTrustCasbFindingType#asset_vendor}
         /// </remarks>
         [JsiiProperty(name: "assetVendor", typeJson: "{\"primitive\":\"string\"}")]
         public string AssetVendor
@@ -77,7 +77,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
 
         /// <summary>Human-readable description of the finding type. Cannot be empty. Maximum 4096 characters.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#description ZeroTrustCasbFindingType#description}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#description ZeroTrustCasbFindingType#description}
         /// </remarks>
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}")]
         public string Description
@@ -90,7 +90,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
         /// <remarks>
         /// <c>package cloudflare.casb.custom</c> and <c>import rego.v1</c> are added automatically. Do not include package or import declarations. This field cannot be changed after creation. Maximum 4096 characters.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#expression ZeroTrustCasbFindingType#expression}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#expression ZeroTrustCasbFindingType#expression}
         /// </remarks>
         [JsiiProperty(name: "expression", typeJson: "{\"primitive\":\"string\"}")]
         public string Expression
@@ -101,7 +101,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
 
         /// <summary>Human-readable name for the finding type. Maximum 256 characters.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#name ZeroTrustCasbFindingType#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#name ZeroTrustCasbFindingType#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
@@ -112,7 +112,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
 
         /// <summary>Default severity used when no integration-specific severity override exists. Available values: "Critical", "High", "Medium", "Low".</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#severity ZeroTrustCasbFindingType#severity}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#severity ZeroTrustCasbFindingType#severity}
         /// </remarks>
         [JsiiProperty(name: "severity", typeJson: "{\"primitive\":\"string\"}")]
         public string Severity
@@ -123,7 +123,7 @@ namespace cloudflare.ZeroTrustCasbFindingType
 
         /// <summary>Required and non-empty when applies_to_all_integrations is false; omit when it is true.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_casb_finding_type#integration_ids ZeroTrustCasbFindingType#integration_ids}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_casb_finding_type#integration_ids ZeroTrustCasbFindingType#integration_ids}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "integrationIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]

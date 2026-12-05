@@ -12,7 +12,7 @@ namespace cloudflare.WorkerVersion
         /// For <c>type: durable-object</c>: Marks this entry as a Durable Object export.
         /// Available values: "worker", "durable-object".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#type WorkerVersion#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#type WorkerVersion#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
@@ -22,7 +22,7 @@ namespace cloudflare.WorkerVersion
 
         /// <summary>For `type: worker`: Cache override for this entrypoint. Overrides the Worker's global `cache_options.enabled` for this entrypoint only.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#cache WorkerVersion#cache}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#cache WorkerVersion#cache}
         /// </remarks>
         [JsiiProperty(name: "cache", typeJson: "{\"fqn\":\"cloudflare.workerVersion.WorkerVersionExportsCache\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -40,7 +40,7 @@ namespace cloudflare.WorkerVersion
         /// <c>metadata.containers</c>) that backs this Durable Object once the
         /// transfer settles. Valid only on live entries.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#container WorkerVersion#container}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#container WorkerVersion#container}
         /// </remarks>
         [JsiiProperty(name: "container", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -59,7 +59,7 @@ namespace cloudflare.WorkerVersion
         /// in the same <c>exports</c> map. Write-only: never present in GET
         /// responses.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#renamed_to WorkerVersion#renamed_to}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#renamed_to WorkerVersion#renamed_to}
         /// </remarks>
         [JsiiProperty(name: "renamedTo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -82,7 +82,7 @@ namespace cloudflare.WorkerVersion
         /// For <c>state: expecting-transfer</c>: Target side of a two-phase transfer.
         /// Available values: "created", "deleted", "renamed", "transferred", "expecting-transfer".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#state WorkerVersion#state}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#state WorkerVersion#state}
         /// </remarks>
         [JsiiProperty(name: "state", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -107,7 +107,7 @@ namespace cloudflare.WorkerVersion
         /// flow never provisions a new <c>legacy-kv</c> namespace.
         /// Available values: "sqlite", "legacy-kv".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#storage WorkerVersion#storage}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#storage WorkerVersion#storage}
         /// </remarks>
         [JsiiProperty(name: "storage", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -125,7 +125,7 @@ namespace cloudflare.WorkerVersion
         /// in the same account and dispatch-namespace context. Present on
         /// reads for <c>expecting-transfer</c> entries.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#transfer_from WorkerVersion#transfer_from}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#transfer_from WorkerVersion#transfer_from}
         /// </remarks>
         [JsiiProperty(name: "transferFrom", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -144,7 +144,7 @@ namespace cloudflare.WorkerVersion
         /// Cross-dispatch-namespace transfers are rejected. Write-only:
         /// never present in GET responses.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#transferred_to WorkerVersion#transferred_to}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#transferred_to WorkerVersion#transferred_to}
         /// </remarks>
         [JsiiProperty(name: "transferredTo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -168,7 +168,7 @@ namespace cloudflare.WorkerVersion
             /// For <c>type: durable-object</c>: Marks this entry as a Durable Object export.
             /// Available values: "worker", "durable-object".
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#type WorkerVersion#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#type WorkerVersion#type}
             /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
@@ -178,7 +178,7 @@ namespace cloudflare.WorkerVersion
 
             /// <summary>For `type: worker`: Cache override for this entrypoint. Overrides the Worker's global `cache_options.enabled` for this entrypoint only.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#cache WorkerVersion#cache}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#cache WorkerVersion#cache}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "cache", typeJson: "{\"fqn\":\"cloudflare.workerVersion.WorkerVersionExportsCache\"}", isOptional: true)]
@@ -193,7 +193,7 @@ namespace cloudflare.WorkerVersion
             /// <c>metadata.containers</c>) that backs this Durable Object once the
             /// transfer settles. Valid only on live entries.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#container WorkerVersion#container}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#container WorkerVersion#container}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "container", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -209,7 +209,7 @@ namespace cloudflare.WorkerVersion
             /// in the same <c>exports</c> map. Write-only: never present in GET
             /// responses.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#renamed_to WorkerVersion#renamed_to}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#renamed_to WorkerVersion#renamed_to}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "renamedTo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -229,7 +229,7 @@ namespace cloudflare.WorkerVersion
             /// For <c>state: expecting-transfer</c>: Target side of a two-phase transfer.
             /// Available values: "created", "deleted", "renamed", "transferred", "expecting-transfer".
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#state WorkerVersion#state}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#state WorkerVersion#state}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "state", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -251,7 +251,7 @@ namespace cloudflare.WorkerVersion
             /// flow never provisions a new <c>legacy-kv</c> namespace.
             /// Available values: "sqlite", "legacy-kv".
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#storage WorkerVersion#storage}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#storage WorkerVersion#storage}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "storage", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -266,7 +266,7 @@ namespace cloudflare.WorkerVersion
             /// in the same account and dispatch-namespace context. Present on
             /// reads for <c>expecting-transfer</c> entries.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#transfer_from WorkerVersion#transfer_from}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#transfer_from WorkerVersion#transfer_from}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "transferFrom", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -282,7 +282,7 @@ namespace cloudflare.WorkerVersion
             /// Cross-dispatch-namespace transfers are rejected. Write-only:
             /// never present in GET responses.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker_version#transferred_to WorkerVersion#transferred_to}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker_version#transferred_to WorkerVersion#transferred_to}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "transferredTo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

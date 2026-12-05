@@ -183,6 +183,12 @@ namespace cloudflare.ZeroTrustAccessIdentityProvider
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetMetadataUrl")]
+        public virtual void ResetMetadataUrl()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetOktaAccount")]
         public virtual void ResetOktaAccount()
         {
@@ -427,6 +433,13 @@ namespace cloudflare.ZeroTrustAccessIdentityProvider
         public virtual double? MaxSsoUrlLengthInput
         {
             get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "metadataUrlInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? MetadataUrlInput
+        {
+            get => GetInstanceProperty<string?>();
         }
 
         [JsiiOptional]
@@ -757,6 +770,13 @@ namespace cloudflare.ZeroTrustAccessIdentityProvider
         public virtual double MaxSsoUrlLength
         {
             get => GetInstanceProperty<double>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "metadataUrl", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string MetadataUrl
+        {
+            get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);
         }
 

@@ -14,7 +14,7 @@ namespace cloudflare.ZoneLockdown
         /// For <c>target: ip_range</c>: The configuration target. You must set the target to <c>ip_range</c> when specifying an IP address range in the Zone Lockdown rule.
         /// Available values: "ip", "ip_range".
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zone_lockdown#target ZoneLockdown#target}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone_lockdown#target ZoneLockdown#target}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "target", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -30,7 +30,7 @@ namespace cloudflare.ZoneLockdown
         ///
         /// For <c>target: ip_range</c>: The IP address range to match. You can only use prefix lengths <c>/16</c> and <c>/24</c>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zone_lockdown#value ZoneLockdown#value}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone_lockdown#value ZoneLockdown#value}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

@@ -159,6 +159,12 @@ namespace cloudflare.DataCloudflareZeroTrustAccessIdentityProviders
             get => GetInstanceProperty<double>()!;
         }
 
+        [JsiiProperty(name: "metadataUrl", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string MetadataUrl
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "oktaAccount", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string OktaAccount
         {
