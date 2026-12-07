@@ -9,7 +9,7 @@ namespace stripe.Invoice
     {
         /// <summary>Determines if the amount includes the IOF tax.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/invoice#amount_includes_iof Invoice#amount_includes_iof}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/invoice#amount_includes_iof Invoice#amount_includes_iof}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "amountIncludesIof", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -23,7 +23,7 @@ namespace stripe.Invoice
         /// <remarks>
         /// If unspecified, defaults to 14400 seconds (4 hours).
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/invoice#expires_after_seconds Invoice#expires_after_seconds}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/invoice#expires_after_seconds Invoice#expires_after_seconds}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "expiresAfterSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]

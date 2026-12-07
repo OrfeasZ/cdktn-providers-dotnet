@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
     {
         /// <summary>To which account the OutboundPayment is sent.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#recipient V2MoneyManagementOutboundPayment#recipient}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#recipient V2MoneyManagementOutboundPayment#recipient}
         /// </remarks>
         [JsiiProperty(name: "recipient", typeJson: "{\"primitive\":\"string\"}")]
         string Recipient
@@ -29,7 +29,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
         /// When both <c>from.currency</c> and <c>amount.currency</c> are supported, Stripe selects <c>from.currency</c> to minimize currency conversion.</description>
         /// </list>
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#currency V2MoneyManagementOutboundPayment#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#currency V2MoneyManagementOutboundPayment#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -43,7 +43,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>The payout method which the OutboundPayment uses to send payout.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#payout_method V2MoneyManagementOutboundPayment#payout_method}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#payout_method V2MoneyManagementOutboundPayment#payout_method}
         /// </remarks>
         [JsiiProperty(name: "payoutMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -57,7 +57,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>Payout method options for the OutboundPayment.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#payout_method_options V2MoneyManagementOutboundPayment#payout_method_options}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#payout_method_options V2MoneyManagementOutboundPayment#payout_method_options}
         /// </remarks>
         [JsiiProperty(name: "payoutMethodOptions", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentToPayoutMethodOptions\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -78,7 +78,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>To which account the OutboundPayment is sent.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#recipient V2MoneyManagementOutboundPayment#recipient}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#recipient V2MoneyManagementOutboundPayment#recipient}
             /// </remarks>
             [JsiiProperty(name: "recipient", typeJson: "{\"primitive\":\"string\"}")]
             public string Recipient
@@ -98,7 +98,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
             /// When both <c>from.currency</c> and <c>amount.currency</c> are supported, Stripe selects <c>from.currency</c> to minimize currency conversion.</description>
             /// </list>
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#currency V2MoneyManagementOutboundPayment#currency}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#currency V2MoneyManagementOutboundPayment#currency}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -109,7 +109,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>The payout method which the OutboundPayment uses to send payout.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#payout_method V2MoneyManagementOutboundPayment#payout_method}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#payout_method V2MoneyManagementOutboundPayment#payout_method}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "payoutMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -120,7 +120,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>Payout method options for the OutboundPayment.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#payout_method_options V2MoneyManagementOutboundPayment#payout_method_options}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#payout_method_options V2MoneyManagementOutboundPayment#payout_method_options}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "payoutMethodOptions", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentToPayoutMethodOptions\"}", isOptional: true)]

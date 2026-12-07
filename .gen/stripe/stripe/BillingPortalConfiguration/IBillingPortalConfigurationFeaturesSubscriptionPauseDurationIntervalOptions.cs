@@ -9,7 +9,7 @@ namespace stripe.BillingPortalConfiguration
     {
         /// <summary>Specifies the pause duration unit. Either `day`, `week`, `month`, or `year`.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/billing_portal_configuration#interval BillingPortalConfiguration#interval}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/billing_portal_configuration#interval BillingPortalConfiguration#interval}
         /// </remarks>
         [JsiiProperty(name: "interval", typeJson: "{\"primitive\":\"string\"}")]
         string Interval
@@ -19,7 +19,7 @@ namespace stripe.BillingPortalConfiguration
 
         /// <summary>The number of intervals in the pause duration. The maximum duration is three years.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/billing_portal_configuration#interval_count BillingPortalConfiguration#interval_count}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/billing_portal_configuration#interval_count BillingPortalConfiguration#interval_count}
         /// </remarks>
         [JsiiProperty(name: "intervalCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -40,7 +40,7 @@ namespace stripe.BillingPortalConfiguration
 
             /// <summary>Specifies the pause duration unit. Either `day`, `week`, `month`, or `year`.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/billing_portal_configuration#interval BillingPortalConfiguration#interval}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/billing_portal_configuration#interval BillingPortalConfiguration#interval}
             /// </remarks>
             [JsiiProperty(name: "interval", typeJson: "{\"primitive\":\"string\"}")]
             public string Interval
@@ -50,7 +50,7 @@ namespace stripe.BillingPortalConfiguration
 
             /// <summary>The number of intervals in the pause duration. The maximum duration is three years.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/billing_portal_configuration#interval_count BillingPortalConfiguration#interval_count}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/billing_portal_configuration#interval_count BillingPortalConfiguration#interval_count}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "intervalCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]

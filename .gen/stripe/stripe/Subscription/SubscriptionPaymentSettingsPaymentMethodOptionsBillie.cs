@@ -7,7 +7,7 @@ namespace stripe.Subscription
     [JsiiByValue(fqn: "stripe.subscription.SubscriptionPaymentSettingsPaymentMethodOptionsBillie")]
     public class SubscriptionPaymentSettingsPaymentMethodOptionsBillie : stripe.Subscription.ISubscriptionPaymentSettingsPaymentMethodOptionsBillie
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#company_details Subscription#company_details}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#company_details Subscription#company_details}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "companyDetails", typeJson: "{\"fqn\":\"stripe.subscription.SubscriptionPaymentSettingsPaymentMethodOptionsBillieCompanyDetails\"}", isOptional: true)]
         public stripe.Subscription.ISubscriptionPaymentSettingsPaymentMethodOptionsBillieCompanyDetails? CompanyDetails

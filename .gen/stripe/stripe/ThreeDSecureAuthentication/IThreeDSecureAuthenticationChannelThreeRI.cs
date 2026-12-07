@@ -9,7 +9,7 @@ namespace stripe.ThreeDSecureAuthentication
     {
         /// <summary>ID of the previous initial authenticated 3DS Authentication object.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#previous_authentication ThreeDSecureAuthentication#previous_authentication}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#previous_authentication ThreeDSecureAuthentication#previous_authentication}
         /// </remarks>
         [JsiiProperty(name: "previousAuthentication", typeJson: "{\"primitive\":\"string\"}")]
         string PreviousAuthentication
@@ -19,7 +19,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Type of the 3RI Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
@@ -36,7 +36,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>ID of the previous initial authenticated 3DS Authentication object.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#previous_authentication ThreeDSecureAuthentication#previous_authentication}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#previous_authentication ThreeDSecureAuthentication#previous_authentication}
             /// </remarks>
             [JsiiProperty(name: "previousAuthentication", typeJson: "{\"primitive\":\"string\"}")]
             public string PreviousAuthentication
@@ -46,7 +46,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Type of the 3RI Authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
             /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type

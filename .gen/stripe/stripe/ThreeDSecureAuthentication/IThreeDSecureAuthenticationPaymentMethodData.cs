@@ -7,7 +7,7 @@ namespace stripe.ThreeDSecureAuthentication
     [JsiiInterface(nativeType: typeof(IThreeDSecureAuthenticationPaymentMethodData), fullyQualifiedName: "stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationPaymentMethodData")]
     public interface IThreeDSecureAuthenticationPaymentMethodData
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#card ThreeDSecureAuthentication#card}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#card ThreeDSecureAuthentication#card}.</summary>
         [JsiiProperty(name: "card", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationPaymentMethodDataCard\"}")]
         stripe.ThreeDSecureAuthentication.IThreeDSecureAuthenticationPaymentMethodDataCard Card
         {
@@ -18,7 +18,7 @@ namespace stripe.ThreeDSecureAuthentication
         /// <remarks>
         /// An additional hash is included on the PaymentMethod with a name matching this value. It contains additional information specific to the PaymentMethod type.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
@@ -28,7 +28,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Billing information associated with the PaymentMethod that may be used or required by particular types of payment methods.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#billing_details ThreeDSecureAuthentication#billing_details}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#billing_details ThreeDSecureAuthentication#billing_details}
         /// </remarks>
         [JsiiProperty(name: "billingDetails", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationPaymentMethodDataBillingDetails\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -47,7 +47,7 @@ namespace stripe.ThreeDSecureAuthentication
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#card ThreeDSecureAuthentication#card}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#card ThreeDSecureAuthentication#card}.</summary>
             [JsiiProperty(name: "card", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationPaymentMethodDataCard\"}")]
             public stripe.ThreeDSecureAuthentication.IThreeDSecureAuthenticationPaymentMethodDataCard Card
             {
@@ -58,7 +58,7 @@ namespace stripe.ThreeDSecureAuthentication
             /// <remarks>
             /// An additional hash is included on the PaymentMethod with a name matching this value. It contains additional information specific to the PaymentMethod type.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
             /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
@@ -68,7 +68,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Billing information associated with the PaymentMethod that may be used or required by particular types of payment methods.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#billing_details ThreeDSecureAuthentication#billing_details}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#billing_details ThreeDSecureAuthentication#billing_details}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "billingDetails", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationPaymentMethodDataBillingDetails\"}", isOptional: true)]

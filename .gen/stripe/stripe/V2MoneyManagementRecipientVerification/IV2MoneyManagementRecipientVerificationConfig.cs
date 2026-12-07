@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementRecipientVerification
     {
         /// <summary>ID of the payout method that was verified.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_recipient_verification#payout_method V2MoneyManagementRecipientVerification#payout_method}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_recipient_verification#payout_method V2MoneyManagementRecipientVerification#payout_method}
         /// </remarks>
         [JsiiProperty(name: "payoutMethod", typeJson: "{\"primitive\":\"string\"}")]
         string PayoutMethod
@@ -19,7 +19,7 @@ namespace stripe.V2MoneyManagementRecipientVerification
 
         /// <summary>ID of the recipient account. Omitted for same-entity payouts.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_recipient_verification#recipient V2MoneyManagementRecipientVerification#recipient}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_recipient_verification#recipient V2MoneyManagementRecipientVerification#recipient}
         /// </remarks>
         [JsiiProperty(name: "recipient", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -40,7 +40,7 @@ namespace stripe.V2MoneyManagementRecipientVerification
 
             /// <summary>ID of the payout method that was verified.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_recipient_verification#payout_method V2MoneyManagementRecipientVerification#payout_method}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_recipient_verification#payout_method V2MoneyManagementRecipientVerification#payout_method}
             /// </remarks>
             [JsiiProperty(name: "payoutMethod", typeJson: "{\"primitive\":\"string\"}")]
             public string PayoutMethod
@@ -50,7 +50,7 @@ namespace stripe.V2MoneyManagementRecipientVerification
 
             /// <summary>ID of the recipient account. Omitted for same-entity payouts.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_recipient_verification#recipient V2MoneyManagementRecipientVerification#recipient}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_recipient_verification#recipient V2MoneyManagementRecipientVerification#recipient}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "recipient", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

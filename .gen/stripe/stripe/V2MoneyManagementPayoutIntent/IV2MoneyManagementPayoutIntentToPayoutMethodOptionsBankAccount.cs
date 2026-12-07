@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
     {
         /// <summary>Per-network configuration options.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#preferred_network_options V2MoneyManagementPayoutIntent#preferred_network_options}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#preferred_network_options V2MoneyManagementPayoutIntent#preferred_network_options}
         /// </remarks>
         [JsiiProperty(name: "preferredNetworkOptions", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementPayoutIntent.V2MoneyManagementPayoutIntentToPayoutMethodOptionsBankAccountPreferredNetworkOptions\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -23,7 +23,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
 
         /// <summary>The preferred networks to use for this PayoutIntent.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#preferred_networks V2MoneyManagementPayoutIntent#preferred_networks}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#preferred_networks V2MoneyManagementPayoutIntent#preferred_networks}
         /// </remarks>
         [JsiiProperty(name: "preferredNetworks", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -44,7 +44,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
 
             /// <summary>Per-network configuration options.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#preferred_network_options V2MoneyManagementPayoutIntent#preferred_network_options}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#preferred_network_options V2MoneyManagementPayoutIntent#preferred_network_options}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "preferredNetworkOptions", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementPayoutIntent.V2MoneyManagementPayoutIntentToPayoutMethodOptionsBankAccountPreferredNetworkOptions\"}", isOptional: true)]
@@ -55,7 +55,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
 
             /// <summary>The preferred networks to use for this PayoutIntent.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#preferred_networks V2MoneyManagementPayoutIntent#preferred_networks}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#preferred_networks V2MoneyManagementPayoutIntent#preferred_networks}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "preferredNetworks", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]

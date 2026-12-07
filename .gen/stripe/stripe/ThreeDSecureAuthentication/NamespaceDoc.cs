@@ -5,7 +5,7 @@ namespace stripe.ThreeDSecureAuthentication
     /// <remarks>
     /// <h1><c>stripe_three_d_secure_authentication</c></h1>
     ///
-    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication"><c>stripe_three_d_secure_authentication</c></a>.
+    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication"><c>stripe_three_d_secure_authentication</c></a>.
     /// </remarks>
     [System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]
     public class NamespaceDoc

@@ -9,7 +9,7 @@ namespace stripe.ProductCatalogTrialOffer
     {
         /// <summary>The number of iterations of the price's interval for this trial offer.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#iterations ProductCatalogTrialOffer#iterations}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#iterations ProductCatalogTrialOffer#iterations}
         /// </remarks>
         [JsiiProperty(name: "iterations", typeJson: "{\"primitive\":\"number\"}")]
         double Iterations
@@ -26,7 +26,7 @@ namespace stripe.ProductCatalogTrialOffer
 
             /// <summary>The number of iterations of the price's interval for this trial offer.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#iterations ProductCatalogTrialOffer#iterations}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#iterations ProductCatalogTrialOffer#iterations}
             /// </remarks>
             [JsiiProperty(name: "iterations", typeJson: "{\"primitive\":\"number\"}")]
             public double Iterations

@@ -11,7 +11,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
     {
         /// <summary>The account number or IBAN of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#account_number V2MoneyManagementOutboundSetupIntent#account_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#account_number V2MoneyManagementOutboundSetupIntent#account_number}
         /// </remarks>
         [JsiiProperty(name: "accountNumber", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountNumber
@@ -22,7 +22,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
         /// <summary>The country code of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#country V2MoneyManagementOutboundSetupIntent#country}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#country V2MoneyManagementOutboundSetupIntent#country}
         /// </remarks>
         [JsiiProperty(name: "country", typeJson: "{\"primitive\":\"string\"}")]
         public string Country
@@ -33,7 +33,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
         /// <summary>The currency of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#currency V2MoneyManagementOutboundSetupIntent#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#currency V2MoneyManagementOutboundSetupIntent#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
         public string Currency
@@ -44,7 +44,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
         /// <summary>Closed Enum. The type of the bank account (checking or savings).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#bank_account_type V2MoneyManagementOutboundSetupIntent#bank_account_type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#bank_account_type V2MoneyManagementOutboundSetupIntent#bank_account_type}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bankAccountType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -56,7 +56,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
         /// <summary>The branch number of the bank account, if present.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#branch_number V2MoneyManagementOutboundSetupIntent#branch_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#branch_number V2MoneyManagementOutboundSetupIntent#branch_number}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "branchNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -68,7 +68,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
         /// <summary>The routing number of the bank account, if present.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#routing_number V2MoneyManagementOutboundSetupIntent#routing_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#routing_number V2MoneyManagementOutboundSetupIntent#routing_number}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "routingNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -80,7 +80,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
         /// <summary>The swift code of the bank account, if present.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#swift_code V2MoneyManagementOutboundSetupIntent#swift_code}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#swift_code V2MoneyManagementOutboundSetupIntent#swift_code}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "swiftCode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

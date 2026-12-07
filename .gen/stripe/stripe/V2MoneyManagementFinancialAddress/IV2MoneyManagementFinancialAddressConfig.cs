@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
     {
         /// <summary>The ID of the FinancialAccount this FinancialAddress corresponds to.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#financial_account V2MoneyManagementFinancialAddress#financial_account}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#financial_account V2MoneyManagementFinancialAddress#financial_account}
         /// </remarks>
         [JsiiProperty(name: "financialAccount", typeJson: "{\"primitive\":\"string\"}")]
         string FinancialAccount
@@ -19,7 +19,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
 
         /// <summary>Open Enum. The type of FinancialAddress.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#type V2MoneyManagementFinancialAddress#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#type V2MoneyManagementFinancialAddress#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
@@ -29,7 +29,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
 
         /// <summary>Bank account details for this FinancialAddress.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#bank_account V2MoneyManagementFinancialAddress#bank_account}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#bank_account V2MoneyManagementFinancialAddress#bank_account}
         /// </remarks>
         [JsiiProperty(name: "bankAccount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementFinancialAddress.V2MoneyManagementFinancialAddressBankAccount\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -50,7 +50,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
 
             /// <summary>The ID of the FinancialAccount this FinancialAddress corresponds to.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#financial_account V2MoneyManagementFinancialAddress#financial_account}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#financial_account V2MoneyManagementFinancialAddress#financial_account}
             /// </remarks>
             [JsiiProperty(name: "financialAccount", typeJson: "{\"primitive\":\"string\"}")]
             public string FinancialAccount
@@ -60,7 +60,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
 
             /// <summary>Open Enum. The type of FinancialAddress.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#type V2MoneyManagementFinancialAddress#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#type V2MoneyManagementFinancialAddress#type}
             /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
@@ -70,7 +70,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
 
             /// <summary>Bank account details for this FinancialAddress.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#bank_account V2MoneyManagementFinancialAddress#bank_account}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#bank_account V2MoneyManagementFinancialAddress#bank_account}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "bankAccount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementFinancialAddress.V2MoneyManagementFinancialAddressBankAccount\"}", isOptional: true)]

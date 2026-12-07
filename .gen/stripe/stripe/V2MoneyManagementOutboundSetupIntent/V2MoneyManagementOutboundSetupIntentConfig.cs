@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
     {
         /// <summary>Use the PayoutMethods API to list and interact with PayoutMethod objects.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#payout_method V2MoneyManagementOutboundSetupIntent#payout_method}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#payout_method V2MoneyManagementOutboundSetupIntent#payout_method}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "payoutMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -23,7 +23,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
         /// <remarks>
         /// If a payout_method provided, used to update data on the credential linked to this setup intent.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#payout_method_data V2MoneyManagementOutboundSetupIntent#payout_method_data}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#payout_method_data V2MoneyManagementOutboundSetupIntent#payout_method_data}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "payoutMethodData", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundSetupIntent.V2MoneyManagementOutboundSetupIntentPayoutMethodData\"}", isOptional: true)]
@@ -35,7 +35,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
         /// <summary>The intended money movement flow this payout method should be set up for, specified in params.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#usage_intent V2MoneyManagementOutboundSetupIntent#usage_intent}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#usage_intent V2MoneyManagementOutboundSetupIntent#usage_intent}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "usageIntent", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

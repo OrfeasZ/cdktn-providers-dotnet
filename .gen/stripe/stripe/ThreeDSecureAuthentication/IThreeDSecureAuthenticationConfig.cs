@@ -9,7 +9,7 @@ namespace stripe.ThreeDSecureAuthentication
     {
         /// <summary>Contains details on the channel used (browser, 3RI) for a standalone 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#channel ThreeDSecureAuthentication#channel}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#channel ThreeDSecureAuthentication#channel}
         /// </remarks>
         [JsiiProperty(name: "channel", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationChannel\"}")]
         stripe.ThreeDSecureAuthentication.IThreeDSecureAuthenticationChannel Channel
@@ -19,7 +19,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Indicates whether this 3DS Authentication is being performed for a payment or non-payment use case.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#message_category ThreeDSecureAuthentication#message_category}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#message_category ThreeDSecureAuthentication#message_category}
         /// </remarks>
         [JsiiProperty(name: "messageCategory", typeJson: "{\"primitive\":\"string\"}")]
         string MessageCategory
@@ -29,7 +29,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Contains additional details about the acquirer for a 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#acquirer_details ThreeDSecureAuthentication#acquirer_details}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#acquirer_details ThreeDSecureAuthentication#acquirer_details}
         /// </remarks>
         [JsiiProperty(name: "acquirerDetails", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationAcquirerDetails\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -43,7 +43,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>The amount for this 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#amount ThreeDSecureAuthentication#amount}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#amount ThreeDSecureAuthentication#amount}
         /// </remarks>
         [JsiiProperty(name: "amount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -57,7 +57,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#currency ThreeDSecureAuthentication#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#currency ThreeDSecureAuthentication#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -71,7 +71,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>The 3DS directory server with which this 3DS Authentication was processed.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#directory_server ThreeDSecureAuthentication#directory_server}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#directory_server ThreeDSecureAuthentication#directory_server}
         /// </remarks>
         [JsiiProperty(name: "directoryServer", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -85,7 +85,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Contains details of the flow preference used for a standalone 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#flow_preference ThreeDSecureAuthentication#flow_preference}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#flow_preference ThreeDSecureAuthentication#flow_preference}
         /// </remarks>
         [JsiiProperty(name: "flowPreference", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationFlowPreference\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -99,7 +99,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Contains information about the future authorisations related to this authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#future_usage ThreeDSecureAuthentication#future_usage}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#future_usage ThreeDSecureAuthentication#future_usage}
         /// </remarks>
         [JsiiProperty(name: "futureUsage", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationFutureUsage\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -113,7 +113,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to an object. This can be useful for storing additional information about the object in a structured format.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#metadata ThreeDSecureAuthentication#metadata}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#metadata ThreeDSecureAuthentication#metadata}
         /// </remarks>
         [JsiiProperty(name: "metadata", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -127,7 +127,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>ID of the payment method (a PaymentMethod object) to attach to this 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#payment_method ThreeDSecureAuthentication#payment_method}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#payment_method ThreeDSecureAuthentication#payment_method}
         /// </remarks>
         [JsiiProperty(name: "paymentMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -143,7 +143,7 @@ namespace stripe.ThreeDSecureAuthentication
         /// <remarks>
         /// This is mutually exclusive with the <c>payment_method</c> parameter.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#payment_method_data ThreeDSecureAuthentication#payment_method_data}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#payment_method_data ThreeDSecureAuthentication#payment_method_data}
         /// </remarks>
         [JsiiProperty(name: "paymentMethodData", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationPaymentMethodData\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -157,7 +157,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>The reason for invoking this 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#reason ThreeDSecureAuthentication#reason}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#reason ThreeDSecureAuthentication#reason}
         /// </remarks>
         [JsiiProperty(name: "reason", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -171,7 +171,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Contains details about the shipping address for a 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#shipping_address ThreeDSecureAuthentication#shipping_address}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#shipping_address ThreeDSecureAuthentication#shipping_address}
         /// </remarks>
         [JsiiProperty(name: "shippingAddress", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationShippingAddress\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -189,7 +189,7 @@ namespace stripe.ThreeDSecureAuthentication
         ///
         /// Refer to the <a href="/payments/3d-secure/standalone-3d-secure#submit-at-creation">Submit at creation section of the standalone 3DS guide</a> for more information.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#submit ThreeDSecureAuthentication#submit}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#submit ThreeDSecureAuthentication#submit}
         /// </remarks>
         [JsiiProperty(name: "submit", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -210,7 +210,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Contains details on the channel used (browser, 3RI) for a standalone 3DS Authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#channel ThreeDSecureAuthentication#channel}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#channel ThreeDSecureAuthentication#channel}
             /// </remarks>
             [JsiiProperty(name: "channel", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationChannel\"}")]
             public stripe.ThreeDSecureAuthentication.IThreeDSecureAuthenticationChannel Channel
@@ -220,7 +220,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Indicates whether this 3DS Authentication is being performed for a payment or non-payment use case.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#message_category ThreeDSecureAuthentication#message_category}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#message_category ThreeDSecureAuthentication#message_category}
             /// </remarks>
             [JsiiProperty(name: "messageCategory", typeJson: "{\"primitive\":\"string\"}")]
             public string MessageCategory
@@ -230,7 +230,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Contains additional details about the acquirer for a 3DS Authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#acquirer_details ThreeDSecureAuthentication#acquirer_details}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#acquirer_details ThreeDSecureAuthentication#acquirer_details}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "acquirerDetails", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationAcquirerDetails\"}", isOptional: true)]
@@ -241,7 +241,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>The amount for this 3DS Authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#amount ThreeDSecureAuthentication#amount}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#amount ThreeDSecureAuthentication#amount}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "amount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -252,7 +252,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Three-letter [ISO currency code](https://www.iso.org/iso-4217-currency-codes.html), in lowercase. Must be a [supported currency](https://stripe.com/docs/currencies).</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#currency ThreeDSecureAuthentication#currency}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#currency ThreeDSecureAuthentication#currency}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -263,7 +263,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>The 3DS directory server with which this 3DS Authentication was processed.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#directory_server ThreeDSecureAuthentication#directory_server}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#directory_server ThreeDSecureAuthentication#directory_server}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "directoryServer", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -274,7 +274,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Contains details of the flow preference used for a standalone 3DS Authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#flow_preference ThreeDSecureAuthentication#flow_preference}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#flow_preference ThreeDSecureAuthentication#flow_preference}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "flowPreference", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationFlowPreference\"}", isOptional: true)]
@@ -285,7 +285,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Contains information about the future authorisations related to this authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#future_usage ThreeDSecureAuthentication#future_usage}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#future_usage ThreeDSecureAuthentication#future_usage}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "futureUsage", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationFutureUsage\"}", isOptional: true)]
@@ -296,7 +296,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Set of [key-value pairs](https://docs.stripe.com/api/metadata) that you can attach to an object. This can be useful for storing additional information about the object in a structured format.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#metadata ThreeDSecureAuthentication#metadata}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#metadata ThreeDSecureAuthentication#metadata}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "metadata", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
@@ -307,7 +307,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>ID of the payment method (a PaymentMethod object) to attach to this 3DS Authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#payment_method ThreeDSecureAuthentication#payment_method}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#payment_method ThreeDSecureAuthentication#payment_method}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "paymentMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -320,7 +320,7 @@ namespace stripe.ThreeDSecureAuthentication
             /// <remarks>
             /// This is mutually exclusive with the <c>payment_method</c> parameter.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#payment_method_data ThreeDSecureAuthentication#payment_method_data}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#payment_method_data ThreeDSecureAuthentication#payment_method_data}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "paymentMethodData", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationPaymentMethodData\"}", isOptional: true)]
@@ -331,7 +331,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>The reason for invoking this 3DS Authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#reason ThreeDSecureAuthentication#reason}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#reason ThreeDSecureAuthentication#reason}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "reason", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -342,7 +342,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Contains details about the shipping address for a 3DS Authentication.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#shipping_address ThreeDSecureAuthentication#shipping_address}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#shipping_address ThreeDSecureAuthentication#shipping_address}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "shippingAddress", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationShippingAddress\"}", isOptional: true)]
@@ -357,7 +357,7 @@ namespace stripe.ThreeDSecureAuthentication
             ///
             /// Refer to the <a href="/payments/3d-secure/standalone-3d-secure#submit-at-creation">Submit at creation section of the standalone 3DS guide</a> for more information.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#submit ThreeDSecureAuthentication#submit}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#submit ThreeDSecureAuthentication#submit}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "submit", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

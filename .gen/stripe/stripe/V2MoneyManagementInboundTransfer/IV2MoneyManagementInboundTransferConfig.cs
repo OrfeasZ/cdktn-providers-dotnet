@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
     {
         /// <summary>The amount in specified currency that will land in the FinancialAccount balance.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#amount V2MoneyManagementInboundTransfer#amount}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#amount V2MoneyManagementInboundTransfer#amount}
         /// </remarks>
         [JsiiProperty(name: "amount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementInboundTransfer.V2MoneyManagementInboundTransferAmount\"}")]
         stripe.V2MoneyManagementInboundTransfer.IV2MoneyManagementInboundTransferAmount Amount
@@ -19,7 +19,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
         /// <summary>A nested object containing information about the origin of the InboundTransfer.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#from V2MoneyManagementInboundTransfer#from}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#from V2MoneyManagementInboundTransfer#from}
         /// </remarks>
         [JsiiProperty(name: "from", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementInboundTransfer.V2MoneyManagementInboundTransferFrom\"}")]
         stripe.V2MoneyManagementInboundTransfer.IV2MoneyManagementInboundTransferFrom From
@@ -29,7 +29,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
         /// <summary>A nested object containing information about the destination of the InboundTransfer.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#to V2MoneyManagementInboundTransfer#to}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#to V2MoneyManagementInboundTransfer#to}
         /// </remarks>
         [JsiiProperty(name: "to", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementInboundTransfer.V2MoneyManagementInboundTransferTo\"}")]
         stripe.V2MoneyManagementInboundTransfer.IV2MoneyManagementInboundTransferTo To
@@ -39,7 +39,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
         /// <summary>A freeform text field provided by user, containing metadata.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#description V2MoneyManagementInboundTransfer#description}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#description V2MoneyManagementInboundTransfer#description}
         /// </remarks>
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -60,7 +60,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
             /// <summary>The amount in specified currency that will land in the FinancialAccount balance.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#amount V2MoneyManagementInboundTransfer#amount}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#amount V2MoneyManagementInboundTransfer#amount}
             /// </remarks>
             [JsiiProperty(name: "amount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementInboundTransfer.V2MoneyManagementInboundTransferAmount\"}")]
             public stripe.V2MoneyManagementInboundTransfer.IV2MoneyManagementInboundTransferAmount Amount
@@ -70,7 +70,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
             /// <summary>A nested object containing information about the origin of the InboundTransfer.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#from V2MoneyManagementInboundTransfer#from}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#from V2MoneyManagementInboundTransfer#from}
             /// </remarks>
             [JsiiProperty(name: "from", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementInboundTransfer.V2MoneyManagementInboundTransferFrom\"}")]
             public stripe.V2MoneyManagementInboundTransfer.IV2MoneyManagementInboundTransferFrom From
@@ -80,7 +80,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
             /// <summary>A nested object containing information about the destination of the InboundTransfer.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#to V2MoneyManagementInboundTransfer#to}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#to V2MoneyManagementInboundTransfer#to}
             /// </remarks>
             [JsiiProperty(name: "to", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementInboundTransfer.V2MoneyManagementInboundTransferTo\"}")]
             public stripe.V2MoneyManagementInboundTransfer.IV2MoneyManagementInboundTransferTo To
@@ -90,7 +90,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
             /// <summary>A freeform text field provided by user, containing metadata.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#description V2MoneyManagementInboundTransfer#description}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#description V2MoneyManagementInboundTransfer#description}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

@@ -7,7 +7,7 @@ namespace stripe.Subscription
     [JsiiInterface(nativeType: typeof(ISubscriptionPaymentSettingsPaymentMethodOptionsBlik), fullyQualifiedName: "stripe.subscription.SubscriptionPaymentSettingsPaymentMethodOptionsBlik")]
     public interface ISubscriptionPaymentSettingsPaymentMethodOptionsBlik
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#mandate_options Subscription#mandate_options}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#mandate_options Subscription#mandate_options}.</summary>
         [JsiiProperty(name: "mandateOptions", typeJson: "{\"fqn\":\"stripe.subscription.SubscriptionPaymentSettingsPaymentMethodOptionsBlikMandateOptions\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         stripe.Subscription.ISubscriptionPaymentSettingsPaymentMethodOptionsBlikMandateOptions? MandateOptions
@@ -25,7 +25,7 @@ namespace stripe.Subscription
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#mandate_options Subscription#mandate_options}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#mandate_options Subscription#mandate_options}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "mandateOptions", typeJson: "{\"fqn\":\"stripe.subscription.SubscriptionPaymentSettingsPaymentMethodOptionsBlikMandateOptions\"}", isOptional: true)]
             public stripe.Subscription.ISubscriptionPaymentSettingsPaymentMethodOptionsBlikMandateOptions? MandateOptions

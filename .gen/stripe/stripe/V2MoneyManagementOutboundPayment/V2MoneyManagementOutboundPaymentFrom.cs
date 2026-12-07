@@ -11,7 +11,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
     {
         /// <summary>Describes the FinancialAmount's currency drawn from.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#currency V2MoneyManagementOutboundPayment#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#currency V2MoneyManagementOutboundPayment#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
         public string Currency
@@ -22,7 +22,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>The FinancialAccount that funds were pulled from.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#financial_account V2MoneyManagementOutboundPayment#financial_account}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#financial_account V2MoneyManagementOutboundPayment#financial_account}
         /// </remarks>
         [JsiiProperty(name: "financialAccount", typeJson: "{\"primitive\":\"string\"}")]
         public string FinancialAccount

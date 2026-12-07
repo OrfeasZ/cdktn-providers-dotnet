@@ -7,7 +7,7 @@ namespace stripe.SubscriptionSchedule
     [JsiiInterface(nativeType: typeof(ISubscriptionSchedulePauseSchedulesPauseSettings), fullyQualifiedName: "stripe.subscriptionSchedule.SubscriptionSchedulePauseSchedulesPauseSettings")]
     public interface ISubscriptionSchedulePauseSchedulesPauseSettings
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#bill_for SubscriptionSchedule#bill_for}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#bill_for SubscriptionSchedule#bill_for}.</summary>
         [JsiiProperty(name: "billFor", typeJson: "{\"fqn\":\"stripe.subscriptionSchedule.SubscriptionSchedulePauseSchedulesPauseSettingsBillFor\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         stripe.SubscriptionSchedule.ISubscriptionSchedulePauseSchedulesPauseSettingsBillFor? BillFor
@@ -20,7 +20,7 @@ namespace stripe.SubscriptionSchedule
 
         /// <summary>Determines how to handle debits and credits when pausing.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#invoicing_behavior SubscriptionSchedule#invoicing_behavior}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#invoicing_behavior SubscriptionSchedule#invoicing_behavior}
         /// </remarks>
         [JsiiProperty(name: "invoicingBehavior", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -34,7 +34,7 @@ namespace stripe.SubscriptionSchedule
 
         /// <summary>The type of pause settings.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#type SubscriptionSchedule#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#type SubscriptionSchedule#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -53,7 +53,7 @@ namespace stripe.SubscriptionSchedule
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#bill_for SubscriptionSchedule#bill_for}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#bill_for SubscriptionSchedule#bill_for}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "billFor", typeJson: "{\"fqn\":\"stripe.subscriptionSchedule.SubscriptionSchedulePauseSchedulesPauseSettingsBillFor\"}", isOptional: true)]
             public stripe.SubscriptionSchedule.ISubscriptionSchedulePauseSchedulesPauseSettingsBillFor? BillFor
@@ -63,7 +63,7 @@ namespace stripe.SubscriptionSchedule
 
             /// <summary>Determines how to handle debits and credits when pausing.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#invoicing_behavior SubscriptionSchedule#invoicing_behavior}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#invoicing_behavior SubscriptionSchedule#invoicing_behavior}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "invoicingBehavior", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -74,7 +74,7 @@ namespace stripe.SubscriptionSchedule
 
             /// <summary>The type of pause settings.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#type SubscriptionSchedule#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#type SubscriptionSchedule#type}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

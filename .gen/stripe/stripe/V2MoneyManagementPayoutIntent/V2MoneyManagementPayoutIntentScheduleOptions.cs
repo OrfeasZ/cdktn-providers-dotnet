@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
     {
         /// <summary>The date when the payout should be executed, in YYYY-MM-DD format.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#execute_on V2MoneyManagementPayoutIntent#execute_on}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#execute_on V2MoneyManagementPayoutIntent#execute_on}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "executeOn", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

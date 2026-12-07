@@ -9,7 +9,7 @@ namespace stripe.SetupIntent
     {
         /// <summary>Date at which the mandate expires.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/setup_intent#expires_at SetupIntent#expires_at}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/setup_intent#expires_at SetupIntent#expires_at}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "expiresAt", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]

@@ -11,7 +11,7 @@ namespace stripe.V2CoreVaultUsBankAccount
     {
         /// <summary>The account number of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_us_bank_account#account_number V2CoreVaultUsBankAccount#account_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_us_bank_account#account_number V2CoreVaultUsBankAccount#account_number}
         /// </remarks>
         [JsiiProperty(name: "accountNumber", typeJson: "{\"primitive\":\"string\"}")]
         public string AccountNumber
@@ -22,7 +22,7 @@ namespace stripe.V2CoreVaultUsBankAccount
 
         /// <summary>The currency of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_us_bank_account#currency V2CoreVaultUsBankAccount#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_us_bank_account#currency V2CoreVaultUsBankAccount#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
         public string Currency
@@ -33,7 +33,7 @@ namespace stripe.V2CoreVaultUsBankAccount
 
         /// <summary>Closed Enum. The type of bank account (checking or savings).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_us_bank_account#bank_account_type V2CoreVaultUsBankAccount#bank_account_type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_us_bank_account#bank_account_type V2CoreVaultUsBankAccount#bank_account_type}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bankAccountType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -45,7 +45,7 @@ namespace stripe.V2CoreVaultUsBankAccount
 
         /// <summary>The fedwire routing number of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_us_bank_account#fedwire_routing_number V2CoreVaultUsBankAccount#fedwire_routing_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_us_bank_account#fedwire_routing_number V2CoreVaultUsBankAccount#fedwire_routing_number}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "fedwireRoutingNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -57,7 +57,7 @@ namespace stripe.V2CoreVaultUsBankAccount
 
         /// <summary>The ACH routing number of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_us_bank_account#routing_number V2CoreVaultUsBankAccount#routing_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_us_bank_account#routing_number V2CoreVaultUsBankAccount#routing_number}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "routingNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

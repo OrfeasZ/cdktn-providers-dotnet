@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
     {
         /// <summary>Options for bank account payout methods.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#bank_account V2MoneyManagementOutboundPayment#bank_account}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#bank_account V2MoneyManagementOutboundPayment#bank_account}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bankAccount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentToPayoutMethodOptionsBankAccount\"}", isOptional: true)]

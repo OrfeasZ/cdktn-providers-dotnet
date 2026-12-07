@@ -11,7 +11,7 @@ namespace stripe.ThreeDSecureAuthentication
     {
         /// <summary>Type of channel you would prefer to use for this 3DS Authentication. Only browser.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#type ThreeDSecureAuthentication#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
@@ -22,7 +22,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Contains details on the browser for a standalone 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#browser ThreeDSecureAuthentication#browser}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#browser ThreeDSecureAuthentication#browser}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "browser", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationChannelBrowser\"}", isOptional: true)]
@@ -34,7 +34,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Contains details for a 3RI standalone 3DS Authentication.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#three_r_i ThreeDSecureAuthentication#three_r_i}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#three_r_i ThreeDSecureAuthentication#three_r_i}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "threeRI", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationChannelThreeRI\"}", isOptional: true)]

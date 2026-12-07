@@ -7,7 +7,7 @@ namespace stripe.ThreeDSecureAuthentication
     [JsiiInterface(nativeType: typeof(IThreeDSecureAuthenticationPaymentMethodDataCard), fullyQualifiedName: "stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationPaymentMethodDataCard")]
     public interface IThreeDSecureAuthenticationPaymentMethodDataCard
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#cvc ThreeDSecureAuthentication#cvc}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#cvc ThreeDSecureAuthentication#cvc}.</summary>
         [JsiiProperty(name: "cvc", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Cvc
@@ -18,7 +18,7 @@ namespace stripe.ThreeDSecureAuthentication
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#exp_month ThreeDSecureAuthentication#exp_month}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#exp_month ThreeDSecureAuthentication#exp_month}.</summary>
         [JsiiProperty(name: "expMonth", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? ExpMonth
@@ -29,7 +29,7 @@ namespace stripe.ThreeDSecureAuthentication
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#exp_year ThreeDSecureAuthentication#exp_year}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#exp_year ThreeDSecureAuthentication#exp_year}.</summary>
         [JsiiProperty(name: "expYear", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? ExpYear
@@ -40,7 +40,7 @@ namespace stripe.ThreeDSecureAuthentication
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#number ThreeDSecureAuthentication#number}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#number ThreeDSecureAuthentication#number}.</summary>
         [JsiiProperty(name: "number", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Number
@@ -51,7 +51,7 @@ namespace stripe.ThreeDSecureAuthentication
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#token ThreeDSecureAuthentication#token}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#token ThreeDSecureAuthentication#token}.</summary>
         [JsiiProperty(name: "token", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Token
@@ -69,7 +69,7 @@ namespace stripe.ThreeDSecureAuthentication
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#cvc ThreeDSecureAuthentication#cvc}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#cvc ThreeDSecureAuthentication#cvc}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "cvc", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Cvc
@@ -77,7 +77,7 @@ namespace stripe.ThreeDSecureAuthentication
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#exp_month ThreeDSecureAuthentication#exp_month}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#exp_month ThreeDSecureAuthentication#exp_month}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "expMonth", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? ExpMonth
@@ -85,7 +85,7 @@ namespace stripe.ThreeDSecureAuthentication
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#exp_year ThreeDSecureAuthentication#exp_year}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#exp_year ThreeDSecureAuthentication#exp_year}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "expYear", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? ExpYear
@@ -93,7 +93,7 @@ namespace stripe.ThreeDSecureAuthentication
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#number ThreeDSecureAuthentication#number}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#number ThreeDSecureAuthentication#number}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "number", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Number
@@ -101,7 +101,7 @@ namespace stripe.ThreeDSecureAuthentication
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#token ThreeDSecureAuthentication#token}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#token ThreeDSecureAuthentication#token}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "token", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Token

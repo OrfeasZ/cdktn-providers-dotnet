@@ -9,7 +9,7 @@ namespace stripe.SubscriptionSchedule
     {
         /// <summary>The billing cycle anchor that applies when the subscription is resumed.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#billing_cycle_anchor SubscriptionSchedule#billing_cycle_anchor}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#billing_cycle_anchor SubscriptionSchedule#billing_cycle_anchor}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "billingCycleAnchor", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -21,7 +21,7 @@ namespace stripe.SubscriptionSchedule
 
         /// <summary>Controls whether Stripe attempts payment on the resumption invoice and how that affects the subscription's status.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#payment_behavior SubscriptionSchedule#payment_behavior}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#payment_behavior SubscriptionSchedule#payment_behavior}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "paymentBehavior", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -33,7 +33,7 @@ namespace stripe.SubscriptionSchedule
 
         /// <summary>Determines how to handle prorations resulting from the billing_cycle_anchor change on resume.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#proration_behavior SubscriptionSchedule#proration_behavior}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#proration_behavior SubscriptionSchedule#proration_behavior}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "prorationBehavior", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

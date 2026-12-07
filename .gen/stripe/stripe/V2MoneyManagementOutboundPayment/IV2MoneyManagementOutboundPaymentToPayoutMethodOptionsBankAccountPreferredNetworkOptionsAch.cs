@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
     {
         /// <summary>Open Enum. ACH submission timing.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#submission V2MoneyManagementOutboundPayment#submission}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#submission V2MoneyManagementOutboundPayment#submission}
         /// </remarks>
         [JsiiProperty(name: "submission", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -23,7 +23,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>The transaction purpose for this ACH payment.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#transaction_purpose V2MoneyManagementOutboundPayment#transaction_purpose}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#transaction_purpose V2MoneyManagementOutboundPayment#transaction_purpose}
         /// </remarks>
         [JsiiProperty(name: "transactionPurpose", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -44,7 +44,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>Open Enum. ACH submission timing.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#submission V2MoneyManagementOutboundPayment#submission}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#submission V2MoneyManagementOutboundPayment#submission}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "submission", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -55,7 +55,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>The transaction purpose for this ACH payment.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#transaction_purpose V2MoneyManagementOutboundPayment#transaction_purpose}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#transaction_purpose V2MoneyManagementOutboundPayment#transaction_purpose}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "transactionPurpose", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

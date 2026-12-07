@@ -7,7 +7,7 @@ namespace stripe.TaxLocation
     [JsiiInterface(nativeType: typeof(ITaxLocationConfig), fullyQualifiedName: "stripe.taxLocation.TaxLocationConfig")]
     public interface ITaxLocationConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_location#address TaxLocation#address}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_location#address TaxLocation#address}.</summary>
         [JsiiProperty(name: "address", typeJson: "{\"fqn\":\"stripe.taxLocation.TaxLocationAddress\"}")]
         stripe.TaxLocation.ITaxLocationAddress Address
         {
@@ -16,7 +16,7 @@ namespace stripe.TaxLocation
 
         /// <summary>The type of tax location to be defined. Currently the only option is `performance`.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_location#type TaxLocation#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_location#type TaxLocation#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
@@ -28,7 +28,7 @@ namespace stripe.TaxLocation
         /// <remarks>
         /// This can include information about the venue, types of events held, services available, or any relevant details for better identification (for example, "A spacious auditorium suitable for large concerts and events.").
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_location#description TaxLocation#description}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_location#description TaxLocation#description}
         /// </remarks>
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -47,7 +47,7 @@ namespace stripe.TaxLocation
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_location#address TaxLocation#address}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_location#address TaxLocation#address}.</summary>
             [JsiiProperty(name: "address", typeJson: "{\"fqn\":\"stripe.taxLocation.TaxLocationAddress\"}")]
             public stripe.TaxLocation.ITaxLocationAddress Address
             {
@@ -56,7 +56,7 @@ namespace stripe.TaxLocation
 
             /// <summary>The type of tax location to be defined. Currently the only option is `performance`.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_location#type TaxLocation#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_location#type TaxLocation#type}
             /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
@@ -68,7 +68,7 @@ namespace stripe.TaxLocation
             /// <remarks>
             /// This can include information about the venue, types of events held, services available, or any relevant details for better identification (for example, "A spacious auditorium suitable for large concerts and events.").
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_location#description TaxLocation#description}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_location#description TaxLocation#description}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

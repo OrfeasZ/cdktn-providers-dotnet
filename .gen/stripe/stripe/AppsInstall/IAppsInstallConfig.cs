@@ -9,7 +9,7 @@ namespace stripe.AppsInstall
     {
         /// <summary>The ID of the app installed.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/apps_install#app AppsInstall#app}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/apps_install#app AppsInstall#app}
         /// </remarks>
         [JsiiProperty(name: "app", typeJson: "{\"primitive\":\"string\"}")]
         string App
@@ -19,7 +19,7 @@ namespace stripe.AppsInstall
 
         /// <summary>The distribution channel associated with the app install.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/apps_install#channel AppsInstall#channel}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/apps_install#channel AppsInstall#channel}
         /// </remarks>
         [JsiiProperty(name: "channel", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -35,7 +35,7 @@ namespace stripe.AppsInstall
         /// <remarks>
         /// Must be 43 to 128 characters and contain only letters, numbers, <c>-</c>, <c>.</c>, <c>_</c>, and <c>~</c>. Only applies to installs made by the app developer or an embedding platform; ignored when an account installs its own private app.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/apps_install#code_challenge AppsInstall#code_challenge}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/apps_install#code_challenge AppsInstall#code_challenge}
         /// </remarks>
         [JsiiProperty(name: "codeChallenge", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -49,7 +49,7 @@ namespace stripe.AppsInstall
 
         /// <summary>The method used to derive `code_challenge`. Required when `code_challenge` is provided, and must be `S256`.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/apps_install#code_challenge_method AppsInstall#code_challenge_method}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/apps_install#code_challenge_method AppsInstall#code_challenge_method}
         /// </remarks>
         [JsiiProperty(name: "codeChallengeMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -70,7 +70,7 @@ namespace stripe.AppsInstall
 
             /// <summary>The ID of the app installed.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/apps_install#app AppsInstall#app}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/apps_install#app AppsInstall#app}
             /// </remarks>
             [JsiiProperty(name: "app", typeJson: "{\"primitive\":\"string\"}")]
             public string App
@@ -80,7 +80,7 @@ namespace stripe.AppsInstall
 
             /// <summary>The distribution channel associated with the app install.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/apps_install#channel AppsInstall#channel}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/apps_install#channel AppsInstall#channel}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "channel", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -93,7 +93,7 @@ namespace stripe.AppsInstall
             /// <remarks>
             /// Must be 43 to 128 characters and contain only letters, numbers, <c>-</c>, <c>.</c>, <c>_</c>, and <c>~</c>. Only applies to installs made by the app developer or an embedding platform; ignored when an account installs its own private app.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/apps_install#code_challenge AppsInstall#code_challenge}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/apps_install#code_challenge AppsInstall#code_challenge}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "codeChallenge", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -104,7 +104,7 @@ namespace stripe.AppsInstall
 
             /// <summary>The method used to derive `code_challenge`. Required when `code_challenge` is provided, and must be `S256`.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/apps_install#code_challenge_method AppsInstall#code_challenge_method}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/apps_install#code_challenge_method AppsInstall#code_challenge_method}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "codeChallengeMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

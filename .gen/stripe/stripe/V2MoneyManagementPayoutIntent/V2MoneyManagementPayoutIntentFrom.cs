@@ -11,7 +11,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
     {
         /// <summary>The currency of the financial account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#currency V2MoneyManagementPayoutIntent#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#currency V2MoneyManagementPayoutIntent#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
         public string Currency
@@ -22,7 +22,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
 
         /// <summary>The FinancialAccount that funds are pulled from.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#financial_account V2MoneyManagementPayoutIntent#financial_account}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#financial_account V2MoneyManagementPayoutIntent#financial_account}
         /// </remarks>
         [JsiiProperty(name: "financialAccount", typeJson: "{\"primitive\":\"string\"}")]
         public string FinancialAccount

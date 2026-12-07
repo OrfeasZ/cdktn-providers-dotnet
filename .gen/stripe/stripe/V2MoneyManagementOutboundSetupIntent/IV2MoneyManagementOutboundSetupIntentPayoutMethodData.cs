@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
     {
         /// <summary>Open Enum. The type of payout method to be created.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#type V2MoneyManagementOutboundSetupIntent#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#type V2MoneyManagementOutboundSetupIntent#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
@@ -19,7 +19,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
         /// <summary>The type specific details of the bank account payout method.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#bank_account V2MoneyManagementOutboundSetupIntent#bank_account}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#bank_account V2MoneyManagementOutboundSetupIntent#bank_account}
         /// </remarks>
         [JsiiProperty(name: "bankAccount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundSetupIntent.V2MoneyManagementOutboundSetupIntentPayoutMethodDataBankAccount\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -40,7 +40,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
             /// <summary>Open Enum. The type of payout method to be created.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#type V2MoneyManagementOutboundSetupIntent#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#type V2MoneyManagementOutboundSetupIntent#type}
             /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
@@ -50,7 +50,7 @@ namespace stripe.V2MoneyManagementOutboundSetupIntent
 
             /// <summary>The type specific details of the bank account payout method.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_setup_intent#bank_account V2MoneyManagementOutboundSetupIntent#bank_account}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_setup_intent#bank_account V2MoneyManagementOutboundSetupIntent#bank_account}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "bankAccount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundSetupIntent.V2MoneyManagementOutboundSetupIntentPayoutMethodDataBankAccount\"}", isOptional: true)]

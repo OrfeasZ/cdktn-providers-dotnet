@@ -9,7 +9,7 @@ namespace stripe.TaxId
     {
         /// <summary>ID of the customer.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_id#customer TaxId#customer}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_id#customer TaxId#customer}
         /// </remarks>
         [JsiiProperty(name: "customer", typeJson: "{\"primitive\":\"string\"}")]
         string Customer
@@ -21,7 +21,7 @@ namespace stripe.TaxId
         /// <remarks>
         /// Note that some legacy tax IDs have type <c>unknown</c>
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_id#type TaxId#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_id#type TaxId#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
@@ -31,7 +31,7 @@ namespace stripe.TaxId
 
         /// <summary>Value of the tax ID.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_id#value TaxId#value}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_id#value TaxId#value}
         /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
         string Value
@@ -48,7 +48,7 @@ namespace stripe.TaxId
 
             /// <summary>ID of the customer.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_id#customer TaxId#customer}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_id#customer TaxId#customer}
             /// </remarks>
             [JsiiProperty(name: "customer", typeJson: "{\"primitive\":\"string\"}")]
             public string Customer
@@ -60,7 +60,7 @@ namespace stripe.TaxId
             /// <remarks>
             /// Note that some legacy tax IDs have type <c>unknown</c>
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_id#type TaxId#type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_id#type TaxId#type}
             /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
@@ -70,7 +70,7 @@ namespace stripe.TaxId
 
             /// <summary>Value of the tax ID.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/tax_id#value TaxId#value}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/tax_id#value TaxId#value}
             /// </remarks>
             [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
             public string Value

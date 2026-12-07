@@ -12,7 +12,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
         /// Configuration option to enable or disable notifications to recipients.
         /// Do not send notifications when <c>setting</c> is <c>none</c>. Use the account setting when <c>setting</c> is <c>configured</c> or omitted.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#setting V2MoneyManagementOutboundPayment#setting}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#setting V2MoneyManagementOutboundPayment#setting}
         /// </remarks>
         [JsiiProperty(name: "setting", typeJson: "{\"primitive\":\"string\"}")]
         string Setting
@@ -32,7 +32,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
             /// Configuration option to enable or disable notifications to recipients.
             /// Do not send notifications when <c>setting</c> is <c>none</c>. Use the account setting when <c>setting</c> is <c>configured</c> or omitted.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#setting V2MoneyManagementOutboundPayment#setting}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#setting V2MoneyManagementOutboundPayment#setting}
             /// </remarks>
             [JsiiProperty(name: "setting", typeJson: "{\"primitive\":\"string\"}")]
             public string Setting

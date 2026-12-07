@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
     {
         /// <summary>Options for bank account payout methods.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#bank_account V2MoneyManagementPayoutIntent#bank_account}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#bank_account V2MoneyManagementPayoutIntent#bank_account}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bankAccount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementPayoutIntent.V2MoneyManagementPayoutIntentToPayoutMethodOptionsBankAccount\"}", isOptional: true)]

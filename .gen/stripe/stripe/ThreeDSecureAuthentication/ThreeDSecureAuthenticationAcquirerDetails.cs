@@ -11,7 +11,7 @@ namespace stripe.ThreeDSecureAuthentication
     {
         /// <summary>The Acquirer BIN (specific to the directory_server).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#acquirer_bin ThreeDSecureAuthentication#acquirer_bin}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#acquirer_bin ThreeDSecureAuthentication#acquirer_bin}
         /// </remarks>
         [JsiiProperty(name: "acquirerBin", typeJson: "{\"primitive\":\"string\"}")]
         public string AcquirerBin
@@ -22,7 +22,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>The two-letter country code of the acquirer ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#acquirer_country ThreeDSecureAuthentication#acquirer_country}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#acquirer_country ThreeDSecureAuthentication#acquirer_country}
         /// </remarks>
         [JsiiProperty(name: "acquirerCountry", typeJson: "{\"primitive\":\"string\"}")]
         public string AcquirerCountry
@@ -33,7 +33,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>The Merchant ID (or Card Acceptor ID) that your acquirer assigned you (specific to the directory_server).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#acquirer_merchant_id ThreeDSecureAuthentication#acquirer_merchant_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#acquirer_merchant_id ThreeDSecureAuthentication#acquirer_merchant_id}
         /// </remarks>
         [JsiiProperty(name: "acquirerMerchantId", typeJson: "{\"primitive\":\"string\"}")]
         public string AcquirerMerchantId
@@ -44,7 +44,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>The [merchant category code](https://en.wikipedia.org/wiki/Merchant_category_code) as defined by each payment system or directory server.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#mcc ThreeDSecureAuthentication#mcc}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#mcc ThreeDSecureAuthentication#mcc}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "mcc", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -58,7 +58,7 @@ namespace stripe.ThreeDSecureAuthentication
         /// <remarks>
         /// Same name used in the authorization message as defined in <a href="https://en.wikipedia.org/wiki/ISO_8583">ISO 8583</a>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#merchant_name ThreeDSecureAuthentication#merchant_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#merchant_name ThreeDSecureAuthentication#merchant_name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "merchantName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -72,7 +72,7 @@ namespace stripe.ThreeDSecureAuthentication
         /// <remarks>
         /// Otherwise, you can omit this field because Stripe assigns a Requestor ID with the card networks.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#requestor_id ThreeDSecureAuthentication#requestor_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#requestor_id ThreeDSecureAuthentication#requestor_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "requestorId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
     {
         /// <summary>The amount and currency requested for this OutboundPayment.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#amount V2MoneyManagementOutboundPayment#amount}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#amount V2MoneyManagementOutboundPayment#amount}
         /// </remarks>
         [JsiiProperty(name: "amount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentAmount\"}")]
         stripe.V2MoneyManagementOutboundPayment.IV2MoneyManagementOutboundPaymentAmount Amount
@@ -19,7 +19,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>The FinancialAccount that funds were pulled from.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#from V2MoneyManagementOutboundPayment#from}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#from V2MoneyManagementOutboundPayment#from}
         /// </remarks>
         [JsiiProperty(name: "from", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentFrom\"}")]
         stripe.V2MoneyManagementOutboundPayment.IV2MoneyManagementOutboundPaymentFrom From
@@ -29,7 +29,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>To which payout method the OutboundPayment was sent.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#to V2MoneyManagementOutboundPayment#to}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#to V2MoneyManagementOutboundPayment#to}
         /// </remarks>
         [JsiiProperty(name: "to", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentTo\"}")]
         stripe.V2MoneyManagementOutboundPayment.IV2MoneyManagementOutboundPaymentTo To
@@ -39,7 +39,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>An arbitrary string attached to the OutboundPayment. Often useful for displaying to users.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#description V2MoneyManagementOutboundPayment#description}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#description V2MoneyManagementOutboundPayment#description}
         /// </remarks>
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -55,7 +55,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
         /// <remarks>
         /// This can be useful for storing additional information about the object in a structured format.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#metadata V2MoneyManagementOutboundPayment#metadata}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#metadata V2MoneyManagementOutboundPayment#metadata}
         /// </remarks>
         [JsiiProperty(name: "metadata", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -69,7 +69,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>Details about the OutboundPayment notification settings for recipient.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#recipient_notification V2MoneyManagementOutboundPayment#recipient_notification}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#recipient_notification V2MoneyManagementOutboundPayment#recipient_notification}
         /// </remarks>
         [JsiiProperty(name: "recipientNotification", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentRecipientNotification\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -83,7 +83,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
         /// <summary>The ID of the RecipientVerification for this OutboundPayment. Required where recipient-name verification is mandated before creating an OutboundPayment.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#recipient_verification V2MoneyManagementOutboundPayment#recipient_verification}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#recipient_verification V2MoneyManagementOutboundPayment#recipient_verification}
         /// </remarks>
         [JsiiProperty(name: "recipientVerification", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -99,7 +99,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
         /// <remarks>
         /// Defaults to <c>STRIPE</c> if not configured in the account settings.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#statement_descriptor V2MoneyManagementOutboundPayment#statement_descriptor}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#statement_descriptor V2MoneyManagementOutboundPayment#statement_descriptor}
         /// </remarks>
         [JsiiProperty(name: "statementDescriptor", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -120,7 +120,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>The amount and currency requested for this OutboundPayment.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#amount V2MoneyManagementOutboundPayment#amount}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#amount V2MoneyManagementOutboundPayment#amount}
             /// </remarks>
             [JsiiProperty(name: "amount", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentAmount\"}")]
             public stripe.V2MoneyManagementOutboundPayment.IV2MoneyManagementOutboundPaymentAmount Amount
@@ -130,7 +130,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>The FinancialAccount that funds were pulled from.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#from V2MoneyManagementOutboundPayment#from}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#from V2MoneyManagementOutboundPayment#from}
             /// </remarks>
             [JsiiProperty(name: "from", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentFrom\"}")]
             public stripe.V2MoneyManagementOutboundPayment.IV2MoneyManagementOutboundPaymentFrom From
@@ -140,7 +140,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>To which payout method the OutboundPayment was sent.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#to V2MoneyManagementOutboundPayment#to}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#to V2MoneyManagementOutboundPayment#to}
             /// </remarks>
             [JsiiProperty(name: "to", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentTo\"}")]
             public stripe.V2MoneyManagementOutboundPayment.IV2MoneyManagementOutboundPaymentTo To
@@ -150,7 +150,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>An arbitrary string attached to the OutboundPayment. Often useful for displaying to users.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#description V2MoneyManagementOutboundPayment#description}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#description V2MoneyManagementOutboundPayment#description}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -163,7 +163,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
             /// <remarks>
             /// This can be useful for storing additional information about the object in a structured format.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#metadata V2MoneyManagementOutboundPayment#metadata}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#metadata V2MoneyManagementOutboundPayment#metadata}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "metadata", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
@@ -174,7 +174,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>Details about the OutboundPayment notification settings for recipient.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#recipient_notification V2MoneyManagementOutboundPayment#recipient_notification}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#recipient_notification V2MoneyManagementOutboundPayment#recipient_notification}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "recipientNotification", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementOutboundPayment.V2MoneyManagementOutboundPaymentRecipientNotification\"}", isOptional: true)]
@@ -185,7 +185,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
 
             /// <summary>The ID of the RecipientVerification for this OutboundPayment. Required where recipient-name verification is mandated before creating an OutboundPayment.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#recipient_verification V2MoneyManagementOutboundPayment#recipient_verification}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#recipient_verification V2MoneyManagementOutboundPayment#recipient_verification}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "recipientVerification", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -198,7 +198,7 @@ namespace stripe.V2MoneyManagementOutboundPayment
             /// <remarks>
             /// Defaults to <c>STRIPE</c> if not configured in the account settings.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_outbound_payment#statement_descriptor V2MoneyManagementOutboundPayment#statement_descriptor}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_outbound_payment#statement_descriptor V2MoneyManagementOutboundPayment#statement_descriptor}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "statementDescriptor", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

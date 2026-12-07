@@ -9,7 +9,7 @@ namespace stripe.SetupIntent
     {
         /// <summary>The 6-digit BLIK code that a customer has generated using their banking application. Can only be set on confirmation.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/setup_intent#code SetupIntent#code}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/setup_intent#code SetupIntent#code}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "code", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -19,7 +19,7 @@ namespace stripe.SetupIntent
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/setup_intent#mandate_options SetupIntent#mandate_options}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/setup_intent#mandate_options SetupIntent#mandate_options}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "mandateOptions", typeJson: "{\"fqn\":\"stripe.setupIntent.SetupIntentPaymentMethodOptionsBlikMandateOptions\"}", isOptional: true)]
         public stripe.SetupIntent.ISetupIntentPaymentMethodOptionsBlikMandateOptions? MandateOptions

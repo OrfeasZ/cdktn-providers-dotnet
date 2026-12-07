@@ -9,7 +9,7 @@ namespace stripe.ProductCatalogTrialOffer
     {
         /// <summary>The new price to use at the end of the trial offer period.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#price ProductCatalogTrialOffer#price}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#price ProductCatalogTrialOffer#price}
         /// </remarks>
         [JsiiProperty(name: "price", typeJson: "{\"primitive\":\"string\"}")]
         string Price
@@ -26,7 +26,7 @@ namespace stripe.ProductCatalogTrialOffer
 
             /// <summary>The new price to use at the end of the trial offer period.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#price ProductCatalogTrialOffer#price}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#price ProductCatalogTrialOffer#price}
             /// </remarks>
             [JsiiProperty(name: "price", typeJson: "{\"primitive\":\"string\"}")]
             public string Price

@@ -11,7 +11,7 @@ namespace stripe.Subscription
         /// <remarks>
         /// If unspecified, defaults to 14400 seconds (4 hours).
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#expires_after_seconds Subscription#expires_after_seconds}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#expires_after_seconds Subscription#expires_after_seconds}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "expiresAfterSeconds", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -21,7 +21,7 @@ namespace stripe.Subscription
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#mandate_options Subscription#mandate_options}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#mandate_options Subscription#mandate_options}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "mandateOptions", typeJson: "{\"fqn\":\"stripe.subscription.SubscriptionPaymentSettingsPaymentMethodOptionsPixMandateOptions\"}", isOptional: true)]
         public stripe.Subscription.ISubscriptionPaymentSettingsPaymentMethodOptionsPixMandateOptions? MandateOptions

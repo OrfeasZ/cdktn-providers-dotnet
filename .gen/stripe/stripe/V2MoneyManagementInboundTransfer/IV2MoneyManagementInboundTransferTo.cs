@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
     {
         /// <summary>The currency to credit to the FinancialAccount.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#currency V2MoneyManagementInboundTransfer#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#currency V2MoneyManagementInboundTransfer#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
         string Currency
@@ -19,7 +19,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
         /// <summary>The FinancialAccount that funds will land in.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#financial_account V2MoneyManagementInboundTransfer#financial_account}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#financial_account V2MoneyManagementInboundTransfer#financial_account}
         /// </remarks>
         [JsiiProperty(name: "financialAccount", typeJson: "{\"primitive\":\"string\"}")]
         string FinancialAccount
@@ -36,7 +36,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
             /// <summary>The currency to credit to the FinancialAccount.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#currency V2MoneyManagementInboundTransfer#currency}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#currency V2MoneyManagementInboundTransfer#currency}
             /// </remarks>
             [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
             public string Currency
@@ -46,7 +46,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
 
             /// <summary>The FinancialAccount that funds will land in.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#financial_account V2MoneyManagementInboundTransfer#financial_account}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#financial_account V2MoneyManagementInboundTransfer#financial_account}
             /// </remarks>
             [JsiiProperty(name: "financialAccount", typeJson: "{\"primitive\":\"string\"}")]
             public string FinancialAccount

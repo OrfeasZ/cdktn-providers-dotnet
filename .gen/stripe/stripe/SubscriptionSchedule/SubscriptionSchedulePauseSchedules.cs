@@ -9,7 +9,7 @@ namespace stripe.SubscriptionSchedule
     {
         /// <summary>A unique identifier for this pause schedule.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#key SubscriptionSchedule#key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#key SubscriptionSchedule#key}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "key", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -19,7 +19,7 @@ namespace stripe.SubscriptionSchedule
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#pause SubscriptionSchedule#pause}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#pause SubscriptionSchedule#pause}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "pause", typeJson: "{\"fqn\":\"stripe.subscriptionSchedule.SubscriptionSchedulePauseSchedulesPause\"}", isOptional: true)]
         public stripe.SubscriptionSchedule.ISubscriptionSchedulePauseSchedulesPause? Pause
@@ -30,7 +30,7 @@ namespace stripe.SubscriptionSchedule
 
         /// <summary>Details about when and how the subscription resumes.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#resume SubscriptionSchedule#resume}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#resume SubscriptionSchedule#resume}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "resume", typeJson: "{\"fqn\":\"stripe.subscriptionSchedule.SubscriptionSchedulePauseSchedulesResume\"}", isOptional: true)]

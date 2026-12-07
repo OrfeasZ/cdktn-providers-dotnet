@@ -11,7 +11,7 @@ namespace stripe.Subscription
     {
         /// <summary>The ID of the trial offer to apply to the subscription item.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#trial_offer Subscription#trial_offer}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#trial_offer Subscription#trial_offer}
         /// </remarks>
         [JsiiProperty(name: "trialOffer", typeJson: "{\"primitive\":\"string\"}")]
         public string TrialOffer

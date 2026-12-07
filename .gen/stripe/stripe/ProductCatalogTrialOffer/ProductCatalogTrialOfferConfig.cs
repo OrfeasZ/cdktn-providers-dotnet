@@ -9,7 +9,7 @@ namespace stripe.ProductCatalogTrialOffer
     [JsiiByValue(fqn: "stripe.productCatalogTrialOffer.ProductCatalogTrialOfferConfig")]
     public class ProductCatalogTrialOfferConfig : stripe.ProductCatalogTrialOffer.IProductCatalogTrialOfferConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#duration ProductCatalogTrialOffer#duration}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#duration ProductCatalogTrialOffer#duration}.</summary>
         [JsiiProperty(name: "duration", typeJson: "{\"fqn\":\"stripe.productCatalogTrialOffer.ProductCatalogTrialOfferDuration\"}")]
         public stripe.ProductCatalogTrialOffer.IProductCatalogTrialOfferDuration Duration
         {
@@ -17,7 +17,7 @@ namespace stripe.ProductCatalogTrialOffer
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#end_behavior ProductCatalogTrialOffer#end_behavior}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#end_behavior ProductCatalogTrialOffer#end_behavior}.</summary>
         [JsiiProperty(name: "endBehavior", typeJson: "{\"fqn\":\"stripe.productCatalogTrialOffer.ProductCatalogTrialOfferEndBehavior\"}")]
         public stripe.ProductCatalogTrialOffer.IProductCatalogTrialOfferEndBehavior EndBehavior
         {
@@ -27,7 +27,7 @@ namespace stripe.ProductCatalogTrialOffer
 
         /// <summary>The price during the trial offer.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#price ProductCatalogTrialOffer#price}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#price ProductCatalogTrialOffer#price}
         /// </remarks>
         [JsiiProperty(name: "price", typeJson: "{\"primitive\":\"string\"}")]
         public string Price
@@ -40,7 +40,7 @@ namespace stripe.ProductCatalogTrialOffer
 
         /// <summary>Whether the trial offer is active. Set to false to archive the trial offer.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#active ProductCatalogTrialOffer#active}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#active ProductCatalogTrialOffer#active}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -73,7 +73,7 @@ namespace stripe.ProductCatalogTrialOffer
 
         /// <summary>A brief description of the trial offer, hidden from customers.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#nickname ProductCatalogTrialOffer#nickname}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#nickname ProductCatalogTrialOffer#nickname}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "nickname", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

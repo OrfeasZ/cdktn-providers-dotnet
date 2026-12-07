@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
     {
         /// <summary>Open Enum. The currency of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#currency V2MoneyManagementFinancialAddress#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#currency V2MoneyManagementFinancialAddress#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
         string Currency
@@ -22,7 +22,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
         /// Always included in the response, but null while the bank
         /// account is pending and its country is not yet known.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#country V2MoneyManagementFinancialAddress#country}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#country V2MoneyManagementFinancialAddress#country}
         /// </remarks>
         [JsiiProperty(name: "country", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -43,7 +43,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
 
             /// <summary>Open Enum. The currency of the bank account.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#currency V2MoneyManagementFinancialAddress#currency}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#currency V2MoneyManagementFinancialAddress#currency}
             /// </remarks>
             [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
             public string Currency
@@ -56,7 +56,7 @@ namespace stripe.V2MoneyManagementFinancialAddress
             /// Always included in the response, but null while the bank
             /// account is pending and its country is not yet known.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_financial_address#country V2MoneyManagementFinancialAddress#country}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_financial_address#country V2MoneyManagementFinancialAddress#country}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "country", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

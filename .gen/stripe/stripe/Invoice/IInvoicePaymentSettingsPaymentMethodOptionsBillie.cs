@@ -7,7 +7,7 @@ namespace stripe.Invoice
     [JsiiInterface(nativeType: typeof(IInvoicePaymentSettingsPaymentMethodOptionsBillie), fullyQualifiedName: "stripe.invoice.InvoicePaymentSettingsPaymentMethodOptionsBillie")]
     public interface IInvoicePaymentSettingsPaymentMethodOptionsBillie
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/invoice#company_details Invoice#company_details}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/invoice#company_details Invoice#company_details}.</summary>
         [JsiiProperty(name: "companyDetails", typeJson: "{\"fqn\":\"stripe.invoice.InvoicePaymentSettingsPaymentMethodOptionsBillieCompanyDetails\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         stripe.Invoice.IInvoicePaymentSettingsPaymentMethodOptionsBillieCompanyDetails? CompanyDetails
@@ -20,7 +20,7 @@ namespace stripe.Invoice
 
         /// <summary>An identifier or reference that this payment corresponds to.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/invoice#reference Invoice#reference}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/invoice#reference Invoice#reference}
         /// </remarks>
         [JsiiProperty(name: "reference", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -39,7 +39,7 @@ namespace stripe.Invoice
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/invoice#company_details Invoice#company_details}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/invoice#company_details Invoice#company_details}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "companyDetails", typeJson: "{\"fqn\":\"stripe.invoice.InvoicePaymentSettingsPaymentMethodOptionsBillieCompanyDetails\"}", isOptional: true)]
             public stripe.Invoice.IInvoicePaymentSettingsPaymentMethodOptionsBillieCompanyDetails? CompanyDetails
@@ -49,7 +49,7 @@ namespace stripe.Invoice
 
             /// <summary>An identifier or reference that this payment corresponds to.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/invoice#reference Invoice#reference}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/invoice#reference Invoice#reference}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "reference", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

@@ -9,7 +9,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
     {
         /// <summary>Open Enum. ACH submission timing.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#submission V2MoneyManagementPayoutIntent#submission}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#submission V2MoneyManagementPayoutIntent#submission}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "submission", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -21,7 +21,7 @@ namespace stripe.V2MoneyManagementPayoutIntent
 
         /// <summary>The transaction purpose for this ACH payment.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_payout_intent#transaction_purpose V2MoneyManagementPayoutIntent#transaction_purpose}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_payout_intent#transaction_purpose V2MoneyManagementPayoutIntent#transaction_purpose}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "transactionPurpose", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

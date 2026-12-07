@@ -7,7 +7,7 @@ namespace stripe.ProductCatalogTrialOffer
     [JsiiInterface(nativeType: typeof(IProductCatalogTrialOfferEndBehavior), fullyQualifiedName: "stripe.productCatalogTrialOffer.ProductCatalogTrialOfferEndBehavior")]
     public interface IProductCatalogTrialOfferEndBehavior
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#transition ProductCatalogTrialOffer#transition}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#transition ProductCatalogTrialOffer#transition}.</summary>
         [JsiiProperty(name: "transition", typeJson: "{\"fqn\":\"stripe.productCatalogTrialOffer.ProductCatalogTrialOfferEndBehaviorTransition\"}")]
         stripe.ProductCatalogTrialOffer.IProductCatalogTrialOfferEndBehaviorTransition Transition
         {
@@ -21,7 +21,7 @@ namespace stripe.ProductCatalogTrialOffer
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/product_catalog_trial_offer#transition ProductCatalogTrialOffer#transition}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/product_catalog_trial_offer#transition ProductCatalogTrialOffer#transition}.</summary>
             [JsiiProperty(name: "transition", typeJson: "{\"fqn\":\"stripe.productCatalogTrialOffer.ProductCatalogTrialOfferEndBehaviorTransition\"}")]
             public stripe.ProductCatalogTrialOffer.IProductCatalogTrialOfferEndBehaviorTransition Transition
             {

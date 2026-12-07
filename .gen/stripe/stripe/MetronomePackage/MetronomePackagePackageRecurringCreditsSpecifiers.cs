@@ -1,0 +1,93 @@
+using Amazon.JSII.Runtime.Deputy;
+
+#pragma warning disable CS0672,CS0809,CS1591
+
+namespace stripe.MetronomePackage
+{
+    [JsiiByValue(fqn: "stripe.metronomePackage.MetronomePackagePackageRecurringCreditsSpecifiers")]
+    public class MetronomePackagePackageRecurringCreditsSpecifiers : stripe.MetronomePackage.IMetronomePackagePackageRecurringCreditsSpecifiers
+    {
+        private object? _exclude;
+
+        /// <summary>If provided, the specifier will not apply to product usage that matches the inclusion criteria and any of the excluding values.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/metronome_package#exclude MetronomePackage#exclude}
+        /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="stripe.MetronomePackage.IMetronomePackagePackageRecurringCreditsSpecifiersExclude" />)[]</para>
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "exclude", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"stripe.metronomePackage.MetronomePackagePackageRecurringCreditsSpecifiersExclude\"},\"kind\":\"array\"}}]}}", isOptional: true)]
+        public object? Exclude
+        {
+            get => _exclude;
+            set
+            {
+                if (Amazon.JSII.Runtime.Configuration.RuntimeTypeChecking)
+                {
+                    switch (value)
+                    {
+                        case Io.Cdktn.IResolvable cast_cd4240:
+                            break;
+                        case stripe.MetronomePackage.IMetronomePackagePackageRecurringCreditsSpecifiersExclude[] cast_cd4240:
+                            break;
+                        case Amazon.JSII.Runtime.Deputy.AnonymousObject cast_cd4240:
+                            // Not enough information to type-check...
+                            break;
+                        case null:
+                            break;
+                        default:
+                            throw new System.ArgumentException($"Expected {nameof(value)} to be one of: {typeof(Io.Cdktn.IResolvable).FullName}, {typeof(stripe.MetronomePackage.IMetronomePackagePackageRecurringCreditsSpecifiersExclude).FullName}[]; received {value.GetType().FullName}", nameof(value));
+                    }
+                }
+                _exclude = value;
+            }
+        }
+
+        /// <summary>If provided, the specifier will apply to product usage with these set of presentation group values.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/metronome_package#presentation_group_values MetronomePackage#presentation_group_values}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "presentationGroupValues", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
+        public System.Collections.Generic.IDictionary<string, string>? PresentationGroupValues
+        {
+            get;
+            set;
+        }
+
+        /// <summary>If provided, the specifier will apply to product usage with these set of pricing group values.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/metronome_package#pricing_group_values MetronomePackage#pricing_group_values}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "pricingGroupValues", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
+        public System.Collections.Generic.IDictionary<string, string>? PricingGroupValues
+        {
+            get;
+            set;
+        }
+
+        /// <summary>If provided, the specifier will only apply to the product with the specified ID.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/metronome_package#product_id MetronomePackage#product_id}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "productId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? ProductId
+        {
+            get;
+            set;
+        }
+
+        /// <summary>If provided, the specifier will only apply to products with all the specified tags.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/metronome_package#product_tags MetronomePackage#product_tags}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "productTags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public string[]? ProductTags
+        {
+            get;
+            set;
+        }
+    }
+}

@@ -11,7 +11,7 @@ namespace stripe.BillingPortalConfiguration
     {
         /// <summary>Whether subscriptions can be paused indefinitely or for a preset duration.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/billing_portal_configuration#type BillingPortalConfiguration#type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/billing_portal_configuration#type BillingPortalConfiguration#type}
         /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
@@ -24,7 +24,7 @@ namespace stripe.BillingPortalConfiguration
 
         /// <summary>The preset pause durations customers can choose from.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/billing_portal_configuration#interval_options BillingPortalConfiguration#interval_options}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/billing_portal_configuration#interval_options BillingPortalConfiguration#interval_options}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="stripe.BillingPortalConfiguration.IBillingPortalConfigurationFeaturesSubscriptionPauseDurationIntervalOptions" />)[]</para>
         /// </remarks>
         [JsiiOptional]

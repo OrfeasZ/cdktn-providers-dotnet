@@ -11,7 +11,7 @@ namespace stripe.Subscription
         /// <remarks>
         /// If not set, the default is <c>now</c>.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#billing_cycle_anchor Subscription#billing_cycle_anchor}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#billing_cycle_anchor Subscription#billing_cycle_anchor}
         /// </remarks>
         [JsiiProperty(name: "billingCycleAnchor", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -25,7 +25,7 @@ namespace stripe.Subscription
 
         /// <summary>Indicates how the subscription should change when the trial ends if the user did not provide a payment method.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#missing_payment_method Subscription#missing_payment_method}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#missing_payment_method Subscription#missing_payment_method}
         /// </remarks>
         [JsiiProperty(name: "missingPaymentMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -48,7 +48,7 @@ namespace stripe.Subscription
             /// <remarks>
             /// If not set, the default is <c>now</c>.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#billing_cycle_anchor Subscription#billing_cycle_anchor}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#billing_cycle_anchor Subscription#billing_cycle_anchor}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "billingCycleAnchor", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -59,7 +59,7 @@ namespace stripe.Subscription
 
             /// <summary>Indicates how the subscription should change when the trial ends if the user did not provide a payment method.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription#missing_payment_method Subscription#missing_payment_method}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription#missing_payment_method Subscription#missing_payment_method}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "missingPaymentMethod", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

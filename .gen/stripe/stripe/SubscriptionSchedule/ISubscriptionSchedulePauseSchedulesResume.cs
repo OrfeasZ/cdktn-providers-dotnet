@@ -9,7 +9,7 @@ namespace stripe.SubscriptionSchedule
     {
         /// <summary>Time at which the subscription resumes.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#resume_at SubscriptionSchedule#resume_at}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#resume_at SubscriptionSchedule#resume_at}
         /// </remarks>
         [JsiiProperty(name: "resumeAt", typeJson: "{\"primitive\":\"number\"}")]
         double ResumeAt
@@ -17,7 +17,7 @@ namespace stripe.SubscriptionSchedule
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#settings SubscriptionSchedule#settings}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#settings SubscriptionSchedule#settings}.</summary>
         [JsiiProperty(name: "settings", typeJson: "{\"fqn\":\"stripe.subscriptionSchedule.SubscriptionSchedulePauseSchedulesResumeSettings\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         stripe.SubscriptionSchedule.ISubscriptionSchedulePauseSchedulesResumeSettings? Settings
@@ -37,7 +37,7 @@ namespace stripe.SubscriptionSchedule
 
             /// <summary>Time at which the subscription resumes.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#resume_at SubscriptionSchedule#resume_at}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#resume_at SubscriptionSchedule#resume_at}
             /// </remarks>
             [JsiiProperty(name: "resumeAt", typeJson: "{\"primitive\":\"number\"}")]
             public double ResumeAt
@@ -45,7 +45,7 @@ namespace stripe.SubscriptionSchedule
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/subscription_schedule#settings SubscriptionSchedule#settings}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/subscription_schedule#settings SubscriptionSchedule#settings}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "settings", typeJson: "{\"fqn\":\"stripe.subscriptionSchedule.SubscriptionSchedulePauseSchedulesResumeSettings\"}", isOptional: true)]
             public stripe.SubscriptionSchedule.ISubscriptionSchedulePauseSchedulesResumeSettings? Settings

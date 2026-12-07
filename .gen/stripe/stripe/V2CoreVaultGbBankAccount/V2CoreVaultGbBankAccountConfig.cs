@@ -11,7 +11,7 @@ namespace stripe.V2CoreVaultGbBankAccount
     {
         /// <summary>The currency of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_gb_bank_account#currency V2CoreVaultGbBankAccount#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_gb_bank_account#currency V2CoreVaultGbBankAccount#currency}
         /// </remarks>
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}")]
         public string Currency
@@ -22,7 +22,7 @@ namespace stripe.V2CoreVaultGbBankAccount
 
         /// <summary>The Account Number of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_gb_bank_account#account_number V2CoreVaultGbBankAccount#account_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_gb_bank_account#account_number V2CoreVaultGbBankAccount#account_number}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "accountNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -34,7 +34,7 @@ namespace stripe.V2CoreVaultGbBankAccount
 
         /// <summary>Closed Enum. The type of the bank account (checking or savings).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_gb_bank_account#bank_account_type V2CoreVaultGbBankAccount#bank_account_type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_gb_bank_account#bank_account_type V2CoreVaultGbBankAccount#bank_account_type}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "bankAccountType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -46,7 +46,7 @@ namespace stripe.V2CoreVaultGbBankAccount
 
         /// <summary>The IBAN of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_gb_bank_account#iban V2CoreVaultGbBankAccount#iban}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_gb_bank_account#iban V2CoreVaultGbBankAccount#iban}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "iban", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -58,7 +58,7 @@ namespace stripe.V2CoreVaultGbBankAccount
 
         /// <summary>The Sort Code of the bank account.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_core_vault_gb_bank_account#sort_code V2CoreVaultGbBankAccount#sort_code}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_core_vault_gb_bank_account#sort_code V2CoreVaultGbBankAccount#sort_code}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "sortCode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

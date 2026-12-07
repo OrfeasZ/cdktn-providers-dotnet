@@ -7,7 +7,7 @@ namespace stripe.PaymentIntent
     [JsiiInterface(nativeType: typeof(IPaymentIntentPaymentMethodOptionsBillieCompanyDetails), fullyQualifiedName: "stripe.paymentIntent.PaymentIntentPaymentMethodOptionsBillieCompanyDetails")]
     public interface IPaymentIntentPaymentMethodOptionsBillieCompanyDetails
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#registered_address PaymentIntent#registered_address}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#registered_address PaymentIntent#registered_address}.</summary>
         [JsiiProperty(name: "registeredAddress", typeJson: "{\"fqn\":\"stripe.paymentIntent.PaymentIntentPaymentMethodOptionsBillieCompanyDetailsRegisteredAddress\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         stripe.PaymentIntent.IPaymentIntentPaymentMethodOptionsBillieCompanyDetailsRegisteredAddress? RegisteredAddress
@@ -20,7 +20,7 @@ namespace stripe.PaymentIntent
 
         /// <summary>Company or entity name.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#registered_name PaymentIntent#registered_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#registered_name PaymentIntent#registered_name}
         /// </remarks>
         [JsiiProperty(name: "registeredName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -34,7 +34,7 @@ namespace stripe.PaymentIntent
 
         /// <summary>The official registration number for the given registration type.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#registration_number PaymentIntent#registration_number}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#registration_number PaymentIntent#registration_number}
         /// </remarks>
         [JsiiProperty(name: "registrationNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -48,7 +48,7 @@ namespace stripe.PaymentIntent
 
         /// <summary>Type of registration the company or entity holds in their registered country.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#registration_type PaymentIntent#registration_type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#registration_type PaymentIntent#registration_type}
         /// </remarks>
         [JsiiProperty(name: "registrationType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -62,7 +62,7 @@ namespace stripe.PaymentIntent
 
         /// <summary>VAT id number.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#vat PaymentIntent#vat}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#vat PaymentIntent#vat}
         /// </remarks>
         [JsiiProperty(name: "vat", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -81,7 +81,7 @@ namespace stripe.PaymentIntent
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#registered_address PaymentIntent#registered_address}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#registered_address PaymentIntent#registered_address}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "registeredAddress", typeJson: "{\"fqn\":\"stripe.paymentIntent.PaymentIntentPaymentMethodOptionsBillieCompanyDetailsRegisteredAddress\"}", isOptional: true)]
             public stripe.PaymentIntent.IPaymentIntentPaymentMethodOptionsBillieCompanyDetailsRegisteredAddress? RegisteredAddress
@@ -91,7 +91,7 @@ namespace stripe.PaymentIntent
 
             /// <summary>Company or entity name.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#registered_name PaymentIntent#registered_name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#registered_name PaymentIntent#registered_name}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "registeredName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -102,7 +102,7 @@ namespace stripe.PaymentIntent
 
             /// <summary>The official registration number for the given registration type.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#registration_number PaymentIntent#registration_number}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#registration_number PaymentIntent#registration_number}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "registrationNumber", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -113,7 +113,7 @@ namespace stripe.PaymentIntent
 
             /// <summary>Type of registration the company or entity holds in their registered country.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#registration_type PaymentIntent#registration_type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#registration_type PaymentIntent#registration_type}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "registrationType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -124,7 +124,7 @@ namespace stripe.PaymentIntent
 
             /// <summary>VAT id number.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/payment_intent#vat PaymentIntent#vat}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/payment_intent#vat PaymentIntent#vat}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "vat", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

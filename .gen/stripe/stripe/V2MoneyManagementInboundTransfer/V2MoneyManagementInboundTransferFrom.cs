@@ -11,7 +11,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
     {
         /// <summary>The bank account credential used to fund the InboundTransfer (for example, a US bank account), not a Payments API `pm_` PaymentMethod.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#payment_method V2MoneyManagementInboundTransfer#payment_method}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#payment_method V2MoneyManagementInboundTransfer#payment_method}
         /// </remarks>
         [JsiiProperty(name: "paymentMethod", typeJson: "{\"fqn\":\"stripe.v2MoneyManagementInboundTransfer.V2MoneyManagementInboundTransferFromPaymentMethod\"}")]
         public stripe.V2MoneyManagementInboundTransfer.IV2MoneyManagementInboundTransferFromPaymentMethod PaymentMethod
@@ -24,7 +24,7 @@ namespace stripe.V2MoneyManagementInboundTransfer
         /// <remarks>
         /// Since many Payment Methods support only one currency, this field is optional.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/v2_money_management_inbound_transfer#currency V2MoneyManagementInboundTransfer#currency}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/v2_money_management_inbound_transfer#currency V2MoneyManagementInboundTransfer#currency}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "currency", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

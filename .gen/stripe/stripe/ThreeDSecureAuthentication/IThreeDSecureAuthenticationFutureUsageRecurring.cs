@@ -9,7 +9,7 @@ namespace stripe.ThreeDSecureAuthentication
     {
         /// <summary>A non-negative integer representing the amount in the [smallest currency unit](/currencies#zero-decimal).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#amount ThreeDSecureAuthentication#amount}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#amount ThreeDSecureAuthentication#amount}
         /// </remarks>
         [JsiiProperty(name: "amount", typeJson: "{\"primitive\":\"number\"}")]
         double Amount
@@ -19,7 +19,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>Information about recurring payment expiry.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#expiry ThreeDSecureAuthentication#expiry}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#expiry ThreeDSecureAuthentication#expiry}
         /// </remarks>
         [JsiiProperty(name: "expiry", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationFutureUsageRecurringExpiry\"}")]
         stripe.ThreeDSecureAuthentication.IThreeDSecureAuthenticationFutureUsageRecurringExpiry Expiry
@@ -29,7 +29,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>The unit of time for `interval_count`.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#interval ThreeDSecureAuthentication#interval}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#interval ThreeDSecureAuthentication#interval}
         /// </remarks>
         [JsiiProperty(name: "interval", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -43,7 +43,7 @@ namespace stripe.ThreeDSecureAuthentication
 
         /// <summary>The minimum number of time intervals between authorizations.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#interval_count ThreeDSecureAuthentication#interval_count}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#interval_count ThreeDSecureAuthentication#interval_count}
         /// </remarks>
         [JsiiProperty(name: "intervalCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -64,7 +64,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>A non-negative integer representing the amount in the [smallest currency unit](/currencies#zero-decimal).</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#amount ThreeDSecureAuthentication#amount}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#amount ThreeDSecureAuthentication#amount}
             /// </remarks>
             [JsiiProperty(name: "amount", typeJson: "{\"primitive\":\"number\"}")]
             public double Amount
@@ -74,7 +74,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>Information about recurring payment expiry.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#expiry ThreeDSecureAuthentication#expiry}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#expiry ThreeDSecureAuthentication#expiry}
             /// </remarks>
             [JsiiProperty(name: "expiry", typeJson: "{\"fqn\":\"stripe.threeDSecureAuthentication.ThreeDSecureAuthenticationFutureUsageRecurringExpiry\"}")]
             public stripe.ThreeDSecureAuthentication.IThreeDSecureAuthenticationFutureUsageRecurringExpiry Expiry
@@ -84,7 +84,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>The unit of time for `interval_count`.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#interval ThreeDSecureAuthentication#interval}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#interval ThreeDSecureAuthentication#interval}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "interval", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -95,7 +95,7 @@ namespace stripe.ThreeDSecureAuthentication
 
             /// <summary>The minimum number of time intervals between authorizations.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.3.1/docs/resources/three_d_secure_authentication#interval_count ThreeDSecureAuthentication#interval_count}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/stripe/stripe/0.4.0/docs/resources/three_d_secure_authentication#interval_count ThreeDSecureAuthentication#interval_count}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "intervalCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
