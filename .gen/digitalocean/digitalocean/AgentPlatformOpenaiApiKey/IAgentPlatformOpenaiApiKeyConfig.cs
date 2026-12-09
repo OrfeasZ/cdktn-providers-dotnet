@@ -7,19 +7,9 @@ namespace digitalocean.AgentPlatformOpenaiApiKey
     [JsiiInterface(nativeType: typeof(IAgentPlatformOpenaiApiKeyConfig), fullyQualifiedName: "digitalocean.agentPlatformOpenaiApiKey.AgentPlatformOpenaiApiKeyConfig")]
     public interface IAgentPlatformOpenaiApiKeyConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>The OpenAI API key.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.109.0/docs/resources/agent_platform_openai_api_key#api_key AgentPlatformOpenaiApiKey#api_key}
-        /// </remarks>
-        [JsiiProperty(name: "apiKey", typeJson: "{\"primitive\":\"string\"}")]
-        string ApiKey
-        {
-            get;
-        }
-
         /// <summary>A name for the API key.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.109.0/docs/resources/agent_platform_openai_api_key#name AgentPlatformOpenaiApiKey#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#name AgentPlatformOpenaiApiKey#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
@@ -27,7 +17,49 @@ namespace digitalocean.AgentPlatformOpenaiApiKey
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.109.0/docs/resources/agent_platform_openai_api_key#id AgentPlatformOpenaiApiKey#id}.</summary>
+        /// <summary>The OpenAI API key. This value is stored in state; use `api_key_wo` to avoid that.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#api_key AgentPlatformOpenaiApiKey#api_key}
+        /// </remarks>
+        [JsiiProperty(name: "apiKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        string? ApiKey
+        {
+            get
+            {
+                return null;
+            }
+        }
+
+        /// <summary>The OpenAI API key as a write-only argument that is never stored in state. Requires Terraform 1.11 or later.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#api_key_wo AgentPlatformOpenaiApiKey#api_key_wo}
+        /// </remarks>
+        [JsiiProperty(name: "apiKeyWo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        string? ApiKeyWo
+        {
+            get
+            {
+                return null;
+            }
+        }
+
+        /// <summary>Version of `api_key_wo`. Change this value to update the key.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#api_key_wo_version AgentPlatformOpenaiApiKey#api_key_wo_version}
+        /// </remarks>
+        [JsiiProperty(name: "apiKeyWoVersion", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        double? ApiKeyWoVersion
+        {
+            get
+            {
+                return null;
+            }
+        }
+
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#id AgentPlatformOpenaiApiKey#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -44,7 +76,7 @@ namespace digitalocean.AgentPlatformOpenaiApiKey
 
         /// <summary>model block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.109.0/docs/resources/agent_platform_openai_api_key#model AgentPlatformOpenaiApiKey#model}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#model AgentPlatformOpenaiApiKey#model}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="digitalocean.AgentPlatformOpenaiApiKey.IAgentPlatformOpenaiApiKeyModel" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "model", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"digitalocean.agentPlatformOpenaiApiKey.AgentPlatformOpenaiApiKeyModel\"},\"kind\":\"array\"}}]}}", isOptional: true)]
@@ -64,19 +96,9 @@ namespace digitalocean.AgentPlatformOpenaiApiKey
             {
             }
 
-            /// <summary>The OpenAI API key.</summary>
-            /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.109.0/docs/resources/agent_platform_openai_api_key#api_key AgentPlatformOpenaiApiKey#api_key}
-            /// </remarks>
-            [JsiiProperty(name: "apiKey", typeJson: "{\"primitive\":\"string\"}")]
-            public string ApiKey
-            {
-                get => GetInstanceProperty<string>()!;
-            }
-
             /// <summary>A name for the API key.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.109.0/docs/resources/agent_platform_openai_api_key#name AgentPlatformOpenaiApiKey#name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#name AgentPlatformOpenaiApiKey#name}
             /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
@@ -84,7 +106,40 @@ namespace digitalocean.AgentPlatformOpenaiApiKey
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.109.0/docs/resources/agent_platform_openai_api_key#id AgentPlatformOpenaiApiKey#id}.</summary>
+            /// <summary>The OpenAI API key. This value is stored in state; use `api_key_wo` to avoid that.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#api_key AgentPlatformOpenaiApiKey#api_key}
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "apiKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+            public string? ApiKey
+            {
+                get => GetInstanceProperty<string?>();
+            }
+
+            /// <summary>The OpenAI API key as a write-only argument that is never stored in state. Requires Terraform 1.11 or later.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#api_key_wo AgentPlatformOpenaiApiKey#api_key_wo}
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "apiKeyWo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+            public string? ApiKeyWo
+            {
+                get => GetInstanceProperty<string?>();
+            }
+
+            /// <summary>Version of `api_key_wo`. Change this value to update the key.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#api_key_wo_version AgentPlatformOpenaiApiKey#api_key_wo_version}
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "apiKeyWoVersion", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+            public double? ApiKeyWoVersion
+            {
+                get => GetInstanceProperty<double?>();
+            }
+
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#id AgentPlatformOpenaiApiKey#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -98,7 +153,7 @@ namespace digitalocean.AgentPlatformOpenaiApiKey
 
             /// <summary>model block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.109.0/docs/resources/agent_platform_openai_api_key#model AgentPlatformOpenaiApiKey#model}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/agent_platform_openai_api_key#model AgentPlatformOpenaiApiKey#model}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="digitalocean.AgentPlatformOpenaiApiKey.IAgentPlatformOpenaiApiKeyModel" />)[]</para>
             /// </remarks>
             [JsiiOptional]
