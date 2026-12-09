@@ -7,7 +7,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsert
     [JsiiInterface(nativeType: typeof(IDistributedDatabaseDistributedDatabasesInsertConfig), fullyQualifiedName: "oci.distributedDatabaseDistributedDatabasesInsert.DistributedDatabaseDistributedDatabasesInsertConfig")]
     public interface IDistributedDatabaseDistributedDatabasesInsertConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert#distributed_database_id DistributedDatabaseDistributedDatabasesInsert#distributed_database_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert#distributed_database_id DistributedDatabaseDistributedDatabasesInsert#distributed_database_id}.</summary>
         [JsiiProperty(name: "distributedDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
         string DistributedDatabaseId
         {
@@ -16,7 +16,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsert
 
         /// <summary>insert block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert#insert DistributedDatabaseDistributedDatabasesInsert#insert}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert#insert DistributedDatabaseDistributedDatabasesInsert#insert}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DistributedDatabaseDistributedDatabasesInsert.IDistributedDatabaseDistributedDatabasesInsertInsert" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "insert", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"oci.distributedDatabaseDistributedDatabasesInsert.DistributedDatabaseDistributedDatabasesInsertInsert\"},\"kind\":\"array\"}}]}}")]
@@ -25,7 +25,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsert
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert#id DistributedDatabaseDistributedDatabasesInsert#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert#id DistributedDatabaseDistributedDatabasesInsert#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -42,7 +42,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsert
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert#timeouts DistributedDatabaseDistributedDatabasesInsert#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert#timeouts DistributedDatabaseDistributedDatabasesInsert#timeouts}
         /// </remarks>
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedDatabasesInsert.DistributedDatabaseDistributedDatabasesInsertTimeouts\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -61,7 +61,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsert
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert#distributed_database_id DistributedDatabaseDistributedDatabasesInsert#distributed_database_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert#distributed_database_id DistributedDatabaseDistributedDatabasesInsert#distributed_database_id}.</summary>
             [JsiiProperty(name: "distributedDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
             public string DistributedDatabaseId
             {
@@ -70,7 +70,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsert
 
             /// <summary>insert block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert#insert DistributedDatabaseDistributedDatabasesInsert#insert}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert#insert DistributedDatabaseDistributedDatabasesInsert#insert}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DistributedDatabaseDistributedDatabasesInsert.IDistributedDatabaseDistributedDatabasesInsertInsert" />)[]</para>
             /// </remarks>
             [JsiiProperty(name: "insert", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"oci.distributedDatabaseDistributedDatabasesInsert.DistributedDatabaseDistributedDatabasesInsertInsert\"},\"kind\":\"array\"}}]}}")]
@@ -79,7 +79,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsert
                 get => GetInstanceProperty<object>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert#id DistributedDatabaseDistributedDatabasesInsert#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert#id DistributedDatabaseDistributedDatabasesInsert#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -93,7 +93,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsert
 
             /// <summary>timeouts block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert#timeouts DistributedDatabaseDistributedDatabasesInsert#timeouts}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert#timeouts DistributedDatabaseDistributedDatabasesInsert#timeouts}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedDatabasesInsert.DistributedDatabaseDistributedDatabasesInsertTimeouts\"}", isOptional: true)]

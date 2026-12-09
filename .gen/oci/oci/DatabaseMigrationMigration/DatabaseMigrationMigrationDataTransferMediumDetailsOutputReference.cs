@@ -57,6 +57,18 @@ namespace oci.DatabaseMigrationMigration
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetBucket")]
+        public virtual void ResetBucket()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetContainerName")]
+        public virtual void ResetContainerName()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetName")]
         public virtual void ResetName()
         {
@@ -81,6 +93,12 @@ namespace oci.DatabaseMigrationMigration
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetSecretAccessKeySecretId")]
+        public virtual void ResetSecretAccessKeySecretId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetSharedStorageMountTargetId")]
         public virtual void ResetSharedStorageMountTargetId()
         {
@@ -89,6 +107,18 @@ namespace oci.DatabaseMigrationMigration
 
         [JsiiMethod(name: "resetSource")]
         public virtual void ResetSource()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetStorageAccountKeySecretId")]
+        public virtual void ResetStorageAccountKeySecretId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetStorageAccountName")]
+        public virtual void ResetStorageAccountName()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -125,6 +155,20 @@ namespace oci.DatabaseMigrationMigration
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "bucketInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? BucketInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "containerNameInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? ContainerNameInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "nameInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? NameInput
         {
@@ -153,6 +197,13 @@ namespace oci.DatabaseMigrationMigration
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "secretAccessKeySecretIdInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? SecretAccessKeySecretIdInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "sharedStorageMountTargetIdInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? SharedStorageMountTargetIdInput
         {
@@ -164,6 +215,20 @@ namespace oci.DatabaseMigrationMigration
         public virtual oci.DatabaseMigrationMigration.IDatabaseMigrationMigrationDataTransferMediumDetailsSource? SourceInput
         {
             get => GetInstanceProperty<oci.DatabaseMigrationMigration.IDatabaseMigrationMigrationDataTransferMediumDetailsSource?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "storageAccountKeySecretIdInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? StorageAccountKeySecretIdInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "storageAccountNameInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? StorageAccountNameInput
+        {
+            get => GetInstanceProperty<string?>();
         }
 
         [JsiiOptional]
@@ -182,6 +247,20 @@ namespace oci.DatabaseMigrationMigration
 
         [JsiiProperty(name: "accessKeyId", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string AccessKeyId
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "bucket", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string Bucket
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "containerName", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string ContainerName
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);
@@ -208,8 +287,29 @@ namespace oci.DatabaseMigrationMigration
             set => SetInstanceProperty(value);
         }
 
+        [JsiiProperty(name: "secretAccessKeySecretId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string SecretAccessKeySecretId
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
         [JsiiProperty(name: "sharedStorageMountTargetId", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string SharedStorageMountTargetId
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "storageAccountKeySecretId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string StorageAccountKeySecretId
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "storageAccountName", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string StorageAccountName
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);

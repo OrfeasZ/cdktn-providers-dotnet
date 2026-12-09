@@ -7,14 +7,14 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
     [JsiiInterface(nativeType: typeof(IDistributedDatabaseDistributedAutonomousDatabasesConfigureShardingConfig), fullyQualifiedName: "oci.distributedDatabaseDistributedAutonomousDatabasesConfigureSharding.DistributedDatabaseDistributedAutonomousDatabasesConfigureShardingConfig")]
     public interface IDistributedDatabaseDistributedAutonomousDatabasesConfigureShardingConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#distributed_autonomous_database_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#distributed_autonomous_database_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#distributed_autonomous_database_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#distributed_autonomous_database_id}.</summary>
         [JsiiProperty(name: "distributedAutonomousDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
         string DistributedAutonomousDatabaseId
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#ca_bundle_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#ca_bundle_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#ca_bundle_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#ca_bundle_id}.</summary>
         [JsiiProperty(name: "caBundleId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? CaBundleId
@@ -25,7 +25,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#certificate_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#certificate_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#certificate_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#certificate_id}.</summary>
         [JsiiProperty(name: "certificateId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? CertificateId
@@ -36,7 +36,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -51,7 +51,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#is_rebalance_required DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#is_rebalance_required}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#is_rebalance_required DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#is_rebalance_required}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -67,7 +67,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#timeouts DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#timeouts DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#timeouts}
         /// </remarks>
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedAutonomousDatabasesConfigureSharding.DistributedDatabaseDistributedAutonomousDatabasesConfigureShardingTimeouts\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -86,14 +86,14 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#distributed_autonomous_database_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#distributed_autonomous_database_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#distributed_autonomous_database_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#distributed_autonomous_database_id}.</summary>
             [JsiiProperty(name: "distributedAutonomousDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
             public string DistributedAutonomousDatabaseId
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#ca_bundle_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#ca_bundle_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#ca_bundle_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#ca_bundle_id}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "caBundleId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? CaBundleId
@@ -101,7 +101,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#certificate_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#certificate_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#certificate_id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#certificate_id}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "certificateId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? CertificateId
@@ -109,7 +109,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#id DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -121,7 +121,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#is_rebalance_required DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#is_rebalance_required}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#is_rebalance_required DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#is_rebalance_required}.</summary>
             /// <remarks>
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
@@ -134,7 +134,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding
 
             /// <summary>timeouts block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#timeouts DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#timeouts}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_configure_sharding#timeouts DistributedDatabaseDistributedAutonomousDatabasesConfigureSharding#timeouts}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedAutonomousDatabasesConfigureSharding.DistributedDatabaseDistributedAutonomousDatabasesConfigureShardingTimeouts\"}", isOptional: true)]

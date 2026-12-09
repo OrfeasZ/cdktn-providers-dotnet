@@ -9,7 +9,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesRemoveDg
     [JsiiByValue(fqn: "oci.distributedDatabaseDistributedAutonomousDatabasesRemoveDg.DistributedDatabaseDistributedAutonomousDatabasesRemoveDgConfig")]
     public class DistributedDatabaseDistributedAutonomousDatabasesRemoveDgConfig : oci.DistributedDatabaseDistributedAutonomousDatabasesRemoveDg.IDistributedDatabaseDistributedAutonomousDatabasesRemoveDgConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_remove_dg#distributed_autonomous_database_id DistributedDatabaseDistributedAutonomousDatabasesRemoveDg#distributed_autonomous_database_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_remove_dg#distributed_autonomous_database_id DistributedDatabaseDistributedAutonomousDatabasesRemoveDg#distributed_autonomous_database_id}.</summary>
         [JsiiProperty(name: "distributedAutonomousDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
         public string DistributedAutonomousDatabaseId
         {
@@ -21,7 +21,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesRemoveDg
 
         /// <summary>remove_dg block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_remove_dg#remove_dg DistributedDatabaseDistributedAutonomousDatabasesRemoveDg#remove_dg}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_remove_dg#remove_dg DistributedDatabaseDistributedAutonomousDatabasesRemoveDg#remove_dg}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DistributedDatabaseDistributedAutonomousDatabasesRemoveDg.IDistributedDatabaseDistributedAutonomousDatabasesRemoveDgRemoveDg" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "removeDg", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"oci.distributedDatabaseDistributedAutonomousDatabasesRemoveDg.DistributedDatabaseDistributedAutonomousDatabasesRemoveDgRemoveDg\"},\"kind\":\"array\"}}]}}")]
@@ -51,7 +51,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesRemoveDg
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_remove_dg#id DistributedDatabaseDistributedAutonomousDatabasesRemoveDg#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_remove_dg#id DistributedDatabaseDistributedAutonomousDatabasesRemoveDg#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -66,7 +66,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesRemoveDg
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_remove_dg#timeouts DistributedDatabaseDistributedAutonomousDatabasesRemoveDg#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_remove_dg#timeouts DistributedDatabaseDistributedAutonomousDatabasesRemoveDg#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedAutonomousDatabasesRemoveDg.DistributedDatabaseDistributedAutonomousDatabasesRemoveDgTimeouts\"}", isOptional: true)]

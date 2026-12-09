@@ -39,6 +39,12 @@ namespace oci.BdsBdsInstanceOsPatchAction
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetNodeIds")]
+        public virtual void ResetNodeIds()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetToleranceThresholdPerBatch")]
         public virtual void ResetToleranceThresholdPerBatch()
         {
@@ -68,6 +74,13 @@ namespace oci.BdsBdsInstanceOsPatchAction
         public virtual double? BatchSizeInput
         {
             get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "nodeIdsInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? NodeIdsInput
+        {
+            get => GetInstanceProperty<string[]?>();
         }
 
         [JsiiOptional]
@@ -109,6 +122,13 @@ namespace oci.BdsBdsInstanceOsPatchAction
         public virtual double BatchSize
         {
             get => GetInstanceProperty<double>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "nodeIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] NodeIds
+        {
+            get => GetInstanceProperty<string[]>()!;
             set => SetInstanceProperty(value);
         }
 

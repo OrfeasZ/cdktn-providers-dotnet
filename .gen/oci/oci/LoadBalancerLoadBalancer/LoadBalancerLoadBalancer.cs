@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace oci.LoadBalancerLoadBalancer
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/load_balancer_load_balancer oci_load_balancer_load_balancer}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/load_balancer_load_balancer oci_load_balancer_load_balancer}.</summary>
     [JsiiClass(nativeType: typeof(oci.LoadBalancerLoadBalancer.LoadBalancerLoadBalancer), fullyQualifiedName: "oci.loadBalancerLoadBalancer.LoadBalancerLoadBalancer", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"oci.loadBalancerLoadBalancer.LoadBalancerLoadBalancerConfig\"}}]")]
     public class LoadBalancerLoadBalancer : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/load_balancer_load_balancer oci_load_balancer_load_balancer} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/load_balancer_load_balancer oci_load_balancer_load_balancer} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public LoadBalancerLoadBalancer(Constructs.Construct scope, string id, oci.LoadBalancerLoadBalancer.ILoadBalancerLoadBalancerConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,7 +40,7 @@ namespace oci.LoadBalancerLoadBalancer
         /// <param name="importToId">The construct id used in the generated config for the LoadBalancerLoadBalancer to import.</param>
         /// <param name="importFromId">The id of the existing LoadBalancerLoadBalancer that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the LoadBalancerLoadBalancer to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the LoadBalancerLoadBalancer to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/load_balancer_load_balancer#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing LoadBalancerLoadBalancer that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the LoadBalancerLoadBalancer to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the LoadBalancerLoadBalancer to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/load_balancer_load_balancer#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing LoadBalancerLoadBalancer that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the LoadBalancerLoadBalancer to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(oci.LoadBalancerLoadBalancer.LoadBalancerLoadBalancer), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
@@ -185,6 +185,18 @@ namespace oci.LoadBalancerLoadBalancer
         }
         = GetStaticProperty<string>(typeof(oci.LoadBalancerLoadBalancer.LoadBalancerLoadBalancer))!;
 
+        [JsiiProperty(name: "icmpBackendSetNames", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] IcmpBackendSetNames
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "icmpConfig", typeJson: "{\"fqn\":\"oci.loadBalancerLoadBalancer.LoadBalancerLoadBalancerIcmpConfigList\"}")]
+        public virtual oci.LoadBalancerLoadBalancer.LoadBalancerLoadBalancerIcmpConfigList IcmpConfig
+        {
+            get => GetInstanceProperty<oci.LoadBalancerLoadBalancer.LoadBalancerLoadBalancerIcmpConfigList>()!;
+        }
+
         [JsiiProperty(name: "ipAddressDetails", typeJson: "{\"fqn\":\"oci.loadBalancerLoadBalancer.LoadBalancerLoadBalancerIpAddressDetailsList\"}")]
         public virtual oci.LoadBalancerLoadBalancer.LoadBalancerLoadBalancerIpAddressDetailsList IpAddressDetails
         {
@@ -195,6 +207,12 @@ namespace oci.LoadBalancerLoadBalancer
         public virtual string[] IpAddresses
         {
             get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "reservedIpAddresses", typeJson: "{\"fqn\":\"oci.loadBalancerLoadBalancer.LoadBalancerLoadBalancerReservedIpAddressesList\"}")]
+        public virtual oci.LoadBalancerLoadBalancer.LoadBalancerLoadBalancerReservedIpAddressesList ReservedIpAddresses
+        {
+            get => GetInstanceProperty<oci.LoadBalancerLoadBalancer.LoadBalancerLoadBalancerReservedIpAddressesList>()!;
         }
 
         [JsiiProperty(name: "reservedIps", typeJson: "{\"fqn\":\"oci.loadBalancerLoadBalancer.LoadBalancerLoadBalancerReservedIpsList\"}")]

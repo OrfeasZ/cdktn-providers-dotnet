@@ -9,7 +9,7 @@ namespace oci.DistributedDatabaseDistributedDatabasePrivateEndpoint
     [JsiiByValue(fqn: "oci.distributedDatabaseDistributedDatabasePrivateEndpoint.DistributedDatabaseDistributedDatabasePrivateEndpointPatchOperations")]
     public class DistributedDatabaseDistributedDatabasePrivateEndpointPatchOperations : oci.DistributedDatabaseDistributedDatabasePrivateEndpoint.IDistributedDatabaseDistributedDatabasePrivateEndpointPatchOperations
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_database_private_endpoint#operation DistributedDatabaseDistributedDatabasePrivateEndpoint#operation}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_database_private_endpoint#operation DistributedDatabaseDistributedDatabasePrivateEndpoint#operation}.</summary>
         [JsiiProperty(name: "operation", typeJson: "{\"primitive\":\"string\"}")]
         public string Operation
         {
@@ -17,7 +17,7 @@ namespace oci.DistributedDatabaseDistributedDatabasePrivateEndpoint
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_database_private_endpoint#selection DistributedDatabaseDistributedDatabasePrivateEndpoint#selection}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_database_private_endpoint#selection DistributedDatabaseDistributedDatabasePrivateEndpoint#selection}.</summary>
         [JsiiProperty(name: "selection", typeJson: "{\"primitive\":\"string\"}")]
         public string Selection
         {
@@ -25,7 +25,7 @@ namespace oci.DistributedDatabaseDistributedDatabasePrivateEndpoint
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_database_private_endpoint#value DistributedDatabaseDistributedDatabasePrivateEndpoint#value}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_database_private_endpoint#value DistributedDatabaseDistributedDatabasePrivateEndpoint#value}.</summary>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}")]
         public string Value
         {

@@ -7,7 +7,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesRemove
     [JsiiInterface(nativeType: typeof(IDistributedDatabaseDistributedAutonomousDatabasesRemoveRemove), fullyQualifiedName: "oci.distributedDatabaseDistributedAutonomousDatabasesRemove.DistributedDatabaseDistributedAutonomousDatabasesRemoveRemove")]
     public interface IDistributedDatabaseDistributedAutonomousDatabasesRemoveRemove
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_remove#selection DistributedDatabaseDistributedAutonomousDatabasesRemove#selection}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_remove#selection DistributedDatabaseDistributedAutonomousDatabasesRemove#selection}.</summary>
         [JsiiProperty(name: "selection", typeJson: "{\"primitive\":\"string\"}")]
         string Selection
         {
@@ -21,7 +21,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesRemove
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_remove#selection DistributedDatabaseDistributedAutonomousDatabasesRemove#selection}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_remove#selection DistributedDatabaseDistributedAutonomousDatabasesRemove#selection}.</summary>
             [JsiiProperty(name: "selection", typeJson: "{\"primitive\":\"string\"}")]
             public string Selection
             {

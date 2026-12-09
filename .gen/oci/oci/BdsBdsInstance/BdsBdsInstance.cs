@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace oci.BdsBdsInstance
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/bds_bds_instance oci_bds_bds_instance}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/bds_bds_instance oci_bds_bds_instance}.</summary>
     [JsiiClass(nativeType: typeof(oci.BdsBdsInstance.BdsBdsInstance), fullyQualifiedName: "oci.bdsBdsInstance.BdsBdsInstance", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"oci.bdsBdsInstance.BdsBdsInstanceConfig\"}}]")]
     public class BdsBdsInstance : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/bds_bds_instance oci_bds_bds_instance} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/bds_bds_instance oci_bds_bds_instance} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public BdsBdsInstance(Constructs.Construct scope, string id, oci.BdsBdsInstance.IBdsBdsInstanceConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,7 +40,7 @@ namespace oci.BdsBdsInstance
         /// <param name="importToId">The construct id used in the generated config for the BdsBdsInstance to import.</param>
         /// <param name="importFromId">The id of the existing BdsBdsInstance that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the BdsBdsInstance to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the BdsBdsInstance to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/bds_bds_instance#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing BdsBdsInstance that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the BdsBdsInstance to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the BdsBdsInstance to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/bds_bds_instance#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing BdsBdsInstance that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the BdsBdsInstance to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(oci.BdsBdsInstance.BdsBdsInstance), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
@@ -288,6 +288,18 @@ namespace oci.BdsBdsInstance
 
         [JsiiMethod(name: "resetKmsKeyId")]
         public virtual void ResetKmsKeyId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetMoveInstancesIntoCapacityReservationTrigger")]
+        public virtual void ResetMoveInstancesIntoCapacityReservationTrigger()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetMoveInstancesOutOfCapacityReservationTrigger")]
+        public virtual void ResetMoveInstancesOutOfCapacityReservationTrigger()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -696,6 +708,20 @@ namespace oci.BdsBdsInstance
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "moveInstancesIntoCapacityReservationTriggerInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? MoveInstancesIntoCapacityReservationTriggerInput
+        {
+            get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "moveInstancesOutOfCapacityReservationTriggerInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? MoveInstancesOutOfCapacityReservationTriggerInput
+        {
+            get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "networkConfigInput", typeJson: "{\"fqn\":\"oci.bdsBdsInstance.BdsBdsInstanceNetworkConfig\"}", isOptional: true)]
         public virtual oci.BdsBdsInstance.IBdsBdsInstanceNetworkConfig? NetworkConfigInput
         {
@@ -1069,6 +1095,20 @@ namespace oci.BdsBdsInstance
         public virtual string KmsKeyId
         {
             get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "moveInstancesIntoCapacityReservationTrigger", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double MoveInstancesIntoCapacityReservationTrigger
+        {
+            get => GetInstanceProperty<double>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "moveInstancesOutOfCapacityReservationTrigger", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double MoveInstancesOutOfCapacityReservationTrigger
+        {
+            get => GetInstanceProperty<double>()!;
             set => SetInstanceProperty(value);
         }
 

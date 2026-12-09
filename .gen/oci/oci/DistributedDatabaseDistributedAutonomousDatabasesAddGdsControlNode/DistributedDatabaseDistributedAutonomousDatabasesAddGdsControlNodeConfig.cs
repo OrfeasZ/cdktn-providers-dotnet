@@ -9,7 +9,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
     [JsiiByValue(fqn: "oci.distributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNodeConfig")]
     public class DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNodeConfig : oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode.IDistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNodeConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#distributed_autonomous_database_id DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#distributed_autonomous_database_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#distributed_autonomous_database_id DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#distributed_autonomous_database_id}.</summary>
         [JsiiProperty(name: "distributedAutonomousDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
         public string DistributedAutonomousDatabaseId
         {
@@ -17,7 +17,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#public_ssh_key DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#public_ssh_key}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#public_ssh_key DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#public_ssh_key}.</summary>
         [JsiiProperty(name: "publicSshKey", typeJson: "{\"primitive\":\"string\"}")]
         public string PublicSshKey
         {
@@ -25,7 +25,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#id DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#id DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -38,7 +38,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#subnet_id DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#subnet_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#subnet_id DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#subnet_id}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "subnetId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SubnetId
@@ -49,7 +49,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#timeouts DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#timeouts DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNodeTimeouts\"}", isOptional: true)]

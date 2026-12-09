@@ -59,6 +59,18 @@ namespace oci.DataOciLoadBalancerLoadBalancers
             get => GetInstanceProperty<Io.Cdktn.StringMap>()!;
         }
 
+        [JsiiProperty(name: "icmpBackendSetNames", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] IcmpBackendSetNames
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "icmpConfig", typeJson: "{\"fqn\":\"oci.dataOciLoadBalancerLoadBalancers.DataOciLoadBalancerLoadBalancersLoadBalancersIcmpConfigList\"}")]
+        public virtual oci.DataOciLoadBalancerLoadBalancers.DataOciLoadBalancerLoadBalancersLoadBalancersIcmpConfigList IcmpConfig
+        {
+            get => GetInstanceProperty<oci.DataOciLoadBalancerLoadBalancers.DataOciLoadBalancerLoadBalancersLoadBalancersIcmpConfigList>()!;
+        }
+
         [JsiiProperty(name: "id", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Id
         {
@@ -117,6 +129,12 @@ namespace oci.DataOciLoadBalancerLoadBalancers
         public virtual string RequestIdHeader
         {
             get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "reservedIpAddresses", typeJson: "{\"fqn\":\"oci.dataOciLoadBalancerLoadBalancers.DataOciLoadBalancerLoadBalancersLoadBalancersReservedIpAddressesList\"}")]
+        public virtual oci.DataOciLoadBalancerLoadBalancers.DataOciLoadBalancerLoadBalancersLoadBalancersReservedIpAddressesList ReservedIpAddresses
+        {
+            get => GetInstanceProperty<oci.DataOciLoadBalancerLoadBalancers.DataOciLoadBalancerLoadBalancersLoadBalancersReservedIpAddressesList>()!;
         }
 
         [JsiiProperty(name: "reservedIps", typeJson: "{\"fqn\":\"oci.dataOciLoadBalancerLoadBalancers.DataOciLoadBalancerLoadBalancersLoadBalancersReservedIpsList\"}")]

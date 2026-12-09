@@ -7,7 +7,7 @@ namespace oci.DatabaseCloudAutonomousVmClusterKmsManagement
     [JsiiInterface(nativeType: typeof(IDatabaseCloudAutonomousVmClusterKmsManagementTimeouts), fullyQualifiedName: "oci.databaseCloudAutonomousVmClusterKmsManagement.DatabaseCloudAutonomousVmClusterKmsManagementTimeouts")]
     public interface IDatabaseCloudAutonomousVmClusterKmsManagementTimeouts
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#create DatabaseCloudAutonomousVmClusterKmsManagement#create}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#create DatabaseCloudAutonomousVmClusterKmsManagement#create}.</summary>
         [JsiiProperty(name: "create", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Create
@@ -18,7 +18,7 @@ namespace oci.DatabaseCloudAutonomousVmClusterKmsManagement
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#delete DatabaseCloudAutonomousVmClusterKmsManagement#delete}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#delete DatabaseCloudAutonomousVmClusterKmsManagement#delete}.</summary>
         [JsiiProperty(name: "delete", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Delete
@@ -29,7 +29,7 @@ namespace oci.DatabaseCloudAutonomousVmClusterKmsManagement
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#update DatabaseCloudAutonomousVmClusterKmsManagement#update}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#update DatabaseCloudAutonomousVmClusterKmsManagement#update}.</summary>
         [JsiiProperty(name: "update", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Update
@@ -47,7 +47,7 @@ namespace oci.DatabaseCloudAutonomousVmClusterKmsManagement
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#create DatabaseCloudAutonomousVmClusterKmsManagement#create}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#create DatabaseCloudAutonomousVmClusterKmsManagement#create}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "create", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Create
@@ -55,7 +55,7 @@ namespace oci.DatabaseCloudAutonomousVmClusterKmsManagement
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#delete DatabaseCloudAutonomousVmClusterKmsManagement#delete}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#delete DatabaseCloudAutonomousVmClusterKmsManagement#delete}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "delete", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Delete
@@ -63,7 +63,7 @@ namespace oci.DatabaseCloudAutonomousVmClusterKmsManagement
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#update DatabaseCloudAutonomousVmClusterKmsManagement#update}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_cloud_autonomous_vm_cluster_kms_management#update DatabaseCloudAutonomousVmClusterKmsManagement#update}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "update", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Update

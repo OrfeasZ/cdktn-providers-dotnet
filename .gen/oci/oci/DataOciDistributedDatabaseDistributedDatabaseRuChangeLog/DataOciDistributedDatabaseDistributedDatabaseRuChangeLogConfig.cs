@@ -9,7 +9,7 @@ namespace oci.DataOciDistributedDatabaseDistributedDatabaseRuChangeLog
     [JsiiByValue(fqn: "oci.dataOciDistributedDatabaseDistributedDatabaseRuChangeLog.DataOciDistributedDatabaseDistributedDatabaseRuChangeLogConfig")]
     public class DataOciDistributedDatabaseDistributedDatabaseRuChangeLogConfig : oci.DataOciDistributedDatabaseDistributedDatabaseRuChangeLog.IDataOciDistributedDatabaseDistributedDatabaseRuChangeLogConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_database_ru_change_log#distributed_database_id DataOciDistributedDatabaseDistributedDatabaseRuChangeLog#distributed_database_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_database_ru_change_log#distributed_database_id DataOciDistributedDatabaseDistributedDatabaseRuChangeLog#distributed_database_id}.</summary>
         [JsiiProperty(name: "distributedDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
         public string DistributedDatabaseId
         {
@@ -17,7 +17,7 @@ namespace oci.DataOciDistributedDatabaseDistributedDatabaseRuChangeLog
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_database_ru_change_log#id DataOciDistributedDatabaseDistributedDatabaseRuChangeLog#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_database_ru_change_log#id DataOciDistributedDatabaseDistributedDatabaseRuChangeLog#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -30,7 +30,7 @@ namespace oci.DataOciDistributedDatabaseDistributedDatabaseRuChangeLog
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_database_ru_change_log#source_shard_name DataOciDistributedDatabaseDistributedDatabaseRuChangeLog#source_shard_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_database_ru_change_log#source_shard_name DataOciDistributedDatabaseDistributedDatabaseRuChangeLog#source_shard_name}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "sourceShardName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SourceShardName

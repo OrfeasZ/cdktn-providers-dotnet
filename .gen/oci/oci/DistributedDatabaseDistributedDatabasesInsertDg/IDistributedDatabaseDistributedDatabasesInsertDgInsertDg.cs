@@ -9,7 +9,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
     {
         /// <summary>database block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#database DistributedDatabaseDistributedDatabasesInsertDg#database}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#database DistributedDatabaseDistributedDatabasesInsertDg#database}
         /// </remarks>
         [JsiiProperty(name: "database", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedDatabasesInsertDg.DistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabase\"}")]
         oci.DistributedDatabaseDistributedDatabasesInsertDg.IDistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabase Database
@@ -17,14 +17,14 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#replica_name DistributedDatabaseDistributedDatabasesInsertDg#replica_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#replica_name DistributedDatabaseDistributedDatabasesInsertDg#replica_name}.</summary>
         [JsiiProperty(name: "replicaName", typeJson: "{\"primitive\":\"string\"}")]
         string ReplicaName
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#selection DistributedDatabaseDistributedDatabasesInsertDg#selection}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#selection DistributedDatabaseDistributedDatabasesInsertDg#selection}.</summary>
         [JsiiProperty(name: "selection", typeJson: "{\"primitive\":\"string\"}")]
         string Selection
         {
@@ -40,7 +40,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
 
             /// <summary>database block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#database DistributedDatabaseDistributedDatabasesInsertDg#database}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#database DistributedDatabaseDistributedDatabasesInsertDg#database}
             /// </remarks>
             [JsiiProperty(name: "database", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedDatabasesInsertDg.DistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabase\"}")]
             public oci.DistributedDatabaseDistributedDatabasesInsertDg.IDistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabase Database
@@ -48,14 +48,14 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
                 get => GetInstanceProperty<oci.DistributedDatabaseDistributedDatabasesInsertDg.IDistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabase>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#replica_name DistributedDatabaseDistributedDatabasesInsertDg#replica_name}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#replica_name DistributedDatabaseDistributedDatabasesInsertDg#replica_name}.</summary>
             [JsiiProperty(name: "replicaName", typeJson: "{\"primitive\":\"string\"}")]
             public string ReplicaName
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#selection DistributedDatabaseDistributedDatabasesInsertDg#selection}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#selection DistributedDatabaseDistributedDatabasesInsertDg#selection}.</summary>
             [JsiiProperty(name: "selection", typeJson: "{\"primitive\":\"string\"}")]
             public string Selection
             {

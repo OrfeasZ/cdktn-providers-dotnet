@@ -7,7 +7,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
     [JsiiInterface(nativeType: typeof(IDistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNodeTimeouts), fullyQualifiedName: "oci.distributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNodeTimeouts")]
     public interface IDistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNodeTimeouts
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#create DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#create}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#create DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#create}.</summary>
         [JsiiProperty(name: "create", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Create
@@ -18,7 +18,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#delete DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#delete}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#delete DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#delete}.</summary>
         [JsiiProperty(name: "delete", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Delete
@@ -29,7 +29,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#update DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#update}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#update DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#update}.</summary>
         [JsiiProperty(name: "update", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Update
@@ -47,7 +47,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#create DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#create}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#create DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#create}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "create", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Create
@@ -55,7 +55,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#delete DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#delete}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#delete DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#delete}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "delete", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Delete
@@ -63,7 +63,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#update DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#update}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_add_gds_control_node#update DistributedDatabaseDistributedAutonomousDatabasesAddGdsControlNode#update}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "update", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Update

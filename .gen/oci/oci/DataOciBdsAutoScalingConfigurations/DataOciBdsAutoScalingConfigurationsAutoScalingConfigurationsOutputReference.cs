@@ -89,6 +89,12 @@ namespace oci.DataOciBdsAutoScalingConfigurations
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "shape", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string Shape
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "state", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string State
         {

@@ -35,6 +35,12 @@ namespace oci.DataOciDataSafeReportDefinitions
         {
         }
 
+        [JsiiProperty(name: "attestations", typeJson: "{\"fqn\":\"oci.dataOciDataSafeReportDefinitions.DataOciDataSafeReportDefinitionsReportDefinitionCollectionItemsAttestationsList\"}")]
+        public virtual oci.DataOciDataSafeReportDefinitions.DataOciDataSafeReportDefinitionsReportDefinitionCollectionItemsAttestationsList Attestations
+        {
+            get => GetInstanceProperty<oci.DataOciDataSafeReportDefinitions.DataOciDataSafeReportDefinitionsReportDefinitionCollectionItemsAttestationsList>()!;
+        }
+
         [JsiiProperty(name: "category", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Category
         {

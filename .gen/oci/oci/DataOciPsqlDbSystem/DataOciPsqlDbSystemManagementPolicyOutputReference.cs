@@ -35,6 +35,12 @@ namespace oci.DataOciPsqlDbSystem
         {
         }
 
+        [JsiiProperty(name: "autoscalingPolicy", typeJson: "{\"fqn\":\"oci.dataOciPsqlDbSystem.DataOciPsqlDbSystemManagementPolicyAutoscalingPolicyList\"}")]
+        public virtual oci.DataOciPsqlDbSystem.DataOciPsqlDbSystemManagementPolicyAutoscalingPolicyList AutoscalingPolicy
+        {
+            get => GetInstanceProperty<oci.DataOciPsqlDbSystem.DataOciPsqlDbSystemManagementPolicyAutoscalingPolicyList>()!;
+        }
+
         [JsiiProperty(name: "backupPolicy", typeJson: "{\"fqn\":\"oci.dataOciPsqlDbSystem.DataOciPsqlDbSystemManagementPolicyBackupPolicyList\"}")]
         public virtual oci.DataOciPsqlDbSystem.DataOciPsqlDbSystemManagementPolicyBackupPolicyList BackupPolicy
         {

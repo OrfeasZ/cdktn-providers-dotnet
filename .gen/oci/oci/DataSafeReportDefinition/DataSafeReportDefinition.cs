@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace oci.DataSafeReportDefinition
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/data_safe_report_definition oci_data_safe_report_definition}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/data_safe_report_definition oci_data_safe_report_definition}.</summary>
     [JsiiClass(nativeType: typeof(oci.DataSafeReportDefinition.DataSafeReportDefinition), fullyQualifiedName: "oci.dataSafeReportDefinition.DataSafeReportDefinition", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"oci.dataSafeReportDefinition.DataSafeReportDefinitionConfig\"}}]")]
     public class DataSafeReportDefinition : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/data_safe_report_definition oci_data_safe_report_definition} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/data_safe_report_definition oci_data_safe_report_definition} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public DataSafeReportDefinition(Constructs.Construct scope, string id, oci.DataSafeReportDefinition.IDataSafeReportDefinitionConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,10 +40,34 @@ namespace oci.DataSafeReportDefinition
         /// <param name="importToId">The construct id used in the generated config for the DataSafeReportDefinition to import.</param>
         /// <param name="importFromId">The id of the existing DataSafeReportDefinition that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the DataSafeReportDefinition to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the DataSafeReportDefinition to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/data_safe_report_definition#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing DataSafeReportDefinition that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the DataSafeReportDefinition to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the DataSafeReportDefinition to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/data_safe_report_definition#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing DataSafeReportDefinition that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the DataSafeReportDefinition to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(oci.DataSafeReportDefinition.DataSafeReportDefinition), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
+        }
+
+        /// <param name="value">Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DataSafeReportDefinition.IDataSafeReportDefinitionAttestations" />)[]</param>
+        [JsiiMethod(name: "putAttestations", parametersJson: "[{\"name\":\"value\",\"type\":{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"oci.dataSafeReportDefinition.DataSafeReportDefinitionAttestations\"},\"kind\":\"array\"}}]}}}]")]
+        public virtual void PutAttestations(object @value)
+        {
+            if (Amazon.JSII.Runtime.Configuration.RuntimeTypeChecking)
+            {
+                switch (@value)
+                {
+                    case Io.Cdktn.IResolvable cast_2ed7d7:
+                        break;
+                    case oci.DataSafeReportDefinition.IDataSafeReportDefinitionAttestations[] cast_2ed7d7:
+                        break;
+                    case Amazon.JSII.Runtime.Deputy.AnonymousObject cast_2ed7d7:
+                        // Not enough information to type-check...
+                        break;
+                    case null:
+                        throw new System.ArgumentException($"Expected argument {nameof(@value)} to be one of: {typeof(Io.Cdktn.IResolvable).FullName}, {typeof(oci.DataSafeReportDefinition.IDataSafeReportDefinitionAttestations).FullName}[]; received null", nameof(@value));
+                    default:
+                        throw new System.ArgumentException($"Expected argument {nameof(@value)} to be one of: {typeof(Io.Cdktn.IResolvable).FullName}, {typeof(oci.DataSafeReportDefinition.IDataSafeReportDefinitionAttestations).FullName}[]; received {@value.GetType().FullName}", nameof(@value));
+                }
+            }
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(object)}, new object[]{@value});
         }
 
         /// <param name="value">Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DataSafeReportDefinition.IDataSafeReportDefinitionColumnFilters" />)[]</param>
@@ -148,6 +172,12 @@ namespace oci.DataSafeReportDefinition
             InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.DataSafeReportDefinition.IDataSafeReportDefinitionTimeouts)}, new object[]{@value});
         }
 
+        [JsiiMethod(name: "resetAttestations")]
+        public virtual void ResetAttestations()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetDefinedTags")]
         public virtual void ResetDefinedTags()
         {
@@ -196,6 +226,12 @@ namespace oci.DataSafeReportDefinition
             get;
         }
         = GetStaticProperty<string>(typeof(oci.DataSafeReportDefinition.DataSafeReportDefinition))!;
+
+        [JsiiProperty(name: "attestations", typeJson: "{\"fqn\":\"oci.dataSafeReportDefinition.DataSafeReportDefinitionAttestationsList\"}")]
+        public virtual oci.DataSafeReportDefinition.DataSafeReportDefinitionAttestationsList Attestations
+        {
+            get => GetInstanceProperty<oci.DataSafeReportDefinition.DataSafeReportDefinitionAttestationsList>()!;
+        }
 
         [JsiiProperty(name: "category", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Category
@@ -333,6 +369,16 @@ namespace oci.DataSafeReportDefinition
         public virtual string TimeUpdated
         {
             get => GetInstanceProperty<string>()!;
+        }
+
+        /// <remarks>
+        /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DataSafeReportDefinition.IDataSafeReportDefinitionAttestations" />)[]</para>
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "attestationsInput", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"oci.dataSafeReportDefinition.DataSafeReportDefinitionAttestations\"},\"kind\":\"array\"}}]}}", isOptional: true)]
+        public virtual object? AttestationsInput
+        {
+            get => GetInstanceProperty<object?>();
         }
 
         /// <remarks>

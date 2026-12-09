@@ -9,7 +9,7 @@ namespace oci.DistributedDatabaseDistributedDatabasePrivateEndpoint
     [JsiiByValue(fqn: "oci.distributedDatabaseDistributedDatabasePrivateEndpoint.DistributedDatabaseDistributedDatabasePrivateEndpointVcnNsgIds")]
     public class DistributedDatabaseDistributedDatabasePrivateEndpointVcnNsgIds : oci.DistributedDatabaseDistributedDatabasePrivateEndpoint.IDistributedDatabaseDistributedDatabasePrivateEndpointVcnNsgIds
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_database_private_endpoint#nsg_ids DistributedDatabaseDistributedDatabasePrivateEndpoint#nsg_ids}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_database_private_endpoint#nsg_ids DistributedDatabaseDistributedDatabasePrivateEndpoint#nsg_ids}.</summary>
         [JsiiProperty(name: "nsgIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] NsgIds
         {
@@ -17,7 +17,7 @@ namespace oci.DistributedDatabaseDistributedDatabasePrivateEndpoint
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_database_private_endpoint#vcn_id DistributedDatabaseDistributedDatabasePrivateEndpoint#vcn_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_database_private_endpoint#vcn_id DistributedDatabaseDistributedDatabasePrivateEndpoint#vcn_id}.</summary>
         [JsiiProperty(name: "vcnId", typeJson: "{\"primitive\":\"string\"}")]
         public string VcnId
         {

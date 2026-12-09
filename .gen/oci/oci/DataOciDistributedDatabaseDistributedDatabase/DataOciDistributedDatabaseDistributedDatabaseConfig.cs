@@ -9,7 +9,7 @@ namespace oci.DataOciDistributedDatabaseDistributedDatabase
     [JsiiByValue(fqn: "oci.dataOciDistributedDatabaseDistributedDatabase.DataOciDistributedDatabaseDistributedDatabaseConfig")]
     public class DataOciDistributedDatabaseDistributedDatabaseConfig : oci.DataOciDistributedDatabaseDistributedDatabase.IDataOciDistributedDatabaseDistributedDatabaseConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_database#distributed_database_id DataOciDistributedDatabaseDistributedDatabase#distributed_database_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_database#distributed_database_id DataOciDistributedDatabaseDistributedDatabase#distributed_database_id}.</summary>
         [JsiiProperty(name: "distributedDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
         public string DistributedDatabaseId
         {
@@ -19,7 +19,7 @@ namespace oci.DataOciDistributedDatabaseDistributedDatabase
 
         /// <summary>Comma-separated argument names for which metadata should be retrieved.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_database#metadata_query DataOciDistributedDatabaseDistributedDatabase#metadata_query}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_database#metadata_query DataOciDistributedDatabaseDistributedDatabase#metadata_query}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "metadataQuery", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

@@ -7,7 +7,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
     [JsiiInterface(nativeType: typeof(IDistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabaseDbStorageVaultDetails), fullyQualifiedName: "oci.distributedDatabaseDistributedDatabasesInsertDg.DistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabaseDbStorageVaultDetails")]
     public interface IDistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabaseDbStorageVaultDetails
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#additional_flash_cache_in_percent DistributedDatabaseDistributedDatabasesInsertDg#additional_flash_cache_in_percent}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#additional_flash_cache_in_percent DistributedDatabaseDistributedDatabasesInsertDg#additional_flash_cache_in_percent}.</summary>
         [JsiiProperty(name: "additionalFlashCacheInPercent", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? AdditionalFlashCacheInPercent
@@ -18,7 +18,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#autoscale_limit_in_gbs DistributedDatabaseDistributedDatabasesInsertDg#autoscale_limit_in_gbs}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#autoscale_limit_in_gbs DistributedDatabaseDistributedDatabasesInsertDg#autoscale_limit_in_gbs}.</summary>
         [JsiiProperty(name: "autoscaleLimitInGbs", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? AutoscaleLimitInGbs
@@ -29,7 +29,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#compartment_id DistributedDatabaseDistributedDatabasesInsertDg#compartment_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#compartment_id DistributedDatabaseDistributedDatabasesInsertDg#compartment_id}.</summary>
         [JsiiProperty(name: "compartmentId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? CompartmentId
@@ -40,7 +40,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#high_capacity_database_storage DistributedDatabaseDistributedDatabasesInsertDg#high_capacity_database_storage}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#high_capacity_database_storage DistributedDatabaseDistributedDatabasesInsertDg#high_capacity_database_storage}.</summary>
         [JsiiProperty(name: "highCapacityDatabaseStorage", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? HighCapacityDatabaseStorage
@@ -51,7 +51,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_autoscale_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_autoscale_enabled}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_autoscale_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_autoscale_enabled}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -65,7 +65,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#subscription_id DistributedDatabaseDistributedDatabasesInsertDg#subscription_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#subscription_id DistributedDatabaseDistributedDatabasesInsertDg#subscription_id}.</summary>
         [JsiiProperty(name: "subscriptionId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? SubscriptionId
@@ -83,7 +83,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#additional_flash_cache_in_percent DistributedDatabaseDistributedDatabasesInsertDg#additional_flash_cache_in_percent}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#additional_flash_cache_in_percent DistributedDatabaseDistributedDatabasesInsertDg#additional_flash_cache_in_percent}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "additionalFlashCacheInPercent", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? AdditionalFlashCacheInPercent
@@ -91,7 +91,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#autoscale_limit_in_gbs DistributedDatabaseDistributedDatabasesInsertDg#autoscale_limit_in_gbs}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#autoscale_limit_in_gbs DistributedDatabaseDistributedDatabasesInsertDg#autoscale_limit_in_gbs}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "autoscaleLimitInGbs", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? AutoscaleLimitInGbs
@@ -99,7 +99,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#compartment_id DistributedDatabaseDistributedDatabasesInsertDg#compartment_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#compartment_id DistributedDatabaseDistributedDatabasesInsertDg#compartment_id}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "compartmentId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? CompartmentId
@@ -107,7 +107,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#high_capacity_database_storage DistributedDatabaseDistributedDatabasesInsertDg#high_capacity_database_storage}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#high_capacity_database_storage DistributedDatabaseDistributedDatabasesInsertDg#high_capacity_database_storage}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "highCapacityDatabaseStorage", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? HighCapacityDatabaseStorage
@@ -115,7 +115,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_autoscale_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_autoscale_enabled}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_autoscale_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_autoscale_enabled}.</summary>
             /// <remarks>
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
@@ -126,7 +126,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#subscription_id DistributedDatabaseDistributedDatabasesInsertDg#subscription_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#subscription_id DistributedDatabaseDistributedDatabasesInsertDg#subscription_id}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "subscriptionId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? SubscriptionId

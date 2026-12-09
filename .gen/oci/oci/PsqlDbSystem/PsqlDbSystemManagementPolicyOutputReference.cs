@@ -33,6 +33,12 @@ namespace oci.PsqlDbSystem
         {
         }
 
+        [JsiiMethod(name: "putAutoscalingPolicy", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.psqlDbSystem.PsqlDbSystemManagementPolicyAutoscalingPolicy\"}}]")]
+        public virtual void PutAutoscalingPolicy(oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyAutoscalingPolicy @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyAutoscalingPolicy)}, new object[]{@value});
+        }
+
         [JsiiMethod(name: "putBackupPolicy", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.psqlDbSystem.PsqlDbSystemManagementPolicyBackupPolicy\"}}]")]
         public virtual void PutBackupPolicy(oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyBackupPolicy @value)
         {
@@ -43,6 +49,12 @@ namespace oci.PsqlDbSystem
         public virtual void PutPitrPolicy(oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyPitrPolicy @value)
         {
             InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyPitrPolicy)}, new object[]{@value});
+        }
+
+        [JsiiMethod(name: "resetAutoscalingPolicy")]
+        public virtual void ResetAutoscalingPolicy()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
         [JsiiMethod(name: "resetBackupPolicy")]
@@ -63,6 +75,12 @@ namespace oci.PsqlDbSystem
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiProperty(name: "autoscalingPolicy", typeJson: "{\"fqn\":\"oci.psqlDbSystem.PsqlDbSystemManagementPolicyAutoscalingPolicyOutputReference\"}")]
+        public virtual oci.PsqlDbSystem.PsqlDbSystemManagementPolicyAutoscalingPolicyOutputReference AutoscalingPolicy
+        {
+            get => GetInstanceProperty<oci.PsqlDbSystem.PsqlDbSystemManagementPolicyAutoscalingPolicyOutputReference>()!;
+        }
+
         [JsiiProperty(name: "backupPolicy", typeJson: "{\"fqn\":\"oci.psqlDbSystem.PsqlDbSystemManagementPolicyBackupPolicyOutputReference\"}")]
         public virtual oci.PsqlDbSystem.PsqlDbSystemManagementPolicyBackupPolicyOutputReference BackupPolicy
         {
@@ -73,6 +91,13 @@ namespace oci.PsqlDbSystem
         public virtual oci.PsqlDbSystem.PsqlDbSystemManagementPolicyPitrPolicyOutputReference PitrPolicy
         {
             get => GetInstanceProperty<oci.PsqlDbSystem.PsqlDbSystemManagementPolicyPitrPolicyOutputReference>()!;
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "autoscalingPolicyInput", typeJson: "{\"fqn\":\"oci.psqlDbSystem.PsqlDbSystemManagementPolicyAutoscalingPolicy\"}", isOptional: true)]
+        public virtual oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyAutoscalingPolicy? AutoscalingPolicyInput
+        {
+            get => GetInstanceProperty<oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyAutoscalingPolicy?>();
         }
 
         [JsiiOptional]

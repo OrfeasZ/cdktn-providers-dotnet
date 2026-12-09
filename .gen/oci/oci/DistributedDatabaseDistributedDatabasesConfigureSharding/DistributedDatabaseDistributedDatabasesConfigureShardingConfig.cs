@@ -9,7 +9,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesConfigureSharding
     [JsiiByValue(fqn: "oci.distributedDatabaseDistributedDatabasesConfigureSharding.DistributedDatabaseDistributedDatabasesConfigureShardingConfig")]
     public class DistributedDatabaseDistributedDatabasesConfigureShardingConfig : oci.DistributedDatabaseDistributedDatabasesConfigureSharding.IDistributedDatabaseDistributedDatabasesConfigureShardingConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_configure_sharding#distributed_database_id DistributedDatabaseDistributedDatabasesConfigureSharding#distributed_database_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_configure_sharding#distributed_database_id DistributedDatabaseDistributedDatabasesConfigureSharding#distributed_database_id}.</summary>
         [JsiiProperty(name: "distributedDatabaseId", typeJson: "{\"primitive\":\"string\"}")]
         public string DistributedDatabaseId
         {
@@ -17,7 +17,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesConfigureSharding
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_configure_sharding#id DistributedDatabaseDistributedDatabasesConfigureSharding#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_configure_sharding#id DistributedDatabaseDistributedDatabasesConfigureSharding#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -32,7 +32,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesConfigureSharding
 
         private object? _isRebalanceRequired;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_configure_sharding#is_rebalance_required DistributedDatabaseDistributedDatabasesConfigureSharding#is_rebalance_required}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_configure_sharding#is_rebalance_required DistributedDatabaseDistributedDatabasesConfigureSharding#is_rebalance_required}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -66,7 +66,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesConfigureSharding
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_configure_sharding#timeouts DistributedDatabaseDistributedDatabasesConfigureSharding#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_configure_sharding#timeouts DistributedDatabaseDistributedDatabasesConfigureSharding#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedDatabasesConfigureSharding.DistributedDatabaseDistributedDatabasesConfigureShardingTimeouts\"}", isOptional: true)]

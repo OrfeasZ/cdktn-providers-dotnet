@@ -11,7 +11,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesInsertDg
     {
         /// <summary>database block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_insert_dg#database DistributedDatabaseDistributedAutonomousDatabasesInsertDg#database}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_insert_dg#database DistributedDatabaseDistributedAutonomousDatabasesInsertDg#database}
         /// </remarks>
         [JsiiProperty(name: "database", typeJson: "{\"fqn\":\"oci.distributedDatabaseDistributedAutonomousDatabasesInsertDg.DistributedDatabaseDistributedAutonomousDatabasesInsertDgInsertDgDatabase\"}")]
         public oci.DistributedDatabaseDistributedAutonomousDatabasesInsertDg.IDistributedDatabaseDistributedAutonomousDatabasesInsertDgInsertDgDatabase Database
@@ -20,7 +20,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_insert_dg#replica_name DistributedDatabaseDistributedAutonomousDatabasesInsertDg#replica_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_insert_dg#replica_name DistributedDatabaseDistributedAutonomousDatabasesInsertDg#replica_name}.</summary>
         [JsiiProperty(name: "replicaName", typeJson: "{\"primitive\":\"string\"}")]
         public string ReplicaName
         {
@@ -28,7 +28,7 @@ namespace oci.DistributedDatabaseDistributedAutonomousDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_autonomous_databases_insert_dg#selection DistributedDatabaseDistributedAutonomousDatabasesInsertDg#selection}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_autonomous_databases_insert_dg#selection DistributedDatabaseDistributedAutonomousDatabasesInsertDg#selection}.</summary>
         [JsiiProperty(name: "selection", typeJson: "{\"primitive\":\"string\"}")]
         public string Selection
         {

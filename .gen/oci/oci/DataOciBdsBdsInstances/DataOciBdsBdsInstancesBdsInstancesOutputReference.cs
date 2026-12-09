@@ -209,6 +209,18 @@ namespace oci.DataOciBdsBdsInstances
             get => GetInstanceProperty<oci.DataOciBdsBdsInstances.DataOciBdsBdsInstancesBdsInstancesMasterNodeList>()!;
         }
 
+        [JsiiProperty(name: "moveInstancesIntoCapacityReservationTrigger", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double MoveInstancesIntoCapacityReservationTrigger
+        {
+            get => GetInstanceProperty<double>()!;
+        }
+
+        [JsiiProperty(name: "moveInstancesOutOfCapacityReservationTrigger", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double MoveInstancesOutOfCapacityReservationTrigger
+        {
+            get => GetInstanceProperty<double>()!;
+        }
+
         [JsiiProperty(name: "networkConfig", typeJson: "{\"fqn\":\"oci.dataOciBdsBdsInstances.DataOciBdsBdsInstancesBdsInstancesNetworkConfigList\"}")]
         public virtual oci.DataOciBdsBdsInstances.DataOciBdsBdsInstancesBdsInstancesNetworkConfigList NetworkConfig
         {

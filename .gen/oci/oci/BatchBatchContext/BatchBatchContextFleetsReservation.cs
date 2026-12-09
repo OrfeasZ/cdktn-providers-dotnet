@@ -9,7 +9,7 @@ namespace oci.BatchBatchContext
     [JsiiByValue(fqn: "oci.batchBatchContext.BatchBatchContextFleetsReservation")]
     public class BatchBatchContextFleetsReservation : oci.BatchBatchContext.IBatchBatchContextFleetsReservation
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/batch_batch_context#capacity_reservation_ids BatchBatchContext#capacity_reservation_ids}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/batch_batch_context#capacity_reservation_ids BatchBatchContext#capacity_reservation_ids}.</summary>
         [JsiiProperty(name: "capacityReservationIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] CapacityReservationIds
         {
@@ -17,7 +17,7 @@ namespace oci.BatchBatchContext
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/batch_batch_context#type BatchBatchContext#type}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/batch_batch_context#type BatchBatchContext#type}.</summary>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         public string Type
         {

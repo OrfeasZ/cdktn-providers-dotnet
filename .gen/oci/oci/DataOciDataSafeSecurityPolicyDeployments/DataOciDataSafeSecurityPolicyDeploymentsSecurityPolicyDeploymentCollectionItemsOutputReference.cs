@@ -83,6 +83,12 @@ namespace oci.DataOciDataSafeSecurityPolicyDeployments
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "overridePolicyConditions", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] OverridePolicyConditions
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
         [JsiiProperty(name: "refreshTrigger", typeJson: "{\"primitive\":\"number\"}")]
         public virtual double RefreshTrigger
         {

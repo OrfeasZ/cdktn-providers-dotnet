@@ -7,7 +7,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
     [JsiiByValue(fqn: "oci.distributedDatabaseDistributedDatabasesInsertDg.DistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabaseVmClusterDetails")]
     public class DistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabaseVmClusterDetails : oci.DistributedDatabaseDistributedDatabasesInsertDg.IDistributedDatabaseDistributedDatabasesInsertDgInsertDgDatabaseVmClusterDetails
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#backup_network_nsg_ids DistributedDatabaseDistributedDatabasesInsertDg#backup_network_nsg_ids}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#backup_network_nsg_ids DistributedDatabaseDistributedDatabasesInsertDg#backup_network_nsg_ids}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "backupNetworkNsgIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? BackupNetworkNsgIds
@@ -16,7 +16,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#backup_subnet_id DistributedDatabaseDistributedDatabasesInsertDg#backup_subnet_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#backup_subnet_id DistributedDatabaseDistributedDatabasesInsertDg#backup_subnet_id}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "backupSubnetId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? BackupSubnetId
@@ -25,7 +25,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#compartment_id DistributedDatabaseDistributedDatabasesInsertDg#compartment_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#compartment_id DistributedDatabaseDistributedDatabasesInsertDg#compartment_id}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "compartmentId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? CompartmentId
@@ -34,7 +34,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#domain DistributedDatabaseDistributedDatabasesInsertDg#domain}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#domain DistributedDatabaseDistributedDatabasesInsertDg#domain}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "domain", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Domain
@@ -43,7 +43,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#enabled_ecpu_count DistributedDatabaseDistributedDatabasesInsertDg#enabled_ecpu_count}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#enabled_ecpu_count DistributedDatabaseDistributedDatabasesInsertDg#enabled_ecpu_count}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "enabledEcpuCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? EnabledEcpuCount
@@ -54,7 +54,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
 
         private object? _isDiagnosticsEventsEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_diagnostics_events_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_diagnostics_events_enabled}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_diagnostics_events_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_diagnostics_events_enabled}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -88,7 +88,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
 
         private object? _isHealthMonitoringEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_health_monitoring_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_health_monitoring_enabled}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_health_monitoring_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_health_monitoring_enabled}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -122,7 +122,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
 
         private object? _isIncidentLogsEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_incident_logs_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_incident_logs_enabled}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#is_incident_logs_enabled DistributedDatabaseDistributedDatabasesInsertDg#is_incident_logs_enabled}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -154,7 +154,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#license_model DistributedDatabaseDistributedDatabasesInsertDg#license_model}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#license_model DistributedDatabaseDistributedDatabasesInsertDg#license_model}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "licenseModel", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? LicenseModel
@@ -163,7 +163,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#nsg_ids DistributedDatabaseDistributedDatabasesInsertDg#nsg_ids}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#nsg_ids DistributedDatabaseDistributedDatabasesInsertDg#nsg_ids}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "nsgIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? NsgIds
@@ -172,7 +172,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#private_zone_id DistributedDatabaseDistributedDatabasesInsertDg#private_zone_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#private_zone_id DistributedDatabaseDistributedDatabasesInsertDg#private_zone_id}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "privateZoneId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PrivateZoneId
@@ -181,7 +181,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#ssh_public_keys DistributedDatabaseDistributedDatabasesInsertDg#ssh_public_keys}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#ssh_public_keys DistributedDatabaseDistributedDatabasesInsertDg#ssh_public_keys}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "sshPublicKeys", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? SshPublicKeys
@@ -190,7 +190,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#subnet_id DistributedDatabaseDistributedDatabasesInsertDg#subnet_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#subnet_id DistributedDatabaseDistributedDatabasesInsertDg#subnet_id}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "subnetId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SubnetId
@@ -199,7 +199,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#subscription_id DistributedDatabaseDistributedDatabasesInsertDg#subscription_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#subscription_id DistributedDatabaseDistributedDatabasesInsertDg#subscription_id}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "subscriptionId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? SubscriptionId
@@ -208,7 +208,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#total_ecpu_count DistributedDatabaseDistributedDatabasesInsertDg#total_ecpu_count}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#total_ecpu_count DistributedDatabaseDistributedDatabasesInsertDg#total_ecpu_count}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "totalEcpuCount", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? TotalEcpuCount
@@ -217,7 +217,7 @@ namespace oci.DistributedDatabaseDistributedDatabasesInsertDg
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/resources/distributed_database_distributed_databases_insert_dg#vm_file_system_storage_size DistributedDatabaseDistributedDatabasesInsertDg#vm_file_system_storage_size}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/distributed_database_distributed_databases_insert_dg#vm_file_system_storage_size DistributedDatabaseDistributedDatabasesInsertDg#vm_file_system_storage_size}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "vmFileSystemStorageSize", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? VmFileSystemStorageSize

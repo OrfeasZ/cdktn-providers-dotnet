@@ -197,6 +197,12 @@ namespace oci.DataOciDatabasePluggableDatabases
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "workloadIdentityConfig", typeJson: "{\"fqn\":\"oci.dataOciDatabasePluggableDatabases.DataOciDatabasePluggableDatabasesPluggableDatabasesWorkloadIdentityConfigList\"}")]
+        public virtual oci.DataOciDatabasePluggableDatabases.DataOciDatabasePluggableDatabasesPluggableDatabasesWorkloadIdentityConfigList WorkloadIdentityConfig
+        {
+            get => GetInstanceProperty<oci.DataOciDatabasePluggableDatabases.DataOciDatabasePluggableDatabasesPluggableDatabasesWorkloadIdentityConfigList>()!;
+        }
+
         [JsiiOptional]
         [JsiiProperty(name: "internalValue", typeJson: "{\"fqn\":\"oci.dataOciDatabasePluggableDatabases.DataOciDatabasePluggableDatabasesPluggableDatabases\"}", isOptional: true)]
         public virtual oci.DataOciDatabasePluggableDatabases.IDataOciDatabasePluggableDatabasesPluggableDatabases? InternalValue

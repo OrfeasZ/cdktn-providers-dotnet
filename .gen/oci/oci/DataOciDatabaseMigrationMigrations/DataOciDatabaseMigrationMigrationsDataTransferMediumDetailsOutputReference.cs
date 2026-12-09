@@ -41,6 +41,18 @@ namespace oci.DataOciDatabaseMigrationMigrations
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "bucket", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string Bucket
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "containerName", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string ContainerName
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Name
         {
@@ -65,6 +77,12 @@ namespace oci.DataOciDatabaseMigrationMigrations
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "secretAccessKeySecretId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string SecretAccessKeySecretId
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "sharedStorageMountTargetId", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string SharedStorageMountTargetId
         {
@@ -75,6 +93,18 @@ namespace oci.DataOciDatabaseMigrationMigrations
         public virtual oci.DataOciDatabaseMigrationMigrations.DataOciDatabaseMigrationMigrationsDataTransferMediumDetailsSourceList Source
         {
             get => GetInstanceProperty<oci.DataOciDatabaseMigrationMigrations.DataOciDatabaseMigrationMigrationsDataTransferMediumDetailsSourceList>()!;
+        }
+
+        [JsiiProperty(name: "storageAccountKeySecretId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string StorageAccountKeySecretId
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "storageAccountName", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string StorageAccountName
+        {
+            get => GetInstanceProperty<string>()!;
         }
 
         [JsiiProperty(name: "target", typeJson: "{\"fqn\":\"oci.dataOciDatabaseMigrationMigrations.DataOciDatabaseMigrationMigrationsDataTransferMediumDetailsTargetList\"}")]

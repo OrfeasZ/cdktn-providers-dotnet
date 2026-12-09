@@ -9,7 +9,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
     [JsiiByValue(fqn: "oci.dataOciDistributedDatabaseDistributedAutonomousDatabases.DataOciDistributedDatabaseDistributedAutonomousDatabasesConfig")]
     public class DataOciDistributedDatabaseDistributedAutonomousDatabasesConfig : oci.DataOciDistributedDatabaseDistributedAutonomousDatabases.IDataOciDistributedDatabaseDistributedAutonomousDatabasesConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#compartment_id DataOciDistributedDatabaseDistributedAutonomousDatabases#compartment_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#compartment_id DataOciDistributedDatabaseDistributedAutonomousDatabases#compartment_id}.</summary>
         [JsiiProperty(name: "compartmentId", typeJson: "{\"primitive\":\"string\"}")]
         public string CompartmentId
         {
@@ -19,7 +19,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
 
         private object? _compartmentIdInSubtree;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#compartment_id_in_subtree DataOciDistributedDatabaseDistributedAutonomousDatabases#compartment_id_in_subtree}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#compartment_id_in_subtree DataOciDistributedDatabaseDistributedAutonomousDatabases#compartment_id_in_subtree}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -51,7 +51,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#db_deployment_type DataOciDistributedDatabaseDistributedAutonomousDatabases#db_deployment_type}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#db_deployment_type DataOciDistributedDatabaseDistributedAutonomousDatabases#db_deployment_type}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "dbDeploymentType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? DbDeploymentType
@@ -60,7 +60,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#display_name DataOciDistributedDatabaseDistributedAutonomousDatabases#display_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#display_name DataOciDistributedDatabaseDistributedAutonomousDatabases#display_name}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? DisplayName
@@ -73,7 +73,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
 
         /// <summary>filter block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#filter DataOciDistributedDatabaseDistributedAutonomousDatabases#filter}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#filter DataOciDistributedDatabaseDistributedAutonomousDatabases#filter}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DataOciDistributedDatabaseDistributedAutonomousDatabases.IDataOciDistributedDatabaseDistributedAutonomousDatabasesFilter" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -104,7 +104,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#id DataOciDistributedDatabaseDistributedAutonomousDatabases#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#id DataOciDistributedDatabaseDistributedAutonomousDatabases#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -119,7 +119,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
 
         private object? _isAutoResourceManagementEnabled;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#is_auto_resource_management_enabled DataOciDistributedDatabaseDistributedAutonomousDatabases#is_auto_resource_management_enabled}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#is_auto_resource_management_enabled DataOciDistributedDatabaseDistributedAutonomousDatabases#is_auto_resource_management_enabled}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -151,7 +151,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#metadata DataOciDistributedDatabaseDistributedAutonomousDatabases#metadata}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#metadata DataOciDistributedDatabaseDistributedAutonomousDatabases#metadata}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "metadata", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Metadata
@@ -160,7 +160,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#private_endpoint_id DataOciDistributedDatabaseDistributedAutonomousDatabases#private_endpoint_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#private_endpoint_id DataOciDistributedDatabaseDistributedAutonomousDatabases#private_endpoint_id}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "privateEndpointId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PrivateEndpointId
@@ -169,7 +169,7 @@ namespace oci.DataOciDistributedDatabaseDistributedAutonomousDatabases
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.15.0/docs/data-sources/distributed_database_distributed_autonomous_databases#state DataOciDistributedDatabaseDistributedAutonomousDatabases#state}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/distributed_database_distributed_autonomous_databases#state DataOciDistributedDatabaseDistributedAutonomousDatabases#state}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "state", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? State
