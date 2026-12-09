@@ -9,7 +9,7 @@ namespace digitalocean.ActionGatewayProviderCredential
     {
         /// <summary>Label, unique among your team's credentials for the tool provider, ignoring case.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#display_name ActionGatewayProviderCredential#display_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#display_name ActionGatewayProviderCredential#display_name}
         /// </remarks>
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}")]
         string DisplayName
@@ -19,7 +19,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
         /// <summary>Kind of credential: oauth_client or api_key.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#kind ActionGatewayProviderCredential#kind}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#kind ActionGatewayProviderCredential#kind}
         /// </remarks>
         [JsiiProperty(name: "kind", typeJson: "{\"primitive\":\"string\"}")]
         string Kind
@@ -29,7 +29,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
         /// <summary>Slug of the tool provider the credential is for, such as github or jira.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#tool_provider ActionGatewayProviderCredential#tool_provider}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#tool_provider ActionGatewayProviderCredential#tool_provider}
         /// </remarks>
         [JsiiProperty(name: "toolProvider", typeJson: "{\"primitive\":\"string\"}")]
         string ToolProvider
@@ -41,7 +41,7 @@ namespace digitalocean.ActionGatewayProviderCredential
         /// <remarks>
         /// It is write-only, and changing it rotates the key in place.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#api_key ActionGatewayProviderCredential#api_key}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#api_key ActionGatewayProviderCredential#api_key}
         /// </remarks>
         [JsiiProperty(name: "apiKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -57,7 +57,7 @@ namespace digitalocean.ActionGatewayProviderCredential
         /// <remarks>
         /// Derived from credential_parameters when those are set.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#base_url ActionGatewayProviderCredential#base_url}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#base_url ActionGatewayProviderCredential#base_url}
         /// </remarks>
         [JsiiProperty(name: "baseUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -71,7 +71,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
         /// <summary>For kind oauth_client: client ID of your OAuth client at the tool provider. Changing it replaces the credential.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#client_id ActionGatewayProviderCredential#client_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#client_id ActionGatewayProviderCredential#client_id}
         /// </remarks>
         [JsiiProperty(name: "clientId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -87,7 +87,7 @@ namespace digitalocean.ActionGatewayProviderCredential
         /// <remarks>
         /// It is write-only, and changing it rotates the secret in place.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#client_secret ActionGatewayProviderCredential#client_secret}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#client_secret ActionGatewayProviderCredential#client_secret}
         /// </remarks>
         [JsiiProperty(name: "clientSecret", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -101,7 +101,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
         /// <summary>For kind api_key: values for the credential parameters the tool provider declares, such as subdomain.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#credential_parameters ActionGatewayProviderCredential#credential_parameters}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#credential_parameters ActionGatewayProviderCredential#credential_parameters}
         /// </remarks>
         [JsiiProperty(name: "credentialParameters", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -113,7 +113,7 @@ namespace digitalocean.ActionGatewayProviderCredential
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#id ActionGatewayProviderCredential#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#id ActionGatewayProviderCredential#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -130,7 +130,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
         /// <summary>For kind oauth_client: HTTPS redirect URI registered with your OAuth client. Omit it to use DigitalOcean's callback.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#redirect_url ActionGatewayProviderCredential#redirect_url}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#redirect_url ActionGatewayProviderCredential#redirect_url}
         /// </remarks>
         [JsiiProperty(name: "redirectUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -146,7 +146,7 @@ namespace digitalocean.ActionGatewayProviderCredential
         /// <remarks>
         /// Sharing cannot be undone, so turning it off replaces the credential.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#reusable_by_team ActionGatewayProviderCredential#reusable_by_team}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#reusable_by_team ActionGatewayProviderCredential#reusable_by_team}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "reusableByTeam", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -168,7 +168,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
             /// <summary>Label, unique among your team's credentials for the tool provider, ignoring case.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#display_name ActionGatewayProviderCredential#display_name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#display_name ActionGatewayProviderCredential#display_name}
             /// </remarks>
             [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}")]
             public string DisplayName
@@ -178,7 +178,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
             /// <summary>Kind of credential: oauth_client or api_key.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#kind ActionGatewayProviderCredential#kind}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#kind ActionGatewayProviderCredential#kind}
             /// </remarks>
             [JsiiProperty(name: "kind", typeJson: "{\"primitive\":\"string\"}")]
             public string Kind
@@ -188,7 +188,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
             /// <summary>Slug of the tool provider the credential is for, such as github or jira.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#tool_provider ActionGatewayProviderCredential#tool_provider}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#tool_provider ActionGatewayProviderCredential#tool_provider}
             /// </remarks>
             [JsiiProperty(name: "toolProvider", typeJson: "{\"primitive\":\"string\"}")]
             public string ToolProvider
@@ -200,7 +200,7 @@ namespace digitalocean.ActionGatewayProviderCredential
             /// <remarks>
             /// It is write-only, and changing it rotates the key in place.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#api_key ActionGatewayProviderCredential#api_key}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#api_key ActionGatewayProviderCredential#api_key}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "apiKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -213,7 +213,7 @@ namespace digitalocean.ActionGatewayProviderCredential
             /// <remarks>
             /// Derived from credential_parameters when those are set.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#base_url ActionGatewayProviderCredential#base_url}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#base_url ActionGatewayProviderCredential#base_url}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "baseUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -224,7 +224,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
             /// <summary>For kind oauth_client: client ID of your OAuth client at the tool provider. Changing it replaces the credential.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#client_id ActionGatewayProviderCredential#client_id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#client_id ActionGatewayProviderCredential#client_id}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "clientId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -237,7 +237,7 @@ namespace digitalocean.ActionGatewayProviderCredential
             /// <remarks>
             /// It is write-only, and changing it rotates the secret in place.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#client_secret ActionGatewayProviderCredential#client_secret}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#client_secret ActionGatewayProviderCredential#client_secret}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "clientSecret", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -248,7 +248,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
             /// <summary>For kind api_key: values for the credential parameters the tool provider declares, such as subdomain.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#credential_parameters ActionGatewayProviderCredential#credential_parameters}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#credential_parameters ActionGatewayProviderCredential#credential_parameters}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "credentialParameters", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
@@ -257,7 +257,7 @@ namespace digitalocean.ActionGatewayProviderCredential
                 get => GetInstanceProperty<System.Collections.Generic.IDictionary<string, string>?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#id ActionGatewayProviderCredential#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#id ActionGatewayProviderCredential#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -271,7 +271,7 @@ namespace digitalocean.ActionGatewayProviderCredential
 
             /// <summary>For kind oauth_client: HTTPS redirect URI registered with your OAuth client. Omit it to use DigitalOcean's callback.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#redirect_url ActionGatewayProviderCredential#redirect_url}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#redirect_url ActionGatewayProviderCredential#redirect_url}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "redirectUrl", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -284,7 +284,7 @@ namespace digitalocean.ActionGatewayProviderCredential
             /// <remarks>
             /// Sharing cannot be undone, so turning it off replaces the credential.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/action_gateway_provider_credential#reusable_by_team ActionGatewayProviderCredential#reusable_by_team}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/action_gateway_provider_credential#reusable_by_team ActionGatewayProviderCredential#reusable_by_team}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]

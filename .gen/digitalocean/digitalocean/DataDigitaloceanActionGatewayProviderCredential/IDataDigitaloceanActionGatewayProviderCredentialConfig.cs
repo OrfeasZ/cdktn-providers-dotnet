@@ -9,7 +9,7 @@ namespace digitalocean.DataDigitaloceanActionGatewayProviderCredential
     {
         /// <summary>Label of the credential, matched ignoring case.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/data-sources/action_gateway_provider_credential#display_name DataDigitaloceanActionGatewayProviderCredential#display_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/data-sources/action_gateway_provider_credential#display_name DataDigitaloceanActionGatewayProviderCredential#display_name}
         /// </remarks>
         [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -23,7 +23,7 @@ namespace digitalocean.DataDigitaloceanActionGatewayProviderCredential
 
         /// <summary>ID of the provider credential.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/data-sources/action_gateway_provider_credential#id DataDigitaloceanActionGatewayProviderCredential#id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/data-sources/action_gateway_provider_credential#id DataDigitaloceanActionGatewayProviderCredential#id}
         ///
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -40,7 +40,7 @@ namespace digitalocean.DataDigitaloceanActionGatewayProviderCredential
 
         /// <summary>Slug of the credential's tool provider.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/data-sources/action_gateway_provider_credential#tool_provider DataDigitaloceanActionGatewayProviderCredential#tool_provider}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/data-sources/action_gateway_provider_credential#tool_provider DataDigitaloceanActionGatewayProviderCredential#tool_provider}
         /// </remarks>
         [JsiiProperty(name: "toolProvider", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -61,7 +61,7 @@ namespace digitalocean.DataDigitaloceanActionGatewayProviderCredential
 
             /// <summary>Label of the credential, matched ignoring case.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/data-sources/action_gateway_provider_credential#display_name DataDigitaloceanActionGatewayProviderCredential#display_name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/data-sources/action_gateway_provider_credential#display_name DataDigitaloceanActionGatewayProviderCredential#display_name}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "displayName", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -72,7 +72,7 @@ namespace digitalocean.DataDigitaloceanActionGatewayProviderCredential
 
             /// <summary>ID of the provider credential.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/data-sources/action_gateway_provider_credential#id DataDigitaloceanActionGatewayProviderCredential#id}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/data-sources/action_gateway_provider_credential#id DataDigitaloceanActionGatewayProviderCredential#id}
             ///
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -86,7 +86,7 @@ namespace digitalocean.DataDigitaloceanActionGatewayProviderCredential
 
             /// <summary>Slug of the credential's tool provider.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/data-sources/action_gateway_provider_credential#tool_provider DataDigitaloceanActionGatewayProviderCredential#tool_provider}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/data-sources/action_gateway_provider_credential#tool_provider DataDigitaloceanActionGatewayProviderCredential#tool_provider}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "toolProvider", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

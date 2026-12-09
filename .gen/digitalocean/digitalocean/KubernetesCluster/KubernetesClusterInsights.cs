@@ -9,7 +9,7 @@ namespace digitalocean.KubernetesCluster
     {
         private object? _logs;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.110.0/docs/resources/kubernetes_cluster#logs KubernetesCluster#logs}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/kubernetes_cluster#logs KubernetesCluster#logs}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
