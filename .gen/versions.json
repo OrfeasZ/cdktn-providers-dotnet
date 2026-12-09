@@ -1,5 +1,5 @@
 {
-  "registry.terraform.io/vancluever/acme": "3.6.0",
+  "registry.terraform.io/vancluever/acme": "3.7.0",
   "registry.terraform.io/hashicorp/aws": "6.75.0",
   "registry.terraform.io/cloudflare/cloudflare": "5.30.0",
   "registry.terraform.io/digitalocean/digitalocean": "2.111.0",
