@@ -2,151 +2,42 @@ using Amazon.JSII.Runtime.Deputy;
 
 #pragma warning disable CS0672,CS0809,CS1591
 
-namespace scaleway.AutoscalingInstancePolicy
+namespace scaleway.VpcObjectStoragePrivateAccess
 {
     #pragma warning disable CS8618
 
-    [JsiiByValue(fqn: "scaleway.autoscalingInstancePolicy.AutoscalingInstancePolicyConfig")]
-    public class AutoscalingInstancePolicyConfig : scaleway.AutoscalingInstancePolicy.IAutoscalingInstancePolicyConfig
+    [JsiiByValue(fqn: "scaleway.vpcObjectStoragePrivateAccess.VpcObjectStoragePrivateAccessConfig")]
+    public class VpcObjectStoragePrivateAccessConfig : scaleway.VpcObjectStoragePrivateAccess.IVpcObjectStoragePrivateAccessConfig
     {
-        /// <summary>Action to execute when the metric-based condition is met.</summary>
+        /// <summary>IDs of the Private Networks that can reach Object Storage over the private network.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#action AutoscalingInstancePolicy#action}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/vpc_object_storage_private_access#private_network_ids VpcObjectStoragePrivateAccess#private_network_ids}
         /// </remarks>
-        [JsiiProperty(name: "action", typeJson: "{\"primitive\":\"string\"}")]
-        public string Action
+        [JsiiProperty(name: "privateNetworkIds", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public string[] PrivateNetworkIds
         {
             get;
             set;
         }
 
-        /// <summary>ID of the instance group related to this policy.</summary>
+        /// <summary>The ID of the VPC for which Object Storage private access is enabled.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#instance_group_id AutoscalingInstancePolicy#instance_group_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/vpc_object_storage_private_access#vpc_id VpcObjectStoragePrivateAccess#vpc_id}
         /// </remarks>
-        [JsiiProperty(name: "instanceGroupId", typeJson: "{\"primitive\":\"string\"}")]
-        public string InstanceGroupId
+        [JsiiProperty(name: "vpcId", typeJson: "{\"primitive\":\"string\"}")]
+        public string VpcId
         {
             get;
             set;
         }
 
-        /// <summary>Priority of this policy compared to all other scaling policies.</summary>
+        /// <summary>The region of the VPC. Defaults to the region configured on the provider.</summary>
         /// <remarks>
-        /// This determines the processing order. The lower the number, the higher the priority
-        ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#priority AutoscalingInstancePolicy#priority}
-        /// </remarks>
-        [JsiiProperty(name: "priority", typeJson: "{\"primitive\":\"number\"}")]
-        public double Priority
-        {
-            get;
-            set;
-        }
-
-        /// <summary>How to use the number defined in `value` when determining by how many Instances to scale up/down.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#type AutoscalingInstancePolicy#type}
-        /// </remarks>
-        [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
-        public string Type
-        {
-            get;
-            set;
-        }
-
-        /// <summary>Value representing the magnitude of the scaling action to take for the Instance group.</summary>
-        /// <remarks>
-        /// Depending on the <c>type</c> parameter, this number could represent a total number of Instances in the group, a number of Instances to add, or a percentage to scale the group by
-        ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#value AutoscalingInstancePolicy#value}
-        /// </remarks>
-        [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"number\"}")]
-        public double Value
-        {
-            get;
-            set;
-        }
-
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#id AutoscalingInstancePolicy#id}.</summary>
-        /// <remarks>
-        /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
-        /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/vpc_object_storage_private_access#region VpcObjectStoragePrivateAccess#region}
         /// </remarks>
         [JsiiOptional]
-        [JsiiProperty(name: "id", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
-        public string? Id
-        {
-            get;
-            set;
-        }
-
-        private object? _metric;
-
-        /// <summary>metric block.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#metric AutoscalingInstancePolicy#metric}
-        /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="scaleway.AutoscalingInstancePolicy.IAutoscalingInstancePolicyMetric" />)[]</para>
-        /// </remarks>
-        [JsiiOptional]
-        [JsiiProperty(name: "metric", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"scaleway.autoscalingInstancePolicy.AutoscalingInstancePolicyMetric\"},\"kind\":\"array\"}}]}}", isOptional: true)]
-        public object? Metric
-        {
-            get => _metric;
-            set
-            {
-                if (Amazon.JSII.Runtime.Configuration.RuntimeTypeChecking)
-                {
-                    switch (value)
-                    {
-                        case Io.Cdktn.IResolvable cast_cd4240:
-                            break;
-                        case scaleway.AutoscalingInstancePolicy.IAutoscalingInstancePolicyMetric[] cast_cd4240:
-                            break;
-                        case Amazon.JSII.Runtime.Deputy.AnonymousObject cast_cd4240:
-                            // Not enough information to type-check...
-                            break;
-                        case null:
-                            break;
-                        default:
-                            throw new System.ArgumentException($"Expected {nameof(value)} to be one of: {typeof(Io.Cdktn.IResolvable).FullName}, {typeof(scaleway.AutoscalingInstancePolicy.IAutoscalingInstancePolicyMetric).FullName}[]; received {value.GetType().FullName}", nameof(value));
-                    }
-                }
-                _metric = value;
-            }
-        }
-
-        /// <summary>The policy name.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#name AutoscalingInstancePolicy#name}
-        /// </remarks>
-        [JsiiOptional]
-        [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
-        public string? Name
-        {
-            get;
-            set;
-        }
-
-        /// <summary>The project_id you want to attach the resource to.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#project_id AutoscalingInstancePolicy#project_id}
-        /// </remarks>
-        [JsiiOptional]
-        [JsiiProperty(name: "projectId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
-        public string? ProjectId
-        {
-            get;
-            set;
-        }
-
-        /// <summary>The zone you want to attach the resource to.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/autoscaling_instance_policy#zone AutoscalingInstancePolicy#zone}
-        /// </remarks>
-        [JsiiOptional]
-        [JsiiProperty(name: "zone", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
-        public string? Zone
+        [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? Region
         {
             get;
             set;

@@ -41,6 +41,12 @@ namespace scaleway.EdgeServicesBackendStage
             InvokeInstanceVoidMethod(new System.Type[]{typeof(scaleway.EdgeServicesBackendStage.IEdgeServicesBackendStageLbBackendConfigLbConfig)}, new object[]{@value});
         }
 
+        [JsiiMethod(name: "resetHealthCheckMode")]
+        public virtual void ResetHealthCheckMode()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetLbConfig")]
         public virtual void ResetLbConfig()
         {
@@ -54,10 +60,24 @@ namespace scaleway.EdgeServicesBackendStage
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "healthCheckModeInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? HealthCheckModeInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "lbConfigInput", typeJson: "{\"fqn\":\"scaleway.edgeServicesBackendStage.EdgeServicesBackendStageLbBackendConfigLbConfig\"}", isOptional: true)]
         public virtual scaleway.EdgeServicesBackendStage.IEdgeServicesBackendStageLbBackendConfigLbConfig? LbConfigInput
         {
             get => GetInstanceProperty<scaleway.EdgeServicesBackendStage.IEdgeServicesBackendStageLbBackendConfigLbConfig?>();
+        }
+
+        [JsiiProperty(name: "healthCheckMode", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string HealthCheckMode
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
         }
 
         /// <remarks>

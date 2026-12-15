@@ -17,7 +17,7 @@
     "oci": "9.16.0",
     "postgresql": "1.27.0",
     "random": "3.9.1",
-    "scaleway": "2.94.1",
+    "scaleway": "2.95.0",
     "stripe": "0.4.0",
     "tailscale": "0.30.0"
   }

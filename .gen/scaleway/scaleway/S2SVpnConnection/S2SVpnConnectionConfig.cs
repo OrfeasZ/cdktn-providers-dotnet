@@ -11,7 +11,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>bgp_config_ipv4 block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#bgp_config_ipv4 S2SVpnConnection#bgp_config_ipv4}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#bgp_config_ipv4 S2SVpnConnection#bgp_config_ipv4}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="scaleway.S2SVpnConnection.IS2SVpnConnectionBgpConfigIpv4" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -46,7 +46,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>bgp_config_ipv6 block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#bgp_config_ipv6 S2SVpnConnection#bgp_config_ipv6}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#bgp_config_ipv6 S2SVpnConnection#bgp_config_ipv6}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="scaleway.S2SVpnConnection.IS2SVpnConnectionBgpConfigIpv6" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -79,7 +79,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>The ID of the customer gateway to attach to the connection.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#customer_gateway_id S2SVpnConnection#customer_gateway_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#customer_gateway_id S2SVpnConnection#customer_gateway_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "customerGatewayId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -93,7 +93,9 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>Defines whether route propagation is enabled or not.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#enable_route_propagation S2SVpnConnection#enable_route_propagation}
+        /// Do not set it when managing route propagation with the <c>scaleway_s2s_vpn_connection_enable_route_propagation</c> / <c>scaleway_s2s_vpn_connection_disable_route_propagation</c> actions
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#enable_route_propagation S2SVpnConnection#enable_route_propagation}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -128,7 +130,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>esp_ciphers block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#esp_ciphers S2SVpnConnection#esp_ciphers}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#esp_ciphers S2SVpnConnection#esp_ciphers}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="scaleway.S2SVpnConnection.IS2SVpnConnectionEspCiphers" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -159,7 +161,7 @@ namespace scaleway.S2SVpnConnection
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#id S2SVpnConnection#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#id S2SVpnConnection#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -176,7 +178,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>ikev2_ciphers block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#ikev2_ciphers S2SVpnConnection#ikev2_ciphers}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#ikev2_ciphers S2SVpnConnection#ikev2_ciphers}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="scaleway.S2SVpnConnection.IS2SVpnConnectionIkev2Ciphers" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -209,7 +211,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>Defines who initiates the IPsec tunnel.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#initiation_policy S2SVpnConnection#initiation_policy}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#initiation_policy S2SVpnConnection#initiation_policy}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "initiationPolicy", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -223,7 +225,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>Defines IP version of the IPSec Tunnel.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#is_ipv6 S2SVpnConnection#is_ipv6}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#is_ipv6 S2SVpnConnection#is_ipv6}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -256,7 +258,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>The name of the connection.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#name S2SVpnConnection#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#name S2SVpnConnection#name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -268,7 +270,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>The project_id you want to attach the resource to.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#project_id S2SVpnConnection#project_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#project_id S2SVpnConnection#project_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "projectId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -280,7 +282,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>The region you want to attach the resource to.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#region S2SVpnConnection#region}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#region S2SVpnConnection#region}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -294,7 +296,7 @@ namespace scaleway.S2SVpnConnection
         /// <remarks>
         /// Prefer creating a scaleway_secret (and scaleway_secret_version) yourself so Terraform manages its lifecycle
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#secret_id S2SVpnConnection#secret_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#secret_id S2SVpnConnection#secret_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "secretId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -306,7 +308,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>The version of the secret containing the PSK. Requires secret_id. If omitted, the latest version is used.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#secret_version S2SVpnConnection#secret_version}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#secret_version S2SVpnConnection#secret_version}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "secretVersion", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
@@ -318,7 +320,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>The list of tags to apply to the connection.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#tags S2SVpnConnection#tags}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#tags S2SVpnConnection#tags}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "tags", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
@@ -330,7 +332,7 @@ namespace scaleway.S2SVpnConnection
 
         /// <summary>The ID of the VPN gateway to attach to the connection.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/s2s_vpn_connection#vpn_gateway_id S2SVpnConnection#vpn_gateway_id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/s2s_vpn_connection#vpn_gateway_id S2SVpnConnection#vpn_gateway_id}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "vpnGatewayId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

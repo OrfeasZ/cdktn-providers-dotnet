@@ -41,6 +41,12 @@ namespace scaleway.DataScalewayIamPolicy
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "deny", typeJson: "{\"fqn\":\"cdktn.IResolvable\"}")]
+        public virtual Io.Cdktn.IResolvable Deny
+        {
+            get => GetInstanceProperty<Io.Cdktn.IResolvable>()!;
+        }
+
         [JsiiProperty(name: "organizationId", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string OrganizationId
         {

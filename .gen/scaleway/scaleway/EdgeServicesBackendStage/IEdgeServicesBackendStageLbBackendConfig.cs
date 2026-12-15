@@ -7,9 +7,23 @@ namespace scaleway.EdgeServicesBackendStage
     [JsiiInterface(nativeType: typeof(IEdgeServicesBackendStageLbBackendConfig), fullyQualifiedName: "scaleway.edgeServicesBackendStage.EdgeServicesBackendStageLbBackendConfig")]
     public interface IEdgeServicesBackendStageLbBackendConfig
     {
+        /// <summary>Health check mode used to probe the Load Balancer to determine whether it is reachable (`tcp` or `http`).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/edge_services_backend_stage#health_check_mode EdgeServicesBackendStage#health_check_mode}
+        /// </remarks>
+        [JsiiProperty(name: "healthCheckMode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        string? HealthCheckMode
+        {
+            get
+            {
+                return null;
+            }
+        }
+
         /// <summary>lb_config block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/edge_services_backend_stage#lb_config EdgeServicesBackendStage#lb_config}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/edge_services_backend_stage#lb_config EdgeServicesBackendStage#lb_config}
         /// </remarks>
         [JsiiProperty(name: "lbConfig", typeJson: "{\"fqn\":\"scaleway.edgeServicesBackendStage.EdgeServicesBackendStageLbBackendConfigLbConfig\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -28,9 +42,20 @@ namespace scaleway.EdgeServicesBackendStage
             {
             }
 
+            /// <summary>Health check mode used to probe the Load Balancer to determine whether it is reachable (`tcp` or `http`).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/edge_services_backend_stage#health_check_mode EdgeServicesBackendStage#health_check_mode}
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "healthCheckMode", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+            public string? HealthCheckMode
+            {
+                get => GetInstanceProperty<string?>();
+            }
+
             /// <summary>lb_config block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.94.1/docs/resources/edge_services_backend_stage#lb_config EdgeServicesBackendStage#lb_config}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/scaleway/scaleway/2.95.0/docs/resources/edge_services_backend_stage#lb_config EdgeServicesBackendStage#lb_config}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "lbConfig", typeJson: "{\"fqn\":\"scaleway.edgeServicesBackendStage.EdgeServicesBackendStageLbBackendConfigLbConfig\"}", isOptional: true)]

@@ -35,6 +35,12 @@ namespace scaleway.DataScalewayEdgeServicesBackendStage
         {
         }
 
+        [JsiiProperty(name: "healthCheckMode", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string HealthCheckMode
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "lbConfig", typeJson: "{\"fqn\":\"scaleway.dataScalewayEdgeServicesBackendStage.DataScalewayEdgeServicesBackendStageLbBackendConfigLbConfigList\"}")]
         public virtual scaleway.DataScalewayEdgeServicesBackendStage.DataScalewayEdgeServicesBackendStageLbBackendConfigLbConfigList LbConfig
         {
