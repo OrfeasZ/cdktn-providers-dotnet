@@ -9,7 +9,7 @@ namespace oci.DataOciLoadBalancerLoadBalancerIcmpConfig
     [JsiiByValue(fqn: "oci.dataOciLoadBalancerLoadBalancerIcmpConfig.DataOciLoadBalancerLoadBalancerIcmpConfigConfig")]
     public class DataOciLoadBalancerLoadBalancerIcmpConfigConfig : oci.DataOciLoadBalancerLoadBalancerIcmpConfig.IDataOciLoadBalancerLoadBalancerIcmpConfigConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/load_balancer_load_balancer_icmp_config#load_balancer_id DataOciLoadBalancerLoadBalancerIcmpConfig#load_balancer_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/load_balancer_load_balancer_icmp_config#load_balancer_id DataOciLoadBalancerLoadBalancerIcmpConfig#load_balancer_id}.</summary>
         [JsiiProperty(name: "loadBalancerId", typeJson: "{\"primitive\":\"string\"}")]
         public string LoadBalancerId
         {

@@ -7,7 +7,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
     [JsiiInterface(nativeType: typeof(IDataOciRecoveryProtectedDatabaseAnalyticsConfig), fullyQualifiedName: "oci.dataOciRecoveryProtectedDatabaseAnalytics.DataOciRecoveryProtectedDatabaseAnalyticsConfig")]
     public interface IDataOciRecoveryProtectedDatabaseAnalyticsConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#compartment_id DataOciRecoveryProtectedDatabaseAnalytics#compartment_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#compartment_id DataOciRecoveryProtectedDatabaseAnalytics#compartment_id}.</summary>
         [JsiiProperty(name: "compartmentId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? CompartmentId
@@ -20,7 +20,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
 
         /// <summary>filter block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#filter DataOciRecoveryProtectedDatabaseAnalytics#filter}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#filter DataOciRecoveryProtectedDatabaseAnalytics#filter}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DataOciRecoveryProtectedDatabaseAnalytics.IDataOciRecoveryProtectedDatabaseAnalyticsFilter" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "filter", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"oci.dataOciRecoveryProtectedDatabaseAnalytics.DataOciRecoveryProtectedDatabaseAnalyticsFilter\"},\"kind\":\"array\"}}]}}", isOptional: true)]
@@ -33,7 +33,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#group_by DataOciRecoveryProtectedDatabaseAnalytics#group_by}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#group_by DataOciRecoveryProtectedDatabaseAnalytics#group_by}.</summary>
         [JsiiProperty(name: "groupBy", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string[]? GroupBy
@@ -44,7 +44,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#id DataOciRecoveryProtectedDatabaseAnalytics#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#id DataOciRecoveryProtectedDatabaseAnalytics#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -59,7 +59,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#metric_name DataOciRecoveryProtectedDatabaseAnalytics#metric_name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#metric_name DataOciRecoveryProtectedDatabaseAnalytics#metric_name}.</summary>
         [JsiiProperty(name: "metricName", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string[]? MetricName
@@ -70,7 +70,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#should_include_deleted DataOciRecoveryProtectedDatabaseAnalytics#should_include_deleted}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#should_include_deleted DataOciRecoveryProtectedDatabaseAnalytics#should_include_deleted}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -91,7 +91,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#compartment_id DataOciRecoveryProtectedDatabaseAnalytics#compartment_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#compartment_id DataOciRecoveryProtectedDatabaseAnalytics#compartment_id}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "compartmentId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? CompartmentId
@@ -101,7 +101,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
 
             /// <summary>filter block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#filter DataOciRecoveryProtectedDatabaseAnalytics#filter}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#filter DataOciRecoveryProtectedDatabaseAnalytics#filter}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DataOciRecoveryProtectedDatabaseAnalytics.IDataOciRecoveryProtectedDatabaseAnalyticsFilter" />)[]</para>
             /// </remarks>
             [JsiiOptional]
@@ -111,7 +111,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#group_by DataOciRecoveryProtectedDatabaseAnalytics#group_by}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#group_by DataOciRecoveryProtectedDatabaseAnalytics#group_by}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "groupBy", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
             public string[]? GroupBy
@@ -119,7 +119,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
                 get => GetInstanceProperty<string[]?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#id DataOciRecoveryProtectedDatabaseAnalytics#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#id DataOciRecoveryProtectedDatabaseAnalytics#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -131,7 +131,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#metric_name DataOciRecoveryProtectedDatabaseAnalytics#metric_name}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#metric_name DataOciRecoveryProtectedDatabaseAnalytics#metric_name}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "metricName", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
             public string[]? MetricName
@@ -139,7 +139,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
                 get => GetInstanceProperty<string[]?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#should_include_deleted DataOciRecoveryProtectedDatabaseAnalytics#should_include_deleted}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#should_include_deleted DataOciRecoveryProtectedDatabaseAnalytics#should_include_deleted}.</summary>
             /// <remarks>
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>

@@ -7,14 +7,14 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
     [JsiiInterface(nativeType: typeof(IDataOciDataSafeAuditTrailTrailDeviationsConfig), fullyQualifiedName: "oci.dataOciDataSafeAuditTrailTrailDeviations.DataOciDataSafeAuditTrailTrailDeviationsConfig")]
     public interface IDataOciDataSafeAuditTrailTrailDeviationsConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#audit_trail_id DataOciDataSafeAuditTrailTrailDeviations#audit_trail_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#audit_trail_id DataOciDataSafeAuditTrailTrailDeviations#audit_trail_id}.</summary>
         [JsiiProperty(name: "auditTrailId", typeJson: "{\"primitive\":\"string\"}")]
         string AuditTrailId
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#deviation_type DataOciDataSafeAuditTrailTrailDeviations#deviation_type}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#deviation_type DataOciDataSafeAuditTrailTrailDeviations#deviation_type}.</summary>
         [JsiiProperty(name: "deviationType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? DeviationType
@@ -27,7 +27,7 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
 
         /// <summary>filter block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#filter DataOciDataSafeAuditTrailTrailDeviations#filter}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#filter DataOciDataSafeAuditTrailTrailDeviations#filter}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DataOciDataSafeAuditTrailTrailDeviations.IDataOciDataSafeAuditTrailTrailDeviationsFilter" />)[]</para>
         /// </remarks>
         [JsiiProperty(name: "filter", typeJson: "{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"oci.dataOciDataSafeAuditTrailTrailDeviations.DataOciDataSafeAuditTrailTrailDeviationsFilter\"},\"kind\":\"array\"}}]}}", isOptional: true)]
@@ -40,7 +40,7 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#id DataOciDataSafeAuditTrailTrailDeviations#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#id DataOciDataSafeAuditTrailTrailDeviations#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -55,7 +55,7 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#target_database_id DataOciDataSafeAuditTrailTrailDeviations#target_database_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#target_database_id DataOciDataSafeAuditTrailTrailDeviations#target_database_id}.</summary>
         [JsiiProperty(name: "targetDatabaseId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? TargetDatabaseId
@@ -73,14 +73,14 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#audit_trail_id DataOciDataSafeAuditTrailTrailDeviations#audit_trail_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#audit_trail_id DataOciDataSafeAuditTrailTrailDeviations#audit_trail_id}.</summary>
             [JsiiProperty(name: "auditTrailId", typeJson: "{\"primitive\":\"string\"}")]
             public string AuditTrailId
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#deviation_type DataOciDataSafeAuditTrailTrailDeviations#deviation_type}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#deviation_type DataOciDataSafeAuditTrailTrailDeviations#deviation_type}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "deviationType", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? DeviationType
@@ -90,7 +90,7 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
 
             /// <summary>filter block.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#filter DataOciDataSafeAuditTrailTrailDeviations#filter}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#filter DataOciDataSafeAuditTrailTrailDeviations#filter}
             /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DataOciDataSafeAuditTrailTrailDeviations.IDataOciDataSafeAuditTrailTrailDeviationsFilter" />)[]</para>
             /// </remarks>
             [JsiiOptional]
@@ -100,7 +100,7 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#id DataOciDataSafeAuditTrailTrailDeviations#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#id DataOciDataSafeAuditTrailTrailDeviations#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -112,7 +112,7 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#target_database_id DataOciDataSafeAuditTrailTrailDeviations#target_database_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#target_database_id DataOciDataSafeAuditTrailTrailDeviations#target_database_id}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "targetDatabaseId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? TargetDatabaseId

@@ -71,6 +71,12 @@ namespace oci.DataOciOpensearchOpensearchClusterPipelines
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "loggingConfig", typeJson: "{\"fqn\":\"oci.dataOciOpensearchOpensearchClusterPipelines.DataOciOpensearchOpensearchClusterPipelinesOpensearchClusterPipelineCollectionItemsLoggingConfigList\"}")]
+        public virtual oci.DataOciOpensearchOpensearchClusterPipelines.DataOciOpensearchOpensearchClusterPipelinesOpensearchClusterPipelineCollectionItemsLoggingConfigList LoggingConfig
+        {
+            get => GetInstanceProperty<oci.DataOciOpensearchOpensearchClusterPipelines.DataOciOpensearchOpensearchClusterPipelinesOpensearchClusterPipelineCollectionItemsLoggingConfigList>()!;
+        }
+
         [JsiiProperty(name: "memoryGb", typeJson: "{\"primitive\":\"number\"}")]
         public virtual double MemoryGb
         {

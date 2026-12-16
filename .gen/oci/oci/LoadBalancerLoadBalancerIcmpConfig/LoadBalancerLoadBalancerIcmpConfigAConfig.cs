@@ -9,7 +9,7 @@ namespace oci.LoadBalancerLoadBalancerIcmpConfig
     [JsiiByValue(fqn: "oci.loadBalancerLoadBalancerIcmpConfig.LoadBalancerLoadBalancerIcmpConfigAConfig")]
     public class LoadBalancerLoadBalancerIcmpConfigAConfig : oci.LoadBalancerLoadBalancerIcmpConfig.ILoadBalancerLoadBalancerIcmpConfigAConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/load_balancer_load_balancer_icmp_config#load_balancer_id LoadBalancerLoadBalancerIcmpConfigA#load_balancer_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/load_balancer_load_balancer_icmp_config#load_balancer_id LoadBalancerLoadBalancerIcmpConfigA#load_balancer_id}.</summary>
         [JsiiProperty(name: "loadBalancerId", typeJson: "{\"primitive\":\"string\"}")]
         public string LoadBalancerId
         {
@@ -17,7 +17,7 @@ namespace oci.LoadBalancerLoadBalancerIcmpConfig
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/load_balancer_load_balancer_icmp_config#icmp_backend_set_names LoadBalancerLoadBalancerIcmpConfigA#icmp_backend_set_names}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/load_balancer_load_balancer_icmp_config#icmp_backend_set_names LoadBalancerLoadBalancerIcmpConfigA#icmp_backend_set_names}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "icmpBackendSetNames", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         public string[]? IcmpBackendSetNames
@@ -26,7 +26,7 @@ namespace oci.LoadBalancerLoadBalancerIcmpConfig
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/load_balancer_load_balancer_icmp_config#id LoadBalancerLoadBalancerIcmpConfigA#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/load_balancer_load_balancer_icmp_config#id LoadBalancerLoadBalancerIcmpConfigA#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -41,7 +41,7 @@ namespace oci.LoadBalancerLoadBalancerIcmpConfig
 
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/load_balancer_load_balancer_icmp_config#timeouts LoadBalancerLoadBalancerIcmpConfigA#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/load_balancer_load_balancer_icmp_config#timeouts LoadBalancerLoadBalancerIcmpConfigA#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"oci.loadBalancerLoadBalancerIcmpConfig.LoadBalancerLoadBalancerIcmpConfigTimeouts\"}", isOptional: true)]

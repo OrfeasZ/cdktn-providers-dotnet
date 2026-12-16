@@ -11,7 +11,7 @@ namespace oci.DatabasePluggableDatabase
 
         /// <summary>provider_configs block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_pluggable_database#provider_configs DatabasePluggableDatabase#provider_configs}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/database_pluggable_database#provider_configs DatabasePluggableDatabase#provider_configs}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.DatabasePluggableDatabase.IDatabasePluggableDatabaseWorkloadIdentityConfigProviderConfigs" />)[]</para>
         /// </remarks>
         [JsiiOptional]

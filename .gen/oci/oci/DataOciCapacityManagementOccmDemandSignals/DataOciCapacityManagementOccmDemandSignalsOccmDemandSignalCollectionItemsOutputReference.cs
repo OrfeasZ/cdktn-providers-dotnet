@@ -41,6 +41,12 @@ namespace oci.DataOciCapacityManagementOccmDemandSignals
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "creationSource", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string CreationSource
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "definedTags", typeJson: "{\"fqn\":\"cdktn.StringMap\"}")]
         public virtual Io.Cdktn.StringMap DefinedTags
         {
@@ -73,6 +79,12 @@ namespace oci.DataOciCapacityManagementOccmDemandSignals
 
         [JsiiProperty(name: "lifecycleDetails", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string LifecycleDetails
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "serialNumber", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string SerialNumber
         {
             get => GetInstanceProperty<string>()!;
         }

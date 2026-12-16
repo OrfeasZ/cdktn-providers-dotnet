@@ -179,6 +179,12 @@ namespace oci.DataOciOpensearchOpensearchClusters
             get => GetInstanceProperty<oci.DataOciOpensearchOpensearchClusters.DataOciOpensearchOpensearchClustersOpensearchClusterCollectionItemsLoadBalancerConfigList>()!;
         }
 
+        [JsiiProperty(name: "loggingConfig", typeJson: "{\"fqn\":\"oci.dataOciOpensearchOpensearchClusters.DataOciOpensearchOpensearchClustersOpensearchClusterCollectionItemsLoggingConfigList\"}")]
+        public virtual oci.DataOciOpensearchOpensearchClusters.DataOciOpensearchOpensearchClustersOpensearchClusterCollectionItemsLoggingConfigList LoggingConfig
+        {
+            get => GetInstanceProperty<oci.DataOciOpensearchOpensearchClusters.DataOciOpensearchOpensearchClustersOpensearchClusterCollectionItemsLoggingConfigList>()!;
+        }
+
         [JsiiProperty(name: "maintenanceDetails", typeJson: "{\"fqn\":\"oci.dataOciOpensearchOpensearchClusters.DataOciOpensearchOpensearchClustersOpensearchClusterCollectionItemsMaintenanceDetailsList\"}")]
         public virtual oci.DataOciOpensearchOpensearchClusters.DataOciOpensearchOpensearchClustersOpensearchClusterCollectionItemsMaintenanceDetailsList MaintenanceDetails
         {

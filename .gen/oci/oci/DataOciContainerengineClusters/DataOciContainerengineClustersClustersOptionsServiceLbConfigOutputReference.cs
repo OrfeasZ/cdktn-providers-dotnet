@@ -53,6 +53,12 @@ namespace oci.DataOciContainerengineClusters
             get => GetInstanceProperty<Io.Cdktn.StringMap>()!;
         }
 
+        [JsiiProperty(name: "loadBalancerSubnetSets", typeJson: "{\"fqn\":\"oci.dataOciContainerengineClusters.DataOciContainerengineClustersClustersOptionsServiceLbConfigLoadBalancerSubnetSetsList\"}")]
+        public virtual oci.DataOciContainerengineClusters.DataOciContainerengineClustersClustersOptionsServiceLbConfigLoadBalancerSubnetSetsList LoadBalancerSubnetSets
+        {
+            get => GetInstanceProperty<oci.DataOciContainerengineClusters.DataOciContainerengineClustersClustersOptionsServiceLbConfigLoadBalancerSubnetSetsList>()!;
+        }
+
         [JsiiOptional]
         [JsiiProperty(name: "internalValue", typeJson: "{\"fqn\":\"oci.dataOciContainerengineClusters.DataOciContainerengineClustersClustersOptionsServiceLbConfig\"}", isOptional: true)]
         public virtual oci.DataOciContainerengineClusters.IDataOciContainerengineClustersClustersOptionsServiceLbConfig? InternalValue

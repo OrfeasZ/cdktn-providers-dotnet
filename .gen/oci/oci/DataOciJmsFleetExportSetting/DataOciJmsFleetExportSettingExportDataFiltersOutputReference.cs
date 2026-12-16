@@ -35,6 +35,12 @@ namespace oci.DataOciJmsFleetExportSetting
         {
         }
 
+        [JsiiProperty(name: "applicationLabels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] ApplicationLabels
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
         [JsiiProperty(name: "applicationNameContains", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] ApplicationNameContains
         {
@@ -45,6 +51,18 @@ namespace oci.DataOciJmsFleetExportSetting
         public virtual string[] ApplicationNameEqualTo
         {
             get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "cvssScoreGreaterThan", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double CvssScoreGreaterThan
+        {
+            get => GetInstanceProperty<double>()!;
+        }
+
+        [JsiiProperty(name: "cvssScoreLessThan", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double CvssScoreLessThan
+        {
+            get => GetInstanceProperty<double>()!;
         }
 
         [JsiiProperty(name: "javaMajorVersions", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
@@ -65,8 +83,32 @@ namespace oci.DataOciJmsFleetExportSetting
             get => GetInstanceProperty<string[]>()!;
         }
 
+        [JsiiProperty(name: "libraryNameContains", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] LibraryNameContains
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "libraryNameEqualTo", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] LibraryNameEqualTo
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
         [JsiiProperty(name: "securityStatuses", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public virtual string[] SecurityStatuses
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "vulnerabilityKeyContains", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] VulnerabilityKeyContains
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
+        [JsiiProperty(name: "vulnerabilityKeyEqualTo", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] VulnerabilityKeyEqualTo
         {
             get => GetInstanceProperty<string[]>()!;
         }

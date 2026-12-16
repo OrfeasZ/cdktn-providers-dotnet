@@ -1,0 +1,11 @@
+using Amazon.JSII.Runtime.Deputy;
+
+#pragma warning disable CS0672,CS0809,CS1591
+
+namespace oci.DataOciCapacityManagementOccmDemandSignalDeliveryResources
+{
+    [JsiiByValue(fqn: "oci.dataOciCapacityManagementOccmDemandSignalDeliveryResources.DataOciCapacityManagementOccmDemandSignalDeliveryResourcesOccmDemandSignalDeliveryResourceCollectionItems")]
+    public class DataOciCapacityManagementOccmDemandSignalDeliveryResourcesOccmDemandSignalDeliveryResourceCollectionItems : oci.DataOciCapacityManagementOccmDemandSignalDeliveryResources.IDataOciCapacityManagementOccmDemandSignalDeliveryResourcesOccmDemandSignalDeliveryResourceCollectionItems
+    {
+    }
+}

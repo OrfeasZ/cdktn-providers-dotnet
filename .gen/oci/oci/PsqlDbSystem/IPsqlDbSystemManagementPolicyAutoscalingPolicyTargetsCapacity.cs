@@ -7,14 +7,14 @@ namespace oci.PsqlDbSystem
     [JsiiInterface(nativeType: typeof(IPsqlDbSystemManagementPolicyAutoscalingPolicyTargetsCapacity), fullyQualifiedName: "oci.psqlDbSystem.PsqlDbSystemManagementPolicyAutoscalingPolicyTargetsCapacity")]
     public interface IPsqlDbSystemManagementPolicyAutoscalingPolicyTargetsCapacity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#maximum_count PsqlDbSystem#maximum_count}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#maximum_count PsqlDbSystem#maximum_count}.</summary>
         [JsiiProperty(name: "maximumCount", typeJson: "{\"primitive\":\"number\"}")]
         double MaximumCount
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#minimum_count PsqlDbSystem#minimum_count}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#minimum_count PsqlDbSystem#minimum_count}.</summary>
         [JsiiProperty(name: "minimumCount", typeJson: "{\"primitive\":\"number\"}")]
         double MinimumCount
         {
@@ -28,14 +28,14 @@ namespace oci.PsqlDbSystem
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#maximum_count PsqlDbSystem#maximum_count}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#maximum_count PsqlDbSystem#maximum_count}.</summary>
             [JsiiProperty(name: "maximumCount", typeJson: "{\"primitive\":\"number\"}")]
             public double MaximumCount
             {
                 get => GetInstanceProperty<double>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#minimum_count PsqlDbSystem#minimum_count}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#minimum_count PsqlDbSystem#minimum_count}.</summary>
             [JsiiProperty(name: "minimumCount", typeJson: "{\"primitive\":\"number\"}")]
             public double MinimumCount
             {

@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace oci.OpensearchOpensearchCluster
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/opensearch_opensearch_cluster oci_opensearch_opensearch_cluster}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/opensearch_opensearch_cluster oci_opensearch_opensearch_cluster}.</summary>
     [JsiiClass(nativeType: typeof(oci.OpensearchOpensearchCluster.OpensearchOpensearchCluster), fullyQualifiedName: "oci.opensearchOpensearchCluster.OpensearchOpensearchCluster", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"oci.opensearchOpensearchCluster.OpensearchOpensearchClusterConfig\"}}]")]
     public class OpensearchOpensearchCluster : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/opensearch_opensearch_cluster oci_opensearch_opensearch_cluster} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/opensearch_opensearch_cluster oci_opensearch_opensearch_cluster} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public OpensearchOpensearchCluster(Constructs.Construct scope, string id, oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,7 +40,7 @@ namespace oci.OpensearchOpensearchCluster
         /// <param name="importToId">The construct id used in the generated config for the OpensearchOpensearchCluster to import.</param>
         /// <param name="importFromId">The id of the existing OpensearchOpensearchCluster that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the OpensearchOpensearchCluster to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the OpensearchOpensearchCluster to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/opensearch_opensearch_cluster#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing OpensearchOpensearchCluster that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the OpensearchOpensearchCluster to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the OpensearchOpensearchCluster to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/opensearch_opensearch_cluster#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing OpensearchOpensearchCluster that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the OpensearchOpensearchCluster to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(oci.OpensearchOpensearchCluster.OpensearchOpensearchCluster), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
@@ -56,6 +56,12 @@ namespace oci.OpensearchOpensearchCluster
         public virtual void PutLoadBalancerConfig(oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterLoadBalancerConfig @value)
         {
             InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterLoadBalancerConfig)}, new object[]{@value});
+        }
+
+        [JsiiMethod(name: "putLoggingConfig", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.opensearchOpensearchCluster.OpensearchOpensearchClusterLoggingConfig\"}}]")]
+        public virtual void PutLoggingConfig(oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterLoggingConfig @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterLoggingConfig)}, new object[]{@value});
         }
 
         [JsiiMethod(name: "putMaintenanceDetails", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.opensearchOpensearchCluster.OpensearchOpensearchClusterMaintenanceDetails\"}}]")]
@@ -174,6 +180,12 @@ namespace oci.OpensearchOpensearchCluster
 
         [JsiiMethod(name: "resetLoadBalancerConfig")]
         public virtual void ResetLoadBalancerConfig()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetLoggingConfig")]
+        public virtual void ResetLoggingConfig()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -399,6 +411,12 @@ namespace oci.OpensearchOpensearchCluster
         public virtual oci.OpensearchOpensearchCluster.OpensearchOpensearchClusterLoadBalancerConfigOutputReference LoadBalancerConfig
         {
             get => GetInstanceProperty<oci.OpensearchOpensearchCluster.OpensearchOpensearchClusterLoadBalancerConfigOutputReference>()!;
+        }
+
+        [JsiiProperty(name: "loggingConfig", typeJson: "{\"fqn\":\"oci.opensearchOpensearchCluster.OpensearchOpensearchClusterLoggingConfigOutputReference\"}")]
+        public virtual oci.OpensearchOpensearchCluster.OpensearchOpensearchClusterLoggingConfigOutputReference LoggingConfig
+        {
+            get => GetInstanceProperty<oci.OpensearchOpensearchCluster.OpensearchOpensearchClusterLoggingConfigOutputReference>()!;
         }
 
         [JsiiProperty(name: "maintenanceDetails", typeJson: "{\"fqn\":\"oci.opensearchOpensearchCluster.OpensearchOpensearchClusterMaintenanceDetailsOutputReference\"}")]
@@ -642,6 +660,13 @@ namespace oci.OpensearchOpensearchCluster
         public virtual oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterLoadBalancerConfig? LoadBalancerConfigInput
         {
             get => GetInstanceProperty<oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterLoadBalancerConfig?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "loggingConfigInput", typeJson: "{\"fqn\":\"oci.opensearchOpensearchCluster.OpensearchOpensearchClusterLoggingConfig\"}", isOptional: true)]
+        public virtual oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterLoggingConfig? LoggingConfigInput
+        {
+            get => GetInstanceProperty<oci.OpensearchOpensearchCluster.IOpensearchOpensearchClusterLoggingConfig?>();
         }
 
         [JsiiOptional]

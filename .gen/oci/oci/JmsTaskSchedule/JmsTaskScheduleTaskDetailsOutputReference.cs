@@ -51,6 +51,12 @@ namespace oci.JmsTaskSchedule
             InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.JmsTaskSchedule.IJmsTaskScheduleTaskDetailsDeployedApplicationMigrationTaskRequest)}, new object[]{@value});
         }
 
+        [JsiiMethod(name: "putExportDataTaskRequest", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.jmsTaskSchedule.JmsTaskScheduleTaskDetailsExportDataTaskRequest\"}}]")]
+        public virtual void PutExportDataTaskRequest(oci.JmsTaskSchedule.IJmsTaskScheduleTaskDetailsExportDataTaskRequest @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.JmsTaskSchedule.IJmsTaskScheduleTaskDetailsExportDataTaskRequest)}, new object[]{@value});
+        }
+
         [JsiiMethod(name: "putJavaMigrationTaskRequest", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.jmsTaskSchedule.JmsTaskScheduleTaskDetailsJavaMigrationTaskRequest\"}}]")]
         public virtual void PutJavaMigrationTaskRequest(oci.JmsTaskSchedule.IJmsTaskScheduleTaskDetailsJavaMigrationTaskRequest @value)
         {
@@ -101,6 +107,12 @@ namespace oci.JmsTaskSchedule
 
         [JsiiMethod(name: "resetDeployedApplicationMigrationTaskRequest")]
         public virtual void ResetDeployedApplicationMigrationTaskRequest()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetExportDataTaskRequest")]
+        public virtual void ResetExportDataTaskRequest()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -159,6 +171,12 @@ namespace oci.JmsTaskSchedule
             get => GetInstanceProperty<oci.JmsTaskSchedule.JmsTaskScheduleTaskDetailsDeployedApplicationMigrationTaskRequestOutputReference>()!;
         }
 
+        [JsiiProperty(name: "exportDataTaskRequest", typeJson: "{\"fqn\":\"oci.jmsTaskSchedule.JmsTaskScheduleTaskDetailsExportDataTaskRequestOutputReference\"}")]
+        public virtual oci.JmsTaskSchedule.JmsTaskScheduleTaskDetailsExportDataTaskRequestOutputReference ExportDataTaskRequest
+        {
+            get => GetInstanceProperty<oci.JmsTaskSchedule.JmsTaskScheduleTaskDetailsExportDataTaskRequestOutputReference>()!;
+        }
+
         [JsiiProperty(name: "javaMigrationTaskRequest", typeJson: "{\"fqn\":\"oci.jmsTaskSchedule.JmsTaskScheduleTaskDetailsJavaMigrationTaskRequestOutputReference\"}")]
         public virtual oci.JmsTaskSchedule.JmsTaskScheduleTaskDetailsJavaMigrationTaskRequestOutputReference JavaMigrationTaskRequest
         {
@@ -214,6 +232,13 @@ namespace oci.JmsTaskSchedule
         public virtual oci.JmsTaskSchedule.IJmsTaskScheduleTaskDetailsDeployedApplicationMigrationTaskRequest? DeployedApplicationMigrationTaskRequestInput
         {
             get => GetInstanceProperty<oci.JmsTaskSchedule.IJmsTaskScheduleTaskDetailsDeployedApplicationMigrationTaskRequest?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "exportDataTaskRequestInput", typeJson: "{\"fqn\":\"oci.jmsTaskSchedule.JmsTaskScheduleTaskDetailsExportDataTaskRequest\"}", isOptional: true)]
+        public virtual oci.JmsTaskSchedule.IJmsTaskScheduleTaskDetailsExportDataTaskRequest? ExportDataTaskRequestInput
+        {
+            get => GetInstanceProperty<oci.JmsTaskSchedule.IJmsTaskScheduleTaskDetailsExportDataTaskRequest?>();
         }
 
         [JsiiOptional]

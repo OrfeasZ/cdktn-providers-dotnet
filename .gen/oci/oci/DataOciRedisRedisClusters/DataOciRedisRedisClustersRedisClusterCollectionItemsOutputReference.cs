@@ -77,6 +77,12 @@ namespace oci.DataOciRedisRedisClusters
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "discoveryEndpointIpv6Address", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string DiscoveryEndpointIpv6Address
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "discoveryFqdn", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string DiscoveryFqdn
         {
@@ -155,6 +161,12 @@ namespace oci.DataOciRedisRedisClusters
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "primaryEndpointIpv6Address", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string PrimaryEndpointIpv6Address
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "primaryFqdn", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string PrimaryFqdn
         {
@@ -163,6 +175,12 @@ namespace oci.DataOciRedisRedisClusters
 
         [JsiiProperty(name: "replicasEndpointIpAddress", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string ReplicasEndpointIpAddress
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "replicasEndpointIpv6Address", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string ReplicasEndpointIpv6Address
         {
             get => GetInstanceProperty<string>()!;
         }

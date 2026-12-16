@@ -59,6 +59,12 @@ namespace oci.FleetSoftwareUpdateFsuCollection
             InvokeInstanceVoidMethod(new System.Type[]{typeof(object)}, new object[]{@value});
         }
 
+        [JsiiMethod(name: "resetCustomExadataReleases")]
+        public virtual void ResetCustomExadataReleases()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetEntityType")]
         public virtual void ResetEntityType()
         {
@@ -111,6 +117,13 @@ namespace oci.FleetSoftwareUpdateFsuCollection
         public virtual oci.FleetSoftwareUpdateFsuCollection.FleetSoftwareUpdateFsuCollectionFleetDiscoveryFiltersTagsList Tags
         {
             get => GetInstanceProperty<oci.FleetSoftwareUpdateFsuCollection.FleetSoftwareUpdateFsuCollectionFleetDiscoveryFiltersTagsList>()!;
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "customExadataReleasesInput", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
+        public virtual string[]? CustomExadataReleasesInput
+        {
+            get => GetInstanceProperty<string[]?>();
         }
 
         [JsiiOptional]
@@ -177,6 +190,13 @@ namespace oci.FleetSoftwareUpdateFsuCollection
         public virtual string[]? VersionsInput
         {
             get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiProperty(name: "customExadataReleases", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] CustomExadataReleases
+        {
+            get => GetInstanceProperty<string[]>()!;
+            set => SetInstanceProperty(value);
         }
 
         [JsiiProperty(name: "entityType", typeJson: "{\"primitive\":\"string\"}")]

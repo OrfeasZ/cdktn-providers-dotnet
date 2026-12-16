@@ -1,0 +1,11 @@
+using Amazon.JSII.Runtime.Deputy;
+
+#pragma warning disable CS0672,CS0809,CS1591
+
+namespace oci.DataOciJmsFleetLabels
+{
+    [JsiiByValue(fqn: "oci.dataOciJmsFleetLabels.DataOciJmsFleetLabelsLabelCollectionItemsRuleSets")]
+    public class DataOciJmsFleetLabelsLabelCollectionItemsRuleSets : oci.DataOciJmsFleetLabels.IDataOciJmsFleetLabelsLabelCollectionItemsRuleSets
+    {
+    }
+}

@@ -7,21 +7,21 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
     [JsiiInterface(nativeType: typeof(IDataOciDataSafeAuditTrailTrailDeviationsFilter), fullyQualifiedName: "oci.dataOciDataSafeAuditTrailTrailDeviations.DataOciDataSafeAuditTrailTrailDeviationsFilter")]
     public interface IDataOciDataSafeAuditTrailTrailDeviationsFilter
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#name DataOciDataSafeAuditTrailTrailDeviations#name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#name DataOciDataSafeAuditTrailTrailDeviations#name}.</summary>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#values DataOciDataSafeAuditTrailTrailDeviations#values}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#values DataOciDataSafeAuditTrailTrailDeviations#values}.</summary>
         [JsiiProperty(name: "values", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         string[] Values
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#regex DataOciDataSafeAuditTrailTrailDeviations#regex}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#regex DataOciDataSafeAuditTrailTrailDeviations#regex}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
@@ -42,21 +42,21 @@ namespace oci.DataOciDataSafeAuditTrailTrailDeviations
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#name DataOciDataSafeAuditTrailTrailDeviations#name}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#name DataOciDataSafeAuditTrailTrailDeviations#name}.</summary>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#values DataOciDataSafeAuditTrailTrailDeviations#values}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#values DataOciDataSafeAuditTrailTrailDeviations#values}.</summary>
             [JsiiProperty(name: "values", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
             public string[] Values
             {
                 get => GetInstanceProperty<string[]>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/data_safe_audit_trail_trail_deviations#regex DataOciDataSafeAuditTrailTrailDeviations#regex}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/data_safe_audit_trail_trail_deviations#regex DataOciDataSafeAuditTrailTrailDeviations#regex}.</summary>
             /// <remarks>
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>

@@ -53,6 +53,12 @@ namespace oci.DataOciJmsTaskSchedules
             get => GetInstanceProperty<oci.DataOciJmsTaskSchedules.DataOciJmsTaskSchedulesTaskScheduleCollectionItemsTaskDetailsDeployedApplicationMigrationTaskRequestList>()!;
         }
 
+        [JsiiProperty(name: "exportDataTaskRequest", typeJson: "{\"fqn\":\"oci.dataOciJmsTaskSchedules.DataOciJmsTaskSchedulesTaskScheduleCollectionItemsTaskDetailsExportDataTaskRequestList\"}")]
+        public virtual oci.DataOciJmsTaskSchedules.DataOciJmsTaskSchedulesTaskScheduleCollectionItemsTaskDetailsExportDataTaskRequestList ExportDataTaskRequest
+        {
+            get => GetInstanceProperty<oci.DataOciJmsTaskSchedules.DataOciJmsTaskSchedulesTaskScheduleCollectionItemsTaskDetailsExportDataTaskRequestList>()!;
+        }
+
         [JsiiProperty(name: "javaMigrationTaskRequest", typeJson: "{\"fqn\":\"oci.dataOciJmsTaskSchedules.DataOciJmsTaskSchedulesTaskScheduleCollectionItemsTaskDetailsJavaMigrationTaskRequestList\"}")]
         public virtual oci.DataOciJmsTaskSchedules.DataOciJmsTaskSchedulesTaskScheduleCollectionItemsTaskDetailsJavaMigrationTaskRequestList JavaMigrationTaskRequest
         {

@@ -7,7 +7,7 @@ namespace oci.DataOciLoadBalancerLoadBalancerIcmpConfig
     [JsiiInterface(nativeType: typeof(IDataOciLoadBalancerLoadBalancerIcmpConfigConfig), fullyQualifiedName: "oci.dataOciLoadBalancerLoadBalancerIcmpConfig.DataOciLoadBalancerLoadBalancerIcmpConfigConfig")]
     public interface IDataOciLoadBalancerLoadBalancerIcmpConfigConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/load_balancer_load_balancer_icmp_config#load_balancer_id DataOciLoadBalancerLoadBalancerIcmpConfig#load_balancer_id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/load_balancer_load_balancer_icmp_config#load_balancer_id DataOciLoadBalancerLoadBalancerIcmpConfig#load_balancer_id}.</summary>
         [JsiiProperty(name: "loadBalancerId", typeJson: "{\"primitive\":\"string\"}")]
         string LoadBalancerId
         {
@@ -21,7 +21,7 @@ namespace oci.DataOciLoadBalancerLoadBalancerIcmpConfig
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/load_balancer_load_balancer_icmp_config#load_balancer_id DataOciLoadBalancerLoadBalancerIcmpConfig#load_balancer_id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/load_balancer_load_balancer_icmp_config#load_balancer_id DataOciLoadBalancerLoadBalancerIcmpConfig#load_balancer_id}.</summary>
             [JsiiProperty(name: "loadBalancerId", typeJson: "{\"primitive\":\"string\"}")]
             public string LoadBalancerId
             {

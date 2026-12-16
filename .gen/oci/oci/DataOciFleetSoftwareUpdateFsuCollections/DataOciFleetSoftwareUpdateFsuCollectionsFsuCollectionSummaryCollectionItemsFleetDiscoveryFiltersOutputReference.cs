@@ -35,6 +35,12 @@ namespace oci.DataOciFleetSoftwareUpdateFsuCollections
         {
         }
 
+        [JsiiProperty(name: "customExadataReleases", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
+        public virtual string[] CustomExadataReleases
+        {
+            get => GetInstanceProperty<string[]>()!;
+        }
+
         [JsiiProperty(name: "entityType", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string EntityType
         {

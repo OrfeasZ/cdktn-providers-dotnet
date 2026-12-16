@@ -95,6 +95,12 @@ namespace oci.MeteringComputationUsage
             get => GetInstanceProperty<double>()!;
         }
 
+        [JsiiProperty(name: "invoiceId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string InvoiceId
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "isForecast", typeJson: "{\"fqn\":\"cdktn.IResolvable\"}")]
         public virtual Io.Cdktn.IResolvable IsForecast
         {

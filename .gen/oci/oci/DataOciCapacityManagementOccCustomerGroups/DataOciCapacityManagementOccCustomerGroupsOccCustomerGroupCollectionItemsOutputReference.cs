@@ -41,6 +41,12 @@ namespace oci.DataOciCapacityManagementOccCustomerGroups
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "config", typeJson: "{\"fqn\":\"cdktn.StringMap\"}")]
+        public virtual Io.Cdktn.StringMap Config
+        {
+            get => GetInstanceProperty<Io.Cdktn.StringMap>()!;
+        }
+
         [JsiiProperty(name: "customersList", typeJson: "{\"fqn\":\"oci.dataOciCapacityManagementOccCustomerGroups.DataOciCapacityManagementOccCustomerGroupsOccCustomerGroupCollectionItemsCustomersListStructList\"}")]
         public virtual oci.DataOciCapacityManagementOccCustomerGroups.DataOciCapacityManagementOccCustomerGroupsOccCustomerGroupCollectionItemsCustomersListStructList CustomersList
         {

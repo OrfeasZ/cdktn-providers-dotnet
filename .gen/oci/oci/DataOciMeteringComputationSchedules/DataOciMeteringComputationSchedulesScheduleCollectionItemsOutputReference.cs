@@ -65,6 +65,12 @@ namespace oci.DataOciMeteringComputationSchedules
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "invoiceId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string InvoiceId
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Name
         {
@@ -77,10 +83,22 @@ namespace oci.DataOciMeteringComputationSchedules
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "outputOptions", typeJson: "{\"fqn\":\"oci.dataOciMeteringComputationSchedules.DataOciMeteringComputationSchedulesScheduleCollectionItemsOutputOptionsList\"}")]
+        public virtual oci.DataOciMeteringComputationSchedules.DataOciMeteringComputationSchedulesScheduleCollectionItemsOutputOptionsList OutputOptions
+        {
+            get => GetInstanceProperty<oci.DataOciMeteringComputationSchedules.DataOciMeteringComputationSchedulesScheduleCollectionItemsOutputOptionsList>()!;
+        }
+
         [JsiiProperty(name: "queryProperties", typeJson: "{\"fqn\":\"oci.dataOciMeteringComputationSchedules.DataOciMeteringComputationSchedulesScheduleCollectionItemsQueryPropertiesList\"}")]
         public virtual oci.DataOciMeteringComputationSchedules.DataOciMeteringComputationSchedulesScheduleCollectionItemsQueryPropertiesList QueryProperties
         {
             get => GetInstanceProperty<oci.DataOciMeteringComputationSchedules.DataOciMeteringComputationSchedulesScheduleCollectionItemsQueryPropertiesList>()!;
+        }
+
+        [JsiiProperty(name: "reportType", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string ReportType
+        {
+            get => GetInstanceProperty<string>()!;
         }
 
         [JsiiProperty(name: "resultLocation", typeJson: "{\"fqn\":\"oci.dataOciMeteringComputationSchedules.DataOciMeteringComputationSchedulesScheduleCollectionItemsResultLocationList\"}")]
@@ -127,6 +145,12 @@ namespace oci.DataOciMeteringComputationSchedules
 
         [JsiiProperty(name: "timeScheduled", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string TimeScheduled
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "timeScheduleEnded", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string TimeScheduleEnded
         {
             get => GetInstanceProperty<string>()!;
         }

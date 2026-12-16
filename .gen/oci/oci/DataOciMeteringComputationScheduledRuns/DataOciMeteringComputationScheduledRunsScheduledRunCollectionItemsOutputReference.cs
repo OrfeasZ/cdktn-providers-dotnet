@@ -47,6 +47,12 @@ namespace oci.DataOciMeteringComputationScheduledRuns
             get => GetInstanceProperty<string>()!;
         }
 
+        [JsiiProperty(name: "reportMetadata", typeJson: "{\"fqn\":\"oci.dataOciMeteringComputationScheduledRuns.DataOciMeteringComputationScheduledRunsScheduledRunCollectionItemsReportMetadataList\"}")]
+        public virtual oci.DataOciMeteringComputationScheduledRuns.DataOciMeteringComputationScheduledRunsScheduledRunCollectionItemsReportMetadataList ReportMetadata
+        {
+            get => GetInstanceProperty<oci.DataOciMeteringComputationScheduledRuns.DataOciMeteringComputationScheduledRunsScheduledRunCollectionItemsReportMetadataList>()!;
+        }
+
         [JsiiProperty(name: "scheduleId", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string ScheduleId
         {

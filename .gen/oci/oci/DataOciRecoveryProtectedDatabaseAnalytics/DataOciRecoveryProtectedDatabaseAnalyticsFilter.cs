@@ -9,7 +9,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
     [JsiiByValue(fqn: "oci.dataOciRecoveryProtectedDatabaseAnalytics.DataOciRecoveryProtectedDatabaseAnalyticsFilter")]
     public class DataOciRecoveryProtectedDatabaseAnalyticsFilter : oci.DataOciRecoveryProtectedDatabaseAnalytics.IDataOciRecoveryProtectedDatabaseAnalyticsFilter
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#name DataOciRecoveryProtectedDatabaseAnalytics#name}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#name DataOciRecoveryProtectedDatabaseAnalytics#name}.</summary>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
         {
@@ -17,7 +17,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#values DataOciRecoveryProtectedDatabaseAnalytics#values}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#values DataOciRecoveryProtectedDatabaseAnalytics#values}.</summary>
         [JsiiProperty(name: "values", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}")]
         public string[] Values
         {
@@ -27,7 +27,7 @@ namespace oci.DataOciRecoveryProtectedDatabaseAnalytics
 
         private object? _regex;
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/data-sources/recovery_protected_database_analytics#regex DataOciRecoveryProtectedDatabaseAnalytics#regex}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/data-sources/recovery_protected_database_analytics#regex DataOciRecoveryProtectedDatabaseAnalytics#regex}.</summary>
         /// <remarks>
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>

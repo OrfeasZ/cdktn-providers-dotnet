@@ -9,7 +9,7 @@ namespace oci.DatabasePluggableDatabase
     [JsiiByValue(fqn: "oci.databasePluggableDatabase.DatabasePluggableDatabaseWorkloadIdentityConfigProviderConfigs")]
     public class DatabasePluggableDatabaseWorkloadIdentityConfigProviderConfigs : oci.DatabasePluggableDatabase.IDatabasePluggableDatabaseWorkloadIdentityConfigProviderConfigs
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_pluggable_database#desired_state DatabasePluggableDatabase#desired_state}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/database_pluggable_database#desired_state DatabasePluggableDatabase#desired_state}.</summary>
         [JsiiProperty(name: "desiredState", typeJson: "{\"primitive\":\"string\"}")]
         public string DesiredState
         {
@@ -17,7 +17,7 @@ namespace oci.DatabasePluggableDatabase
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/database_pluggable_database#pluggable_database_provider DatabasePluggableDatabase#pluggable_database_provider}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/database_pluggable_database#pluggable_database_provider DatabasePluggableDatabase#pluggable_database_provider}.</summary>
         [JsiiProperty(name: "pluggableDatabaseProvider", typeJson: "{\"primitive\":\"string\"}")]
         public string PluggableDatabaseProvider
         {

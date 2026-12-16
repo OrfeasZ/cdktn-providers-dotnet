@@ -11,7 +11,7 @@ namespace oci.PsqlDbSystem
     {
         /// <summary>capacity block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#capacity PsqlDbSystem#capacity}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#capacity PsqlDbSystem#capacity}
         /// </remarks>
         [JsiiProperty(name: "capacity", typeJson: "{\"fqn\":\"oci.psqlDbSystem.PsqlDbSystemManagementPolicyAutoscalingPolicyTargetsCapacity\"}")]
         public oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyAutoscalingPolicyTargetsCapacity Capacity
@@ -20,7 +20,7 @@ namespace oci.PsqlDbSystem
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#scaling_target PsqlDbSystem#scaling_target}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#scaling_target PsqlDbSystem#scaling_target}.</summary>
         [JsiiProperty(name: "scalingTarget", typeJson: "{\"primitive\":\"string\"}")]
         public string ScalingTarget
         {
@@ -32,7 +32,7 @@ namespace oci.PsqlDbSystem
 
         /// <summary>policies block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#policies PsqlDbSystem#policies}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#policies PsqlDbSystem#policies}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyAutoscalingPolicyTargetsPolicies" />)[]</para>
         /// </remarks>
         [JsiiOptional]

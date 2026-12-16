@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace oci.MeteringComputationSchedule
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/metering_computation_schedule oci_metering_computation_schedule}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/metering_computation_schedule oci_metering_computation_schedule}.</summary>
     [JsiiClass(nativeType: typeof(oci.MeteringComputationSchedule.MeteringComputationSchedule), fullyQualifiedName: "oci.meteringComputationSchedule.MeteringComputationSchedule", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"oci.meteringComputationSchedule.MeteringComputationScheduleConfig\"}}]")]
     public class MeteringComputationSchedule : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/metering_computation_schedule oci_metering_computation_schedule} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/metering_computation_schedule oci_metering_computation_schedule} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public MeteringComputationSchedule(Constructs.Construct scope, string id, oci.MeteringComputationSchedule.IMeteringComputationScheduleConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,10 +40,16 @@ namespace oci.MeteringComputationSchedule
         /// <param name="importToId">The construct id used in the generated config for the MeteringComputationSchedule to import.</param>
         /// <param name="importFromId">The id of the existing MeteringComputationSchedule that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the MeteringComputationSchedule to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the MeteringComputationSchedule to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/metering_computation_schedule#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing MeteringComputationSchedule that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the MeteringComputationSchedule to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the MeteringComputationSchedule to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/metering_computation_schedule#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing MeteringComputationSchedule that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the MeteringComputationSchedule to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(oci.MeteringComputationSchedule.MeteringComputationSchedule), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
+        }
+
+        [JsiiMethod(name: "putOutputOptions", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.meteringComputationSchedule.MeteringComputationScheduleOutputOptions\"}}]")]
+        public virtual void PutOutputOptions(oci.MeteringComputationSchedule.IMeteringComputationScheduleOutputOptions @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.MeteringComputationSchedule.IMeteringComputationScheduleOutputOptions)}, new object[]{@value});
         }
 
         [JsiiMethod(name: "putQueryProperties", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.meteringComputationSchedule.MeteringComputationScheduleQueryProperties\"}}]")]
@@ -88,14 +94,32 @@ namespace oci.MeteringComputationSchedule
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetInvoiceId")]
+        public virtual void ResetInvoiceId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetOutputFileFormat")]
         public virtual void ResetOutputFileFormat()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetOutputOptions")]
+        public virtual void ResetOutputOptions()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetQueryProperties")]
         public virtual void ResetQueryProperties()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetReportType")]
+        public virtual void ResetReportType()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -108,6 +132,12 @@ namespace oci.MeteringComputationSchedule
 
         [JsiiMethod(name: "resetTimeouts")]
         public virtual void ResetTimeouts()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetTimeScheduleEnded")]
+        public virtual void ResetTimeScheduleEnded()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -130,6 +160,12 @@ namespace oci.MeteringComputationSchedule
             get;
         }
         = GetStaticProperty<string>(typeof(oci.MeteringComputationSchedule.MeteringComputationSchedule))!;
+
+        [JsiiProperty(name: "outputOptions", typeJson: "{\"fqn\":\"oci.meteringComputationSchedule.MeteringComputationScheduleOutputOptionsOutputReference\"}")]
+        public virtual oci.MeteringComputationSchedule.MeteringComputationScheduleOutputOptionsOutputReference OutputOptions
+        {
+            get => GetInstanceProperty<oci.MeteringComputationSchedule.MeteringComputationScheduleOutputOptionsOutputReference>()!;
+        }
 
         [JsiiProperty(name: "queryProperties", typeJson: "{\"fqn\":\"oci.meteringComputationSchedule.MeteringComputationScheduleQueryPropertiesOutputReference\"}")]
         public virtual oci.MeteringComputationSchedule.MeteringComputationScheduleQueryPropertiesOutputReference QueryProperties
@@ -209,6 +245,13 @@ namespace oci.MeteringComputationSchedule
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "invoiceIdInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? InvoiceIdInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "nameInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? NameInput
         {
@@ -223,10 +266,24 @@ namespace oci.MeteringComputationSchedule
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "outputOptionsInput", typeJson: "{\"fqn\":\"oci.meteringComputationSchedule.MeteringComputationScheduleOutputOptions\"}", isOptional: true)]
+        public virtual oci.MeteringComputationSchedule.IMeteringComputationScheduleOutputOptions? OutputOptionsInput
+        {
+            get => GetInstanceProperty<oci.MeteringComputationSchedule.IMeteringComputationScheduleOutputOptions?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "queryPropertiesInput", typeJson: "{\"fqn\":\"oci.meteringComputationSchedule.MeteringComputationScheduleQueryProperties\"}", isOptional: true)]
         public virtual oci.MeteringComputationSchedule.IMeteringComputationScheduleQueryProperties? QueryPropertiesInput
         {
             get => GetInstanceProperty<oci.MeteringComputationSchedule.IMeteringComputationScheduleQueryProperties?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "reportTypeInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? ReportTypeInput
+        {
+            get => GetInstanceProperty<string?>();
         }
 
         [JsiiOptional]
@@ -267,6 +324,13 @@ namespace oci.MeteringComputationSchedule
             get => GetInstanceProperty<string?>();
         }
 
+        [JsiiOptional]
+        [JsiiProperty(name: "timeScheduleEndedInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? TimeScheduleEndedInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
         [JsiiProperty(name: "compartmentId", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string CompartmentId
         {
@@ -302,6 +366,13 @@ namespace oci.MeteringComputationSchedule
             set => SetInstanceProperty(value);
         }
 
+        [JsiiProperty(name: "invoiceId", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string InvoiceId
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Name
         {
@@ -311,6 +382,13 @@ namespace oci.MeteringComputationSchedule
 
         [JsiiProperty(name: "outputFileFormat", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string OutputFileFormat
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "reportType", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string ReportType
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);
@@ -332,6 +410,13 @@ namespace oci.MeteringComputationSchedule
 
         [JsiiProperty(name: "timeScheduled", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string TimeScheduled
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "timeScheduleEnded", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string TimeScheduleEnded
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);

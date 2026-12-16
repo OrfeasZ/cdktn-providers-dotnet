@@ -7,7 +7,7 @@ namespace oci.DataSafeReportDefinition
     [JsiiInterface(nativeType: typeof(IDataSafeReportDefinitionAttestations), fullyQualifiedName: "oci.dataSafeReportDefinition.DataSafeReportDefinitionAttestations")]
     public interface IDataSafeReportDefinitionAttestations
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/data_safe_report_definition#text DataSafeReportDefinition#text}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/data_safe_report_definition#text DataSafeReportDefinition#text}.</summary>
         [JsiiProperty(name: "text", typeJson: "{\"primitive\":\"string\"}")]
         string Text
         {
@@ -21,7 +21,7 @@ namespace oci.DataSafeReportDefinition
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/data_safe_report_definition#text DataSafeReportDefinition#text}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/data_safe_report_definition#text DataSafeReportDefinition#text}.</summary>
             [JsiiProperty(name: "text", typeJson: "{\"primitive\":\"string\"}")]
             public string Text
             {

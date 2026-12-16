@@ -9,7 +9,7 @@ namespace oci.PsqlDbSystem
     [JsiiByValue(fqn: "oci.psqlDbSystem.PsqlDbSystemManagementPolicyAutoscalingPolicyTargetsCapacity")]
     public class PsqlDbSystemManagementPolicyAutoscalingPolicyTargetsCapacity : oci.PsqlDbSystem.IPsqlDbSystemManagementPolicyAutoscalingPolicyTargetsCapacity
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#maximum_count PsqlDbSystem#maximum_count}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#maximum_count PsqlDbSystem#maximum_count}.</summary>
         [JsiiProperty(name: "maximumCount", typeJson: "{\"primitive\":\"number\"}")]
         public double MaximumCount
         {
@@ -17,7 +17,7 @@ namespace oci.PsqlDbSystem
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/psql_db_system#minimum_count PsqlDbSystem#minimum_count}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/psql_db_system#minimum_count PsqlDbSystem#minimum_count}.</summary>
         [JsiiProperty(name: "minimumCount", typeJson: "{\"primitive\":\"number\"}")]
         public double MinimumCount
         {

@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace oci.OpensearchOpensearchClusterPipeline
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/opensearch_opensearch_cluster_pipeline oci_opensearch_opensearch_cluster_pipeline}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/opensearch_opensearch_cluster_pipeline oci_opensearch_opensearch_cluster_pipeline}.</summary>
     [JsiiClass(nativeType: typeof(oci.OpensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipeline), fullyQualifiedName: "oci.opensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipeline", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"oci.opensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipelineConfig\"}}]")]
     public class OpensearchOpensearchClusterPipeline : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/opensearch_opensearch_cluster_pipeline oci_opensearch_opensearch_cluster_pipeline} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/opensearch_opensearch_cluster_pipeline oci_opensearch_opensearch_cluster_pipeline} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public OpensearchOpensearchClusterPipeline(Constructs.Construct scope, string id, oci.OpensearchOpensearchClusterPipeline.IOpensearchOpensearchClusterPipelineConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,10 +40,16 @@ namespace oci.OpensearchOpensearchClusterPipeline
         /// <param name="importToId">The construct id used in the generated config for the OpensearchOpensearchClusterPipeline to import.</param>
         /// <param name="importFromId">The id of the existing OpensearchOpensearchClusterPipeline that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the OpensearchOpensearchClusterPipeline to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the OpensearchOpensearchClusterPipeline to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/9.16.0/docs/resources/opensearch_opensearch_cluster_pipeline#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing OpensearchOpensearchClusterPipeline that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the OpensearchOpensearchClusterPipeline to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the OpensearchOpensearchClusterPipeline to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/oracle/oci/10.0.0/docs/resources/opensearch_opensearch_cluster_pipeline#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing OpensearchOpensearchClusterPipeline that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the OpensearchOpensearchClusterPipeline to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(oci.OpensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipeline), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
+        }
+
+        [JsiiMethod(name: "putLoggingConfig", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"oci.opensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipelineLoggingConfig\"}}]")]
+        public virtual void PutLoggingConfig(oci.OpensearchOpensearchClusterPipeline.IOpensearchOpensearchClusterPipelineLoggingConfig @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(oci.OpensearchOpensearchClusterPipeline.IOpensearchOpensearchClusterPipelineLoggingConfig)}, new object[]{@value});
         }
 
         /// <param name="value">Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="oci.OpensearchOpensearchClusterPipeline.IOpensearchOpensearchClusterPipelineReverseConnectionEndpoints" />)[]</param>
@@ -90,6 +96,12 @@ namespace oci.OpensearchOpensearchClusterPipeline
 
         [JsiiMethod(name: "resetId")]
         public virtual void ResetId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetLoggingConfig")]
+        public virtual void ResetLoggingConfig()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -166,6 +178,12 @@ namespace oci.OpensearchOpensearchClusterPipeline
             get;
         }
         = GetStaticProperty<string>(typeof(oci.OpensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipeline))!;
+
+        [JsiiProperty(name: "loggingConfig", typeJson: "{\"fqn\":\"oci.opensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipelineLoggingConfigOutputReference\"}")]
+        public virtual oci.OpensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipelineLoggingConfigOutputReference LoggingConfig
+        {
+            get => GetInstanceProperty<oci.OpensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipelineLoggingConfigOutputReference>()!;
+        }
 
         [JsiiProperty(name: "opensearchPipelineFqdn", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string OpensearchPipelineFqdn
@@ -261,6 +279,13 @@ namespace oci.OpensearchOpensearchClusterPipeline
         public virtual string? IdInput
         {
             get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "loggingConfigInput", typeJson: "{\"fqn\":\"oci.opensearchOpensearchClusterPipeline.OpensearchOpensearchClusterPipelineLoggingConfig\"}", isOptional: true)]
+        public virtual oci.OpensearchOpensearchClusterPipeline.IOpensearchOpensearchClusterPipelineLoggingConfig? LoggingConfigInput
+        {
+            get => GetInstanceProperty<oci.OpensearchOpensearchClusterPipeline.IOpensearchOpensearchClusterPipelineLoggingConfig?>();
         }
 
         [JsiiOptional]
