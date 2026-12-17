@@ -5,7 +5,7 @@ namespace hcloud.DataHcloudInferenceModels
     /// <remarks>
     /// <h1><c>data_hcloud_inference_models</c></h1>
     ///
-    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/inference_models"><c>data_hcloud_inference_models</c></a>.
+    /// Refer to the Terraform Registry for docs: <a href="https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/inference_models"><c>data_hcloud_inference_models</c></a>.
     /// </remarks>
     [System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]
     public class NamespaceDoc

@@ -9,7 +9,7 @@ namespace hcloud.InferenceToken
     {
         /// <summary>Name of the Inference Token Type.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#inference_token_type InferenceToken#inference_token_type}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#inference_token_type InferenceToken#inference_token_type}
         /// </remarks>
         [JsiiProperty(name: "inferenceTokenType", typeJson: "{\"primitive\":\"string\"}")]
         string InferenceTokenType
@@ -19,7 +19,7 @@ namespace hcloud.InferenceToken
 
         /// <summary>Name of the Inference Token.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#name InferenceToken#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#name InferenceToken#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
@@ -29,7 +29,7 @@ namespace hcloud.InferenceToken
 
         /// <summary>Monthly cost cap of the Inference Token.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#cost_cap InferenceToken#cost_cap}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#cost_cap InferenceToken#cost_cap}
         /// </remarks>
         [JsiiProperty(name: "costCap", typeJson: "{\"fqn\":\"hcloud.inferenceToken.InferenceTokenCostCap\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -43,7 +43,7 @@ namespace hcloud.InferenceToken
 
         /// <summary>User-defined [labels](https://docs.hetzner.cloud/reference/cloud#labels) (key-value pairs) for the resource.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#labels InferenceToken#labels}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#labels InferenceToken#labels}
         /// </remarks>
         [JsiiProperty(name: "labels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -64,7 +64,7 @@ namespace hcloud.InferenceToken
 
             /// <summary>Name of the Inference Token Type.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#inference_token_type InferenceToken#inference_token_type}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#inference_token_type InferenceToken#inference_token_type}
             /// </remarks>
             [JsiiProperty(name: "inferenceTokenType", typeJson: "{\"primitive\":\"string\"}")]
             public string InferenceTokenType
@@ -74,7 +74,7 @@ namespace hcloud.InferenceToken
 
             /// <summary>Name of the Inference Token.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#name InferenceToken#name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#name InferenceToken#name}
             /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
@@ -84,7 +84,7 @@ namespace hcloud.InferenceToken
 
             /// <summary>Monthly cost cap of the Inference Token.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#cost_cap InferenceToken#cost_cap}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#cost_cap InferenceToken#cost_cap}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "costCap", typeJson: "{\"fqn\":\"hcloud.inferenceToken.InferenceTokenCostCap\"}", isOptional: true)]
@@ -95,7 +95,7 @@ namespace hcloud.InferenceToken
 
             /// <summary>User-defined [labels](https://docs.hetzner.cloud/reference/cloud#labels) (key-value pairs) for the resource.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#labels InferenceToken#labels}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#labels InferenceToken#labels}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "labels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]

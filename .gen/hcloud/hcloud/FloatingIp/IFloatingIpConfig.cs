@@ -7,15 +7,19 @@ namespace hcloud.FloatingIp
     [JsiiInterface(nativeType: typeof(IFloatingIpConfig), fullyQualifiedName: "hcloud.floatingIp.FloatingIpConfig")]
     public interface IFloatingIpConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#type FloatingIp#type}.</summary>
+        /// <summary>Type of the Floating IP (`ipv4` or `ipv6`).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#type FloatingIp#type}
+        /// </remarks>
         [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
         string Type
         {
             get;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#delete_protection FloatingIp#delete_protection}.</summary>
+        /// <summary>Whether delete protection is enabled.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#delete_protection FloatingIp#delete_protection}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "deleteProtection", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -28,7 +32,10 @@ namespace hcloud.FloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#description FloatingIp#description}.</summary>
+        /// <summary>Description of the Floating IP.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#description FloatingIp#description}
+        /// </remarks>
         [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Description
@@ -39,7 +46,12 @@ namespace hcloud.FloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#home_location FloatingIp#home_location}.</summary>
+        /// <summary>Name of the Location for the Floating IP (routing is optimized for that location).</summary>
+        /// <remarks>
+        /// Optional if <c>server_id</c> attribute is passed. See the <a href="https://docs.hetzner.com/cloud/general/locations/#what-locations-are-there">Hetzner Docs</a> for more details about locations.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#home_location FloatingIp#home_location}
+        /// </remarks>
         [JsiiProperty(name: "homeLocation", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? HomeLocation
@@ -50,22 +62,10 @@ namespace hcloud.FloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#id FloatingIp#id}.</summary>
+        /// <summary>User-defined [labels](https://docs.hetzner.cloud/reference/cloud#labels) (key-value pairs) for the resource.</summary>
         /// <remarks>
-        /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
-        /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#labels FloatingIp#labels}
         /// </remarks>
-        [JsiiProperty(name: "id", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
-        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
-        string? Id
-        {
-            get
-            {
-                return null;
-            }
-        }
-
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#labels FloatingIp#labels}.</summary>
         [JsiiProperty(name: "labels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         System.Collections.Generic.IDictionary<string, string>? Labels
@@ -76,7 +76,10 @@ namespace hcloud.FloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#name FloatingIp#name}.</summary>
+        /// <summary>Name of the Floating IP.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#name FloatingIp#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Name
@@ -87,7 +90,10 @@ namespace hcloud.FloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#server_id FloatingIp#server_id}.</summary>
+        /// <summary>ID of the Server the Floating IP should be assigned to. Optional if the `home_location` attribute is passed.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#server_id FloatingIp#server_id}
+        /// </remarks>
         [JsiiProperty(name: "serverId", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         double? ServerId
@@ -105,15 +111,19 @@ namespace hcloud.FloatingIp
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#type FloatingIp#type}.</summary>
+            /// <summary>Type of the Floating IP (`ipv4` or `ipv6`).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#type FloatingIp#type}
+            /// </remarks>
             [JsiiProperty(name: "type", typeJson: "{\"primitive\":\"string\"}")]
             public string Type
             {
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#delete_protection FloatingIp#delete_protection}.</summary>
+            /// <summary>Whether delete protection is enabled.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#delete_protection FloatingIp#delete_protection}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]
@@ -123,7 +133,10 @@ namespace hcloud.FloatingIp
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#description FloatingIp#description}.</summary>
+            /// <summary>Description of the Floating IP.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#description FloatingIp#description}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "description", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Description
@@ -131,7 +144,12 @@ namespace hcloud.FloatingIp
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#home_location FloatingIp#home_location}.</summary>
+            /// <summary>Name of the Location for the Floating IP (routing is optimized for that location).</summary>
+            /// <remarks>
+            /// Optional if <c>server_id</c> attribute is passed. See the <a href="https://docs.hetzner.com/cloud/general/locations/#what-locations-are-there">Hetzner Docs</a> for more details about locations.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#home_location FloatingIp#home_location}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "homeLocation", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? HomeLocation
@@ -139,19 +157,10 @@ namespace hcloud.FloatingIp
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#id FloatingIp#id}.</summary>
+            /// <summary>User-defined [labels](https://docs.hetzner.cloud/reference/cloud#labels) (key-value pairs) for the resource.</summary>
             /// <remarks>
-            /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
-            /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#labels FloatingIp#labels}
             /// </remarks>
-            [JsiiOptional]
-            [JsiiProperty(name: "id", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
-            public string? Id
-            {
-                get => GetInstanceProperty<string?>();
-            }
-
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#labels FloatingIp#labels}.</summary>
             [JsiiOptional]
             [JsiiProperty(name: "labels", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"map\"}}", isOptional: true)]
             public System.Collections.Generic.IDictionary<string, string>? Labels
@@ -159,7 +168,10 @@ namespace hcloud.FloatingIp
                 get => GetInstanceProperty<System.Collections.Generic.IDictionary<string, string>?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#name FloatingIp#name}.</summary>
+            /// <summary>Name of the Floating IP.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#name FloatingIp#name}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Name
@@ -167,7 +179,10 @@ namespace hcloud.FloatingIp
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/floating_ip#server_id FloatingIp#server_id}.</summary>
+            /// <summary>ID of the Server the Floating IP should be assigned to. Optional if the `home_location` attribute is passed.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/floating_ip#server_id FloatingIp#server_id}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "serverId", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
             public double? ServerId

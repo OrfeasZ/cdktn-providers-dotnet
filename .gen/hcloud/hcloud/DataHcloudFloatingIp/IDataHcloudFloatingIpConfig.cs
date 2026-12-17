@@ -7,8 +7,10 @@ namespace hcloud.DataHcloudFloatingIp
     [JsiiInterface(nativeType: typeof(IDataHcloudFloatingIpConfig), fullyQualifiedName: "hcloud.dataHcloudFloatingIp.DataHcloudFloatingIpConfig")]
     public interface IDataHcloudFloatingIpConfig : Io.Cdktn.ITerraformMetaArguments
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#id DataHcloudFloatingIp#id}.</summary>
+        /// <summary>ID of the Floating IP.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#id DataHcloudFloatingIp#id}
+        ///
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
         /// </remarks>
@@ -22,7 +24,10 @@ namespace hcloud.DataHcloudFloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#ip_address DataHcloudFloatingIp#ip_address}.</summary>
+        /// <summary>IP address of the Floating IP.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#ip_address DataHcloudFloatingIp#ip_address}
+        /// </remarks>
         [JsiiProperty(name: "ipAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? IpAddress
@@ -33,7 +38,10 @@ namespace hcloud.DataHcloudFloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#name DataHcloudFloatingIp#name}.</summary>
+        /// <summary>Name of the Floating IP.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#name DataHcloudFloatingIp#name}
+        /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Name
@@ -44,7 +52,10 @@ namespace hcloud.DataHcloudFloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#selector DataHcloudFloatingIp#selector}.</summary>
+        /// <summary>Filter results using a [Label Selector](https://docs.hetzner.cloud/reference/cloud#label-selector).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#selector DataHcloudFloatingIp#selector}
+        /// </remarks>
         [JsiiProperty(name: "selector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? Selector
@@ -55,7 +66,10 @@ namespace hcloud.DataHcloudFloatingIp
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#with_selector DataHcloudFloatingIp#with_selector}.</summary>
+        /// <summary>Filter results using a [Label Selector](https://docs.hetzner.cloud/reference/cloud#label-selector).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#with_selector DataHcloudFloatingIp#with_selector}
+        /// </remarks>
         [JsiiProperty(name: "withSelector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
         string? WithSelector
@@ -73,8 +87,10 @@ namespace hcloud.DataHcloudFloatingIp
             {
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#id DataHcloudFloatingIp#id}.</summary>
+            /// <summary>ID of the Floating IP.</summary>
             /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#id DataHcloudFloatingIp#id}
+            ///
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
             /// </remarks>
@@ -85,7 +101,10 @@ namespace hcloud.DataHcloudFloatingIp
                 get => GetInstanceProperty<double?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#ip_address DataHcloudFloatingIp#ip_address}.</summary>
+            /// <summary>IP address of the Floating IP.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#ip_address DataHcloudFloatingIp#ip_address}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "ipAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? IpAddress
@@ -93,7 +112,10 @@ namespace hcloud.DataHcloudFloatingIp
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#name DataHcloudFloatingIp#name}.</summary>
+            /// <summary>Name of the Floating IP.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#name DataHcloudFloatingIp#name}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Name
@@ -101,7 +123,10 @@ namespace hcloud.DataHcloudFloatingIp
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#selector DataHcloudFloatingIp#selector}.</summary>
+            /// <summary>Filter results using a [Label Selector](https://docs.hetzner.cloud/reference/cloud#label-selector).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#selector DataHcloudFloatingIp#selector}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "selector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? Selector
@@ -109,7 +134,10 @@ namespace hcloud.DataHcloudFloatingIp
                 get => GetInstanceProperty<string?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#with_selector DataHcloudFloatingIp#with_selector}.</summary>
+            /// <summary>Filter results using a [Label Selector](https://docs.hetzner.cloud/reference/cloud#label-selector).</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#with_selector DataHcloudFloatingIp#with_selector}
+            /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "withSelector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
             public string? WithSelector

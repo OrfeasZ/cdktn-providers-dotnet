@@ -9,7 +9,7 @@ namespace hcloud.DataHcloudInferenceTokens
     {
         /// <summary>Filter results using a [Label Selector](https://docs.hetzner.cloud/reference/cloud#label-selector).</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/inference_tokens#with_selector DataHcloudInferenceTokens#with_selector}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/inference_tokens#with_selector DataHcloudInferenceTokens#with_selector}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "withSelector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

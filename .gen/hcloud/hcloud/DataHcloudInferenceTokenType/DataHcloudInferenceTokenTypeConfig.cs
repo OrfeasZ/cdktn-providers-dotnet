@@ -9,7 +9,7 @@ namespace hcloud.DataHcloudInferenceTokenType
     {
         /// <summary>ID of the Inference Token Type.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/inference_token_type#id DataHcloudInferenceTokenType#id}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/inference_token_type#id DataHcloudInferenceTokenType#id}
         ///
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -24,7 +24,7 @@ namespace hcloud.DataHcloudInferenceTokenType
 
         /// <summary>Name of the Inference Token Type.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/inference_token_type#name DataHcloudInferenceTokenType#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/inference_token_type#name DataHcloudInferenceTokenType#name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

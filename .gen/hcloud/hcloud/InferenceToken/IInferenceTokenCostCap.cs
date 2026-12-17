@@ -9,7 +9,7 @@ namespace hcloud.InferenceToken
     {
         /// <summary>Amount without VAT as a decimal string.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#net InferenceToken#net}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#net InferenceToken#net}
         /// </remarks>
         [JsiiProperty(name: "net", typeJson: "{\"primitive\":\"string\"}")]
         string Net
@@ -26,7 +26,7 @@ namespace hcloud.InferenceToken
 
             /// <summary>Amount without VAT as a decimal string.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/resources/inference_token#net InferenceToken#net}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/resources/inference_token#net InferenceToken#net}
             /// </remarks>
             [JsiiProperty(name: "net", typeJson: "{\"primitive\":\"string\"}")]
             public string Net

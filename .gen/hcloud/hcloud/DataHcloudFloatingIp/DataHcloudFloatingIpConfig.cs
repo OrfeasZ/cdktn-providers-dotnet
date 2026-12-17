@@ -7,8 +7,10 @@ namespace hcloud.DataHcloudFloatingIp
     [JsiiByValue(fqn: "hcloud.dataHcloudFloatingIp.DataHcloudFloatingIpConfig")]
     public class DataHcloudFloatingIpConfig : hcloud.DataHcloudFloatingIp.IDataHcloudFloatingIpConfig
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#id DataHcloudFloatingIp#id}.</summary>
+        /// <summary>ID of the Floating IP.</summary>
         /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#id DataHcloudFloatingIp#id}
+        ///
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
         /// </remarks>
@@ -20,7 +22,10 @@ namespace hcloud.DataHcloudFloatingIp
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#ip_address DataHcloudFloatingIp#ip_address}.</summary>
+        /// <summary>IP address of the Floating IP.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#ip_address DataHcloudFloatingIp#ip_address}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "ipAddress", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? IpAddress
@@ -29,7 +34,10 @@ namespace hcloud.DataHcloudFloatingIp
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#name DataHcloudFloatingIp#name}.</summary>
+        /// <summary>Name of the Floating IP.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#name DataHcloudFloatingIp#name}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Name
@@ -38,7 +46,10 @@ namespace hcloud.DataHcloudFloatingIp
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#selector DataHcloudFloatingIp#selector}.</summary>
+        /// <summary>Filter results using a [Label Selector](https://docs.hetzner.cloud/reference/cloud#label-selector).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#selector DataHcloudFloatingIp#selector}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "selector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? Selector
@@ -47,7 +58,10 @@ namespace hcloud.DataHcloudFloatingIp
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.71.0/docs/data-sources/floating_ip#with_selector DataHcloudFloatingIp#with_selector}.</summary>
+        /// <summary>Filter results using a [Label Selector](https://docs.hetzner.cloud/reference/cloud#label-selector).</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hetznercloud/hcloud/1.72.0/docs/data-sources/floating_ip#with_selector DataHcloudFloatingIp#with_selector}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "withSelector", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? WithSelector
