@@ -4,23 +4,10 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace digitalocean.MicrovmCheckpoint
 {
-    #pragma warning disable CS8618
-
     [JsiiByValue(fqn: "digitalocean.microvmCheckpoint.MicrovmCheckpointConfig")]
     public class MicrovmCheckpointConfig : digitalocean.MicrovmCheckpoint.IMicrovmCheckpointConfig
     {
-        /// <summary>ID of the running MicroVM to checkpoint.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/microvm_checkpoint#microvm_id MicrovmCheckpoint#microvm_id}
-        /// </remarks>
-        [JsiiProperty(name: "microvmId", typeJson: "{\"primitive\":\"string\"}")]
-        public string MicrovmId
-        {
-            get;
-            set;
-        }
-
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/microvm_checkpoint#id MicrovmCheckpoint#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#id MicrovmCheckpoint#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -33,9 +20,21 @@ namespace digitalocean.MicrovmCheckpoint
             set;
         }
 
+        /// <summary>ID of the running MicroVM to checkpoint. Exactly one of microvm_id or source must be set.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#microvm_id MicrovmCheckpoint#microvm_id}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "microvmId", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? MicrovmId
+        {
+            get;
+            set;
+        }
+
         /// <summary>Human-readable name for the checkpoint.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/microvm_checkpoint#name MicrovmCheckpoint#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#name MicrovmCheckpoint#name}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
@@ -45,9 +44,45 @@ namespace digitalocean.MicrovmCheckpoint
             set;
         }
 
+        /// <summary>Region slug to prepare the checkpoint in. Required with source; computed for a checkpoint of a MicroVM.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#region MicrovmCheckpoint#region}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public string? Region
+        {
+            get;
+            set;
+        }
+
+        /// <summary>size block.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#size MicrovmCheckpoint#size}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "size", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSize\"}", isOptional: true)]
+        public digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSize? Size
+        {
+            get;
+            set;
+        }
+
+        /// <summary>source block.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#source MicrovmCheckpoint#source}
+        /// </remarks>
+        [JsiiOptional]
+        [JsiiProperty(name: "source", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSource\"}", isOptional: true)]
+        public digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSource? Source
+        {
+            get;
+            set;
+        }
+
         /// <summary>timeouts block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/microvm_checkpoint#timeouts MicrovmCheckpoint#timeouts}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#timeouts MicrovmCheckpoint#timeouts}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "timeouts", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointTimeouts\"}", isOptional: true)]

@@ -4,19 +4,19 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace digitalocean.MicrovmCheckpoint
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/microvm_checkpoint digitalocean_microvm_checkpoint}.</summary>
-    [JsiiClass(nativeType: typeof(digitalocean.MicrovmCheckpoint.MicrovmCheckpoint), fullyQualifiedName: "digitalocean.microvmCheckpoint.MicrovmCheckpoint", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointConfig\"}}]")]
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint digitalocean_microvm_checkpoint}.</summary>
+    [JsiiClass(nativeType: typeof(digitalocean.MicrovmCheckpoint.MicrovmCheckpoint), fullyQualifiedName: "digitalocean.microvmCheckpoint.MicrovmCheckpoint", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"optional\":true,\"type\":{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointConfig\"}}]")]
     public class MicrovmCheckpoint : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/microvm_checkpoint digitalocean_microvm_checkpoint} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint digitalocean_microvm_checkpoint} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
-        public MicrovmCheckpoint(Constructs.Construct scope, string id, digitalocean.MicrovmCheckpoint.IMicrovmCheckpointConfig config): base(_MakeDeputyProps(scope, id, config))
+        public MicrovmCheckpoint(Constructs.Construct scope, string id, digitalocean.MicrovmCheckpoint.IMicrovmCheckpointConfig? config = null): base(_MakeDeputyProps(scope, id, config))
         {
         }
 
         [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
-        private static DeputyProps _MakeDeputyProps(Constructs.Construct scope, string id, digitalocean.MicrovmCheckpoint.IMicrovmCheckpointConfig config)
+        private static DeputyProps _MakeDeputyProps(Constructs.Construct scope, string id, digitalocean.MicrovmCheckpoint.IMicrovmCheckpointConfig? config = null)
         {
             return new DeputyProps(new object?[]{scope, id, config});
         }
@@ -40,10 +40,22 @@ namespace digitalocean.MicrovmCheckpoint
         /// <param name="importToId">The construct id used in the generated config for the MicrovmCheckpoint to import.</param>
         /// <param name="importFromId">The id of the existing MicrovmCheckpoint that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the MicrovmCheckpoint to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the MicrovmCheckpoint to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.111.0/docs/resources/microvm_checkpoint#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing MicrovmCheckpoint that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the MicrovmCheckpoint to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the MicrovmCheckpoint to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing MicrovmCheckpoint that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the MicrovmCheckpoint to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(digitalocean.MicrovmCheckpoint.MicrovmCheckpoint), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
+        }
+
+        [JsiiMethod(name: "putSize", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSize\"}}]")]
+        public virtual void PutSize(digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSize @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSize)}, new object[]{@value});
+        }
+
+        [JsiiMethod(name: "putSource", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSource\"}}]")]
+        public virtual void PutSource(digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSource @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSource)}, new object[]{@value});
         }
 
         [JsiiMethod(name: "putTimeouts", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointTimeouts\"}}]")]
@@ -58,8 +70,32 @@ namespace digitalocean.MicrovmCheckpoint
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetMicrovmId")]
+        public virtual void ResetMicrovmId()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetName")]
         public virtual void ResetName()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetRegion")]
+        public virtual void ResetRegion()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetSize")]
+        public virtual void ResetSize()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetSource")]
+        public virtual void ResetSource()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -101,6 +137,12 @@ namespace digitalocean.MicrovmCheckpoint
             get => GetInstanceProperty<double>()!;
         }
 
+        [JsiiProperty(name: "failureReason", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string FailureReason
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "memoryBytes", typeJson: "{\"primitive\":\"number\"}")]
         public virtual double MemoryBytes
         {
@@ -113,16 +155,22 @@ namespace digitalocean.MicrovmCheckpoint
             get => GetInstanceProperty<string>()!;
         }
 
-        [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}")]
-        public virtual string Region
+        [JsiiProperty(name: "ociRef", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string OciRef
         {
             get => GetInstanceProperty<string>()!;
         }
 
-        [JsiiProperty(name: "size", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSizeList\"}")]
-        public virtual digitalocean.MicrovmCheckpoint.MicrovmCheckpointSizeList Size
+        [JsiiProperty(name: "size", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSizeOutputReference\"}")]
+        public virtual digitalocean.MicrovmCheckpoint.MicrovmCheckpointSizeOutputReference Size
         {
-            get => GetInstanceProperty<digitalocean.MicrovmCheckpoint.MicrovmCheckpointSizeList>()!;
+            get => GetInstanceProperty<digitalocean.MicrovmCheckpoint.MicrovmCheckpointSizeOutputReference>()!;
+        }
+
+        [JsiiProperty(name: "source", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSourceOutputReference\"}")]
+        public virtual digitalocean.MicrovmCheckpoint.MicrovmCheckpointSourceOutputReference Source
+        {
+            get => GetInstanceProperty<digitalocean.MicrovmCheckpoint.MicrovmCheckpointSourceOutputReference>()!;
         }
 
         [JsiiProperty(name: "status", typeJson: "{\"primitive\":\"string\"}")]
@@ -158,6 +206,27 @@ namespace digitalocean.MicrovmCheckpoint
             get => GetInstanceProperty<string?>();
         }
 
+        [JsiiOptional]
+        [JsiiProperty(name: "regionInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? RegionInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "sizeInput", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSize\"}", isOptional: true)]
+        public virtual digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSize? SizeInput
+        {
+            get => GetInstanceProperty<digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSize?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "sourceInput", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSource\"}", isOptional: true)]
+        public virtual digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSource? SourceInput
+        {
+            get => GetInstanceProperty<digitalocean.MicrovmCheckpoint.IMicrovmCheckpointSource?>();
+        }
+
         /// <remarks>
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or <see cref="digitalocean.MicrovmCheckpoint.IMicrovmCheckpointTimeouts" /></para>
         /// </remarks>
@@ -184,6 +253,13 @@ namespace digitalocean.MicrovmCheckpoint
 
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Name
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string Region
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);

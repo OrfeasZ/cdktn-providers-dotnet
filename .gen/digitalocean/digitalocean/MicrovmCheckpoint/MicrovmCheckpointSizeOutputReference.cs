@@ -4,21 +4,19 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace digitalocean.MicrovmCheckpoint
 {
-    [JsiiClass(nativeType: typeof(digitalocean.MicrovmCheckpoint.MicrovmCheckpointSizeOutputReference), fullyQualifiedName: "digitalocean.microvmCheckpoint.MicrovmCheckpointSizeOutputReference", parametersJson: "[{\"docs\":{\"summary\":\"The parent resource.\"},\"name\":\"terraformResource\",\"type\":{\"fqn\":\"cdktn.IInterpolatingParent\"}},{\"docs\":{\"summary\":\"The attribute on the parent resource this class is referencing.\"},\"name\":\"terraformAttribute\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"the index of this item in the list.\"},\"name\":\"complexObjectIndex\",\"type\":{\"primitive\":\"number\"}},{\"docs\":{\"summary\":\"whether the list is wrapping a set (will add tolist() to be able to access an item via an index).\"},\"name\":\"complexObjectIsFromSet\",\"type\":{\"primitive\":\"boolean\"}}]")]
+    [JsiiClass(nativeType: typeof(digitalocean.MicrovmCheckpoint.MicrovmCheckpointSizeOutputReference), fullyQualifiedName: "digitalocean.microvmCheckpoint.MicrovmCheckpointSizeOutputReference", parametersJson: "[{\"docs\":{\"summary\":\"The parent resource.\"},\"name\":\"terraformResource\",\"type\":{\"fqn\":\"cdktn.IInterpolatingParent\"}},{\"docs\":{\"summary\":\"The attribute on the parent resource this class is referencing.\"},\"name\":\"terraformAttribute\",\"type\":{\"primitive\":\"string\"}}]")]
     public class MicrovmCheckpointSizeOutputReference : Io.Cdktn.ComplexObject
     {
         /// <param name="terraformResource">The parent resource.</param>
         /// <param name="terraformAttribute">The attribute on the parent resource this class is referencing.</param>
-        /// <param name="complexObjectIndex">the index of this item in the list.</param>
-        /// <param name="complexObjectIsFromSet">whether the list is wrapping a set (will add tolist() to be able to access an item via an index).</param>
-        public MicrovmCheckpointSizeOutputReference(Io.Cdktn.IInterpolatingParent terraformResource, string terraformAttribute, double complexObjectIndex, bool complexObjectIsFromSet): base(_MakeDeputyProps(terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet))
+        public MicrovmCheckpointSizeOutputReference(Io.Cdktn.IInterpolatingParent terraformResource, string terraformAttribute): base(_MakeDeputyProps(terraformResource, terraformAttribute))
         {
         }
 
         [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining)]
-        private static DeputyProps _MakeDeputyProps(Io.Cdktn.IInterpolatingParent terraformResource, string terraformAttribute, double complexObjectIndex, bool complexObjectIsFromSet)
+        private static DeputyProps _MakeDeputyProps(Io.Cdktn.IInterpolatingParent terraformResource, string terraformAttribute)
         {
-            return new DeputyProps(new object?[]{terraformResource, terraformAttribute, complexObjectIndex, complexObjectIsFromSet});
+            return new DeputyProps(new object?[]{terraformResource, terraformAttribute});
         }
 
         /// <summary>Used by jsii to construct an instance of this class from a Javascript-owned object reference</summary>
@@ -35,22 +33,38 @@ namespace digitalocean.MicrovmCheckpoint
         {
         }
 
-        [JsiiProperty(name: "cpu", typeJson: "{\"primitive\":\"number\"}")]
-        public virtual double Cpu
-        {
-            get => GetInstanceProperty<double>()!;
-        }
-
         [JsiiProperty(name: "disk", typeJson: "{\"primitive\":\"number\"}")]
         public virtual double Disk
         {
             get => GetInstanceProperty<double>()!;
         }
 
+        [JsiiOptional]
+        [JsiiProperty(name: "cpuInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? CpuInput
+        {
+            get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "memoryInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? MemoryInput
+        {
+            get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiProperty(name: "cpu", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double Cpu
+        {
+            get => GetInstanceProperty<double>()!;
+            set => SetInstanceProperty(value);
+        }
+
         [JsiiProperty(name: "memory", typeJson: "{\"primitive\":\"number\"}")]
         public virtual double Memory
         {
             get => GetInstanceProperty<double>()!;
+            set => SetInstanceProperty(value);
         }
 
         [JsiiOptional]

@@ -47,6 +47,12 @@ namespace digitalocean.DataDigitaloceanMicrovmCheckpoints
             get => GetInstanceProperty<double>()!;
         }
 
+        [JsiiProperty(name: "failureReason", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string FailureReason
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
         [JsiiProperty(name: "id", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Id
         {
@@ -73,6 +79,12 @@ namespace digitalocean.DataDigitaloceanMicrovmCheckpoints
 
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string Name
+        {
+            get => GetInstanceProperty<string>()!;
+        }
+
+        [JsiiProperty(name: "ociRef", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string OciRef
         {
             get => GetInstanceProperty<string>()!;
         }
