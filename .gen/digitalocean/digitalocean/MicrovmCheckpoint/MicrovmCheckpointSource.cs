@@ -11,7 +11,7 @@ namespace digitalocean.MicrovmCheckpoint
     {
         /// <summary>OCI reference of the container image.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#oci_ref MicrovmCheckpoint#oci_ref}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/microvm_checkpoint#oci_ref MicrovmCheckpoint#oci_ref}
         /// </remarks>
         [JsiiProperty(name: "ociRef", typeJson: "{\"primitive\":\"string\"}")]
         public string OciRef
@@ -22,7 +22,7 @@ namespace digitalocean.MicrovmCheckpoint
 
         /// <summary>registry_credential block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.0/docs/resources/microvm_checkpoint#registry_credential MicrovmCheckpoint#registry_credential}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/microvm_checkpoint#registry_credential MicrovmCheckpoint#registry_credential}
         /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "registryCredential", typeJson: "{\"fqn\":\"digitalocean.microvmCheckpoint.MicrovmCheckpointSourceRegistryCredential\"}", isOptional: true)]
