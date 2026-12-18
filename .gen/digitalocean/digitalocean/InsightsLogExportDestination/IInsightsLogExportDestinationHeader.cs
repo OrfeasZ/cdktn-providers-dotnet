@@ -9,7 +9,7 @@ namespace digitalocean.InsightsLogExportDestination
     {
         /// <summary>The header name, such as Authorization or X-Scope-OrgID.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#name InsightsLogExportDestination#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#name InsightsLogExportDestination#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
@@ -19,7 +19,7 @@ namespace digitalocean.InsightsLogExportDestination
 
         /// <summary>When true, the value is a credential and is never returned by the API.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#secret InsightsLogExportDestination#secret}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#secret InsightsLogExportDestination#secret}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "secret", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -36,7 +36,7 @@ namespace digitalocean.InsightsLogExportDestination
         /// <remarks>
         /// Required on create for secret headers. On update, omit or leave empty for an existing secret to keep the stored credential.
         ///
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#value InsightsLogExportDestination#value}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#value InsightsLogExportDestination#value}
         /// </remarks>
         [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -57,7 +57,7 @@ namespace digitalocean.InsightsLogExportDestination
 
             /// <summary>The header name, such as Authorization or X-Scope-OrgID.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#name InsightsLogExportDestination#name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#name InsightsLogExportDestination#name}
             /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
@@ -67,7 +67,7 @@ namespace digitalocean.InsightsLogExportDestination
 
             /// <summary>When true, the value is a credential and is never returned by the API.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#secret InsightsLogExportDestination#secret}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#secret InsightsLogExportDestination#secret}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]
@@ -81,7 +81,7 @@ namespace digitalocean.InsightsLogExportDestination
             /// <remarks>
             /// Required on create for secret headers. On update, omit or leave empty for an existing secret to keep the stored credential.
             ///
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#value InsightsLogExportDestination#value}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#value InsightsLogExportDestination#value}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "value", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]

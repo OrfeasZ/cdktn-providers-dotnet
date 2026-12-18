@@ -113,6 +113,12 @@ namespace digitalocean.App
             InvokeInstanceVoidMethod(new System.Type[]{typeof(digitalocean.App.IAppSpecJobImage)}, new object[]{@value});
         }
 
+        [JsiiMethod(name: "putInsights", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"digitalocean.app.AppSpecJobInsights\"}}]")]
+        public virtual void PutInsights(digitalocean.App.IAppSpecJobInsights @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(digitalocean.App.IAppSpecJobInsights)}, new object[]{@value});
+        }
+
         /// <param name="value">Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="digitalocean.App.IAppSpecJobLogDestination" />)[]</param>
         [JsiiMethod(name: "putLogDestination", parametersJson: "[{\"name\":\"value\",\"type\":{\"union\":{\"types\":[{\"fqn\":\"cdktn.IResolvable\"},{\"collection\":{\"elementtype\":{\"fqn\":\"digitalocean.app.AppSpecJobLogDestination\"},\"kind\":\"array\"}}]}}}]")]
         public virtual void PutLogDestination(object @value)
@@ -203,6 +209,12 @@ namespace digitalocean.App
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetInsights")]
+        public virtual void ResetInsights()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetInstanceCount")]
         public virtual void ResetInstanceCount()
         {
@@ -285,6 +297,12 @@ namespace digitalocean.App
         public virtual digitalocean.App.AppSpecJobImageOutputReference Image
         {
             get => GetInstanceProperty<digitalocean.App.AppSpecJobImageOutputReference>()!;
+        }
+
+        [JsiiProperty(name: "insights", typeJson: "{\"fqn\":\"digitalocean.app.AppSpecJobInsightsOutputReference\"}")]
+        public virtual digitalocean.App.AppSpecJobInsightsOutputReference Insights
+        {
+            get => GetInstanceProperty<digitalocean.App.AppSpecJobInsightsOutputReference>()!;
         }
 
         [JsiiProperty(name: "logDestination", typeJson: "{\"fqn\":\"digitalocean.app.AppSpecJobLogDestinationList\"}")]
@@ -373,6 +391,13 @@ namespace digitalocean.App
         public virtual digitalocean.App.IAppSpecJobImage? ImageInput
         {
             get => GetInstanceProperty<digitalocean.App.IAppSpecJobImage?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "insightsInput", typeJson: "{\"fqn\":\"digitalocean.app.AppSpecJobInsights\"}", isOptional: true)]
+        public virtual digitalocean.App.IAppSpecJobInsights? InsightsInput
+        {
+            get => GetInstanceProperty<digitalocean.App.IAppSpecJobInsights?>();
         }
 
         [JsiiOptional]

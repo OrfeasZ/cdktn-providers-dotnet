@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace digitalocean.DedicatedInference
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/dedicated_inference digitalocean_dedicated_inference}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/dedicated_inference digitalocean_dedicated_inference}.</summary>
     [JsiiClass(nativeType: typeof(digitalocean.DedicatedInference.DedicatedInference), fullyQualifiedName: "digitalocean.dedicatedInference.DedicatedInference", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"digitalocean.dedicatedInference.DedicatedInferenceConfig\"}}]")]
     public class DedicatedInference : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/dedicated_inference digitalocean_dedicated_inference} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/dedicated_inference digitalocean_dedicated_inference} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public DedicatedInference(Constructs.Construct scope, string id, digitalocean.DedicatedInference.IDedicatedInferenceConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,7 +40,7 @@ namespace digitalocean.DedicatedInference
         /// <param name="importToId">The construct id used in the generated config for the DedicatedInference to import.</param>
         /// <param name="importFromId">The id of the existing DedicatedInference that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the DedicatedInference to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the DedicatedInference to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/dedicated_inference#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing DedicatedInference that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the DedicatedInference to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the DedicatedInference to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/dedicated_inference#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing DedicatedInference that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the DedicatedInference to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(digitalocean.DedicatedInference.DedicatedInference), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
@@ -84,6 +84,18 @@ namespace digitalocean.DedicatedInference
 
         [JsiiMethod(name: "resetHuggingFaceToken")]
         public virtual void ResetHuggingFaceToken()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetHuggingFaceTokenWo")]
+        public virtual void ResetHuggingFaceTokenWo()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetHuggingFaceTokenWoVersion")]
+        public virtual void ResetHuggingFaceTokenWoVersion()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -185,6 +197,20 @@ namespace digitalocean.DedicatedInference
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "huggingFaceTokenWoInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? HuggingFaceTokenWoInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "huggingFaceTokenWoVersionInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? HuggingFaceTokenWoVersionInput
+        {
+            get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "idInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? IdInput
         {
@@ -266,6 +292,20 @@ namespace digitalocean.DedicatedInference
         public virtual string HuggingFaceToken
         {
             get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "huggingFaceTokenWo", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string HuggingFaceTokenWo
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "huggingFaceTokenWoVersion", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double HuggingFaceTokenWoVersion
+        {
+            get => GetInstanceProperty<double>()!;
             set => SetInstanceProperty(value);
         }
 

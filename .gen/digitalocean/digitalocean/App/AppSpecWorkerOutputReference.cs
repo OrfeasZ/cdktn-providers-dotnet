@@ -119,6 +119,12 @@ namespace digitalocean.App
             InvokeInstanceVoidMethod(new System.Type[]{typeof(digitalocean.App.IAppSpecWorkerImage)}, new object[]{@value});
         }
 
+        [JsiiMethod(name: "putInsights", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"digitalocean.app.AppSpecWorkerInsights\"}}]")]
+        public virtual void PutInsights(digitalocean.App.IAppSpecWorkerInsights @value)
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{typeof(digitalocean.App.IAppSpecWorkerInsights)}, new object[]{@value});
+        }
+
         [JsiiMethod(name: "putLivenessHealthCheck", parametersJson: "[{\"name\":\"value\",\"type\":{\"fqn\":\"digitalocean.app.AppSpecWorkerLivenessHealthCheck\"}}]")]
         public virtual void PutLivenessHealthCheck(digitalocean.App.IAppSpecWorkerLivenessHealthCheck @value)
         {
@@ -221,6 +227,12 @@ namespace digitalocean.App
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetInsights")]
+        public virtual void ResetInsights()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetInstanceCount")]
         public virtual void ResetInstanceCount()
         {
@@ -309,6 +321,12 @@ namespace digitalocean.App
         public virtual digitalocean.App.AppSpecWorkerImageOutputReference Image
         {
             get => GetInstanceProperty<digitalocean.App.AppSpecWorkerImageOutputReference>()!;
+        }
+
+        [JsiiProperty(name: "insights", typeJson: "{\"fqn\":\"digitalocean.app.AppSpecWorkerInsightsOutputReference\"}")]
+        public virtual digitalocean.App.AppSpecWorkerInsightsOutputReference Insights
+        {
+            get => GetInstanceProperty<digitalocean.App.AppSpecWorkerInsightsOutputReference>()!;
         }
 
         [JsiiProperty(name: "livenessHealthCheck", typeJson: "{\"fqn\":\"digitalocean.app.AppSpecWorkerLivenessHealthCheckOutputReference\"}")]
@@ -410,6 +428,13 @@ namespace digitalocean.App
         public virtual digitalocean.App.IAppSpecWorkerImage? ImageInput
         {
             get => GetInstanceProperty<digitalocean.App.IAppSpecWorkerImage?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "insightsInput", typeJson: "{\"fqn\":\"digitalocean.app.AppSpecWorkerInsights\"}", isOptional: true)]
+        public virtual digitalocean.App.IAppSpecWorkerInsights? InsightsInput
+        {
+            get => GetInstanceProperty<digitalocean.App.IAppSpecWorkerInsights?>();
         }
 
         [JsiiOptional]

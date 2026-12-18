@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace digitalocean.PartnerAttachment
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/partner_attachment digitalocean_partner_attachment}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/partner_attachment digitalocean_partner_attachment}.</summary>
     [JsiiClass(nativeType: typeof(digitalocean.PartnerAttachment.PartnerAttachment), fullyQualifiedName: "digitalocean.partnerAttachment.PartnerAttachment", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"digitalocean.partnerAttachment.PartnerAttachmentConfig\"}}]")]
     public class PartnerAttachment : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/partner_attachment digitalocean_partner_attachment} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/partner_attachment digitalocean_partner_attachment} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public PartnerAttachment(Constructs.Construct scope, string id, digitalocean.PartnerAttachment.IPartnerAttachmentConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,7 +40,7 @@ namespace digitalocean.PartnerAttachment
         /// <param name="importToId">The construct id used in the generated config for the PartnerAttachment to import.</param>
         /// <param name="importFromId">The id of the existing PartnerAttachment that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the PartnerAttachment to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the PartnerAttachment to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/partner_attachment#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing PartnerAttachment that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the PartnerAttachment to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the PartnerAttachment to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/partner_attachment#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing PartnerAttachment that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the PartnerAttachment to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(digitalocean.PartnerAttachment.PartnerAttachment), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
@@ -60,6 +60,12 @@ namespace digitalocean.PartnerAttachment
 
         [JsiiMethod(name: "resetBgp")]
         public virtual void ResetBgp()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetBgpAuthKeyWo")]
+        public virtual void ResetBgpAuthKeyWo()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -138,6 +144,13 @@ namespace digitalocean.PartnerAttachment
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "bgpAuthKeyWoInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? BgpAuthKeyWoInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "bgpInput", typeJson: "{\"fqn\":\"digitalocean.partnerAttachment.PartnerAttachmentBgp\"}", isOptional: true)]
         public virtual digitalocean.PartnerAttachment.IPartnerAttachmentBgp? BgpInput
         {
@@ -201,6 +214,13 @@ namespace digitalocean.PartnerAttachment
         public virtual string[]? VpcIdsInput
         {
             get => GetInstanceProperty<string[]?>();
+        }
+
+        [JsiiProperty(name: "bgpAuthKeyWo", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string BgpAuthKeyWo
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
         }
 
         [JsiiProperty(name: "connectionBandwidthInMbps", typeJson: "{\"primitive\":\"number\"}")]

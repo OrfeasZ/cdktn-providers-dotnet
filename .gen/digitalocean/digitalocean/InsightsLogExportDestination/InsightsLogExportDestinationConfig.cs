@@ -11,7 +11,7 @@ namespace digitalocean.InsightsLogExportDestination
     {
         /// <summary>The HTTPS OTLP/HTTP base URL. Do not include /v1/logs or credentials; use headers for credentials.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#endpoint InsightsLogExportDestination#endpoint}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#endpoint InsightsLogExportDestination#endpoint}
         /// </remarks>
         [JsiiProperty(name: "endpoint", typeJson: "{\"primitive\":\"string\"}")]
         public string Endpoint
@@ -22,7 +22,7 @@ namespace digitalocean.InsightsLogExportDestination
 
         /// <summary>The destination's display name. Must be unique within the team.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#name InsightsLogExportDestination#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#name InsightsLogExportDestination#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         public string Name
@@ -35,7 +35,7 @@ namespace digitalocean.InsightsLogExportDestination
 
         /// <summary>Whether logs are sent to this destination.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#enabled InsightsLogExportDestination#enabled}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#enabled InsightsLogExportDestination#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiOptional]
@@ -70,7 +70,7 @@ namespace digitalocean.InsightsLogExportDestination
 
         /// <summary>header block.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#header InsightsLogExportDestination#header}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#header InsightsLogExportDestination#header}
         /// <para>Type union: either <see cref="Io.Cdktn.IResolvable" /> or (<see cref="digitalocean.InsightsLogExportDestination.IInsightsLogExportDestinationHeader" />)[]</para>
         /// </remarks>
         [JsiiOptional]
@@ -101,7 +101,7 @@ namespace digitalocean.InsightsLogExportDestination
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_destination#id InsightsLogExportDestination#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_destination#id InsightsLogExportDestination#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

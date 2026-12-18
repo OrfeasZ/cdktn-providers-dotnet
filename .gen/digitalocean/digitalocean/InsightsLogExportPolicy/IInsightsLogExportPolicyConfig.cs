@@ -9,7 +9,7 @@ namespace digitalocean.InsightsLogExportPolicy
     {
         /// <summary>The UUID of the log export destination that receives the logs.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#destination_uuid InsightsLogExportPolicy#destination_uuid}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#destination_uuid InsightsLogExportPolicy#destination_uuid}
         /// </remarks>
         [JsiiProperty(name: "destinationUuid", typeJson: "{\"primitive\":\"string\"}")]
         string DestinationUuid
@@ -19,7 +19,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
         /// <summary>The policy's display name. Must be unique within the team.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#name InsightsLogExportPolicy#name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#name InsightsLogExportPolicy#name}
         /// </remarks>
         [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
         string Name
@@ -29,7 +29,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
         /// <summary>The region whose logs are exported. Changing this forces a new policy.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#region InsightsLogExportPolicy#region}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#region InsightsLogExportPolicy#region}
         /// </remarks>
         [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}")]
         string Region
@@ -39,7 +39,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
         /// <summary>Whether logs are exported by this policy.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#enabled InsightsLogExportPolicy#enabled}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#enabled InsightsLogExportPolicy#enabled}
         /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
         /// </remarks>
         [JsiiProperty(name: "enabled", typeJson: "{\"union\":{\"types\":[{\"primitive\":\"boolean\"},{\"fqn\":\"cdktn.IResolvable\"}]}}", isOptional: true)]
@@ -52,7 +52,7 @@ namespace digitalocean.InsightsLogExportPolicy
             }
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#id InsightsLogExportPolicy#id}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#id InsightsLogExportPolicy#id}.</summary>
         /// <remarks>
         /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
         /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -69,7 +69,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
         /// <summary>Resource URNs whose logs are exported (for example do:droplet:12345). Empty selects all logs of the team in the region.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#resource_urns InsightsLogExportPolicy#resource_urns}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#resource_urns InsightsLogExportPolicy#resource_urns}
         /// </remarks>
         [JsiiProperty(name: "resourceUrns", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]
         [Amazon.JSII.Runtime.Deputy.JsiiOptional]
@@ -90,7 +90,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
             /// <summary>The UUID of the log export destination that receives the logs.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#destination_uuid InsightsLogExportPolicy#destination_uuid}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#destination_uuid InsightsLogExportPolicy#destination_uuid}
             /// </remarks>
             [JsiiProperty(name: "destinationUuid", typeJson: "{\"primitive\":\"string\"}")]
             public string DestinationUuid
@@ -100,7 +100,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
             /// <summary>The policy's display name. Must be unique within the team.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#name InsightsLogExportPolicy#name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#name InsightsLogExportPolicy#name}
             /// </remarks>
             [JsiiProperty(name: "name", typeJson: "{\"primitive\":\"string\"}")]
             public string Name
@@ -110,7 +110,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
             /// <summary>The region whose logs are exported. Changing this forces a new policy.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#region InsightsLogExportPolicy#region}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#region InsightsLogExportPolicy#region}
             /// </remarks>
             [JsiiProperty(name: "region", typeJson: "{\"primitive\":\"string\"}")]
             public string Region
@@ -120,7 +120,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
             /// <summary>Whether logs are exported by this policy.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#enabled InsightsLogExportPolicy#enabled}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#enabled InsightsLogExportPolicy#enabled}
             /// <para>Type union: either bool or <see cref="Io.Cdktn.IResolvable" /></para>
             /// </remarks>
             [JsiiOptional]
@@ -130,7 +130,7 @@ namespace digitalocean.InsightsLogExportPolicy
                 get => GetInstanceProperty<object?>();
             }
 
-            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#id InsightsLogExportPolicy#id}.</summary>
+            /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#id InsightsLogExportPolicy#id}.</summary>
             /// <remarks>
             /// Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
             /// If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -144,7 +144,7 @@ namespace digitalocean.InsightsLogExportPolicy
 
             /// <summary>Resource URNs whose logs are exported (for example do:droplet:12345). Empty selects all logs of the team in the region.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/insights_log_export_policy#resource_urns InsightsLogExportPolicy#resource_urns}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/insights_log_export_policy#resource_urns InsightsLogExportPolicy#resource_urns}
             /// </remarks>
             [JsiiOptional]
             [JsiiProperty(name: "resourceUrns", typeJson: "{\"collection\":{\"elementtype\":{\"primitive\":\"string\"},\"kind\":\"array\"}}", isOptional: true)]

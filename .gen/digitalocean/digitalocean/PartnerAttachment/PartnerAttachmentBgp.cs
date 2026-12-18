@@ -7,7 +7,10 @@ namespace digitalocean.PartnerAttachment
     [JsiiByValue(fqn: "digitalocean.partnerAttachment.PartnerAttachmentBgp")]
     public class PartnerAttachmentBgp : digitalocean.PartnerAttachment.IPartnerAttachmentBgp
     {
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/partner_attachment#auth_key PartnerAttachment#auth_key}.</summary>
+        /// <summary>The authentication key for the BGP session. This value is stored in state; use `bgp_auth_key_wo` to avoid that.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/partner_attachment#auth_key PartnerAttachment#auth_key}
+        /// </remarks>
         [JsiiOptional]
         [JsiiProperty(name: "authKey", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? AuthKey
@@ -16,7 +19,7 @@ namespace digitalocean.PartnerAttachment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/partner_attachment#local_router_ip PartnerAttachment#local_router_ip}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/partner_attachment#local_router_ip PartnerAttachment#local_router_ip}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "localRouterIp", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? LocalRouterIp
@@ -25,7 +28,7 @@ namespace digitalocean.PartnerAttachment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/partner_attachment#peer_router_asn PartnerAttachment#peer_router_asn}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/partner_attachment#peer_router_asn PartnerAttachment#peer_router_asn}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "peerRouterAsn", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
         public double? PeerRouterAsn
@@ -34,7 +37,7 @@ namespace digitalocean.PartnerAttachment
             set;
         }
 
-        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/partner_attachment#peer_router_ip PartnerAttachment#peer_router_ip}.</summary>
+        /// <summary>Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/partner_attachment#peer_router_ip PartnerAttachment#peer_router_ip}.</summary>
         [JsiiOptional]
         [JsiiProperty(name: "peerRouterIp", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public string? PeerRouterIp

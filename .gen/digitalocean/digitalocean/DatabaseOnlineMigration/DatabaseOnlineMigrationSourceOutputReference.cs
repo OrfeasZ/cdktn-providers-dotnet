@@ -33,6 +33,24 @@ namespace digitalocean.DatabaseOnlineMigration
         {
         }
 
+        [JsiiMethod(name: "resetPassword")]
+        public virtual void ResetPassword()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetPasswordWo")]
+        public virtual void ResetPasswordWo()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetPasswordWoVersion")]
+        public virtual void ResetPasswordWoVersion()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiOptional]
         [JsiiProperty(name: "dbNameInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? DbNameInput
@@ -52,6 +70,20 @@ namespace digitalocean.DatabaseOnlineMigration
         public virtual string? PasswordInput
         {
             get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "passwordWoInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? PasswordWoInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "passwordWoVersionInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? PasswordWoVersionInput
+        {
+            get => GetInstanceProperty<double?>();
         }
 
         [JsiiOptional]
@@ -86,6 +118,20 @@ namespace digitalocean.DatabaseOnlineMigration
         public virtual string Password
         {
             get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "passwordWo", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string PasswordWo
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "passwordWoVersion", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double PasswordWoVersion
+        {
+            get => GetInstanceProperty<double>()!;
             set => SetInstanceProperty(value);
         }
 

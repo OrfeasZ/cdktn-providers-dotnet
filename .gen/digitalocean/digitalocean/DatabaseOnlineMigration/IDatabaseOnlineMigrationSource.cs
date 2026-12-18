@@ -9,7 +9,7 @@ namespace digitalocean.DatabaseOnlineMigration
     {
         /// <summary>The name of the default database.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#db_name DatabaseOnlineMigration#db_name}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#db_name DatabaseOnlineMigration#db_name}
         /// </remarks>
         [JsiiProperty(name: "dbName", typeJson: "{\"primitive\":\"string\"}")]
         string DbName
@@ -19,7 +19,7 @@ namespace digitalocean.DatabaseOnlineMigration
 
         /// <summary>The FQDN pointing to the database cluster's current primary node.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#host DatabaseOnlineMigration#host}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#host DatabaseOnlineMigration#host}
         /// </remarks>
         [JsiiProperty(name: "host", typeJson: "{\"primitive\":\"string\"}")]
         string Host
@@ -27,19 +27,9 @@ namespace digitalocean.DatabaseOnlineMigration
             get;
         }
 
-        /// <summary>The password of the database.</summary>
-        /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#password DatabaseOnlineMigration#password}
-        /// </remarks>
-        [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}")]
-        string Password
-        {
-            get;
-        }
-
         /// <summary>The port on which the database cluster is listening.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#port DatabaseOnlineMigration#port}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#port DatabaseOnlineMigration#port}
         /// </remarks>
         [JsiiProperty(name: "port", typeJson: "{\"primitive\":\"number\"}")]
         double Port
@@ -49,12 +39,56 @@ namespace digitalocean.DatabaseOnlineMigration
 
         /// <summary>The default user of the database.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#username DatabaseOnlineMigration#username}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#username DatabaseOnlineMigration#username}
         /// </remarks>
         [JsiiProperty(name: "username", typeJson: "{\"primitive\":\"string\"}")]
         string Username
         {
             get;
+        }
+
+        /// <summary>The password of the database. This value is stored in state; use `password_wo` to avoid that.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#password DatabaseOnlineMigration#password}
+        /// </remarks>
+        [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        string? Password
+        {
+            get
+            {
+                return null;
+            }
+        }
+
+        /// <summary>The password of the database as a write-only argument that is never stored in state.</summary>
+        /// <remarks>
+        /// Requires Terraform 1.11 or later.
+        ///
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#password_wo DatabaseOnlineMigration#password_wo}
+        /// </remarks>
+        [JsiiProperty(name: "passwordWo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        string? PasswordWo
+        {
+            get
+            {
+                return null;
+            }
+        }
+
+        /// <summary>Version of `password_wo`. Change this value to update the password.</summary>
+        /// <remarks>
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#password_wo_version DatabaseOnlineMigration#password_wo_version}
+        /// </remarks>
+        [JsiiProperty(name: "passwordWoVersion", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        [Amazon.JSII.Runtime.Deputy.JsiiOptional]
+        double? PasswordWoVersion
+        {
+            get
+            {
+                return null;
+            }
         }
 
         [JsiiTypeProxy(nativeType: typeof(IDatabaseOnlineMigrationSource), fullyQualifiedName: "digitalocean.databaseOnlineMigration.DatabaseOnlineMigrationSource")]
@@ -66,7 +100,7 @@ namespace digitalocean.DatabaseOnlineMigration
 
             /// <summary>The name of the default database.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#db_name DatabaseOnlineMigration#db_name}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#db_name DatabaseOnlineMigration#db_name}
             /// </remarks>
             [JsiiProperty(name: "dbName", typeJson: "{\"primitive\":\"string\"}")]
             public string DbName
@@ -76,7 +110,7 @@ namespace digitalocean.DatabaseOnlineMigration
 
             /// <summary>The FQDN pointing to the database cluster's current primary node.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#host DatabaseOnlineMigration#host}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#host DatabaseOnlineMigration#host}
             /// </remarks>
             [JsiiProperty(name: "host", typeJson: "{\"primitive\":\"string\"}")]
             public string Host
@@ -84,19 +118,9 @@ namespace digitalocean.DatabaseOnlineMigration
                 get => GetInstanceProperty<string>()!;
             }
 
-            /// <summary>The password of the database.</summary>
-            /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#password DatabaseOnlineMigration#password}
-            /// </remarks>
-            [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}")]
-            public string Password
-            {
-                get => GetInstanceProperty<string>()!;
-            }
-
             /// <summary>The port on which the database cluster is listening.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#port DatabaseOnlineMigration#port}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#port DatabaseOnlineMigration#port}
             /// </remarks>
             [JsiiProperty(name: "port", typeJson: "{\"primitive\":\"number\"}")]
             public double Port
@@ -106,12 +130,47 @@ namespace digitalocean.DatabaseOnlineMigration
 
             /// <summary>The default user of the database.</summary>
             /// <remarks>
-            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/database_online_migration#username DatabaseOnlineMigration#username}
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#username DatabaseOnlineMigration#username}
             /// </remarks>
             [JsiiProperty(name: "username", typeJson: "{\"primitive\":\"string\"}")]
             public string Username
             {
                 get => GetInstanceProperty<string>()!;
+            }
+
+            /// <summary>The password of the database. This value is stored in state; use `password_wo` to avoid that.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#password DatabaseOnlineMigration#password}
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "password", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+            public string? Password
+            {
+                get => GetInstanceProperty<string?>();
+            }
+
+            /// <summary>The password of the database as a write-only argument that is never stored in state.</summary>
+            /// <remarks>
+            /// Requires Terraform 1.11 or later.
+            ///
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#password_wo DatabaseOnlineMigration#password_wo}
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "passwordWo", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+            public string? PasswordWo
+            {
+                get => GetInstanceProperty<string?>();
+            }
+
+            /// <summary>Version of `password_wo`. Change this value to update the password.</summary>
+            /// <remarks>
+            /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/database_online_migration#password_wo_version DatabaseOnlineMigration#password_wo_version}
+            /// </remarks>
+            [JsiiOptional]
+            [JsiiProperty(name: "passwordWoVersion", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+            public double? PasswordWoVersion
+            {
+                get => GetInstanceProperty<double?>();
             }
         }
     }

@@ -57,6 +57,12 @@ namespace digitalocean.AgentPlatformCustomModel
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
 
+        [JsiiMethod(name: "resetHfTokenWo")]
+        public virtual void ResetHfTokenWo()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
         [JsiiMethod(name: "resetPrefix")]
         public virtual void ResetPrefix()
         {
@@ -99,6 +105,13 @@ namespace digitalocean.AgentPlatformCustomModel
         [JsiiOptional]
         [JsiiProperty(name: "hfTokenInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? HfTokenInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "hfTokenWoInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? HfTokenWoInput
         {
             get => GetInstanceProperty<string?>();
         }
@@ -147,6 +160,13 @@ namespace digitalocean.AgentPlatformCustomModel
 
         [JsiiProperty(name: "hfToken", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string HfToken
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "hfTokenWo", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string HfTokenWo
         {
             get => GetInstanceProperty<string>()!;
             set => SetInstanceProperty(value);

@@ -11,7 +11,7 @@ namespace digitalocean.MicrovmCheckpoint
     {
         /// <summary>Registry password or token. Write-only: never stored in state. Requires Terraform 1.11 or later.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/microvm_checkpoint#password_wo MicrovmCheckpoint#password_wo}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/microvm_checkpoint#password_wo MicrovmCheckpoint#password_wo}
         /// </remarks>
         [JsiiProperty(name: "passwordWo", typeJson: "{\"primitive\":\"string\"}")]
         public string PasswordWo
@@ -22,7 +22,7 @@ namespace digitalocean.MicrovmCheckpoint
 
         /// <summary>Registry user name.</summary>
         /// <remarks>
-        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/microvm_checkpoint#username MicrovmCheckpoint#username}
+        /// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/microvm_checkpoint#username MicrovmCheckpoint#username}
         /// </remarks>
         [JsiiProperty(name: "username", typeJson: "{\"primitive\":\"string\"}")]
         public string Username

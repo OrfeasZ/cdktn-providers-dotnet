@@ -95,6 +95,12 @@ namespace digitalocean.DataDigitaloceanApp
             get => GetInstanceProperty<digitalocean.DataDigitaloceanApp.DataDigitaloceanAppSpecJobImageList>()!;
         }
 
+        [JsiiProperty(name: "insights", typeJson: "{\"fqn\":\"digitalocean.dataDigitaloceanApp.DataDigitaloceanAppSpecJobInsightsList\"}")]
+        public virtual digitalocean.DataDigitaloceanApp.DataDigitaloceanAppSpecJobInsightsList Insights
+        {
+            get => GetInstanceProperty<digitalocean.DataDigitaloceanApp.DataDigitaloceanAppSpecJobInsightsList>()!;
+        }
+
         [JsiiProperty(name: "instanceCount", typeJson: "{\"primitive\":\"number\"}")]
         public virtual double InstanceCount
         {

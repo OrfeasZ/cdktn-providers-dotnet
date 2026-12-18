@@ -4,11 +4,11 @@ using Amazon.JSII.Runtime.Deputy;
 
 namespace digitalocean.ActionGatewayProviderCredential
 {
-    /// <summary>Represents a {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/action_gateway_provider_credential digitalocean_action_gateway_provider_credential}.</summary>
+    /// <summary>Represents a {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/action_gateway_provider_credential digitalocean_action_gateway_provider_credential}.</summary>
     [JsiiClass(nativeType: typeof(digitalocean.ActionGatewayProviderCredential.ActionGatewayProviderCredential), fullyQualifiedName: "digitalocean.actionGatewayProviderCredential.ActionGatewayProviderCredential", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"remarks\":\"Must be unique amongst siblings in the same scope\",\"summary\":\"The scoped construct ID.\"},\"name\":\"id\",\"type\":{\"primitive\":\"string\"}},{\"name\":\"config\",\"type\":{\"fqn\":\"digitalocean.actionGatewayProviderCredential.ActionGatewayProviderCredentialConfig\"}}]")]
     public class ActionGatewayProviderCredential : Io.Cdktn.TerraformResource
     {
-        /// <summary>Create a new {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/action_gateway_provider_credential digitalocean_action_gateway_provider_credential} Resource.</summary>
+        /// <summary>Create a new {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/action_gateway_provider_credential digitalocean_action_gateway_provider_credential} Resource.</summary>
         /// <param name="scope">The scope in which to define this construct.</param>
         /// <param name="id">The scoped construct ID.</param>
         public ActionGatewayProviderCredential(Constructs.Construct scope, string id, digitalocean.ActionGatewayProviderCredential.IActionGatewayProviderCredentialConfig config): base(_MakeDeputyProps(scope, id, config))
@@ -40,7 +40,7 @@ namespace digitalocean.ActionGatewayProviderCredential
         /// <param name="importToId">The construct id used in the generated config for the ActionGatewayProviderCredential to import.</param>
         /// <param name="importFromId">The id of the existing ActionGatewayProviderCredential that should be imported.</param>
         /// <param name="provider">? Optional instance of the provider where the ActionGatewayProviderCredential to import is found.</param>
-        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the ActionGatewayProviderCredential to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.112.1/docs/resources/action_gateway_provider_credential#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing ActionGatewayProviderCredential that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the ActionGatewayProviderCredential to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
+        [JsiiMethod(name: "generateConfigForImport", returnsJson: "{\"type\":{\"fqn\":\"cdktn.ImportableResource\"}}", parametersJson: "[{\"docs\":{\"summary\":\"The scope in which to define this construct.\"},\"name\":\"scope\",\"type\":{\"fqn\":\"constructs.Construct\"}},{\"docs\":{\"summary\":\"The construct id used in the generated config for the ActionGatewayProviderCredential to import.\"},\"name\":\"importToId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"remarks\":\"Refer to the {@link https://registry.terraform.io/providers/digitalocean/digitalocean/2.113.0/docs/resources/action_gateway_provider_credential#import import section} in the documentation of this resource for the id to use\",\"summary\":\"The id of the existing ActionGatewayProviderCredential that should be imported.\"},\"name\":\"importFromId\",\"type\":{\"primitive\":\"string\"}},{\"docs\":{\"summary\":\"? Optional instance of the provider where the ActionGatewayProviderCredential to import is found.\"},\"name\":\"provider\",\"optional\":true,\"type\":{\"fqn\":\"cdktn.TerraformProvider\"}}]")]
         public static Io.Cdktn.ImportableResource GenerateConfigForImport(Constructs.Construct scope, string importToId, string importFromId, Io.Cdktn.TerraformProvider? provider = null)
         {
             return InvokeStaticMethod<Io.Cdktn.ImportableResource>(typeof(digitalocean.ActionGatewayProviderCredential.ActionGatewayProviderCredential), new System.Type[]{typeof(Constructs.Construct), typeof(string), typeof(string), typeof(Io.Cdktn.TerraformProvider)}, new object?[]{scope, importToId, importFromId, provider})!;
@@ -48,6 +48,18 @@ namespace digitalocean.ActionGatewayProviderCredential
 
         [JsiiMethod(name: "resetApiKey")]
         public virtual void ResetApiKey()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetApiKeyWo")]
+        public virtual void ResetApiKeyWo()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetApiKeyWoVersion")]
+        public virtual void ResetApiKeyWoVersion()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -66,6 +78,18 @@ namespace digitalocean.ActionGatewayProviderCredential
 
         [JsiiMethod(name: "resetClientSecret")]
         public virtual void ResetClientSecret()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetClientSecretWo")]
+        public virtual void ResetClientSecretWo()
+        {
+            InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
+        }
+
+        [JsiiMethod(name: "resetClientSecretWoVersion")]
+        public virtual void ResetClientSecretWoVersion()
         {
             InvokeInstanceVoidMethod(new System.Type[]{}, new object[]{});
         }
@@ -151,6 +175,20 @@ namespace digitalocean.ActionGatewayProviderCredential
         }
 
         [JsiiOptional]
+        [JsiiProperty(name: "apiKeyWoInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? ApiKeyWoInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "apiKeyWoVersionInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? ApiKeyWoVersionInput
+        {
+            get => GetInstanceProperty<double?>();
+        }
+
+        [JsiiOptional]
         [JsiiProperty(name: "baseUrlInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
         public virtual string? BaseUrlInput
         {
@@ -169,6 +207,20 @@ namespace digitalocean.ActionGatewayProviderCredential
         public virtual string? ClientSecretInput
         {
             get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "clientSecretWoInput", typeJson: "{\"primitive\":\"string\"}", isOptional: true)]
+        public virtual string? ClientSecretWoInput
+        {
+            get => GetInstanceProperty<string?>();
+        }
+
+        [JsiiOptional]
+        [JsiiProperty(name: "clientSecretWoVersionInput", typeJson: "{\"primitive\":\"number\"}", isOptional: true)]
+        public virtual double? ClientSecretWoVersionInput
+        {
+            get => GetInstanceProperty<double?>();
         }
 
         [JsiiOptional]
@@ -230,6 +282,20 @@ namespace digitalocean.ActionGatewayProviderCredential
             set => SetInstanceProperty(value);
         }
 
+        [JsiiProperty(name: "apiKeyWo", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string ApiKeyWo
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "apiKeyWoVersion", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double ApiKeyWoVersion
+        {
+            get => GetInstanceProperty<double>()!;
+            set => SetInstanceProperty(value);
+        }
+
         [JsiiProperty(name: "baseUrl", typeJson: "{\"primitive\":\"string\"}")]
         public virtual string BaseUrl
         {
@@ -248,6 +314,20 @@ namespace digitalocean.ActionGatewayProviderCredential
         public virtual string ClientSecret
         {
             get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "clientSecretWo", typeJson: "{\"primitive\":\"string\"}")]
+        public virtual string ClientSecretWo
+        {
+            get => GetInstanceProperty<string>()!;
+            set => SetInstanceProperty(value);
+        }
+
+        [JsiiProperty(name: "clientSecretWoVersion", typeJson: "{\"primitive\":\"number\"}")]
+        public virtual double ClientSecretWoVersion
+        {
+            get => GetInstanceProperty<double>()!;
             set => SetInstanceProperty(value);
         }
 
